@@ -1,0 +1,125 @@
+{
+  "lessonId": 1,
+  "title": "How are you? · احوالپرسی",
+  "atlas": { "path": "/infographics/1-atlas.webp", "columns": 5, "rows": 6 },
+  "slides": [
+    {
+      "kind": "pattern", "title": "حال یک نفر را بپرس", "tile": 24,
+      "formula": [{"text":"How is ","tone":"fixed"},{"text":"[one person]?","tone":"variable"}],
+      "meaning": "حالِ ... چطور است؟",
+      "use": "وقتی درباره یک نفر (he، she یا اسم مفرد) سؤال می‌کنی، is را ثابت نگه دار.",
+      "examples": [
+        {"parts":[{"text":"How is ","tone":"fixed"},{"text":"your mother?","tone":"variable"}],"fa":"حال مادرت چطور است؟"},
+        {"parts":[{"text":"How is ","tone":"fixed"},{"text":"your colleague?","tone":"variable"}],"fa":"حال همکارت چطور است؟"},
+        {"parts":[{"text":"How is ","tone":"fixed"},{"text":"she?","tone":"variable"}],"fa":"حال او چطور است؟"}
+      ],
+      "swap":"فقط اسم یا ضمیر نارنجی را عوض کن: your father → your brother → Peter.",
+      "mistake":{"wrong":"How are your mother?","right":"How is your mother?","note":"mother مفرد است؛ is به کار می‌رود."}
+    },
+    {
+      "kind": "pattern", "title": "حال مخاطب یا چند نفر", "tile": 28,
+      "formula": [{"text":"How are ","tone":"fixed"},{"text":"[you / plural]?","tone":"variable"}],
+      "meaning":"حالت / حالشان چطور است؟",
+      "use":"برای you، we، they و اسم جمع از are استفاده کن؛ حتی اگر you به یک نفر اشاره کند.",
+      "examples":[
+        {"parts":[{"text":"How are ","tone":"fixed"},{"text":"you?","tone":"variable"}],"fa":"حالت چطور است؟"},
+        {"parts":[{"text":"How are ","tone":"fixed"},{"text":"your children?","tone":"variable"}],"fa":"حال بچه‌هایت چطور است؟"},
+        {"parts":[{"text":"How are ","tone":"fixed"},{"text":"your neighbors?","tone":"variable"}],"fa":"حال همسایه‌هایت چطور است؟"}
+      ],
+      "swap":"your sons → your daughters → your colleagues؛ are همیشه باقی می‌ماند.",
+      "mistake":{"wrong":"How is your children?","right":"How are your children?","note":"children جمع child است."}
+    },
+    {
+      "kind":"pattern","title":"پاسخ درباره حال خودت","tile":25,
+      "formula":[{"text":"I'm ","tone":"fixed"},{"text":"[feeling]","tone":"variable"},{"text":", thanks.","tone":"fixed"}],
+      "meaning":"حالم ... است، ممنون.",
+      "use":"I'm شکل کوتاه I am است. در مکالمه روزمره یک صفت یا عبارت احساسی کوتاه بگذار.",
+      "examples":[
+        {"parts":[{"text":"I'm ","tone":"fixed"},{"text":"fine","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"خوبم، ممنون."},
+        {"parts":[{"text":"I'm ","tone":"fixed"},{"text":"not bad","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"بد نیستم، ممنون."},
+        {"parts":[{"text":"I'm ","tone":"fixed"},{"text":"very well","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"خیلی خوبم، ممنون."}
+      ],
+      "swap":"fine ↔ not bad ↔ very well؛ نیازی به حفظ جملهٔ جدید نیست.",
+      "mistake":{"wrong":"I fine, thanks.","right":"I'm fine, thanks.","note":"صفت fine به فعل be نیاز دارد."}
+    },
+    {
+      "kind":"pattern","title":"پاسخ درباره یک نفر","tile":25,
+      "formula":[{"text":"[He / She]","tone":"variable"},{"text":" is ","tone":"fixed"},{"text":"[feeling]","tone":"variable"},{"text":", thanks.","tone":"fixed"}],
+      "meaning":"حالش ... است، ممنون.",
+      "use":"برای he و she فعل is می‌آید. He's و She's شکل‌های کوتاه و طبیعی مکالمه‌اند.",
+      "examples":[
+        {"parts":[{"text":"He","tone":"variable"},{"text":" is ","tone":"fixed"},{"text":"fine","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"حال او خوب است، ممنون."},
+        {"parts":[{"text":"She","tone":"variable"},{"text":" is ","tone":"fixed"},{"text":"very well","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"حال او خیلی خوب است، ممنون."},
+        {"parts":[{"text":"My brother","tone":"variable"},{"text":" is ","tone":"fixed"},{"text":"fine","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"حال برادرم خوب است، ممنون."}
+      ],
+      "swap":"جای نارنجی اول را با نام یک نفر و جای دوم را با حال او عوض کن."
+    },
+    {
+      "kind":"pattern","title":"پاسخ درباره چند نفر","tile":28,
+      "formula":[{"text":"They are ","tone":"fixed"},{"text":"[feeling]","tone":"variable"},{"text":", thanks.","tone":"fixed"}],
+      "meaning":"حالشان ... است، ممنون.",
+      "use":"They به چند نفر برمی‌گردد؛ They're شکل کوتاه است. all بعد از are یعنی همهٔ آن‌ها.",
+      "examples":[
+        {"parts":[{"text":"They're ","tone":"fixed"},{"text":"fine","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"حالشان خوب است، ممنون."},
+        {"parts":[{"text":"They're ","tone":"fixed"},{"text":"all fine","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"حال همه‌شان خوب است، ممنون."},
+        {"parts":[{"text":"They're ","tone":"fixed"},{"text":"very well","tone":"variable"},{"text":", thanks.","tone":"fixed"}],"fa":"همگی خیلی خوب‌اند، ممنون."}
+      ],
+      "swap":"برای تأکید روی همه، all را بعد از are اضافه کن: They are all fine.",
+      "mistake":{"wrong":"They is fine.","right":"They are fine.","note":"برای they از are استفاده می‌شود."}
+    },
+    {
+      "kind":"vocabulary","title":"خانواده · نسل‌ها","subtitle":"تصویرِ هر شخص را با واژه و معنی فارسی پیوند بده.",
+      "cards":[{"en":"mother","fa":"مادر","tile":0},{"en":"father","fa":"پدر","tile":1},{"en":"brother","fa":"برادر","tile":2},{"en":"sister","fa":"خواهر","tile":3},{"en":"grandfather","fa":"پدربزرگ","tile":4},{"en":"grandmother","fa":"مادربزرگ","tile":5}]
+    },
+    {
+      "kind":"vocabulary","title":"خانواده · فرزندان و نسبت‌ها","subtitle":"جنسیت و نسبت خانوادگی را از روی تصویر تشخیص بده.",
+      "cards":[{"en":"son","fa":"پسر (فرزند)","tile":6},{"en":"daughter","fa":"دختر (فرزند)","tile":7},{"en":"child / children","fa":"کودک / کودکان","tile":8,"note":"جمع بی‌قاعده"},{"en":"niece","fa":"خواهرزاده یا برادرزادهٔ دختر","tile":11},{"en":"nephew","fa":"خواهرزاده یا برادرزادهٔ پسر","tile":12},{"en":"mother-in-law","fa":"مادرِ همسر","tile":13}]
+    },
+    {
+      "kind":"vocabulary","title":"روابط نزدیک","subtitle":"نامزد با همسر متفاوت است؛ تصویر حلقه را به خاطر بسپار.",
+      "cards":[{"en":"husband","fa":"شوهر","tile":9},{"en":"wife","fa":"همسر زن","tile":10},{"en":"fiancé","fa":"نامزد مرد","tile":20},{"en":"fiancée","fa":"نامزد زن","tile":21},{"en":"friend","fa":"دوست","tile":14},{"en":"neighbor","fa":"همسایه","tile":15}]
+    },
+    {
+      "kind":"vocabulary","title":"جامعه، کار و رفت‌وآمد","subtitle":"واژه‌ها را در محیط مدرسه، کار و محله تصور کن.",
+      "cards":[{"en":"teacher","fa":"معلم","tile":16},{"en":"boss","fa":"رئیس","tile":17},{"en":"colleague","fa":"همکار","tile":18},{"en":"business partner","fa":"شریک کاری","tile":19},{"en":"life partner","fa":"شریک زندگی","tile":7},{"en":"bus","fa":"اتوبوس","tile":22}]
+    },
+    {
+      "kind":"vocabulary","title":"واژه‌های احوالپرسی","subtitle":"از تصویر و حالت چهره برای یادآوری معنی استفاده کن.",
+      "cards":[{"en":"greeting","fa":"احوالپرسی / سلام","tile":23},{"en":"ask after","fa":"جویای حال کسی شدن","tile":24},{"en":"fine","fa":"خوب، سرحال","tile":25},{"en":"not bad","fa":"بد نیست / نسبتاً خوب","tile":26},{"en":"thanks","fa":"ممنون، متشکرم","tile":27},{"en":"all","fa":"همه","tile":28}]
+    },
+    {
+      "kind":"chunks","title":"ترکیب‌ها را یکجا حفظ کن","subtitle":"هر قطعه را با صدای بلند تکرار کن؛ واژه‌ها را جدا نکن.",
+      "cards":[{"en":"ask after someone","fa":"جویای حال کسی شدن","tile":24},{"en":"How are you?","fa":"حالت چطور است؟","tile":23},{"en":"your mother-in-law","fa":"مادر همسرت","tile":13},{"en":"fine, thanks","fa":"خوبم، ممنون","tile":25},{"en":"not bad, thanks","fa":"بد نیستم، ممنون","tile":26},{"en":"all fine","fa":"همه خوب‌اند","tile":28}]
+    },
+    {
+      "kind":"memory","title":"نقشهٔ تعداد و فعل be","subtitle":"از تصویر شخص به فعل درست برس؛ این ارتباط را به خاطر بسپار.",
+      "comparisons":[
+        {"title":"یک نفر → is  |  چند نفر → are","left":{"en":"mother → is","fa":"یک نفر: مادر","tile":0},"right":{"en":"children → are","fa":"چند نفر: فرزندان","tile":8},"rule":"How is your mother? ↔ How are your children?"},
+        {"title":"مخاطب همیشه are","left":{"en":"I → am","fa":"من","tile":25},"right":{"en":"you → are","fa":"تو / شما","tile":29},"rule":"I'm fine. ↔ How are you?"}
+      ]
+    },
+    {
+      "kind":"memory","title":"کلمات شبیه هم را اشتباه نگیر","subtitle":"هر دو تصویر را کنار هم ببین و تفاوت را به زبان بیاور.",
+      "comparisons":[
+        {"title":"فرزند خواهر یا برادر","left":{"en":"niece","fa":"دختر","tile":11},"right":{"en":"nephew","fa":"پسر","tile":12},"rule":"niece = female  ·  nephew = male"},
+        {"title":"نامزد","left":{"en":"fiancé","fa":"نامزد مرد","tile":20},"right":{"en":"fiancée","fa":"نامزد زن","tile":21},"rule":"در fiancée یک e اضافه می‌بینی."}
+      ]
+    },
+    {
+      "kind":"story","title":"داستان تصویری · یک احوالپرسی","subtitle":"از بالا به پایین بخوان و نقش دو نفر را بازی کن.",
+      "cards":[{"en":"A: How are you?","fa":"سلام، حالت چطور است؟","tile":23},{"en":"B: I'm fine, thanks.","fa":"خوبم، ممنون.","tile":25},{"en":"A: How is your mother?","fa":"حال مادرت چطور است؟","tile":24},{"en":"B: She's fine, thanks.","fa":"حال او خوب است، ممنون.","tile":0},{"en":"A: How are your children?","fa":"حال بچه‌هایت چطور است؟","tile":8},{"en":"B: They're all fine.","fa":"حال همه‌شان خوب است.","tile":28}]
+    },
+    {
+      "kind":"review","title":"مرور سریع · الگوها و جای خالی",
+      "formulas":[[{"text":"How is ","tone":"fixed"},{"text":"[one person]?","tone":"variable"}],[{"text":"How are ","tone":"fixed"},{"text":"[you / plural]?","tone":"variable"}],[{"text":"I'm / He is / They are ","tone":"fixed"},{"text":"[feeling]","tone":"variable"}]],
+      "words":["mother","father","colleague","niece","nephew","children","fine","thanks"],
+      "exercises":[{"prompt":"How ___ your father?","answer":"is","fa":"حال پدرت چطور است؟"},{"prompt":"How ___ your children?","answer":"are","fa":"حال بچه‌هایت چطور است؟"},{"prompt":"They ___ all fine, thanks.","answer":"are","fa":"حال همه‌شان خوب است، ممنون."}],
+      "prompts":[]
+    },
+    {
+      "kind":"review","title":"مرور سریع · جمله بساز",
+      "formulas":[],"words":[],"exercises":[],
+      "prompts":[{"fa":"حال همکارت چطور است؟","answer":"How is your colleague?"},{"fa":"حال همسایه‌هایت چطور است؟","answer":"How are your neighbors?"},{"fa":"بد نیستم، ممنون.","answer":"I'm not bad, thanks."}]
+    }
+  ]
+}
