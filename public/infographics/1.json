@@ -106,6 +106,10 @@
       ]
     },
     {
+      "kind":"story","title":"داستان تصویری · یک احوالپرسی","subtitle":"از بالا به پایین بخوان و نقش دو نفر را بازی کن.",
+      "cards":[{"en":"A: How are you?","fa":"سلام، حالت چطور است؟","tile":23},{"en":"B: I'm fine, thanks.","fa":"خوبم، ممنون.","tile":25},{"en":"A: How is your mother?","fa":"حال مادرت چطور است؟","tile":24},{"en":"B: She's fine, thanks.","fa":"حال او خوب است، ممنون.","tile":0},{"en":"A: How are your children?","fa":"حال بچه‌هایت چطور است؟","tile":8},{"en":"B: They're all fine.","fa":"حال همه‌شان خوب است.","tile":28}]
+    },
+    {
       "kind":"review","title":"مرور سریع · الگوها و جای خالی",
       "formulas":[[{"text":"How is ","tone":"fixed"},{"text":"[one person]?","tone":"variable"}],[{"text":"How are ","tone":"fixed"},{"text":"[you / plural]?","tone":"variable"}],[{"text":"I'm / He is / They are ","tone":"fixed"},{"text":"[feeling]","tone":"variable"}]],
       "words":["mother","father","colleague","niece","nephew","children","fine","thanks"],

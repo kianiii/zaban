@@ -15,7 +15,7 @@ export type PatternSlide = {
 };
 
 export type CardSlide = {
-  kind: "vocabulary" | "chunks";
+  kind: "vocabulary" | "chunks" | "story";
   title: string;
   subtitle: string;
   cards: VisualCard[];

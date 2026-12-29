@@ -1,0 +1,95 @@
+{
+  "lessonId": 2,
+  "title": "Any news? · خبر گرفتن",
+  "atlas": { "path": "/infographics/2-atlas.webp", "columns": 6, "rows": 6 },
+  "slides": [
+    {
+      "kind":"pattern","title":"از کسی خبر بگیر","tile":20,
+      "formula":[{"text":"Any news from ","tone":"fixed"},{"text":"[person]?","tone":"variable"}],
+      "meaning":"از ... چه خبر؟",
+      "use":"Any news? شکل کوتاه و طبیعی سؤال است. from منبع خبر را نشان می‌دهد. news اسم غیرقابل‌شمارش است.",
+      "examples":[
+        {"parts":[{"text":"Any news from ","tone":"fixed"},{"text":"Peter?","tone":"variable"}],"fa":"از پیتر چه خبر؟"},
+        {"parts":[{"text":"Any news from ","tone":"fixed"},{"text":"your family?","tone":"variable"}],"fa":"از خانواده‌ات چه خبر؟"},
+        {"parts":[{"text":"Any news from ","tone":"fixed"},{"text":"your colleague?","tone":"variable"}],"fa":"از همکارت چه خبر؟"}
+      ],
+      "swap":"Peter → your father → your neighbors؛ فقط منبع خبر را عوض کن.",
+      "mistake":{"wrong":"Any newses?","right":"Any news?","note":"news جمع‌پذیر نیست و newses نداریم."}
+    },
+    {
+      "kind":"pattern","title":"بگو خبری نرسیده است","tile":31,
+      "formula":[{"text":"No news ","tone":"fixed"},{"text":"[from someone / yet]","tone":"variable"}],
+      "meaning":"خبری نیست / هنوز خبری نرسیده.",
+      "use":"No news. یک پاسخ کوتاه است. برای مشخص‌کردن منبع یا زمان، from یا yet اضافه کن.",
+      "examples":[
+        {"parts":[{"text":"No news ","tone":"fixed"},{"text":"from Janet.","tone":"variable"}],"fa":"خبری از ژانت نیست."},
+        {"parts":[{"text":"No news ","tone":"fixed"},{"text":"yet.","tone":"variable"}],"fa":"هنوز خبری نیست."},
+        {"parts":[{"text":"No news ","tone":"fixed"},{"text":"from my family.","tone":"variable"}],"fa":"از خانواده‌ام خبری نیست."}
+      ],
+      "swap":"No news. پاسخ کامل است؛ from + شخص یا yet فقط اطلاعات اضافه می‌کند."
+    },
+    {
+      "kind":"pattern","title":"از سلامتی دیگران خبر بده","tile":35,
+      "formula":[{"text":"[He / She / They]","tone":"variable"},{"text":" is / are ","tone":"fixed"},{"text":"[fine / well].","tone":"variable"}],
+      "meaning":"حالش / حالشان خوب است.",
+      "use":"he و she با is و they با are می‌آیند. fine و well در این موقعیت یعنی حالشان خوب است.",
+      "examples":[
+        {"parts":[{"text":"She","tone":"variable"},{"text":" is ","tone":"fixed"},{"text":"fine.","tone":"variable"}],"fa":"حال او خوب است."},
+        {"parts":[{"text":"He","tone":"variable"},{"text":" is ","tone":"fixed"},{"text":"well.","tone":"variable"}],"fa":"حال او خوب است."},
+        {"parts":[{"text":"They","tone":"variable"},{"text":" are ","tone":"fixed"},{"text":"fine.","tone":"variable"}],"fa":"حالشان خوب است."}
+      ],
+      "swap":"she → he → they؛ هم‌زمان فعل be را هماهنگ کن.",
+      "mistake":{"wrong":"They is fine.","right":"They are fine.","note":"they با are می‌آید."}
+    },
+    {
+      "kind":"pattern","title":"مکان فعلی یک نفر","tile":27,
+      "formula":[{"text":"She is in ","tone":"fixed"},{"text":"[place]","tone":"variable"},{"text":" at the moment.","tone":"fixed"}],
+      "meaning":"او در حال حاضر در ... است.",
+      "use":"in برای شهر، کشور یا منطقه است. at the moment یعنی همین حالا یا در حال حاضر.",
+      "examples":[
+        {"parts":[{"text":"She is in ","tone":"fixed"},{"text":"London","tone":"variable"},{"text":" at the moment.","tone":"fixed"}],"fa":"او در حال حاضر لندن است."},
+        {"parts":[{"text":"She's in ","tone":"fixed"},{"text":"Dubai","tone":"variable"},{"text":" at the moment.","tone":"fixed"}],"fa":"او الان دبی است."},
+        {"parts":[{"text":"She's in ","tone":"fixed"},{"text":"the north","tone":"variable"},{"text":" at the moment.","tone":"fixed"}],"fa":"او در حال حاضر شمال است."}
+      ],
+      "swap":"London → Paris → Manchester → the States؛ in را حذف نکن.",
+      "mistake":{"wrong":"She is at London.","right":"She is in London.","note":"با نام شهر معمولاً in به کار می‌رود."}
+    },
+    {
+      "kind":"pattern","title":"سلام مرا به کسی برسان","tile":32,
+      "formula":[{"text":"Say hello to ","tone":"fixed"},{"text":"[person].","tone":"variable"}],
+      "meaning":"به ... سلام برسان.",
+      "use":"دستور دوستانه با فعل ساده say شروع می‌شود. to گیرندهٔ سلام را مشخص می‌کند.",
+      "examples":[
+        {"parts":[{"text":"Say hello to ","tone":"fixed"},{"text":"your mother.","tone":"variable"}],"fa":"به مادرت سلام برسان."},
+        {"parts":[{"text":"Say hello to ","tone":"fixed"},{"text":"Peter.","tone":"variable"}],"fa":"به پیتر سلام برسان."},
+        {"parts":[{"text":"Say hello to ","tone":"fixed"},{"text":"everybody.","tone":"variable"}],"fa":"به همه سلام برسان."}
+      ],
+      "swap":"your mother → your neighbor → your family؛ to همیشه باقی می‌ماند.",
+      "mistake":{"wrong":"Say hello your mother.","right":"Say hello to your mother.","note":"پس از hello برای گیرنده از to استفاده کن."}
+    },
+    {
+      "kind":"pattern","title":"پاسخ به درخواست و قول دادن","tile":33,
+      "formula":[{"text":"[OK / Of course], ","tone":"variable"},{"text":"I will.","tone":"fixed"}],
+      "meaning":"باشه، حتماً انجام می‌دهم.",
+      "use":"I will پاسخ کوتاه به درخواست است؛ لازم نیست فعل قبلی را دوباره بگویی. certainly یعنی قطعاً.",
+      "examples":[
+        {"parts":[{"text":"OK, ","tone":"variable"},{"text":"I will.","tone":"fixed"}],"fa":"باشه، انجام می‌دهم."},
+        {"parts":[{"text":"Of course, ","tone":"variable"},{"text":"I will.","tone":"fixed"}],"fa":"البته، حتماً انجام می‌دهم."},
+        {"parts":[{"text":"I ","tone":"fixed"},{"text":"certainly ","tone":"variable"},{"text":"will.","tone":"fixed"}],"fa":"قطعاً این کار را می‌کنم."}
+      ],
+      "swap":"لحن را با OK، of course یا certainly تغییر بده؛ پاسخ اصلی I will است."
+    },
+    {"kind":"vocabulary","title":"افراد خانواده · نزدیکان","subtitle":"منبع خبر را از میان اعضای خانواده انتخاب کن.","cards":[{"en":"mother","fa":"مادر","tile":0},{"en":"father","fa":"پدر","tile":1},{"en":"husband","fa":"شوهر","tile":2},{"en":"son","fa":"پسر (فرزند)","tile":3},{"en":"daughter","fa":"دختر (فرزند)","tile":11},{"en":"children","fa":"فرزندان / کودکان","tile":8}]},
+    {"kind":"vocabulary","title":"افراد خانواده · نسبت‌ها","subtitle":"از تصویر نسبت‌ها برای به خاطر سپردن واژه استفاده کن.","cards":[{"en":"niece","fa":"خواهرزاده یا برادرزادهٔ دختر","tile":7},{"en":"nephew","fa":"خواهرزاده یا برادرزادهٔ پسر","tile":6},{"en":"mother-in-law","fa":"مادرِ همسر","tile":12},{"en":"grandmother","fa":"مادربزرگ","tile":13},{"en":"grandfather","fa":"پدربزرگ","tile":14},{"en":"family","fa":"خانواده","tile":34}]},
+    {"kind":"vocabulary","title":"افراد و روابط اجتماعی","subtitle":"هر شخص می‌تواند جای خالی الگوی from یا to باشد.","cards":[{"en":"fiancée","fa":"نامزد زن","tile":4},{"en":"colleague","fa":"همکار","tile":5},{"en":"friend","fa":"دوست","tile":15},{"en":"neighbor","fa":"همسایه","tile":9},{"en":"boss","fa":"رئیس","tile":10},{"en":"partner","fa":"شریک کاری","tile":16}]},
+    {"kind":"vocabulary","title":"همهٔ افراد و روابط","subtitle":"partner در موقعیت‌های مختلف معنی متفاوت دارد.","cards":[{"en":"life partner","fa":"شریک زندگی","tile":17},{"en":"everybody","fa":"همه / همهٔ افراد","tile":28},{"en":"business partner","fa":"شریک تجاری","tile":16},{"en":"family","fa":"خانواده","tile":34}]},
+    {"kind":"vocabulary","title":"شهرها و مناطق","subtitle":"تصویر مکان را در الگوی in + place جایگزین کن.","cards":[{"en":"London","fa":"لندن","tile":21},{"en":"Paris","fa":"پاریس","tile":22},{"en":"Manchester","fa":"منچستر","tile":23},{"en":"Dubai","fa":"دبی","tile":24},{"en":"the north","fa":"شمال / منطقهٔ شمالی","tile":25},{"en":"the States","fa":"ایالات متحدهٔ آمریکا","tile":26,"note":"گفتاری"}]},
+    {"kind":"vocabulary","title":"خبر، زمان و پاسخ","subtitle":"از گوشی خالی، ساعت و حالت چهره کمک بگیر.","cards":[{"en":"news","fa":"خبر / اخبار","tile":20,"note":"غیرقابل‌شمارش"},{"en":"no news","fa":"خبری نیست","tile":31},{"en":"moment","fa":"لحظه","tile":27},{"en":"at the moment","fa":"در حال حاضر","tile":27},{"en":"fine","fa":"خوب، سرحال","tile":35},{"en":"everybody","fa":"همه","tile":28}]},
+    {"kind":"vocabulary","title":"اطمینان و قول","subtitle":"حالت چهره و حرکت دست، میزان اطمینان را نشان می‌دهد.","cards":[{"en":"of course","fa":"البته / حتماً","tile":29},{"en":"certainly","fa":"قطعاً / حتماً","tile":30},{"en":"OK","fa":"باشه","tile":29},{"en":"I will","fa":"انجام می‌دهم","tile":33}]},
+    {"kind":"chunks","title":"ترکیب‌ها را یکجا یاد بگیر","subtitle":"این قطعه‌ها را بدون ترجمهٔ واژه‌به‌واژه تکرار کن.","cards":[{"en":"any news from ...?","fa":"از ... چه خبر؟","tile":20},{"en":"no news yet","fa":"هنوز خبری نیست","tile":31},{"en":"at the moment","fa":"در حال حاضر","tile":27},{"en":"say hello to ...","fa":"به ... سلام برسان","tile":32},{"en":"of course, I will","fa":"البته، حتماً انجام می‌دهم","tile":29},{"en":"I certainly will","fa":"قطعاً انجام می‌دهم","tile":30}]},
+    {"kind":"memory","title":"from یا to؟","subtitle":"جهت حرکت خبر و سلام را با دو فلش در ذهن نگه دار.","comparisons":[{"title":"منبع خبر در برابر گیرندهٔ سلام","left":{"en":"news FROM Peter","fa":"خبر از پیتر به من","tile":20},"right":{"en":"hello TO Peter","fa":"سلام از من به پیتر","tile":32},"rule":"FROM → source  ·  TO → destination"},{"title":"زمان کوتاه در برابر زمان حال","left":{"en":"a moment","fa":"یک لحظه","tile":27},"right":{"en":"at the moment","fa":"در حال حاضر","tile":27},"rule":"Wait a moment. ↔ She's in Paris at the moment."}]},
+    {"kind":"story","title":"داستان تصویری · خبر از یک دوست","subtitle":"نقش A و B را بازی کن. سه بار با اسم و شهر متفاوت بگو.","cards":[{"en":"A: Any news from Janet?","fa":"از ژانت چه خبر؟","tile":20},{"en":"B: She's fine.","fa":"حالش خوب است.","tile":35},{"en":"B: She's in Paris now.","fa":"الان پاریس است.","tile":22},{"en":"A: Say hello to her.","fa":"به او سلام برسان.","tile":32},{"en":"B: Of course, I will.","fa":"حتماً انجام می‌دهم.","tile":29}]},
+    {"kind":"review","title":"مرور سریع · الگوها و جای خالی","formulas":[[{"text":"Any news from ","tone":"fixed"},{"text":"[person]?","tone":"variable"}],[{"text":"She is in ","tone":"fixed"},{"text":"[place]","tone":"variable"},{"text":" at the moment.","tone":"fixed"}],[{"text":"Say hello to ","tone":"fixed"},{"text":"[person].","tone":"variable"}]],"words":["news","fine","north","moment","everybody","partner","certainly"],"exercises":[{"prompt":"Any news ___ Peter?","answer":"from","fa":"از پیتر چه خبر؟"},{"prompt":"She's ___ Dubai at the moment.","answer":"in","fa":"او الان دبی است."},{"prompt":"Say hello ___ everybody.","answer":"to","fa":"به همه سلام برسان."}],"prompts":[]},
+    {"kind":"review","title":"مرور سریع · جمله بساز","formulas":[],"words":[],"exercises":[],"prompts":[{"fa":"از خانواده‌ات چه خبر؟","answer":"Any news from your family?"},{"fa":"او الان در لندن است.","answer":"She's in London at the moment."},{"fa":"به همکارت سلام برسان.","answer":"Say hello to your colleague."},{"fa":"حتماً، انجام می‌دهم.","answer":"Of course, I will."}]}
+  ]
+}

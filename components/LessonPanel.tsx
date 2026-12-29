@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { getLesson, lessonMeta, locate } from "@/lib/catalog";
 import { loadLessonText, type LessonText } from "@/lib/content";
 import type { Pair } from "@/lib/types";
+import { VisualStudy } from "@/components/VisualStudy";
+import releases from "@/data/visual-study-releases.json";
 
 function PairList({ items }: { items: Pair[] }) {
   if (!items.length) return <p className="subtitle">موردی ثبت نشده.</p>;
@@ -69,6 +71,7 @@ export function LessonReader({
         </p>
         <h1 className="title mt-2">ویس: {place.voice}</h1>
         <p className="subtitle">{place.path}</p>
+        {releases.includes(lesson.id) ? <a href={`#visual-study-${lesson.id}`} className="visual-study-button mt-3">رفتن به اینفوگرافیک تصویری</a> : null}
         {text ? (
           <>
             <p className="subtitle">منبع: {text.source}</p>
@@ -96,6 +99,7 @@ export function LessonReader({
                 </ol>
               </>
             ) : null}
+            {releases.includes(lesson.id) ? <VisualStudy key={lesson.id} lessonId={lesson.id} /> : null}
           </>
         ) : (
           <p className="subtitle">در حال باز کردن متن کامل...</p>
