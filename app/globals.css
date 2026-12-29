@@ -184,6 +184,43 @@ textarea {
   box-shadow: inset 6px 0 0 #5b3d8f;
 }
 
+.visual-study {
+  padding: 14px 0;
+  border-top: 2px solid #c6d6c9;
+  scroll-margin-top: 12px;
+}
+
+.visual-study-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 650px;
+  margin: 14px auto 0;
+  border-radius: 12px;
+  border: 1px solid #d5dadf;
+  background: #fbfaf4;
+}
+
+.visual-study-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 7px 12px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--teal);
+  color: #fff8ec;
+  font-weight: 800;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.visual-study-button:disabled { opacity: .4; cursor: default; }
+.visual-study-navigation { display: flex; align-items: center; justify-content: space-between; gap: 7px; }
+.visual-study-navigation select { min-width: 0; width: 100%; background: #fffdf7; border: 1px solid var(--line); padding: 8px; border-radius: 10px; }
+.visual-study-loading { min-height: 220px; display: grid; place-items: center; color: var(--teal); background: #edf3ee; border-radius: 12px; margin-top: 14px; }
+
 @media (min-width: 900px) {
   html {
     font-size: 18px;
