@@ -121,7 +121,8 @@ const voiceGuides: Record<number, StudyGuide> = {
 export function studyGuide(lesson: Lesson): StudyGuide {
   const specific = voiceGuides[lesson.id];
   if (specific) return specific;
-  let chapterIndex = chapters.findLastIndex(([start]) => start <= lesson.id);
+  const next = chapters.findIndex(([start]) => start > lesson.id);
+  let chapterIndex = next < 0 ? chapters.length - 1 : Math.max(0, next - 1);
   if (/review/i.test(lesson.title) && chapterIndex > 0) chapterIndex -= 1;
   return chapters[Math.max(0, chapterIndex)][1];
 }
