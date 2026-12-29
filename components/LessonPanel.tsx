@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { getLesson, lessonMeta, locate } from "@/lib/catalog";
 import { loadLessonText, type LessonText } from "@/lib/content";
 import type { Pair } from "@/lib/types";
-import { POSTER_RELEASE_LIMIT, StudyPoster } from "@/components/StudyPoster";
 
 function PairList({ items }: { items: Pair[] }) {
   if (!items.length) return <p className="subtitle">موردی ثبت نشده.</p>;
@@ -70,9 +69,6 @@ export function LessonReader({
         </p>
         <h1 className="title mt-2">ویس: {place.voice}</h1>
         <p className="subtitle">{place.path}</p>
-        {text && lesson.id <= POSTER_RELEASE_LIMIT ? (
-          <a href={`#study-poster-${lesson.id}`} className="study-poster-action mt-3">رفتن به مرور تصویری</a>
-        ) : null}
         {text ? (
           <>
             <p className="subtitle">منبع: {text.source}</p>
@@ -100,7 +96,6 @@ export function LessonReader({
                 </ol>
               </>
             ) : null}
-            {lesson.id <= POSTER_RELEASE_LIMIT ? <StudyPoster key={lesson.id} lesson={lesson} content={text} /> : null}
           </>
         ) : (
           <p className="subtitle">در حال باز کردن متن کامل...</p>

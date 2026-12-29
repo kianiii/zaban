@@ -184,45 +184,6 @@ textarea {
   box-shadow: inset 6px 0 0 #5b3d8f;
 }
 
-.study-poster {
-  padding: 18px 12px 12px;
-  background: #e9eee4;
-  border: 1px solid #c5d5c8;
-  border-radius: 22px;
-}
-
-.study-poster-image {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid #d1c5af;
-  border-radius: 16px;
-  cursor: zoom-in;
-}
-
-.study-poster-action {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 8px 14px;
-  border: 0;
-  border-radius: 12px;
-  background: var(--teal);
-  color: #fff8ec;
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.study-poster-loading {
-  min-height: 150px;
-  display: grid;
-  place-content: center;
-  text-align: center;
-  color: var(--teal);
-  background: #f9f7ed;
-  border-radius: 16px;
-}
-
 @media (min-width: 900px) {
   html {
     font-size: 18px;
