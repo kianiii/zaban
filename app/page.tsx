@@ -2,6 +2,8 @@
 
 import { PeriodBoard } from "@/components/PeriodBoard";
 import { schedule } from "@/lib/schedule";
+import { TokenBox } from "@/components/TokenBox";
+import { isPages } from "@/lib/progress-store";
 import { monthlyScore, weeklyScore } from "@/lib/period";
 import { useProgress } from "@/lib/useProgress";
 import Link from "next/link";
@@ -120,7 +122,7 @@ export default function DashboardPage() {
         </div>
       </section>
 
-      <p className="subtitle">پیشرفت در حافظه مشترک سرور ذخیره می‌شود.</p>
+      {isPages ? <TokenBox onSaved={reload} /> : <p className="subtitle">پیشرفت در حافظه مشترک سرور ذخیره می‌شود.</p>}
 
       <Link href="/today" className="card p-3.5 block">
         <div className="text-[var(--gold)] text-[13px]">برنامه امروز</div>

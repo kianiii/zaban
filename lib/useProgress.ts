@@ -33,7 +33,7 @@ export function useProgress() {
     try {
       setData(payload(await loadProgress()));
     } catch {
-      setError("ارتباط با حافظه سرور برقرار نشد. دوباره تلاش کن.");
+      setError("خواندن پیشرفت ناموفق بود. دوباره تلاش کن.");
     } finally {
       setLoading(false);
     }
@@ -49,7 +49,7 @@ export function useProgress() {
     try {
       setData(payload(await persistTask(taskId, !data.progress.completed.includes(taskId))));
     } catch {
-      setError("ذخیره در سرور ناموفق بود. دوباره تلاش کن.");
+      setError("ذخیره پیشرفت ناموفق بود. دوباره تلاش کن.");
     } finally {
       savingRef.current = false;
       setSaving(false);

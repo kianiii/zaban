@@ -15,7 +15,7 @@ function TodayInner() {
   const day = dayWithRollover(data.schedule, data.progress.completed, base.iso);
   return <>
     {error ? <p role="alert" className="subtitle">{error} <button onClick={reload}>تلاش مجدد</button></p> : null}
-    {loading || saving ? <p className="subtitle">{saving ? "در حال ذخیره در سرور..." : "در حال بارگذاری..."}</p> : null}
+    {loading || saving ? <p className="subtitle">{saving ? "در حال ذخیره..." : "در حال بارگذاری..."}</p> : null}
     <TaskList day={day} completed={data.progress.completed} onToggle={toggle} disabled={loading || saving || !!error} />
   </>;
 }

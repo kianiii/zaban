@@ -1,15 +1,18 @@
-name: Validate Next.js
+name: Validate and deploy GitHub Pages
 
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/progress.json'
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  build:
+  server-build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,3 +22,25 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+  deploy:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Prepare static export
+        run: rm app/api/progress/route.ts middleware.ts
+      - run: npm run build
+        env:
+          GITHUB_PAGES: "true"
+      - run: touch out/.nojekyll
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out

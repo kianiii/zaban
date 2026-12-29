@@ -1,8 +1,8 @@
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "fs";
 import path from "path";
-import { addDays, isoDate, parseIso } from "./jalali";
-import { emptyProgress, setTaskDone } from "./progress-store";
-import { PLAN_START } from "./schedule";
+
+import { emptyProgress, migrateProgress, setTaskDone } from "./progress-store";
+
 import type { ProgressState, Task } from "./types";
 
 const owner = process.env.GITHUB_OWNER || "kianiii";
@@ -18,26 +18,11 @@ const headers = () => ({
   "X-GitHub-Api-Version": "2022-11-28",
 });
 
-function migrate(state: ProgressState): ProgressState {
-  const current = isoDate(PLAN_START);
-  const previous = state.planStart || "2026-10-25";
-  if (previous === current) return state;
-  const days = Math.round((PLAN_START.getTime() - parseIso(previous).getTime()) / 86400000);
-  const shift = (id: string) => /^\d{4}-\d{2}-\d{2}:/.test(id)
-    ? `${isoDate(addDays(parseIso(id.slice(0, 10)), days))}${id.slice(10)}` : id;
-  return {
-    ...state,
-    planStart: current,
-    completed: state.completed.map(shift),
-    notes: Object.fromEntries(Object.entries(state.notes).map(([id, note]) => [shift(id), note])),
-  };
-}
-
 async function readGithub(): Promise<{ state: ProgressState; sha: string }> {
   const response = await fetch(`${url}?ref=${encodeURIComponent(branch)}`, { headers: headers(), cache: "no-store" });
   if (!response.ok) throw new Error(`GitHub read failed (${response.status})`);
   const data = await response.json() as { content: string; sha: string };
-  return { state: migrate(JSON.parse(Buffer.from(data.content, "base64").toString("utf8"))), sha: data.sha };
+  return { state: migrateProgress(JSON.parse(Buffer.from(data.content, "base64").toString("utf8"))), sha: data.sha };
 }
 
 function checkFileStorage() {
@@ -48,7 +33,7 @@ function checkFileStorage() {
 
 function readLocal(): ProgressState {
   checkFileStorage();
-  return existsSync(filePath) ? migrate(JSON.parse(readFileSync(filePath, "utf8"))) : emptyProgress();
+  return existsSync(filePath) ? migrateProgress(JSON.parse(readFileSync(filePath, "utf8"))) : emptyProgress();
 }
 
 export async function readProgress(): Promise<ProgressState> {
