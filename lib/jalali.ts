@@ -109,7 +109,7 @@ export function addDays(date: Date, days: number) {
 }
 
 export function todayIso() {
-  return isoDate(new Date());
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tehran", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
 
 export function weekStartSunday(date: Date) {

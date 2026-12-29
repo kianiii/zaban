@@ -3,7 +3,7 @@ import type { DayPlan, Lesson, Task } from "./types";
 import { addDays, formatJalali, isoDate, WEEKDAYS } from "./jalali";
 
 export { lessons };
-export const PLAN_START = new Date(2026, 9, 25);
+export const PLAN_START = new Date(2026, 11, 29);
 
 export function isPriorLesson(lesson: Lesson) {
   return lesson.book.includes("Everyday") && /^[123]-/.test(lesson.chapter);
@@ -62,9 +62,9 @@ export function buildSchedule(): DayPlan[] {
     const date = addDays(PLAN_START, dayIndex - 1);
     const weekday = WEEKDAYS[date.getDay()];
     const iso = isoDate(date);
-    const isLaterSunday = date.getDay() === 0 && dayIndex > 1;
+    const isWeeklyReview = dayIndex > 1 && (dayIndex - 1) % 7 === 0;
 
-    if (isLaterSunday) {
+    if (isWeeklyReview) {
       const weekLessons = Object.entries(firstListenDay)
         .filter(([, d]) => d >= dayIndex - 7 && d < dayIndex)
         .map(([id]) => getLesson(Number(id))!)
@@ -174,7 +174,7 @@ export function buildSchedule(): DayPlan[] {
       iso,
       jalali: formatJalali(date),
       weekday,
-      phase: dayIndex === 1 ? "یکشنبه · شروع از درس ۴ + مرور قبلی" : "مرحله ۱ – دور اول (۱x)",
+      phase: dayIndex === 1 ? "شروع از درس ۴ + مرور قبلی" : "مرحله ۱ – دور اول (۱x)",
       phaseKey: "p1",
       tasks,
       listenMinutes: Math.round(packed.minutes),

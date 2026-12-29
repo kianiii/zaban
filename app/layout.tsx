@@ -10,7 +10,7 @@ const vazir = Vazirmatn({
 
 export const metadata: Metadata = {
   title: "پیگیری مطالعه Eteach",
-  description: "برنامه از یکشنبه ۳ آبان، شروع پوشه درس ۴ به‌همراه مرور پوشه‌های قبلی",
+  description: "برنامه از ۸ دی ۱۴۰۵، شروع پوشه درس ۴ به‌همراه مرور پوشه‌های قبلی",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,

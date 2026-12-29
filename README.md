@@ -1,31 +1,31 @@
 # پیگیری مطالعه Eteach
 
-ریپو: [github.com/kianiii/zaban](https://github.com/kianiii/zaban)
+ریپو [github.com/kianiii/zaban](https://github.com/kianiii/zaban)
 
-برنامه از **۱ آبان ۱۴۰۵** شروع می‌شود. درس‌های ۱ تا ۱۵ به‌عنوان دور اول ثبت شده‌اند. پیشرفت در فایل `data/progress.json` همین ریپو ذخیره می‌شود تا موبایل و دسکتاپ یکی باشند.
+برنامه از سه‌شنبه **۸ دی ۱۴۰۵ (۲۹ دسامبر ۲۰۲۶)** شروع می‌شود. درس‌های ۱ تا ۱۵ به عنوان دور اول ثبت شده‌اند. همه روزهای برنامه قبلی ۶۵ روز جابه‌جا شده‌اند و ترتیب درس‌ها و مرورها حفظ شده است.
 
-## اجرا روی سیستم خودت
+## اجرای محلی
 
 ```bash
-cd D:\zaban\eteaching-tracker
-npm install
+npm ci
 npm run dev
 ```
 
-آدرس: `http://localhost:3000`
+آدرس `http://localhost:3000`. در حالت توسعه، پیشرفت در فایل `data/progress.json` روی همان سیستم ذخیره می‌شود.
 
-برای اینکه تیک‌ها روی گیت‌هاب ذخیره شوند، فایل `.env.local` بساز:
+## حافظه سروری برای موبایل و دسکتاپ
 
+برنامه به یک میزبان Next.js (مانند Vercel یا سرور شخصی) نیاز دارد. GitHub Pages امکان اجرای API سروری را ندارد. فایل `.env.example` نمونه تنظیمات سرور است. روی میزبان متغیرهای زیر را تنظیم کن:
+
+- `APP_PASSWORD` رمز قوی برای ورود با نام کاربری `eteach` (فقط کاراکتر ASCII).
+- `GITHUB_TOKEN` توکن fine-grained با دسترسی Contents: Read and write به مخزن zaban. توکن فقط در محیط سرور قرار می‌گیرد.
+- `GITHUB_OWNER`, `GITHUB_REPO`, `GITHUB_BRANCH`, `GITHUB_PROGRESS_PATH` مشخصات فایل پیشرفت؛ پیش‌فرض همان `data/progress.json` در شاخه main است.
+
+روی سرور شخصی می‌توان به جای GitHub، متغیر `PROGRESS_FILE` را روی مسیر دائمی و قابل نوشتن تنظیم کرد. برای استفاده اینترنتی میزبان باید HTTPS داشته باشد. داده‌ها از طریق `/api/progress/` خوانده و ذخیره می‌شوند، و در صورت شکست ذخیره پیام خطا نمایش داده می‌شود.
+
+```bash
+npm run build
+npm start
 ```
-GITHUB_TOKEN=توکن_گیتهاب
-GITHUB_OWNER=kianiii
-GITHUB_REPO=zaban
-GITHUB_BRANCH=main
-GITHUB_PROGRESS_PATH=data/progress.json
-```
 
-توکن را از GitHub بساز: Settings → Developer settings → Personal access tokens → Fine-grained. دسترسی **Contents: Read and write** روی ریپوی `zaban`.
-
-## موبایل و دسکتاپ روی اینترنت
-
-بعد از پوش شدن ریپو، همین پروژه را به [Vercel](https://vercel.com) وصل کن و همان متغیرهای محیطی را آنجا هم بگذار. بعد لینک `https://....vercel.app` را روی گوشی و کامپیوتر باز کن.
+پس از راه‌اندازی میزبان، همان آدرس و رمز را روی گوشی و کامپیوتر استفاده کن.

@@ -5,7 +5,7 @@ import { carriedCount } from "@/lib/rollover";
 import { useProgress } from "@/lib/useProgress";
 
 export default function PlanPage() {
-  const { data } = useProgress();
+  const { data, error, reload } = useProgress();
   return (
     <div className="page">
       <header>
@@ -14,6 +14,7 @@ export default function PlanPage() {
           اگر درسی را همان روز نخوانی، با تاریخ اصلی به روز بعد منتقل می‌شود و ترتیب درس‌ها عوض نمی‌شود.
         </p>
       </header>
+      {error ? <p role="alert" className="subtitle">{error} <button onClick={reload}>تلاش مجدد</button></p> : null}
       {data.schedule.map((day) => {
         const done = day.tasks.filter((t) => data.progress.completed.includes(t.id)).length;
         const isToday = day.iso === data.todayIso;

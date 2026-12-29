@@ -7,7 +7,7 @@ import { useProgress } from "@/lib/useProgress";
 import { useState } from "react";
 
 export default function LessonsPage() {
-  const { data } = useProgress();
+  const { data, error, reload } = useProgress();
   const first = new Set(data.progress.lessonFirstDone);
   const second = new Set(data.progress.lessonSecondDone);
   const [openId, setOpenId] = useState<number | null>(null);
@@ -18,6 +18,7 @@ export default function LessonsPage() {
         <h1 className="title">فهرست درس‌ها</h1>
         <p className="subtitle">روی درس بزن تا صفحه کامل جمله‌ها و لغت‌ها باز شود. پوشه و ویس مشخص است.</p>
       </header>
+      {error ? <p role="alert" className="subtitle">{error} <button onClick={reload}>تلاش مجدد</button></p> : null}
       {lessons.map((lesson) => {
         const place = locate(lesson);
         const meta = lessonMeta(lesson.id);

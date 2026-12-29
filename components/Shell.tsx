@@ -17,7 +17,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <nav className="nav-bottom">
         <div className="hidden md:block px-2 pb-6">
           <div className="text-xs text-[var(--gold)] mb-1">Eteach Tracker</div>
-          <div className="text-lg font-black">برنامه آبان</div>
+          <div className="text-lg font-black">برنامه مطالعه</div>
         </div>
         {links.map((link) => {
           const active = link.href === "/" ? path === "/" : path.startsWith(link.href);

@@ -1,7 +1,7 @@
 "use client";
 
 import { PeriodBoard } from "@/components/PeriodBoard";
-import { TokenBox } from "@/components/TokenBox";
+import { schedule } from "@/lib/schedule";
 import { monthlyScore, weeklyScore } from "@/lib/period";
 import { useProgress } from "@/lib/useProgress";
 import Link from "next/link";
@@ -39,19 +39,20 @@ function Ring({ value, label }: { value: number; label: string }) {
 }
 
 export default function DashboardPage() {
-  const { data, loading } = useProgress();
+  const { data, loading, error, reload } = useProgress();
   const { stats, today } = data;
 
   return (
     <div className="page">
       <header>
-        <p className="text-[var(--gold)] text-[13px] m-0">یکشنبه ۳ آبان · شروع از پوشه درس ۴ + مرور ۱ تا ۳</p>
+        <p className="text-[var(--gold)] text-[13px] m-0">{schedule[0].weekday} {schedule[0].jalali} · شروع از پوشه درس ۴ + مرور ۱ تا ۳</p>
         <h1 className="title mt-1">پیشرفت زبان</h1>
         <p className="subtitle">
           {loading ? "در حال خواندن دیتابیس..." : "از گوشی یا کامپیوتر تیک بزن؛ پیشرفت ذخیره می‌شود."}
         </p>
       </header>
 
+      {error ? <p role="alert" className="subtitle">{error} <button onClick={reload}>تلاش مجدد</button></p> : null}
       <div className="grid gap-3">
         <Ring value={stats.a2Percent} label="پوشش سطح A2" />
         <Ring value={stats.firstPercent} label="دور اول کل دوره" />
@@ -119,7 +120,7 @@ export default function DashboardPage() {
         </div>
       </section>
 
-      <TokenBox />
+      <p className="subtitle">پیشرفت در حافظه مشترک سرور ذخیره می‌شود.</p>
 
       <Link href="/today" className="card p-3.5 block">
         <div className="text-[var(--gold)] text-[13px]">برنامه امروز</div>

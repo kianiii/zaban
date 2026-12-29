@@ -18,10 +18,12 @@ export function TaskList({
   day,
   completed,
   onToggle,
+  disabled = false,
 }: {
   day: DayPlan;
   completed: string[];
-  onToggle: (taskId: string, lessonId?: number, kind?: string) => void;
+  onToggle: (taskId: string) => void;
+  disabled?: boolean;
 }) {
   const [openId, setOpenId] = useState<number | null>(null);
   const doneCount = day.tasks.filter((t) => completed.includes(t.id)).length;
@@ -46,7 +48,8 @@ export function TaskList({
             <div className="flex gap-3 items-start">
               <button
                 type="button"
-                onClick={() => onToggle(task.id, task.lessonId, task.kind)}
+                disabled={disabled}
+                onClick={() => onToggle(task.id)}
                 aria-label={done ? "برداشتن تیک" : "انجام شد"}
                 className="mt-1 size-8 shrink-0 rounded-full border grid place-items-center text-sm"
                 style={{
@@ -72,7 +75,8 @@ export function TaskList({
                 {done ? (
                   <button
                     type="button"
-                    onClick={() => onToggle(task.id, task.lessonId, task.kind)}
+                    disabled={disabled}
+                    onClick={() => onToggle(task.id)}
                     className="mt-2 rounded-lg bg-[var(--paper)] px-3 py-1.5 text-[13px] font-bold border border-[var(--line)]"
                   >
                     برداشتن تیک

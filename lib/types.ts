@@ -45,6 +45,7 @@ export type DayPlan = {
 };
 
 export type ProgressState = {
+  planStart?: string;
   completed: string[];
   lessonFirstDone: number[];
   lessonSecondDone: number[];
