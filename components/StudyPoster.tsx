@@ -6,7 +6,7 @@ import type { Lesson } from "@/lib/types";
 import { createStudyPoster } from "@/lib/study-poster";
 import { studyGuide } from "@/lib/study-guides";
 
-export const POSTER_RELEASE_LIMIT = 67;
+export const POSTER_RELEASE_LIMIT = 116;
 
 type PosterImage = { url: string; width: number; height: number };
 
