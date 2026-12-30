@@ -44,3 +44,4 @@
 | ۳۸ | آینده · قصدها و برنامه‌ها | [پیش‌نمایش](previews/overview-38.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-38.png) |
 | ۳۹ | مرور · کار و برنامه‌های آینده | [پیش‌نمایش](previews/overview-39.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-39.png) |
 | ۴۰ | حال ساده · سلیقه و علاقه | [پیش‌نمایش](previews/overview-40.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-40.png) |
+| ۴۱ | حال ساده · خواستن، نیاز و دانستن | [پیش‌نمایش](previews/overview-41.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-41.png) |
