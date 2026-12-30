@@ -115,3 +115,4 @@
 | ۱۰۹ | انتظار و تغییر · supposed to و getting | [پیش‌نمایش](previews/overview-109.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-109.png) |
 | ۱۱۰ | توضیح و دلگرمی · The truth is و bygones | [پیش‌نمایش](previews/overview-110.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-110.png) |
 | ۱۱۱ | یادآوری و اعتماد · remember to do / doing | [پیش‌نمایش](previews/overview-111.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-111.png) |
+| ۱۱۲ | یادآوری و فکر · remember to do و supposed to | [پیش‌نمایش](previews/overview-112.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-112.png) |
