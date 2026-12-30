@@ -1,0 +1,754 @@
+{
+  "lessonId": 21,
+  "title": "مالکیت · have got و has got",
+  "atlas": {
+    "path": "/infographics/21-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مالکیت خودت را با have got بگو",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[I / you / we / they]",
+          "tone": "variable"
+        },
+        {
+          "text": " have got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارم / دارید.",
+      "use": "have got در گفت‌وگوی روزمره مالکیت یا داشتن را می‌گوید. با I/you/we/they از have got استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got a recorder.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک ضبط‌صوت دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You have got a key.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک کلید داری."
+        },
+        {
+          "parts": [
+            {
+              "text": "We have got a menu.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منو داریم."
+        }
+      ],
+      "swap": "با فاعل جمع یا I از have got استفاده کن.",
+      "mistake": {
+        "wrong": "I has got a recorder.",
+        "right": "I have got a recorder.",
+        "note": "I با have می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مالکیت he/she/it را بگو",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "[He / She / It]",
+          "tone": "variable"
+        },
+        {
+          "text": " has got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد.",
+      "use": "برای he/she/it از has got استفاده کن. got در جملهٔ مثبت همراه have/has می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My brother has got a car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم ماشین دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother has got a key.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم کلید دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The room has got a window.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتاق پنجره دارد."
+        }
+      ],
+      "swap": "با he/she/it از has got استفاده کن.",
+      "mistake": {
+        "wrong": "My brother have got a car.",
+        "right": "My brother has got a car.",
+        "note": "فاعل سوم‌شخص مفرد با has می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی چیزی دارد؟",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " got [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... دارد؟",
+      "use": "در پرسش، have/has پیش از فاعل می‌آید. پاسخ کوتاه: Yes, I have. / No, she hasn’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got a recorder?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ضبط‌صوت داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your brother got a car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت ماشین دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have they got a menu?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها منو دارند؟"
+        }
+      ],
+      "swap": "Have برای I/you/we/they؛ Has برای he/she/it.",
+      "mistake": {
+        "wrong": "Does she has got a key?",
+        "right": "Has she got a key?",
+        "note": "در الگوی have got، پرسش با has ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نداشتن را با haven’t/hasn’t got بگو",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " haven’t / hasn’t got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... ندارد.",
+      "use": "منفی have got: haven’t got؛ منفی has got: hasn’t got. در انگلیسی آمریکایی Do you have…? نیز رایج است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got a car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماشین ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother hasn’t got a driver’s licence.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم گواهی‌نامه ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We haven’t got a recorder.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ضبط‌صوت نداریم."
+        }
+      ],
+      "swap": "فاعل سوم‌شخص مفرد: hasn’t؛ بقیه: haven’t.",
+      "mistake": {
+        "wrong": "She haven’t got a car.",
+        "right": "She hasn’t got a car.",
+        "note": "she با hasn’t می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن اینکه چه چیزی دارد",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have / has]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] got?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... چه چیزی دارد؟",
+      "use": "What را اول بیاور و سپس have/has، فاعل و got. از whose برای پرسیدن مالک استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What have you got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What has your brother got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت چه چیزی دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What have they got in the car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها در ماشین چه چیزی دارند؟"
+        }
+      ],
+      "swap": "فاعل he/she/it با has؛ بقیه با have.",
+      "mistake": {
+        "wrong": "What your brother has got?",
+        "right": "What has your brother got?",
+        "note": "در پرسش، has پیش از فاعل قرار می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان و خواسته را از مالکیت جدا کن",
+      "tile": 16,
+      "formula": [
+        {
+          "text": "Where shall I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[put it]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / What shall we [order]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا بگذارم؟ / چه سفارش بدهیم؟",
+      "use": "این جمله‌های منبع تمرین درخواست و پیشنهاد هستند؛ have got برای مالکیت است. Shall I/shall we دربارهٔ کار پیشنهادی می‌پرسند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where shall I put my recorder?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ضبط‌صوتم را کجا بگذارم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I put it on the table?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی میز بگذارمش؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What shall we order?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه سفارش بدهیم؟"
+        }
+      ],
+      "swap": "مالکیت: have got؛ پیشنهاد یا تصمیم: shall.",
+      "mistake": {
+        "wrong": "Where have I put my recorder? (when asking for advice)",
+        "right": "Where shall I put my recorder?",
+        "note": "برای درخواست پیشنهاد از shall I بپرس."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل شخصی که می‌توان داشت",
+      "subtitle": "نام وسیله را پس از have got بیاور.",
+      "cards": [
+        {
+          "en": "key",
+          "fa": "کلید",
+          "tile": 0
+        },
+        {
+          "en": "recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 2
+        },
+        {
+          "en": "phone",
+          "fa": "تلفن",
+          "tile": 1
+        },
+        {
+          "en": "wallet",
+          "fa": "کیف پول",
+          "tile": 3
+        },
+        {
+          "en": "car",
+          "fa": "ماشین",
+          "tile": 5
+        },
+        {
+          "en": "menu",
+          "fa": "منو",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مالکیت در خانه و بیرون",
+      "subtitle": "با has got یا have got دربارهٔ وسیله‌ها جمله بساز.",
+      "cards": [
+        {
+          "en": "a window",
+          "fa": "یک پنجره",
+          "tile": 16
+        },
+        {
+          "en": "a door",
+          "fa": "یک در",
+          "tile": 17
+        },
+        {
+          "en": "a table",
+          "fa": "یک میز",
+          "tile": 6
+        },
+        {
+          "en": "a driver’s licence",
+          "fa": "گواهی‌نامه",
+          "tile": 5
+        },
+        {
+          "en": "a car park",
+          "fa": "پارکینگ",
+          "tile": 5
+        },
+        {
+          "en": "a ticket",
+          "fa": "بلیت",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · I و you",
+      "subtitle": "فاعل، شکل درست فعل را انتخاب می‌کند.",
+      "comparisons": [
+        {
+          "title": "I و you",
+          "left": {
+            "en": "I have got…",
+            "fa": "من دارم…",
+            "tile": 0
+          },
+          "right": {
+            "en": "Have you got…?",
+            "fa": "داری…؟",
+            "tile": 0
+          },
+          "rule": "I have؛ پرسش you have…؟"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · he و she",
+      "subtitle": "فاعل، شکل درست فعل را انتخاب می‌کند.",
+      "comparisons": [
+        {
+          "title": "he و she",
+          "left": {
+            "en": "She has got…",
+            "fa": "او دارد…",
+            "tile": 14
+          },
+          "right": {
+            "en": "Has he got…?",
+            "fa": "او دارد…؟",
+            "tile": 13
+          },
+          "rule": "he/she/it با has."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · منفی مفرد و جمع",
+      "subtitle": "فاعل، شکل درست فعل را انتخاب می‌کند.",
+      "comparisons": [
+        {
+          "title": "منفی مفرد و جمع",
+          "left": {
+            "en": "He hasn’t got…",
+            "fa": "او ندارد…",
+            "tile": 13
+          },
+          "right": {
+            "en": "They haven’t got…",
+            "fa": "آن‌ها ندارند…",
+            "tile": 3
+          },
+          "rule": "hasn’t برای سوم‌شخص مفرد؛ haven’t برای دیگران."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · معرفی خدمت",
+      "subtitle": "پرسش خدماتی و درخواست کمک را مرور کن.",
+      "cards": [
+        {
+          "en": "A: I’m at your service. What can I do for you?",
+          "fa": "الف: در خدمتم، چه کمکی از دستم برمی‌آید؟",
+          "tile": 21
+        },
+        {
+          "en": "B: Could you open the window?",
+          "fa": "ب: ممکن است پنجره را باز کنی؟",
+          "tile": 16
+        },
+        {
+          "en": "A: Certainly.",
+          "fa": "الف: حتماً.",
+          "tile": 34
+        },
+        {
+          "en": "B: Thank you.",
+          "fa": "ب: ممنون.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · جابه‌جایی و شام",
+      "subtitle": "پیشنهاد، دستور و درخواست را از هم تشخیص بده.",
+      "cards": [
+        {
+          "en": "Shall we park here?",
+          "fa": "اینجا پارک کنیم؟",
+          "tile": 5
+        },
+        {
+          "en": "Where shall we park?",
+          "fa": "کجا پارک کنیم؟",
+          "tile": 5
+        },
+        {
+          "en": "Shall I serve dinner?",
+          "fa": "شام را سرو کنم؟",
+          "tile": 18
+        },
+        {
+          "en": "I’d like to set the table.",
+          "fa": "می‌خواهم میز را بچینم.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · بازی یا بیرون غذا خوردن",
+      "subtitle": "با ناتوانی خودت یک پیشنهاد مشترک همراه کن.",
+      "cards": [
+        {
+          "en": "I can’t cook. Shall we eat dinner out?",
+          "fa": "آشپزی بلد نیستم. بیرون شام بخوریم؟",
+          "tile": 19
+        },
+        {
+          "en": "I can’t play chess. Shall we play backgammon?",
+          "fa": "شطرنج بلد نیستم. تخته‌نرد بازی کنیم؟",
+          "tile": 10
+        },
+        {
+          "en": "What shall we play?",
+          "fa": "چه بازی کنیم؟",
+          "tile": 32
+        },
+        {
+          "en": "Let’s start.",
+          "fa": "بیا شروع کنیم.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · زبان‌ها و رانندگی",
+      "subtitle": "توانایی و تعداد زبان‌ها را از یک نفر بپرس.",
+      "cards": [
+        {
+          "en": "How many languages can you speak?",
+          "fa": "چند زبان می‌توانی صحبت کنی؟",
+          "tile": 12
+        },
+        {
+          "en": "Which languages can your brother speak?",
+          "fa": "برادرت چه زبان‌هایی بلد است؟",
+          "tile": 12
+        },
+        {
+          "en": "Can you drive?",
+          "fa": "رانندگی بلدی؟",
+          "tile": 5
+        },
+        {
+          "en": "My mother can’t drive.",
+          "fa": "مادرم رانندگی بلد نیست.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · ضبط‌صوت و منو",
+      "subtitle": "بپرس ضبط‌صوت را کجا بگذاری، سپس غذا سفارش بده.",
+      "cards": [
+        {
+          "en": "Where shall I put my recorder?",
+          "fa": "ضبط‌صوتم را کجا بگذارم؟",
+          "tile": 2
+        },
+        {
+          "en": "Shall I put my recorder on the table?",
+          "fa": "ضبط‌صوتم را روی میز بگذارم؟",
+          "tile": 6
+        },
+        {
+          "en": "Here’s the menu. What shall we order?",
+          "fa": "این هم منو. چه سفارش بدهیم؟",
+          "tile": 7
+        },
+        {
+          "en": "Shall we order a steak?",
+          "fa": "استیک سفارش بدهیم؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · وسیلهٔ نقلیه",
+      "subtitle": "دربارهٔ وسیله داشتن و پیشنهاد رفتن صحبت کن.",
+      "cards": [
+        {
+          "en": "Have you got a car?",
+          "fa": "ماشین داری؟",
+          "tile": 5
+        },
+        {
+          "en": "Would you like to take a taxi?",
+          "fa": "می‌خواهی تاکسی بگیری؟",
+          "tile": 19
+        },
+        {
+          "en": "Shall we take a taxi?",
+          "fa": "تاکسی بگیریم؟",
+          "tile": 19
+        },
+        {
+          "en": "Shall we walk home?",
+          "fa": "پیاده به خانه برویم؟",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · have/has got",
+      "formulas": [
+        [
+          {
+            "text": "[I / you / we / they]",
+            "tone": "variable"
+          },
+          {
+            "text": " have got [thing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[He / she / it]",
+            "tone": "variable"
+          },
+          {
+            "text": " has got [thing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have / Has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " got [thing]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " haven’t / hasn’t got [thing].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "key",
+        "recorder",
+        "car",
+        "menu",
+        "driver’s licence",
+        "ticket",
+        "window",
+        "table"
+      ],
+      "exercises": [
+        {
+          "prompt": "She ___ got a car.",
+          "answer": "has",
+          "fa": "او ماشین دارد."
+        },
+        {
+          "prompt": "___ you got a recorder?",
+          "answer": "Have",
+          "fa": "ضبط‌صوت داری؟"
+        },
+        {
+          "prompt": "They ___ got a menu.",
+          "answer": "haven’t",
+          "fa": "آن‌ها منو ندارند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "من ضبط‌صوت دارم.",
+          "answer": "I have got a recorder."
+        },
+        {
+          "fa": "برادرم ماشین دارد؟",
+          "answer": "Has my brother got a car?"
+        },
+        {
+          "fa": "او گواهی‌نامه ندارد.",
+          "answer": "She hasn’t got a driver’s licence."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ضبط‌صوتم را کجا بگذارم؟",
+          "answer": "Where shall I put my recorder?"
+        },
+        {
+          "fa": "چه بازی کنیم؟",
+          "answer": "What shall we play?"
+        },
+        {
+          "fa": "بیا شروع کنیم.",
+          "answer": "Let’s start."
+        }
+      ]
+    }
+  ]
+}
