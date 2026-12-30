@@ -161,3 +161,4 @@
 | ۱۵۵ | شرط و احتمال · keep doing / probably / chance | [پیش‌نمایش](previews/overview-155.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-155.png) |
 | ۱۵۶ | گذشتهٔ فرضی · past perfect / third conditional | [پیش‌نمایش](previews/overview-156.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-156.png) |
 | ۱۵۷ | شرط سوم و مختلط · third / mixed conditional | [پیش‌نمایش](previews/overview-157.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-157.png) |
+| ۱۵۸ | پشیمانی و احتمال · regrets / chances / third conditional | [پیش‌نمایش](previews/overview-158.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-158.png) |

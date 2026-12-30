@@ -1,0 +1,708 @@
+{
+  "lessonId": 158,
+  "title": "پشیمانی، احتمال و شرط سوم · regrets / chances / third conditional",
+  "atlas": {
+    "path": "/infographics/158-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "پشیمانی از اشتباه",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I could kick myself.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خاک تو سرم / از خودم عصبانی‌ام.",
+      "use": "برای سرزنش خود بابت یک اشتباه از I could kick myself استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I could kick myself for forgetting the cooker.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از یادم‌رفتن اجاق عصبانی‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I could kick myself for missing lunch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از جاانداختن ناهار عصبانی‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I could kick myself for not reminding you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از یادآوری‌نکردن عصبانی‌ام."
+        }
+      ],
+      "swap": "I could kick myself for + noun / -ing.",
+      "mistake": {
+        "wrong": "I could kick me.",
+        "right": "I could kick myself.",
+        "note": "بعد از kick از ضمیر انعکاسی استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط سوم و پیامد",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "If you had filled up, we wouldn’t have run out.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر بنزین زده بودی، بنزینمان تمام نمی‌شد.",
+      "use": "گذشتهٔ خلاف واقع: if + had + قسمت سوم؛ would have + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you had set the alarm, we wouldn’t have overslept.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر زنگ گذاشته بودی، خواب نمی‌ماندیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you had reminded me, I would have eaten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر یادآوری کرده بودی، غذا می‌خوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I had noticed, I would have called.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر متوجه شده بودم، زنگ می‌زدم."
+        }
+      ],
+      "swap": "If + had + pp, would have + pp.",
+      "mistake": {
+        "wrong": "If you would have filled up…",
+        "right": "If you had filled up…",
+        "note": "در بند if از would استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "احتمال: What are the chances?",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What are the chances of being short of petrol?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمال کم‌آوردن بنزین چقدر است؟",
+      "use": "برای پرسیدن احتمال یک رخداد: What are the chances of + اسم / -ing?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are the chances of rain?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال باران چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are the chances of being late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال دیرکردن چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are the chances of finding it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال پیداکردنش چقدر است؟"
+        }
+      ],
+      "swap": "What are the chances of + noun / -ing?",
+      "mistake": {
+        "wrong": "What chances we are late?",
+        "right": "What are the chances of being late?",
+        "note": "بعد از of از اسم یا فعل ingدار استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یعنی می‌خواهی بگویی…؟",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You mean to say we are short of petrol?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یعنی می‌خواهی بگویی بنزین کم داریم؟",
+      "use": "برای بازگویی یا روشن‌کردن حرف مخاطب: You mean to say…?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You mean to say that’s all my fault?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یعنی می‌گویی همه‌اش تقصیر من است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You mean to say we’re late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یعنی می‌گویی دیر کرده‌ایم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You mean to say it’s broken?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یعنی می‌گویی خراب است؟"
+        }
+      ],
+      "swap": "You mean to say + clause?",
+      "mistake": {
+        "wrong": "You means to say…?",
+        "right": "You mean to say…?",
+        "note": "بعد از you فعل mean بدون s می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اگرچه: although",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Although we were short of petrol, we didn’t run out.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگرچه بنزین کم داشتیم، تمام نکردیم.",
+      "use": "although تضاد دو واقعیت را در یک جمله نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Although I forgot, you reminded me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگرچه فراموش کردم، تو یادآوری کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Although it was late, we ate lunch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگرچه دیر بود، ناهار خوردیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Although we were tired, we drove home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگرچه خسته بودیم، تا خانه رانندگی کردیم."
+        }
+      ],
+      "swap": "Although + clause, main clause.",
+      "mistake": {
+        "wrong": "Although but we were late…",
+        "right": "Although we were late…",
+        "note": "although را با but در همان جمله تکرار نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست بخشش: let me off",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Could I possibly ask you to let me off this time?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است این دفعه از من بگذری؟",
+      "use": "درخواست مؤدبانه: Could I possibly ask you to…?؛ let someone off یعنی بخشیدن از تنبیه/مسئولیت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you let me off this time?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود این دفعه از من بگذری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I ask you to wait?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم از تو بخواهم صبر کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you possibly remind me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است یادآوری کنی؟"
+        }
+      ],
+      "swap": "Could I possibly ask you to + verb?",
+      "mistake": {
+        "wrong": "Could I possibly ask you let me off?",
+        "right": "Could I possibly ask you to let me off?",
+        "note": "بعد از ask you to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشتباه و یادآوری",
+      "subtitle": "یادآوری، فراموشی و اشتباه.",
+      "cards": [
+        {
+          "en": "turn off the cooker",
+          "fa": "اجاق را خاموش‌کردن",
+          "tile": 6
+        },
+        {
+          "en": "remind someone to eat",
+          "fa": "یادآوریِ غذاخوردن",
+          "tile": 7
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 8
+        },
+        {
+          "en": "realize something",
+          "fa": "متوجه چیزی شدن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "بنزین و راه",
+      "subtitle": "کمبود بنزین و مسیر.",
+      "cards": [
+        {
+          "en": "be short of petrol",
+          "fa": "بنزین کم داشتن",
+          "tile": 10
+        },
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پر کردن",
+          "tile": 11
+        },
+        {
+          "en": "run out of petrol",
+          "fa": "بنزین تمام کردن",
+          "tile": 12
+        },
+        {
+          "en": "get stuck in traffic",
+          "fa": "در ترافیک گیرکردن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احتمال و مسئولیت",
+      "subtitle": "پرسش دربارهٔ احتمال و تقصیر.",
+      "cards": [
+        {
+          "en": "what are the chances?",
+          "fa": "احتمالش چقدر است؟",
+          "tile": 14
+        },
+        {
+          "en": "all my fault",
+          "fa": "همه‌اش تقصیر من",
+          "tile": 15
+        },
+        {
+          "en": "let me off",
+          "fa": "از من بگذر",
+          "tile": 16
+        },
+        {
+          "en": "eat my hat",
+          "fa": "کلاهم را می‌خورم",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادآوری و نتیجه",
+      "subtitle": "گذشته را در چند جمله پیوند بده.",
+      "cards": [
+        {
+          "en": "I forgot to turn it off.",
+          "fa": "یادم رفت خاموشش کنم.",
+          "tile": 6
+        },
+        {
+          "en": "You reminded me.",
+          "fa": "تو یادآوری کردی.",
+          "tile": 7
+        },
+        {
+          "en": "If you hadn’t reminded me…",
+          "fa": "اگر یادآوری نکرده بودی…",
+          "tile": 1
+        },
+        {
+          "en": "…the house would have caught fire.",
+          "fa": "…خانه آتش می‌گرفت.",
+          "tile": 18
+        },
+        {
+          "en": "I could kick myself.",
+          "fa": "از خودم عصبانی‌ام.",
+          "tile": 0
+        },
+        {
+          "en": "It was all my fault.",
+          "fa": "همه‌اش تقصیر من بود.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "بنزین و احتمال",
+      "subtitle": "کمبود سوخت را روشن و دقیق بگو.",
+      "cards": [
+        {
+          "en": "We’re short of petrol.",
+          "fa": "بنزین کم داریم.",
+          "tile": 10
+        },
+        {
+          "en": "What are the chances…",
+          "fa": "احتمالش چقدر است…",
+          "tile": 2
+        },
+        {
+          "en": "…of running out?",
+          "fa": "…که تمام شود؟",
+          "tile": 12
+        },
+        {
+          "en": "Although we were short…",
+          "fa": "اگرچه کم داشتیم…",
+          "tile": 4
+        },
+        {
+          "en": "…we didn’t run out.",
+          "fa": "…تمام نکردیم.",
+          "tile": 19
+        },
+        {
+          "en": "You mean to say…?",
+          "fa": "یعنی می‌گویی…؟",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط سوم و although",
+      "subtitle": "شرط سوم فرض گذشته را می‌سازد؛ although دو واقعیت متضاد را وصل می‌کند.",
+      "comparisons": [
+        {
+          "title": "فرض گذشته",
+          "left": {
+            "en": "If you had filled up, we wouldn’t have run out.",
+            "fa": "اگر بنزین زده بودی، تمام نمی‌کردیم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "If you had reminded me, I would have eaten.",
+            "fa": "اگر یادآوری کرده بودی، غذا می‌خوردم.",
+            "tile": 1
+          },
+          "rule": "if + had + pp; would have + pp."
+        },
+        {
+          "title": "دو واقعیت متضاد",
+          "left": {
+            "en": "Although we were short, we didn’t run out.",
+            "fa": "اگرچه کم داشتیم، تمام نکردیم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "Although it was late, we ate.",
+            "fa": "اگرچه دیر بود، غذا خوردیم.",
+            "tile": 4
+          },
+          "rule": "Although + clause, main clause."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "mean to say یا chances؟",
+      "subtitle": "برای بازگویی حرف با برای پرسیدن احتمال.",
+      "comparisons": [
+        {
+          "title": "بازگویی / روشن‌کردن",
+          "left": {
+            "en": "You mean to say we’re short?",
+            "fa": "یعنی می‌گویی کم داریم؟",
+            "tile": 3
+          },
+          "right": {
+            "en": "You mean to say it’s my fault?",
+            "fa": "یعنی تقصیر من است؟",
+            "tile": 3
+          },
+          "rule": "You mean to say + clause?"
+        },
+        {
+          "title": "پرسیدن احتمال",
+          "left": {
+            "en": "What are the chances of rain?",
+            "fa": "احتمال باران چقدر است؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "What are the chances of being late?",
+            "fa": "احتمال دیرکردن چقدر است؟",
+            "tile": 2
+          },
+          "rule": "What are the chances of + noun / -ing?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اجاق روشن مانده بود",
+      "subtitle": "یک یادآوری مانع از پیامد بد می‌شود.",
+      "cards": [
+        {
+          "en": "I forgot to turn off the cooker.",
+          "fa": "یادم رفت اجاق را خاموش کنم.",
+          "tile": 6
+        },
+        {
+          "en": "You reminded me.",
+          "fa": "تو یادآوری کردی.",
+          "tile": 7
+        },
+        {
+          "en": "If you hadn’t reminded me, the house would have caught fire.",
+          "fa": "اگر یادآوری نکرده بودی، خانه آتش می‌گرفت.",
+          "tile": 1
+        },
+        {
+          "en": "I could kick myself.",
+          "fa": "از خودم عصبانی‌ام.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بنزین کم داشتیم",
+      "subtitle": "احتمال، تضاد و شرط سوم را در یک گفت‌وگو تمرین کن.",
+      "cards": [
+        {
+          "en": "We’re short of petrol.",
+          "fa": "بنزین کم داریم.",
+          "tile": 10
+        },
+        {
+          "en": "What are the chances of running out?",
+          "fa": "احتمال تمام‌شدنش چقدر است؟",
+          "tile": 2
+        },
+        {
+          "en": "Although we were short, we didn’t run out.",
+          "fa": "اگرچه کم داشتیم، تمام نکردیم.",
+          "tile": 4
+        },
+        {
+          "en": "If you had filled up, we wouldn’t have worried.",
+          "fa": "اگر پر کرده بودی، نگران نمی‌شدیم.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · شرط و عبارت‌ها",
+      "formulas": [
+        [
+          {
+            "text": "If you had filled up, we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wouldn’t have run out]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What are the chances ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[of being short]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Although we were short, we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[didn’t run out]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let me off]",
+            "tone": "variable"
+          },
+          {
+            "text": " this time?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "third conditional",
+        "short of petrol",
+        "although",
+        "remind",
+        "kick myself",
+        "let me off"
+      ],
+      "exercises": [
+        {
+          "prompt": "If you had filled up, we ___ have run out.",
+          "answer": "wouldn’t",
+          "fa": "اگر بنزین زده بودی، تمام نمی‌کردیم."
+        },
+        {
+          "prompt": "What are the chances ___ being late?",
+          "answer": "of",
+          "fa": "احتمال دیرکردن چقدر است؟"
+        },
+        {
+          "prompt": "Although we were short, we ___ run out.",
+          "answer": "didn’t",
+          "fa": "اگرچه کم داشتیم، تمام نکردیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر یادآوری نکرده بودی، خانه آتش می‌گرفت.",
+          "answer": "If you hadn’t reminded me, the house would have caught fire."
+        },
+        {
+          "fa": "احتمال کم‌آوردن بنزین چقدر است؟",
+          "answer": "What are the chances of being short of petrol?"
+        },
+        {
+          "fa": "اگرچه بنزین کم داشتیم، تمام نکردیم.",
+          "answer": "Although we were short of petrol, we didn’t run out."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یعنی می‌گویی همه‌اش تقصیر من است؟",
+          "answer": "You mean to say that’s all my fault?"
+        },
+        {
+          "fa": "ممکن است این دفعه از من بگذری؟",
+          "answer": "Could I possibly ask you to let me off this time?"
+        },
+        {
+          "fa": "از یادم‌رفتن اجاق عصبانی‌ام.",
+          "answer": "I could kick myself for forgetting the cooker."
+        }
+      ]
+    }
+  ]
+}
