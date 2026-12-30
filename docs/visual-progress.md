@@ -24,3 +24,4 @@
 | ۱۸ | درخواست مؤدبانه · Could you…? | [پیش‌نمایش](previews/overview-18.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-18.png) |
 | ۱۹ | پیشنهاد گروهی · Shall we…? Let’s… | [پیش‌نمایش](previews/overview-19.png) | [۲۱ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-19.png) |
 | ۲۰ | توانایی · can و can’t | [پیش‌نمایش](previews/overview-20.png) | [۳۱ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-20.png) |
+| ۲۱ | مالکیت · have got و has got | [پیش‌نمایش](previews/overview-21.png) | [۲۰ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-21.png) |
