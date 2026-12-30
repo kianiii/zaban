@@ -1,0 +1,663 @@
+{
+  "lessonId": 41,
+  "title": "حال ساده · خواستن، نیاز و دانستن",
+  "atlas": {
+    "path": "/infographics/41-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "خواستن، نیاز داشتن و دوست داشتن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " want / need / love [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را می‌خواهم / نیاز دارم / دوست دارم.",
+      "use": "want، need و love در حال ساده می‌آیند؛ سوم‌شخص مفرد s می‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I want you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو را می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I need you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به تو نیاز دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I love my family.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خانواده‌ام را دوست دارم."
+        }
+      ],
+      "swap": "he/she + wants/needs/loves.",
+      "mistake": {
+        "wrong": "She want money.",
+        "right": "She wants money.",
+        "note": "در سوم‌شخص مفرد به فعل s اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نفهمیدن یا نخواستن را منفی کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " don’t / doesn’t [understand / want / need].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نمی‌فهمد / نمی‌خواهد / نیاز ندارد.",
+      "use": "don’t با I/you/we/they؛ doesn’t با he/she/it؛ پس از آن فعل ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You don’t understand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو نمی‌فهمی."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother doesn’t understand French.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم فرانسه نمی‌فهمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He doesn’t want you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او تو را نمی‌خواهد."
+        }
+      ],
+      "swap": "doesn’t + فعل پایه.",
+      "mistake": {
+        "wrong": "She doesn’t understands.",
+        "right": "She doesn’t understand.",
+        "note": "پس از doesn’t، فعل s نمی‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "توانایی را از دانستن جدا کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " can / can’t [understand].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌تواند / نمی‌تواند ...",
+      "use": "can توانایی؛ understand در حال ساده دانستن یا فهمیدن را می‌گوید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father can understand French.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم می‌تواند فرانسه را بفهمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father understands French.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم فرانسه را می‌فهمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "You can’t understand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو نمی‌توانی بفهمی."
+        }
+      ],
+      "swap": "can + فعل پایه؛ can’t توانایی منفی.",
+      "mistake": {
+        "wrong": "He can understands French.",
+        "right": "He can understand French.",
+        "note": "پس از can فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از دانستن و آگاهی بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Do / Does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " know [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... می‌داند؟",
+      "use": "know در حال ساده؛ do/does را با فاعل هماهنگ کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My mother knows everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم همه‌چیز را می‌داند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your mother know my email?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت ایمیلم را می‌داند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What do you know about me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ من چه می‌دانی؟"
+        }
+      ],
+      "swap": "does + فعل پایهٔ know.",
+      "mistake": {
+        "wrong": "Does she knows?",
+        "right": "Does she know?",
+        "note": "بعد از does فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ وضعیت رابطه بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are [single / engaged].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... مجرد / نامزد است.",
+      "use": "single و engaged صفت‌اند و با be می‌آیند؛ engaged دربارهٔ وضعیت نامزدی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am single.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مجردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother is engaged.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم نامزد کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you engaged?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نامزد کرده‌ای؟"
+        }
+      ],
+      "swap": "be + single/engaged.",
+      "mistake": {
+        "wrong": "She has engaged.",
+        "right": "She is engaged.",
+        "note": "برای این وضعیت از be استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نیاز و خواستهٔ مشخص را بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " only [wants] [something]. / [doesn’t need].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فقط ... را می‌خواهد / نیاز ندارد.",
+      "use": "only پیش از فعل اصلی؛ need + اسم یا need to + فعل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I only want James.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "من فقط جیمز را می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother doesn’t need your money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم به پولت نیاز ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "What does your mother need?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت به چه چیزی نیاز دارد؟"
+        }
+      ],
+      "swap": "need + noun؛ need to + verb.",
+      "mistake": {
+        "wrong": "She doesn’t needs money.",
+        "right": "She doesn’t need money.",
+        "note": "پس از doesn’t از شکل پایه استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احساس و رابطه",
+      "subtitle": "واژه‌ها را با want، need و love به کار ببر.",
+      "cards": [
+        {
+          "en": "love",
+          "fa": "عشق / دوست داشتن",
+          "tile": 6
+        },
+        {
+          "en": "need",
+          "fa": "نیاز داشتن",
+          "tile": 7
+        },
+        {
+          "en": "want",
+          "fa": "خواستن",
+          "tile": 8
+        },
+        {
+          "en": "single",
+          "fa": "مجرد",
+          "tile": 9
+        },
+        {
+          "en": "engaged",
+          "fa": "نامزد کرده",
+          "tile": 10
+        },
+        {
+          "en": "neighbor",
+          "fa": "همسایه",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دانستن و زندگی",
+      "subtitle": "چند واژه دربارهٔ شناخت، پول و زندگی روزانه.",
+      "cards": [
+        {
+          "en": "understand",
+          "fa": "فهمیدن",
+          "tile": 12
+        },
+        {
+          "en": "know",
+          "fa": "دانستن",
+          "tile": 13
+        },
+        {
+          "en": "rich",
+          "fa": "ثروتمند",
+          "tile": 14
+        },
+        {
+          "en": "poor",
+          "fa": "فقیر",
+          "tile": 15
+        },
+        {
+          "en": "address",
+          "fa": "نشانی",
+          "tile": 16
+        },
+        {
+          "en": "email",
+          "fa": "ایمیل",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "هرچه لازم داری",
+      "subtitle": "پرسش و پاسخ را با خواستن و نیاز داشتن بساز.",
+      "cards": [
+        {
+          "en": "What do you need?",
+          "fa": "چه چیزی لازم داری؟",
+          "tile": 18
+        },
+        {
+          "en": "I don’t need these things.",
+          "fa": "به این چیزها نیاز ندارم.",
+          "tile": 19
+        },
+        {
+          "en": "everything you want",
+          "fa": "هرچه بخواهی به تو می‌دهم.",
+          "tile": 20
+        },
+        {
+          "en": "My mother doesn’t need your money.",
+          "fa": "مادرم به پولت نیاز ندارد.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · توانایی",
+      "subtitle": "can دربارهٔ توانایی است؛ know و understand اطلاعات را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "توانایی",
+          "left": {
+            "en": "Can your brother understand English?",
+            "fa": "برادرت می‌تواند انگلیسی را بفهمد؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "My father can understand French.",
+            "fa": "پدرم می‌تواند فرانسه را بفهمد.",
+            "tile": 2
+          },
+          "rule": "can + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · دانستن",
+      "subtitle": "can دربارهٔ توانایی است؛ know و understand اطلاعات را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "دانستن",
+          "left": {
+            "en": "My mother knows everything.",
+            "fa": "مادرم همه‌چیز را می‌داند.",
+            "tile": 13
+          },
+          "right": {
+            "en": "Does your mother know my email?",
+            "fa": "مادرت ایمیلم را می‌داند؟",
+            "tile": 17
+          },
+          "rule": "know در حال ساده؛ پرسش با do/does."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · نیاز و خواسته",
+      "subtitle": "can دربارهٔ توانایی است؛ know و understand اطلاعات را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "نیاز و خواسته",
+          "left": {
+            "en": "I only want James.",
+            "fa": "فقط جیمز را می‌خواهم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "I don’t need these things.",
+            "fa": "به این چیزها نیاز ندارم.",
+            "tile": 19
+          },
+          "rule": "want خواستن؛ need نیاز داشتن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عشق، خواسته و واقعیت",
+      "subtitle": "در گفت‌وگو، عشق و خواسته را از توانایی جدا کن.",
+      "cards": [
+        {
+          "en": "I want you, I need you, I love you.",
+          "fa": "تو را می‌خواهم، به تو نیاز دارم، دوستت دارم.",
+          "tile": 0
+        },
+        {
+          "en": "I like you a lot, but I don’t love you.",
+          "fa": "خیلی دوستت دارم، اما عاشقت نیستم.",
+          "tile": 0
+        },
+        {
+          "en": "Love isn’t everything.",
+          "fa": "عشق همه‌چیز نیست.",
+          "tile": 6
+        },
+        {
+          "en": "He doesn’t want you.",
+          "fa": "او تو را نمی‌خواهد.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "وضعیت و دانسته‌ها",
+      "subtitle": "با be وضعیت را بگو و با know از اطلاعات بپرس.",
+      "cards": [
+        {
+          "en": "I am single.",
+          "fa": "مجردم.",
+          "tile": 9
+        },
+        {
+          "en": "My sister is engaged.",
+          "fa": "خواهرم نامزد کرده است.",
+          "tile": 10
+        },
+        {
+          "en": "Does your mother know my email?",
+          "fa": "مادرت ایمیلم را می‌داند؟",
+          "tile": 17
+        },
+        {
+          "en": "What do you know about me?",
+          "fa": "دربارهٔ من چه می‌دانی؟",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فعل‌های حال ساده",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " want / need / love [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " don’t / doesn’t [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " know [something]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " can / can’t [verb].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "want",
+        "need",
+        "love",
+        "understand",
+        "know",
+        "engaged"
+      ],
+      "exercises": [
+        {
+          "prompt": "She ___ understand French.",
+          "answer": "doesn’t",
+          "fa": "او فرانسه نمی‌فهمد."
+        },
+        {
+          "prompt": "___ your brother understand English?",
+          "answer": "Can",
+          "fa": "برادرت می‌تواند انگلیسی بفهمد؟"
+        },
+        {
+          "prompt": "My mother ___ everything.",
+          "answer": "knows",
+          "fa": "مادرم همه‌چیز را می‌داند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مادرم فرانسه نمی‌فهمد.",
+          "answer": "My mother doesn’t understand French."
+        },
+        {
+          "fa": "پدرت فرانسه را می‌فهمد؟",
+          "answer": "Does your father understand French?"
+        },
+        {
+          "fa": "به این چیزها نیاز ندارم.",
+          "answer": "I don’t need these things."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برادرت می‌تواند انگلیسی بفهمد؟",
+          "answer": "Can your brother understand English?"
+        },
+        {
+          "fa": "مادرم همه‌چیز را می‌داند.",
+          "answer": "My mother knows everything."
+        },
+        {
+          "fa": "فقط جیمز را می‌خواهم.",
+          "answer": "I only want James."
+        }
+      ]
+    }
+  ]
+}
