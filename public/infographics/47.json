@@ -1,0 +1,707 @@
+{
+  "lessonId": 47,
+  "title": "سلامت · مشکل و پیشنهاد",
+  "atlas": {
+    "path": "/infographics/47-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس چه شده است",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What’s wrong ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with something]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / What’s the matter?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه شده؟ / مشکل ... چیست؟",
+      "use": "What’s wrong with + بخش بدن/چیز؛ What’s the matter? پرسش کلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What’s the matter?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موضوع چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What’s wrong with your finger?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انگشتت چه شده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What’s wrong with your car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماشینت چه شده؟"
+        }
+      ],
+      "swap": "with را برای مشخص کردن شخص یا چیز بیاور.",
+      "mistake": {
+        "wrong": "What wrong with your finger?",
+        "right": "What’s wrong with your finger?",
+        "note": "پرسش به فعل is نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درد و بیماری را با have got بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has got [a symptom].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... درد / بیماری دارد.",
+      "use": "have got برای وضعیت؛ بعضی اسم دردها a می‌گیرند و بعضی نه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got a headache.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سردرد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a sore throat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گلودرد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a fever.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تب دارم."
+        }
+      ],
+      "swap": "a headache؛ a fever؛ flu؛ toothache.",
+      "mistake": {
+        "wrong": "I have got headache.",
+        "right": "I have got a headache.",
+        "note": "headache معمولاً a می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد بده کاری انجام دهد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Why don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[see a doctor]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا ... نمی‌روی؟",
+      "use": "Why don’t you + فعل ساده برای پیشنهاد؛ منفی پرسشی اما معنی پیشنهادی دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why don’t you see a doctor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا دکتر نمی‌روی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you see a dentist?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا دندان‌پزشک نمی‌روی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you take an aspirin?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا آسپرین نمی‌خوری؟"
+        }
+      ],
+      "swap": "پس از don’t، فعل ساده.",
+      "mistake": {
+        "wrong": "Why don’t you to see a doctor?",
+        "right": "Why don’t you see a doctor?",
+        "note": "to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای درمان یا استراحت راهکار بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Why don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take a tablet / stay here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا ... نمی‌خوری / نمی‌مانی؟",
+      "use": "این ساخت برای دارو، استراحت و پیشنهادهای دیگر به‌کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why don’t you take a tablet?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا قرص نمی‌خوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا اینجا نمی‌مانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you bring up the problem at the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا مشکل را در جلسه مطرح نمی‌کنی؟"
+        }
+      ],
+      "swap": "take a tablet؛ bring up a problem.",
+      "mistake": {
+        "wrong": "Why don’t you taking a tablet?",
+        "right": "Why don’t you take a tablet?",
+        "note": "پس از don’t فعل پایه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از احساس جسمی بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[feel]",
+          "tone": "variable"
+        },
+        {
+          "text": " [dizzy]. / I’ve got [a cough].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سرگیجه دارم / سرفه می‌کنم.",
+      "use": "feel + صفت برای حالت؛ have got + اسم برای نشانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I feel dizzy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرگیجه دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a cough.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرفه دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرماخورده‌ام."
+        }
+      ],
+      "swap": "feel + صفت؛ have got + اسم.",
+      "mistake": {
+        "wrong": "I am feel dizzy.",
+        "right": "I feel dizzy.",
+        "note": "feel خودش فعل جمله است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حضور یا آشنایی را بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Do / Does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[anybody]",
+          "tone": "variable"
+        },
+        {
+          "text": " know [someone]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا کسی ... را می‌شناسد؟",
+      "use": "anybody در پرسش؛ someone در جملهٔ مثبت؛ anybody در منفی هم رایج است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you know anybody here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا کسی را می‌شناسی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Does anybody know you here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا کسی تو را می‌شناسد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Someone knows me here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک نفر اینجا مرا می‌شناسد."
+        }
+      ],
+      "swap": "somebody/someone مثبت؛ anybody بیشتر سؤال و منفی.",
+      "mistake": {
+        "wrong": "Anybody knows me here.",
+        "right": "Someone knows me here.",
+        "note": "در جملهٔ مثبت از someone استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نشانه‌های بیماری",
+      "subtitle": "نام دردها و نشانه‌ها را درست به کار ببر.",
+      "cards": [
+        {
+          "en": "headache",
+          "fa": "سردرد",
+          "tile": 6
+        },
+        {
+          "en": "backache",
+          "fa": "کمردرد",
+          "tile": 7
+        },
+        {
+          "en": "toothache",
+          "fa": "دندان‌درد",
+          "tile": 8
+        },
+        {
+          "en": "stomachache",
+          "fa": "معده‌درد",
+          "tile": 9
+        },
+        {
+          "en": "sore throat",
+          "fa": "گلودرد",
+          "tile": 10
+        },
+        {
+          "en": "fever",
+          "fa": "تب",
+          "tile": 11
+        },
+        {
+          "en": "flu",
+          "fa": "آنفلوآنزا",
+          "tile": 12
+        },
+        {
+          "en": "cough",
+          "fa": "سرفه",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پیشنهاد و همسایگی",
+      "subtitle": "از افراد نزدیک یا متخصص کمک بگیر.",
+      "cards": [
+        {
+          "en": "doctor",
+          "fa": "پزشک",
+          "tile": 14
+        },
+        {
+          "en": "dentist",
+          "fa": "دندان‌پزشک",
+          "tile": 15
+        },
+        {
+          "en": "vet",
+          "fa": "دام‌پزشک",
+          "tile": 16
+        },
+        {
+          "en": "landlady",
+          "fa": "صاحب‌خانه",
+          "tile": 17
+        },
+        {
+          "en": "neighbor",
+          "fa": "همسایه",
+          "tile": 18
+        },
+        {
+          "en": "next-door neighbor",
+          "fa": "همسایهٔ بغلی",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهادهای ساده",
+      "subtitle": "قالب را با درمان، استراحت یا سؤال عوض کن.",
+      "cards": [
+        {
+          "en": "see a doctor",
+          "fa": "به پزشک مراجعه کردن",
+          "tile": 14
+        },
+        {
+          "en": "take an aspirin",
+          "fa": "آسپرین خوردن",
+          "tile": 20
+        },
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 21
+        },
+        {
+          "en": "ask your neighbor",
+          "fa": "از همسایه پرسیدن",
+          "tile": 18
+        },
+        {
+          "en": "bring up your problem",
+          "fa": "مشکلت را مطرح کردن",
+          "tile": 22
+        },
+        {
+          "en": "ask them later",
+          "fa": "بعداً از آن‌ها پرسیدن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مشکل",
+      "subtitle": "مشکل را بیان کن، سپس راهکار پیشنهاد بده.",
+      "comparisons": [
+        {
+          "title": "مشکل",
+          "left": {
+            "en": "I have got a headache.",
+            "fa": "سردرد دارم.",
+            "tile": 6
+          },
+          "right": {
+            "en": "I feel dizzy.",
+            "fa": "سرگیجه دارم.",
+            "tile": 24
+          },
+          "rule": "have got + اسم؛ feel + صفت."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پیشنهاد",
+      "subtitle": "مشکل را بیان کن، سپس راهکار پیشنهاد بده.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد",
+          "left": {
+            "en": "Why don’t you see a doctor?",
+            "fa": "چرا دکتر نمی‌روی؟",
+            "tile": 14
+          },
+          "right": {
+            "en": "Why don’t you take a tablet?",
+            "fa": "چرا قرص نمی‌خوری؟",
+            "tile": 20
+          },
+          "rule": "Why don’t you + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · شناخت",
+      "subtitle": "مشکل را بیان کن، سپس راهکار پیشنهاد بده.",
+      "comparisons": [
+        {
+          "title": "شناخت",
+          "left": {
+            "en": "Do you know anybody here?",
+            "fa": "اینجا کسی را می‌شناسی؟",
+            "tile": 25
+          },
+          "right": {
+            "en": "Someone knows me here.",
+            "fa": "یک نفر اینجا مرا می‌شناسد.",
+            "tile": 26
+          },
+          "rule": "anybody در سؤال؛ someone در مثبت."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مراجعه به پزشک",
+      "subtitle": "نشانه را بگو و یک راهکار ساده پیشنهاد کن.",
+      "cards": [
+        {
+          "en": "I have got a cold.",
+          "fa": "سرماخورده‌ام.",
+          "tile": 27
+        },
+        {
+          "en": "What’s wrong?",
+          "fa": "چه شده؟",
+          "tile": 0
+        },
+        {
+          "en": "Why don’t you see a doctor?",
+          "fa": "چرا دکتر نمی‌روی؟",
+          "tile": 14
+        },
+        {
+          "en": "I don’t know any good doctor.",
+          "fa": "پزشک خوبی نمی‌شناسم.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمانی و آشنایی",
+      "subtitle": "اگر کسی را نمی‌شناسی از اطرافیان کمک بخواه.",
+      "cards": [
+        {
+          "en": "Do you know anybody here?",
+          "fa": "اینجا کسی را می‌شناسی؟",
+          "tile": 25
+        },
+        {
+          "en": "I don’t know anybody there.",
+          "fa": "آنجا کسی را نمی‌شناسم.",
+          "tile": 25
+        },
+        {
+          "en": "Why don’t you ask your neighbor?",
+          "fa": "چرا از همسایه‌ات نمی‌پرسی؟",
+          "tile": 18
+        },
+        {
+          "en": "That’s a good idea. I’m asking them later.",
+          "fa": "فکر خوبی است؛ بعداً از آن‌ها می‌پرسم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مشکل و پیشنهاد",
+      "formulas": [
+        [
+          {
+            "text": "What’s wrong ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with something]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has got [a symptom].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Why don’t you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[anybody]",
+            "tone": "variable"
+          },
+          {
+            "text": " know [someone]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "headache",
+        "sore throat",
+        "feel dizzy",
+        "see a doctor",
+        "neighbor",
+        "anybody"
+      ],
+      "exercises": [
+        {
+          "prompt": "Why don’t you ___ a doctor?",
+          "answer": "see",
+          "fa": "چرا دکتر نمی‌روی؟"
+        },
+        {
+          "prompt": "I have got ___ headache.",
+          "answer": "a",
+          "fa": "سردرد دارم."
+        },
+        {
+          "prompt": "Do you know ___ here?",
+          "answer": "anybody",
+          "fa": "اینجا کسی را می‌شناسی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "انگشتت چه شده؟",
+          "answer": "What’s wrong with your finger?"
+        },
+        {
+          "fa": "سردرد دارم.",
+          "answer": "I have got a headache."
+        },
+        {
+          "fa": "چرا آسپرین نمی‌خوری؟",
+          "answer": "Why don’t you take an aspirin?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اینجا کسی را می‌شناسی؟",
+          "answer": "Do you know anybody here?"
+        },
+        {
+          "fa": "چرا مشکل را در جلسه مطرح نمی‌کنی؟",
+          "answer": "Why don’t you bring up the problem at the meeting?"
+        },
+        {
+          "fa": "سرگیجه دارم.",
+          "answer": "I feel dizzy."
+        }
+      ]
+    }
+  ]
+}
