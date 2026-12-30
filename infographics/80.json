@@ -1,0 +1,808 @@
+{
+  "lessonId": 80,
+  "title": "نقل‌قول و توصیه · had better",
+  "atlas": {
+    "path": "/infographics/80-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "گزارش کن کسی چه گفت",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[She said]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I was sick]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او گفت که مریض بودم.",
+      "use": "در نقل‌قول غیرمستقیم، زمان جمله معمولاً یک پله به گذشته برمی‌گردد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She said I was sick.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او گفت که مریض بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He said you were at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او گفت که خانه بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother thought you were eating dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم فکر کرد داشتی شام می‌خوردی."
+        }
+      ],
+      "swap": "am/is → was؛ are → were؛ present perfect → past perfect.",
+      "mistake": {
+        "wrong": "She said I am sick.",
+        "right": "She said I was sick.",
+        "note": "اگر فعل گزارش گذشته است، زمان جمله را هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "say و tell را درست به کار ببر",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[say]",
+          "tone": "variable"
+        },
+        {
+          "text": " something / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[tell]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " something",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چیزی گفتن / چیزی را به کسی گفتن.",
+      "use": "say + سخن؛ tell + شنونده؛ نگوییم said me.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My brother said you were at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم گفت که خانه بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother told me you were sick.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم به من گفت مریض بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "She told me everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همه‌چیز را به من گفت."
+        }
+      ],
+      "swap": "say + statement؛ tell + person + statement.",
+      "mistake": {
+        "wrong": "He said me the news.",
+        "right": "He told me the news.",
+        "note": "برای آوردن شنونده از tell استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با neither با جملهٔ منفی موافقت کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[I haven’t eaten dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Neither ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have I]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "من هم شام نخورده‌ام.",
+      "use": "neither + فعل کمکی + فاعل برای موافقت با جملهٔ منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t eaten dinner. Neither have I.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "من شام نخورده‌ام. من هم همین‌طور."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t swim well. Neither can I.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوب شنا نمی‌کنم. من هم همین‌طور."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m not staying. Neither am I.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌مانم. من هم همین‌طور."
+        }
+      ],
+      "swap": "Neither + auxiliary + subject; فعل کمکی با جملهٔ اول هماهنگ است.",
+      "mistake": {
+        "wrong": "Neither I have.",
+        "right": "Neither have I.",
+        "note": "در پاسخ کوتاه، فعل کمکی پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با me too با جملهٔ مثبت موافقت کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[I have ordered dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": ". ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Me too]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "من هم شام سفارش داده‌ام.",
+      "use": "me too برای پاسخ کوتاه مثبت؛ فعل کمکی را تکرار نمی‌کنیم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have ordered dinner. Me too.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شام سفارش داده‌ام. من هم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I like this food. Me too.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این غذا را دوست دارم. من هم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m going home. Me too.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم به خانه می‌روم. من هم."
+        }
+      ],
+      "swap": "جملهٔ منفی: neither + auxiliary؛ مثبت: me too.",
+      "mistake": {
+        "wrong": "I haven’t eaten. Me too.",
+        "right": "I haven’t eaten. Neither have I.",
+        "note": "me too فقط برای جملهٔ مثبت است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "الزام فوری را خودمانی بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I have got to]",
+          "tone": "variable"
+        },
+        {
+          "text": " go. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I gotta]",
+          "tone": "variable"
+        },
+        {
+          "text": " go.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید بروم.",
+      "use": "gotta شکل محاوره‌ای have got to است؛ بیشتر در گفتار غیررسمی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve got to get to class.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید خودم را به کلاس برسانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You gotta stay here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید اینجا بمانی."
+        },
+        {
+          "parts": [
+            {
+              "text": "We gotta get to Shiraz.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به شیراز برسیم."
+        }
+      ],
+      "swap": "رسمی‌تر: have got to; خودمانی: gotta.",
+      "mistake": {
+        "wrong": "She gotta stay.",
+        "right": "She has got to stay.",
+        "note": "در متن رسمی شکل کامل را بنویس."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با had better توصیهٔ جدی بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[You had better]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[hurry]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است عجله کنی.",
+      "use": "had better برای توصیهٔ جدی یا هشدار؛ بعدش فعل ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You had better hurry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است عجله کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better lock the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است در را قفل کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better calm down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است آرام شوی."
+        }
+      ],
+      "swap": "had better + base verb; ’d better شکل کوتاه.",
+      "mistake": {
+        "wrong": "You had better to hurry.",
+        "right": "You had better hurry.",
+        "note": "بعد از had better فعل ساده بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "هشدار منفی بده با had better not",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "[You had better not]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stay here]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است اینجا نمانی.",
+      "use": "had better not برای توصیهٔ جدی به انجام‌ندادن کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You had better not stay here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است اینجا نمانی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better not lock the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است در را قفل نکنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better not get married yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است هنوز ازدواج نکنی."
+        }
+      ],
+      "swap": "had better not + فعل ساده.",
+      "mistake": {
+        "wrong": "You had better don’t stay.",
+        "right": "You had better not stay.",
+        "note": "not بعد از better می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "گفتن و فکرکردن",
+      "subtitle": "جمله‌ها را از زبان خودت به نقل‌قول تبدیل کن.",
+      "cards": [
+        {
+          "en": "say something",
+          "fa": "چیزی گفتن",
+          "tile": 0
+        },
+        {
+          "en": "tell someone",
+          "fa": "به کسی گفتن",
+          "tile": 1
+        },
+        {
+          "en": "think I’m sick",
+          "fa": "فکر کردن مریضم",
+          "tile": 9
+        },
+        {
+          "en": "say you were home",
+          "fa": "گفتن خانه بودی",
+          "tile": 2
+        },
+        {
+          "en": "order dinner",
+          "fa": "شام سفارش دادن",
+          "tile": 3
+        },
+        {
+          "en": "realize it was late",
+          "fa": "فهمیدن دیر شده",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "توصیه و کار فوری",
+      "subtitle": "فعل‌های بعد از had better یا gotta.",
+      "cards": [
+        {
+          "en": "hurry",
+          "fa": "عجله کردن",
+          "tile": 14
+        },
+        {
+          "en": "wear a tie",
+          "fa": "کراوات پوشیدن",
+          "tile": 13
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 11
+        },
+        {
+          "en": "calm down",
+          "fa": "آرام شدن",
+          "tile": 20
+        },
+        {
+          "en": "get to class",
+          "fa": "به کلاس رسیدن",
+          "tile": 15
+        },
+        {
+          "en": "get to Shiraz",
+          "fa": "به شیراز رسیدن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پاسخ کوتاه به جملهٔ منفی",
+      "subtitle": "فعل کمکی پاسخ را از جملهٔ اول بگیر.",
+      "cards": [
+        {
+          "en": "Neither do I.",
+          "fa": "من هم همین‌طور.",
+          "tile": 2
+        },
+        {
+          "en": "Neither am I.",
+          "fa": "من هم نیستم.",
+          "tile": 2
+        },
+        {
+          "en": "Neither can I.",
+          "fa": "من هم نمی‌توانم.",
+          "tile": 2
+        },
+        {
+          "en": "Neither have I.",
+          "fa": "من هم نخورده‌ام.",
+          "tile": 2
+        },
+        {
+          "en": "Neither did I.",
+          "fa": "من هم نکردم.",
+          "tile": 2
+        },
+        {
+          "en": "Me neither.",
+          "fa": "من هم نه.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "had better",
+      "subtitle": "در توصیهٔ مثبت و منفی، فعل ساده می‌آید.",
+      "cards": [
+        {
+          "en": "had better hurry",
+          "fa": "بهتر است عجله کنی",
+          "tile": 14
+        },
+        {
+          "en": "had better wear a tie",
+          "fa": "بهتر است کراوات بزنی",
+          "tile": 13
+        },
+        {
+          "en": "had better lock the door",
+          "fa": "بهتر است در را قفل کنی",
+          "tile": 11
+        },
+        {
+          "en": "had better calm down",
+          "fa": "بهتر است آرام شوی",
+          "tile": 20
+        },
+        {
+          "en": "had better not stay",
+          "fa": "بهتر است نمانی",
+          "tile": 21
+        },
+        {
+          "en": "had better not do it",
+          "fa": "بهتر است انجامش ندهی",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "موافقت با مثبت یا منفی",
+      "subtitle": "جملهٔ پاسخ به نوع جملهٔ اول بستگی دارد.",
+      "comparisons": [
+        {
+          "title": "جملهٔ مثبت",
+          "left": {
+            "en": "I have ordered dinner.",
+            "fa": "شام سفارش داده‌ام.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Me too.",
+            "fa": "من هم.",
+            "tile": 3
+          },
+          "rule": "موافقت مثبت: me too"
+        },
+        {
+          "title": "جملهٔ منفی",
+          "left": {
+            "en": "I haven’t eaten dinner.",
+            "fa": "شام نخورده‌ام.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Neither have I.",
+            "fa": "من هم نخورده‌ام.",
+            "tile": 2
+          },
+          "rule": "موافقت منفی: neither + auxiliary"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مادرم فکر کرد",
+      "subtitle": "زمان فعل را در نقل‌قول غیرمستقیم هماهنگ کن.",
+      "cards": [
+        {
+          "en": "My mother thinks I am sick.",
+          "fa": "مادرم فکر می‌کند مریضم.",
+          "tile": 0
+        },
+        {
+          "en": "My mother thought I was sick.",
+          "fa": "مادرم فکر کرد مریض بودم.",
+          "tile": 0
+        },
+        {
+          "en": "My brother said you were at home.",
+          "fa": "برادرم گفت خانه بودی.",
+          "tile": 2
+        },
+        {
+          "en": "My father said you had ordered dinner.",
+          "fa": "پدرم گفت شام سفارش داده بودی.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "وقت رفتن و چند توصیه",
+      "subtitle": "در پایان مکالمه چند توصیهٔ فوری بده.",
+      "cards": [
+        {
+          "en": "You had better hurry.",
+          "fa": "بهتر است عجله کنی.",
+          "tile": 14
+        },
+        {
+          "en": "You had better wear a tie.",
+          "fa": "بهتر است کراوات بزنی.",
+          "tile": 13
+        },
+        {
+          "en": "You had better not stay here.",
+          "fa": "بهتر است اینجا نمانی.",
+          "tile": 21
+        },
+        {
+          "en": "See you soon.",
+          "fa": "به‌زودی می‌بینمت.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · نقل‌قول و had better",
+      "formulas": [
+        [
+          {
+            "text": "[She said]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[I was sick]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Neither ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[have I]",
+            "tone": "variable"
+          },
+          {
+            "text": ". / ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[Me too]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[You had better]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[hurry]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "said",
+        "told me",
+        "neither",
+        "me too",
+        "gotta",
+        "had better not"
+      ],
+      "exercises": [
+        {
+          "prompt": "He ___ me you were at home.",
+          "answer": "told",
+          "fa": "او به من گفت خانه بودی."
+        },
+        {
+          "prompt": "I haven’t eaten. Neither ___ I.",
+          "answer": "have",
+          "fa": "من شام نخورده‌ام. من هم."
+        },
+        {
+          "prompt": "You had better ___ down.",
+          "answer": "calm",
+          "fa": "بهتر است آرام شوی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مادرم فکر کرد مریض بودم.",
+          "answer": "My mother thought I was sick."
+        },
+        {
+          "fa": "من هم شام نخورده‌ام.",
+          "answer": "Neither have I."
+        },
+        {
+          "fa": "بهتر است عجله کنی.",
+          "answer": "You had better hurry."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "باید خودم را به کلاس برسانم.",
+          "answer": "I gotta get to my English class."
+        },
+        {
+          "fa": "بهتر است در را قفل کنی.",
+          "answer": "You had better lock the door."
+        },
+        {
+          "fa": "به‌زودی می‌بینمت.",
+          "answer": "See you soon."
+        }
+      ]
+    }
+  ]
+}
