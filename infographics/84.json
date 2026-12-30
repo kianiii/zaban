@@ -1,0 +1,788 @@
+{
+  "lessonId": 84,
+  "title": "خبر خوب و بد · مسئولیت و همدردی",
+  "atlas": {
+    "path": "/infographics/84-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "خبر خوب یا بد را معرفی کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I have got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[some good / bad news]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک خبر خوب / بد دارم.",
+      "use": "some news بدون a؛ خبر را نام ببر و بپرس چه شده است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got some good news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک خبر خوب دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "On the contrary, I have got some bad news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برعکس، یک خبر بد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Really? What is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً؟ چه خبر است؟"
+        }
+      ],
+      "swap": "good news / bad news.",
+      "mistake": {
+        "wrong": "I have got a bad news.",
+        "right": "I have got some bad news.",
+        "note": "news معمولاً بدون a می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از شنیدن خبر خوب استقبال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[very happy]",
+          "tone": "variable"
+        },
+        {
+          "text": " / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[eager]",
+          "tone": "variable"
+        },
+        {
+          "text": " to hear that.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از شنیدن آن خوشحالم / مشتاق شنیدنش هستم.",
+      "use": "پاسخ مثبت به خبر خوب یا پیش از شنیدن جزئیات.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m very happy to hear that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از شنیدن آن خیلی خوشحالم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m eager to hear that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مشتاق شنیدنش هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You must be thrilled.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً خیلی خوشحالی."
+        }
+      ],
+      "swap": "happy to hear / eager to hear.",
+      "mistake": {
+        "wrong": "I am eager hear that.",
+        "right": "I am eager to hear that.",
+        "note": "پس از eager از to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به خبر غم‌انگیز همدردی کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[so sorry]",
+          "tone": "variable"
+        },
+        {
+          "text": " to hear that.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از شنیدن آن خیلی متأسفم.",
+      "use": "برای خبر بد با آرامش همدردی کن و بپرس چگونه کمک کنی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m so sorry to hear that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از شنیدن آن خیلی متأسفم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Accept my condolences.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تسلیت مرا بپذیر."
+        },
+        {
+          "parts": [
+            {
+              "text": "What can I do for you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کمکی از دستم برمی‌آید؟"
+        }
+      ],
+      "swap": "sorry to hear / accept my condolences.",
+      "mistake": {
+        "wrong": "I’m sorry hear that.",
+        "right": "I’m sorry to hear that.",
+        "note": "پس از sorry از to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد یا مسئولیت را در مجهول بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[I]",
+          "tone": "variable"
+        },
+        {
+          "text": " have been offered / asked ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to do something]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به من پیشنهاد شده / از من خواسته شده ... .",
+      "use": "have been + p.p. برای تجربه یا نتیجهٔ تازه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have been offered a contract.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قراردادی به من پیشنهاد شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have been asked to accept responsibility.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از من خواسته شده مسئولیت را بپذیرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother has been fired.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم اخراج شده است."
+        }
+      ],
+      "swap": "have/has been + offered/asked/fired.",
+      "mistake": {
+        "wrong": "I have offered a contract.",
+        "right": "I have been offered a contract.",
+        "note": "در مجهول، پیشنهاد را دریافت می‌کنی."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کسی متهم یا محکوم شده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[He]",
+          "tone": "variable"
+        },
+        {
+          "text": " has been accused of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[homicide]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او به قتل متهم شده است.",
+      "use": "accuse someone of؛ sentenced to + مجازات.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You have been accused of homicide.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو به قتل متهم شده‌ای."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has been sentenced to life imprisonment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به حبس ابد محکوم شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize you were not guilty.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانستم بی‌گناه بودی."
+        }
+      ],
+      "swap": "accused of; sentenced to; guilty/not guilty.",
+      "mistake": {
+        "wrong": "He was accused for homicide.",
+        "right": "He was accused of homicide.",
+        "note": "پس از accuse از of استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای کاری که باید زودتر می‌شد بگو should have",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[You]",
+          "tone": "variable"
+        },
+        {
+          "text": " should have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[told me earlier]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید زودتر به من می‌گفتی.",
+      "use": "should have + قسمت سوم برای پشیمانی یا انتقاد دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You should have told me earlier.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید زودتر به من می‌گفتی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should have called your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به پدرت زنگ می‌زدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should have accepted the responsibility.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید مسئولیت را می‌پذیرفتی."
+        }
+      ],
+      "swap": "should have + past participle.",
+      "mistake": {
+        "wrong": "You should have tell me.",
+        "right": "You should have told me.",
+        "note": "tell در قسمت سوم به told تبدیل می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به کسی بگو آرام شود یا فرار کند",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "You had better ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[calm down / get away]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است آرام شوی / دور شوی.",
+      "use": "had better برای توصیهٔ فوری و جدی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You had better calm down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است آرام شوی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better get away.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است فرار کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better speak to your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است با پدرت صحبت کنی."
+        }
+      ],
+      "swap": "had better + فعل ساده.",
+      "mistake": {
+        "wrong": "You had better to calm down.",
+        "right": "You had better calm down.",
+        "note": "بعد از had better فعل ساده بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبرهای کاری",
+      "subtitle": "قرارداد، مقام و مسئولیت.",
+      "cards": [
+        {
+          "en": "be offered a contract",
+          "fa": "قرارداد گرفتن",
+          "tile": 1
+        },
+        {
+          "en": "be made chairman",
+          "fa": "رئیس شدن",
+          "tile": 18
+        },
+        {
+          "en": "accept responsibility",
+          "fa": "مسئولیت پذیرفتن",
+          "tile": 28
+        },
+        {
+          "en": "be fired",
+          "fa": "اخراج شدن",
+          "tile": 12
+        },
+        {
+          "en": "department",
+          "fa": "بخش",
+          "tile": 12
+        },
+        {
+          "en": "company",
+          "fa": "شرکت",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قانون و درمان",
+      "subtitle": "واژه‌های خبرهای دشوار.",
+      "cards": [
+        {
+          "en": "be accused of homicide",
+          "fa": "متهم به قتل شدن",
+          "tile": 4
+        },
+        {
+          "en": "life imprisonment",
+          "fa": "حبس ابد",
+          "tile": 5
+        },
+        {
+          "en": "be not guilty",
+          "fa": "بی‌گناه بودن",
+          "tile": 20
+        },
+        {
+          "en": "be arrested",
+          "fa": "دستگیر شدن",
+          "tile": 6
+        },
+        {
+          "en": "have an accident",
+          "fa": "تصادف کردن",
+          "tile": 8
+        },
+        {
+          "en": "be laid up in hospital",
+          "fa": "در بیمارستان بستری بودن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چند پاسخ به خبر",
+      "subtitle": "خبر مثبت و منفی، پاسخ‌های متفاوتی می‌گیرند.",
+      "cards": [
+        {
+          "en": "That’s fantastic!",
+          "fa": "عالی است!",
+          "tile": 1
+        },
+        {
+          "en": "You must be thrilled.",
+          "fa": "حتماً خوشحالی.",
+          "tile": 1
+        },
+        {
+          "en": "I’m so sorry to hear that.",
+          "fa": "از شنیدنش متأسفم.",
+          "tile": 2
+        },
+        {
+          "en": "Accept my condolences.",
+          "fa": "تسلیت مرا بپذیر.",
+          "tile": 22
+        },
+        {
+          "en": "What can I do for you?",
+          "fa": "چه کمکی می‌توانم بکنم؟",
+          "tile": 19
+        },
+        {
+          "en": "I’m eager to hear that.",
+          "fa": "مشتاق شنیدنش هستم.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مجهول خبرها",
+      "subtitle": "اتفاق یا پیشنهاد را با be + قسمت سوم گزارش کن.",
+      "cards": [
+        {
+          "en": "has been offered a contract",
+          "fa": "قراردادی گرفته",
+          "tile": 1
+        },
+        {
+          "en": "has been sentenced",
+          "fa": "محکوم شده",
+          "tile": 9
+        },
+        {
+          "en": "has been arrested",
+          "fa": "دستگیر شده",
+          "tile": 6
+        },
+        {
+          "en": "has been laid up",
+          "fa": "بستری شده",
+          "tile": 7
+        },
+        {
+          "en": "has been fired",
+          "fa": "اخراج شده",
+          "tile": 12
+        },
+        {
+          "en": "has been made chairman",
+          "fa": "رئیس شده",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "خبر خوب یا خبر بد؟",
+      "subtitle": "واکنشت را با محتوای خبر هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "خبر خوب",
+          "left": {
+            "en": "I have been offered a contract.",
+            "fa": "قراردادی به من پیشنهاد شده.",
+            "tile": 1
+          },
+          "right": {
+            "en": "Congratulations!",
+            "fa": "تبریک می‌گویم!",
+            "tile": 1
+          },
+          "rule": "خبر موفقیت → شادی و تبریک"
+        },
+        {
+          "title": "خبر بد",
+          "left": {
+            "en": "He has been sentenced to life.",
+            "fa": "او به حبس ابد محکوم شده.",
+            "tile": 9
+          },
+          "right": {
+            "en": "I’m sorry to hear that.",
+            "fa": "از شنیدنش متأسفم.",
+            "tile": 2
+          },
+          "rule": "خبر غم‌انگیز → همدردی"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر شغل جدید",
+      "subtitle": "یک خبر خوب را با واکنش مناسب روایت کن.",
+      "cards": [
+        {
+          "en": "I have got some good news.",
+          "fa": "یک خبر خوب دارم.",
+          "tile": 0
+        },
+        {
+          "en": "I have been offered a contract.",
+          "fa": "قراردادی به من پیشنهاد شده است.",
+          "tile": 1
+        },
+        {
+          "en": "That’s fantastic!",
+          "fa": "عالی است!",
+          "tile": 1
+        },
+        {
+          "en": "You must be thrilled.",
+          "fa": "حتماً خیلی خوشحالی.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر سخت دربارهٔ برادر",
+      "subtitle": "همدردی کن و پیشنهاد کمک بده.",
+      "cards": [
+        {
+          "en": "My brother has been sentenced to life imprisonment.",
+          "fa": "برادرم به حبس ابد محکوم شده است.",
+          "tile": 9
+        },
+        {
+          "en": "I’m so sorry to hear that.",
+          "fa": "از شنیدن آن خیلی متأسفم.",
+          "tile": 2
+        },
+        {
+          "en": "What can I do for you?",
+          "fa": "چه کمکی از دستم برمی‌آید؟",
+          "tile": 19
+        },
+        {
+          "en": "You had better calm down.",
+          "fa": "بهتر است آرام شوی.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · خبر و واکنش",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[offered / fired]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " has been accused of ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[crime]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " should have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[told me earlier]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "good news",
+        "offered",
+        "sentenced to",
+        "accused of",
+        "not guilty",
+        "condolences"
+      ],
+      "exercises": [
+        {
+          "prompt": "I have been ___ a contract.",
+          "answer": "offered",
+          "fa": "قراردادی به من پیشنهاد شده است."
+        },
+        {
+          "prompt": "He was accused ___ homicide.",
+          "answer": "of",
+          "fa": "او به قتل متهم شد."
+        },
+        {
+          "prompt": "You should have ___ me earlier.",
+          "answer": "told",
+          "fa": "باید زودتر به من می‌گفتی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از من خواسته شده مسئولیت را بپذیرم.",
+          "answer": "I have been asked to accept the responsibility."
+        },
+        {
+          "fa": "او به حبس ابد محکوم شده است.",
+          "answer": "He has been sentenced to life imprisonment."
+        },
+        {
+          "fa": "از شنیدن آن خیلی متأسفم.",
+          "answer": "I am so sorry to hear that."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بهتر است آرام شوی.",
+          "answer": "You had better calm down."
+        },
+        {
+          "fa": "باید زودتر این خبر را به من می‌گفتی.",
+          "answer": "You should have told me this news earlier."
+        },
+        {
+          "fa": "برادرم از شرکت اخراج شده است.",
+          "answer": "My brother has been fired from the company."
+        }
+      ]
+    }
+  ]
+}
