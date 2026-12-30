@@ -1,0 +1,1001 @@
+{
+  "lessonId": 17,
+  "title": "دستورها · مثبت، منفی و افعال عبارتی",
+  "atlas": {
+    "path": "/infographics/17-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دستور مثبت کوتاه",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[Base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " + [object / place].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را ... کن / برو.",
+      "use": "در دستور مثبت، فعل پایه اول می‌آید و فاعل you معمولاً گفته نمی‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Close the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را ببند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Open the window.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پنجره را باز کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Stay here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا بمان."
+        }
+      ],
+      "swap": "فعل را اول بیاور؛ برای تأکید یا جلب توجه please اضافه کن.",
+      "mistake": {
+        "wrong": "You close the door.",
+        "right": "Close the door, please.",
+        "note": "برای دستور معمولی، you را حذف کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دستور منفی با don’t",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Don’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " [object / place].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را ... نکن.",
+      "use": "برای منع یا دستور منفی از Don’t + فعل پایه استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Don’t stay here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا نمان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t lock the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را قفل نکن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t wait for me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منتظر من نمان."
+        }
+      ],
+      "swap": "پس از Don’t فعل پایه بیاید، نه شکل -ing.",
+      "mistake": {
+        "wrong": "Don’t waits for me.",
+        "right": "Don’t wait for me.",
+        "note": "پس از don’t از شکل سادهٔ فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روشن یا خاموش کردن",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "Turn ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[on / off]",
+          "tone": "variable"
+        },
+        {
+          "text": " [device].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را روشن / خاموش کن.",
+      "use": "turn on روشن و turn off خاموش کردن دستگاه یا چراغ است. در این کاربرد، on/off مفعول را دنبال می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Turn off the lights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چراغ‌ها را خاموش کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn on the TV.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تلویزیون را روشن کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn off the recorder.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ضبط‌صوت را خاموش کن."
+        }
+      ],
+      "swap": "on یا off را با معنی جمله انتخاب کن.",
+      "mistake": {
+        "wrong": "Turn the lights off it.",
+        "right": "Turn the lights off. / Turn off the lights.",
+        "note": "با اسم، turn off the lights یا turn the lights off درست است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "صدا را زیاد یا کم کن",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "Turn ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[up / down]",
+          "tone": "variable"
+        },
+        {
+          "text": " [the volume / device].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "صدا را زیاد / کم کن.",
+      "use": "turn up بلندی صدا را بالا می‌برد؛ turn down آن را کم می‌کند. مفعول اسمی می‌تواند میان فعل و particle بیاید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Turn up the radio.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صدای رادیو را زیاد کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn down the TV.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صدای تلویزیون را کم کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn down the radio.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صدای رادیو را کم کن."
+        }
+      ],
+      "swap": "برای device، هر دو صورت Turn up the radio و Turn the radio up طبیعی‌اند.",
+      "mistake": {
+        "wrong": "Turn down it.",
+        "right": "Turn it down.",
+        "note": "با ضمیر، آن را میان turn و down بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پس از stop، کار را متوقف کن",
+      "tile": 22,
+      "formula": [
+        {
+          "text": "Stop ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دست از ... بردار.",
+      "use": "stop + فعل ing یعنی انجام آن کار را متوقف کن. Stop it برای توقف رفتار یا کار کلی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Stop smoking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سیگار کشیدن را متوقف کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Stop driving.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رانندگی را متوقف کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Stop fooling around.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شیطنت را بس کن."
+        }
+      ],
+      "swap": "پس از stop، برای فعالیتی که قطع می‌شود از -ing استفاده کن.",
+      "mistake": {
+        "wrong": "Stop to smoke. (when asking someone to quit)",
+        "right": "Stop smoking.",
+        "note": "stop to smoke یعنی توقف برای سیگار کشیدن؛ stop smoking یعنی ترک یا قطع سیگار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دعوت، پیروی و منتظر ماندن",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "[Follow / Wait for]",
+          "tone": "variable"
+        },
+        {
+          "text": " [someone].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دنبال ... بیا / منتظر ... بمان.",
+      "use": "follow + شخص؛ اما wait برای شخص به for نیاز دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Follow me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دنبالم بیا."
+        },
+        {
+          "parts": [
+            {
+              "text": "Wait for me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منتظرم بمان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Come with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همراهم بیا."
+        }
+      ],
+      "swap": "با wait از for استفاده کن؛ follow مستقیم مفعول می‌گیرد.",
+      "mistake": {
+        "wrong": "Wait me.",
+        "right": "Wait for me.",
+        "note": "پس از wait برای شخص، for لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کار را با دلیل همراه کن",
+      "tile": 16,
+      "formula": [
+        {
+          "text": "[Command]",
+          "tone": "variable"
+        },
+        {
+          "text": "; I’d like to [reason].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "...؛ می‌خواهم ... کنم.",
+      "use": "برای گفتن دلیل یا برنامه، دستور را با جملهٔ I’d like to ... ادامه بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Lock the door; I’d like to change my clothes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را قفل کن؛ می‌خواهم لباس عوض کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn off the lights; I’d like to sleep.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چراغ‌ها را خاموش کن؛ می‌خواهم بخوابم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn up the radio; I’d like to listen to the news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صدای رادیو را زیاد کن؛ می‌خواهم اخبار گوش بدهم."
+        }
+      ],
+      "swap": "پس از I’d like to، فعل ساده بیاور.",
+      "mistake": {
+        "wrong": "I’d like listen to the news.",
+        "right": "I’d like to listen to the news.",
+        "note": "پس از would like، to + فعل لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای وسایل خانه فعل دقیق انتخاب کن",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "[Fold / lean back / turn]",
+          "tone": "variable"
+        },
+        {
+          "text": " [the item].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "لباس را تا کن / به صندلی تکیه بده / شیر را تنظیم کن.",
+      "use": "fold clothes یعنی لباس را تا کردن. به جای Lean the chair، بگو Lean back in the chair. برای شیر آب می‌توان از turn up/down یا turn on/off استفاده کرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Fold my clothes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لباس‌هایم را تا کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Lean back in the chair.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به صندلی تکیه بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Turn up the cold tap.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شیر آب سرد را بیشتر باز کن."
+        }
+      ],
+      "swap": "در انگلیسی بریتانیایی tap؛ در آمریکایی faucet.",
+      "mistake": {
+        "wrong": "Lean the chair.",
+        "right": "Lean back in the chair.",
+        "note": "برای تکیه دادن به صندلی، lean back in the chair بگو."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پنجرهٔ خودرو را بالا یا پایین ببر",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "[Roll / wind]",
+          "tone": "variable"
+        },
+        {
+          "text": " the window [up / down].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شیشهٔ پنجره را بالا / پایین ببر.",
+      "use": "wind the window up/down کاربرد بریتانیایی قدیمی‌تر دارد؛ roll the window up/down امروز رایج‌تر و روشن‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Roll the window up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شیشهٔ پنجره را بالا ببر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Roll the window down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شیشهٔ پنجره را پایین ببر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you roll the window down?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است شیشه را پایین بدهی؟"
+        }
+      ],
+      "swap": "برای بالا یا پایین بردن شیشهٔ خودرو roll up/down طبیعی است.",
+      "mistake": {
+        "wrong": "Wind up the window. (in modern everyday US English)",
+        "right": "Roll the window up.",
+        "note": "wind up/down در بریتانیایی هم به کار می‌رود؛ roll رایج‌تر است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "در، پنجره و وسایل نشیمن",
+      "subtitle": "فعل‌های سادهٔ دستور را به وسیله وصل کن.",
+      "cards": [
+        {
+          "en": "door",
+          "fa": "در",
+          "tile": 0
+        },
+        {
+          "en": "window",
+          "fa": "پنجره",
+          "tile": 1
+        },
+        {
+          "en": "chair",
+          "fa": "صندلی",
+          "tile": 15
+        },
+        {
+          "en": "lights",
+          "fa": "چراغ‌ها",
+          "tile": 9
+        },
+        {
+          "en": "curtains",
+          "fa": "پرده‌ها",
+          "tile": 14
+        },
+        {
+          "en": "clothes",
+          "fa": "لباس‌ها",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دستگاه و صدا",
+      "subtitle": "خاموش/روشن کردن با کم/زیاد کردن صدا فرق دارد.",
+      "cards": [
+        {
+          "en": "radio",
+          "fa": "رادیو",
+          "tile": 10
+        },
+        {
+          "en": "TV",
+          "fa": "تلویزیون",
+          "tile": 11
+        },
+        {
+          "en": "recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 12
+        },
+        {
+          "en": "turn on",
+          "fa": "روشن کردن",
+          "tile": 9
+        },
+        {
+          "en": "turn off",
+          "fa": "خاموش کردن",
+          "tile": 9
+        },
+        {
+          "en": "turn up / down",
+          "fa": "زیاد / کم کردن صدا",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های امری پرکاربرد",
+      "subtitle": "فعل و مفعول را با هم حفظ کن.",
+      "cards": [
+        {
+          "en": "follow me",
+          "fa": "دنبالم بیا",
+          "tile": 4
+        },
+        {
+          "en": "wait for me",
+          "fa": "منتظرم بمان",
+          "tile": 7
+        },
+        {
+          "en": "change your seat",
+          "fa": "جایت را عوض کن",
+          "tile": 5
+        },
+        {
+          "en": "order a steak for me",
+          "fa": "برایم استیک سفارش بده",
+          "tile": 6
+        },
+        {
+          "en": "park here",
+          "fa": "اینجا پارک کن",
+          "tile": 8
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را بچین",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · روشن و خاموش",
+      "subtitle": "نوع تغییر را از وسیله و موقعیت بفهم.",
+      "comparisons": [
+        {
+          "title": "روشن یا خاموش",
+          "left": {
+            "en": "turn on the lights",
+            "fa": "چراغ‌ها را روشن کن",
+            "tile": 9
+          },
+          "right": {
+            "en": "turn off the lights",
+            "fa": "چراغ‌ها را خاموش کن",
+            "tile": 9
+          },
+          "rule": "on/off وضعیت دستگاه را تغییر می‌دهد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · زیاد و کم کردن صدا",
+      "subtitle": "نوع تغییر را از وسیله و موقعیت بفهم.",
+      "comparisons": [
+        {
+          "title": "صدا را زیاد یا کم کن",
+          "left": {
+            "en": "turn up the radio",
+            "fa": "صدای رادیو را زیاد کن",
+            "tile": 10
+          },
+          "right": {
+            "en": "turn down the radio",
+            "fa": "صدای رادیو را کم کن",
+            "tile": 10
+          },
+          "rule": "up/down بلندی صدا را عوض می‌کند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مثبت و منفی",
+      "subtitle": "نوع تغییر را از وسیله و موقعیت بفهم.",
+      "comparisons": [
+        {
+          "title": "دستور یا منع",
+          "left": {
+            "en": "Fold my clothes.",
+            "fa": "لباسم را تا کن.",
+            "tile": 16
+          },
+          "right": {
+            "en": "Don’t fold my clothes.",
+            "fa": "لباسم را تا نکن.",
+            "tile": 16
+          },
+          "rule": "Don’t + فعل پایه، دستور را منفی می‌کند."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دستورهای خانه",
+      "subtitle": "برای انجام کار، دستور مثبت را با جملهٔ دلیل ادامه بده.",
+      "cards": [
+        {
+          "en": "Close the door.",
+          "fa": "در را ببند.",
+          "tile": 0
+        },
+        {
+          "en": "Lock the door; I’d like to change my clothes.",
+          "fa": "در را قفل کن؛ می‌خواهم لباسم را عوض کنم.",
+          "tile": 2
+        },
+        {
+          "en": "Open the window.",
+          "fa": "پنجره را باز کن.",
+          "tile": 1
+        },
+        {
+          "en": "Turn off the lights; I’d like to sleep.",
+          "fa": "چراغ‌ها را خاموش کن؛ می‌خواهم بخوابم.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "رادیو و تلویزیون",
+      "subtitle": "روشن/خاموش و کم/زیاد را در موقعیت درست به کار ببر.",
+      "cards": [
+        {
+          "en": "Turn on the TV.",
+          "fa": "تلویزیون را روشن کن.",
+          "tile": 11
+        },
+        {
+          "en": "Turn off the recorder.",
+          "fa": "ضبط‌صوت را خاموش کن.",
+          "tile": 12
+        },
+        {
+          "en": "Turn up the radio; I’d like to listen to the news.",
+          "fa": "صدای رادیو را زیاد کن؛ می‌خواهم اخبار گوش کنم.",
+          "tile": 10
+        },
+        {
+          "en": "Turn down the TV.",
+          "fa": "صدای تلویزیون را کم کن.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کارهای روزمره",
+      "subtitle": "دستورها را با وسیله یا مقصد مناسب کامل کن.",
+      "cards": [
+        {
+          "en": "Stay here.",
+          "fa": "اینجا بمان.",
+          "tile": 3
+        },
+        {
+          "en": "Come with me.",
+          "fa": "همراهم بیا.",
+          "tile": 4
+        },
+        {
+          "en": "Follow me; I’d like to speak with you.",
+          "fa": "دنبالم بیا؛ می‌خواهم با تو صحبت کنم.",
+          "tile": 4
+        },
+        {
+          "en": "Change your seat.",
+          "fa": "جایت را عوض کن.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "غذا و میز",
+      "subtitle": "سرو غذا و چیدن میز را هماهنگ کن.",
+      "cards": [
+        {
+          "en": "Serve dinner; I’d like to set the table.",
+          "fa": "شام را سرو کن؛ می‌خواهم میز را بچینم.",
+          "tile": 20
+        },
+        {
+          "en": "Set the table; I’d like to serve dinner.",
+          "fa": "میز را بچین؛ می‌خواهم شام را سرو کنم.",
+          "tile": 20
+        },
+        {
+          "en": "Order a steak for me.",
+          "fa": "برایم استیک سفارش بده.",
+          "tile": 6
+        },
+        {
+          "en": "Don’t serve dinner yet.",
+          "fa": "هنوز شام را سرو نکن.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "متوقف کردن رفتار",
+      "subtitle": "stop it و stop + -ing را در موقعیت‌های متفاوت تمرین کن.",
+      "cards": [
+        {
+          "en": "Stop it.",
+          "fa": "بس کن.",
+          "tile": 22
+        },
+        {
+          "en": "That’s enough.",
+          "fa": "دیگر بس است.",
+          "tile": 31
+        },
+        {
+          "en": "Stop acting like a baby.",
+          "fa": "بچه‌بازی را بس کن.",
+          "tile": 26
+        },
+        {
+          "en": "Stop smoking.",
+          "fa": "سیگار کشیدن را متوقف کن.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چراغ و دستورهای منفی",
+      "subtitle": "با Don’t بگو چه کاری انجام نشود.",
+      "cards": [
+        {
+          "en": "Don’t turn off the lights.",
+          "fa": "چراغ‌ها را خاموش نکن.",
+          "tile": 9
+        },
+        {
+          "en": "Don’t turn on the lights.",
+          "fa": "چراغ‌ها را روشن نکن.",
+          "tile": 9
+        },
+        {
+          "en": "Don’t park here.",
+          "fa": "اینجا پارک نکن.",
+          "tile": 8
+        },
+        {
+          "en": "Don’t follow me.",
+          "fa": "دنبالم نیا.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شیر آب و شیشهٔ خودرو",
+      "subtitle": "turn up/down را برای شیر آب و roll up/down را برای پنجره به کار ببر.",
+      "cards": [
+        {
+          "en": "Turn up the cold tap.",
+          "fa": "شیر آب سرد را بیشتر باز کن.",
+          "tile": 17
+        },
+        {
+          "en": "Turn down the warm tap.",
+          "fa": "شیر آب گرم را کمتر باز کن.",
+          "tile": 17
+        },
+        {
+          "en": "Roll the window up.",
+          "fa": "شیشه را بالا ببر.",
+          "tile": 18
+        },
+        {
+          "en": "Roll the window down.",
+          "fa": "شیشه را پایین ببر.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فرمان و phrasal verb",
+      "formulas": [
+        [
+          {
+            "text": "[Verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " + object.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Don’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " + object.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Turn ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[on / off]",
+            "tone": "variable"
+          },
+          {
+            "text": " + device.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Turn ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[up / down]",
+            "tone": "variable"
+          },
+          {
+            "text": " + volume.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Stop ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "close / shut",
+        "lock",
+        "follow",
+        "wait for",
+        "fold",
+        "lean back",
+        "turn on / off",
+        "turn up / down",
+        "roll the window up / down"
+      ],
+      "exercises": [
+        {
+          "prompt": "Don’t ___ for me.",
+          "answer": "wait",
+          "fa": "منتظرم نمان."
+        },
+        {
+          "prompt": "Turn ___ the radio (صدایش را زیاد کن).",
+          "answer": "up",
+          "fa": "صدای رادیو را زیاد کن."
+        },
+        {
+          "prompt": "Stop ___ around.",
+          "answer": "fooling",
+          "fa": "شیطنت را بس کن."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در را ببند.",
+          "answer": "Close the door. / Shut the door."
+        },
+        {
+          "fa": "چراغ‌ها را خاموش نکن.",
+          "answer": "Don’t turn off the lights."
+        },
+        {
+          "fa": "منتظر من بمان.",
+          "answer": "Wait for me."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "صدای رادیو را زیاد کن؛ می‌خواهم اخبار گوش کنم.",
+          "answer": "Turn up the radio; I’d like to listen to the news."
+        },
+        {
+          "fa": "دست از رانندگی بردار.",
+          "answer": "Stop driving."
+        },
+        {
+          "fa": "شیشهٔ پنجره را پایین ببر.",
+          "answer": "Roll the window down."
+        }
+      ]
+    }
+  ]
+}
