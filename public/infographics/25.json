@@ -1,0 +1,944 @@
+{
+  "lessonId": 25,
+  "title": "مرور · مالکیت، درخواست و برنامه",
+  "atlas": {
+    "path": "/infographics/25-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "چیزی را با have got بگو",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد.",
+      "use": "از have got برای مالکیت، برنامه یا چیز در دسترس استفاده کن. با he/she/it از has got.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got a key.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلید ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your father hasn’t got a car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت ماشین ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got a job?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شغل داری؟"
+        }
+      ],
+      "swap": "پرسش با Have/Has در ابتدا؛ منفی با haven’t/hasn’t.",
+      "mistake": {
+        "wrong": "I haven’t got no key.",
+        "right": "I haven’t got a key.",
+        "note": "در انگلیسی معیار از دو منفی هم‌زمان استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مقدار نامشخص را با any و some بگو",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "[There aren’t any / I have got some]",
+          "tone": "variable"
+        },
+        {
+          "text": " [items].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هیچ ... نیست / مقداری ... دارم.",
+      "use": "any در سؤال و منفی؛ some در مثبت. با ظرف‌ها می‌توانی بگویی there aren’t any glasses or plates.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There aren’t any glasses or plates on the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی میز لیوان یا بشقابی نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got any questions?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سؤالی داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got some information.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری اطلاعات دارم."
+        }
+      ],
+      "swap": "در منفی، any و در مثبت some.",
+      "mistake": {
+        "wrong": "I haven’t got some questions.",
+        "right": "I haven’t got any questions.",
+        "note": "در منفی، any با اسم جمع به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست اطلاعات دربارهٔ موضوع",
+      "tile": 7,
+      "formula": [
+        {
+          "text": "I’d like some information about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[topic]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دربارهٔ ... اطلاعات می‌خواهم.",
+      "use": "information غیرقابل‌شمارش است. بگو information about tuition fees, excursions یا flights.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like information about tuition fees.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ شهریه اطلاعات می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like information about excursions.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ گردش‌ها اطلاعات می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like information about red-eye flights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ پروازهای شبانه اطلاعات می‌خواهم."
+        }
+      ],
+      "swap": "موضوع را پس از about بیاور.",
+      "mistake": {
+        "wrong": "I’d like information about red eyes.",
+        "right": "I’d like information about red-eye flights.",
+        "note": "red-eye flight اصطلاح سفر برای پرواز شبانه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان یا کار را با shall بپرس",
+      "tile": 15,
+      "formula": [
+        {
+          "text": "Where / What shall ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I / we]",
+          "tone": "variable"
+        },
+        {
+          "text": " [do]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا ... بگذارم / چه کار کنیم؟",
+      "use": "shall I/we برای پیشنهاد یا تصمیم مشترک است. sit یعنی نشستن؛ seat someone یعنی کسی را جا دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where shall I put my case?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چمدانم را کجا بگذارم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where shall I sit?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا بنشینم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What shall we play?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه بازی کنیم؟"
+        }
+      ],
+      "swap": "برای خودت بنشینی: sit؛ برای نشاندن شخص: seat someone.",
+      "mistake": {
+        "wrong": "Where shall I seat?",
+        "right": "Where shall I sit?",
+        "note": "sit برای نشستنِ خودت؛ seat مفعول می‌خواهد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد مشترک یا درخواست همراهی",
+      "tile": 19,
+      "formula": [
+        {
+          "text": "Shall we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do something]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / Would you like to [join me]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کنیم؟ / می‌خواهی همراهم بیایی؟",
+      "use": "Shall we نظر گروه را می‌پرسد؛ Would you like to …? پیشنهاد مودبانه به مخاطب است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Shall we eat dinner out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیرون شام بخوریم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to stay here or come with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی اینجا بمانی یا با من بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall we take a taxi?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تاکسی بگیریم؟"
+        }
+      ],
+      "swap": "پیشنهاد گروهی: Shall we؛ پیشنهاد به مخاطب: Would you like…?",
+      "mistake": {
+        "wrong": "Shall we to eat out?",
+        "right": "Shall we eat out?",
+        "note": "پس از shall، فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فعالیت یا بازی بعدی را انتخاب کن",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "I can’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[activity]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Shall we [alternative]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... بلد نیستم؛ ... کنیم؟",
+      "use": "در جملهٔ اول ناتوانی را بگو و سپس جایگزین پیشنهاد بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t play chess. Shall we play backgammon?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شطرنج بلد نیستم. تخته‌نرد بازی کنیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What shall I play with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با چه چیزی بازی کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to play with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی با من بازی کنی؟"
+        }
+      ],
+      "swap": "بعد از can’t فعل پایه؛ سپس پیشنهاد با shall we.",
+      "mistake": {
+        "wrong": "I can’t to play chess.",
+        "right": "I can’t play chess.",
+        "note": "پس از can’t فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خواب‌آلودگی را با استراحت همراه کن",
+      "tile": 31,
+      "formula": [
+        {
+          "text": "You look ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sleepy]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Would you like [to nap]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خواب‌آلود به نظر می‌رسی؛ می‌خواهی چرت بزنی؟",
+      "use": "look + صفت؛ پیشنهاد استراحت با Would you like to…?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look sleepy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواب‌آلود به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to take a nap?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی چرت بزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you not make noise?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است سروصدا نکنی؟"
+        }
+      ],
+      "swap": "sleepy صفت؛ take a nap ترکیب ثابت.",
+      "mistake": {
+        "wrong": "You look sleepily.",
+        "right": "You look sleepy.",
+        "note": "پس از look در این معنی صفت می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نداشتن را با anything بگو",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " haven’t / hasn’t got [anything].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... هیچ‌چیز ندارد.",
+      "use": "anything پس از haven’t/hasn’t در جملهٔ منفی می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Life is terrible. I haven’t got anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زندگی افتضاح است. هیچ‌چیز ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m broke. I haven’t got anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بی‌پولم؛ هیچ‌چیز ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He hasn’t got anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هیچ‌چیزی ندارد."
+        }
+      ],
+      "swap": "از hasn’t برای he/she و haven’t برای I/you/we/they استفاده کن.",
+      "mistake": {
+        "wrong": "I haven’t got nothing.",
+        "right": "I haven’t got anything.",
+        "note": "از منفی دوبل پرهیز کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل و فضا",
+      "subtitle": "مالکیت و نبود فضا را با اسم‌های درست بگو.",
+      "cards": [
+        {
+          "en": "key",
+          "fa": "کلید",
+          "tile": 0
+        },
+        {
+          "en": "case",
+          "fa": "چمدان / کیف",
+          "tile": 3
+        },
+        {
+          "en": "locker",
+          "fa": "کمد / محفظهٔ بار",
+          "tile": 3
+        },
+        {
+          "en": "space",
+          "fa": "فضای خالی",
+          "tile": 20
+        },
+        {
+          "en": "glasses and plates",
+          "fa": "لیوان و بشقاب",
+          "tile": 25
+        },
+        {
+          "en": "seat",
+          "fa": "صندلی / جای نشستن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سفر و فراغت",
+      "subtitle": "عبارت‌های انتخاب و مسیر را مرور کن.",
+      "cards": [
+        {
+          "en": "tuition fees",
+          "fa": "شهریه‌ها",
+          "tile": 7
+        },
+        {
+          "en": "excursion",
+          "fa": "گردش یک‌روزه",
+          "tile": 14
+        },
+        {
+          "en": "red-eye flight",
+          "fa": "پرواز شبانه",
+          "tile": 22
+        },
+        {
+          "en": "petrol station",
+          "fa": "پمپ‌بنزین",
+          "tile": 29
+        },
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پر کردن",
+          "tile": 30
+        },
+        {
+          "en": "take a nap",
+          "fa": "چرت زدن",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · sit و seat",
+      "subtitle": "فعل مناسب را با فاعل و معنی جمله انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "نشستن یا جا دادن",
+          "left": {
+            "en": "sit here",
+            "fa": "اینجا بنشین",
+            "tile": 15
+          },
+          "right": {
+            "en": "seat a passenger",
+            "fa": "مسافری را جا بده",
+            "tile": 15
+          },
+          "rule": "sit بی‌مفعول؛ seat + شخص."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · red-eye",
+      "subtitle": "فعل مناسب را با فاعل و معنی جمله انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "چیزی برای شب",
+          "left": {
+            "en": "red-eye flight",
+            "fa": "پرواز شبانه",
+            "tile": 22
+          },
+          "right": {
+            "en": "red eyes",
+            "fa": "چشم‌های قرمز",
+            "tile": 11
+          },
+          "rule": "اصطلاح سفر red-eye flight است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · بی‌پولی و مهارت",
+      "subtitle": "فعل مناسب را با فاعل و معنی جمله انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "بی‌پولی یا ناتوانی",
+          "left": {
+            "en": "I’m broke.",
+            "fa": "بی‌پولم.",
+            "tile": 18
+          },
+          "right": {
+            "en": "I can’t cook.",
+            "fa": "آشپزی بلد نیستم.",
+            "tile": 21
+          },
+          "rule": "broke دربارهٔ پول؛ can’t دربارهٔ توانایی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کلید، قفل و لباس",
+      "subtitle": "درخواست و پیشنهاد را به کار موردنظر وصل کن.",
+      "cards": [
+        {
+          "en": "Shall I lock the door?",
+          "fa": "در را قفل کنم؟",
+          "tile": 1
+        },
+        {
+          "en": "I haven’t got a key.",
+          "fa": "کلید ندارم.",
+          "tile": 0
+        },
+        {
+          "en": "I’d like to change my clothes.",
+          "fa": "می‌خواهم لباس عوض کنم.",
+          "tile": 4
+        },
+        {
+          "en": "Would you like to stay here or come with me?",
+          "fa": "اینجا می‌مانی یا همراهم می‌آیی؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بیرون شام خوردن و بازی",
+      "subtitle": "برای کار ناتوانی خودت جایگزین پیشنهاد بده.",
+      "cards": [
+        {
+          "en": "I haven’t got dinner. Shall we eat out?",
+          "fa": "شام ندارم. بیرون غذا بخوریم؟",
+          "tile": 5
+        },
+        {
+          "en": "I can’t play chess. Shall we play backgammon?",
+          "fa": "شطرنج بلد نیستم. تخته‌نرد بازی کنیم؟",
+          "tile": 9
+        },
+        {
+          "en": "What shall we play?",
+          "fa": "چه بازی کنیم؟",
+          "tile": 8
+        },
+        {
+          "en": "What shall I play with?",
+          "fa": "با چه چیزی بازی کنم؟",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "صندلی، ماشین و همراهی",
+      "subtitle": "برای نشستن و رفتن، فعل را کامل به کار ببر.",
+      "cards": [
+        {
+          "en": "Are there any seats in the lounge?",
+          "fa": "در سالن جایی برای نشستن هست؟",
+          "tile": 15
+        },
+        {
+          "en": "Where shall I sit?",
+          "fa": "کجا بنشینم؟",
+          "tile": 15
+        },
+        {
+          "en": "Your father hasn’t got a car.",
+          "fa": "پدرت ماشین ندارد.",
+          "tile": 17
+        },
+        {
+          "en": "Would you like to come with me?",
+          "fa": "می‌خواهی همراهم بیایی؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سؤال دربارهٔ شهریه و تور",
+      "subtitle": "برای اطلاعات از اسم غیرقابل‌شمارش یا جمع استفاده کن.",
+      "cards": [
+        {
+          "en": "I’d like some information about your tuition fees.",
+          "fa": "دربارهٔ شهریه‌تان اطلاعات می‌خواهم.",
+          "tile": 7
+        },
+        {
+          "en": "I’d like information about your excursions.",
+          "fa": "دربارهٔ گردش‌هایتان اطلاعات می‌خواهم.",
+          "tile": 14
+        },
+        {
+          "en": "I haven’t got any information. What shall I say?",
+          "fa": "اطلاعاتی ندارم. چه بگویم؟",
+          "tile": 7
+        },
+        {
+          "en": "Has your mother got any relatives in Iran?",
+          "fa": "مادرت در ایران فامیلی دارد؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "منو، شام و نوشیدنی",
+      "subtitle": "بپرس چه سفارش بدهند و پیشنهاد غذا بده.",
+      "cards": [
+        {
+          "en": "Here’s the menu. What shall we order?",
+          "fa": "این هم منو. چه سفارش بدهیم؟",
+          "tile": 26
+        },
+        {
+          "en": "They haven’t got anything. What shall I order?",
+          "fa": "چیزی ندارند. چه سفارش بدهم؟",
+          "tile": 26
+        },
+        {
+          "en": "Would you like to order some seafood?",
+          "fa": "غذای دریایی سفارش می‌دهی؟",
+          "tile": 27
+        },
+        {
+          "en": "Shall I serve dinner?",
+          "fa": "شام را سرو کنم؟",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پمپ‌بنزین و باک",
+      "subtitle": "در مسیر، کمبود بنزین را با پیشنهاد کمک همراه کن.",
+      "cards": [
+        {
+          "en": "Is there a petrol station near here?",
+          "fa": "این نزدیکی پمپ‌بنزین هست؟",
+          "tile": 29
+        },
+        {
+          "en": "I’d like to fill up the tank.",
+          "fa": "می‌خواهم باک را پر کنم.",
+          "tile": 30
+        },
+        {
+          "en": "You haven’t got any petrol.",
+          "fa": "بنزینی نداری.",
+          "tile": 29
+        },
+        {
+          "en": "Shall I fill up the tank on the way?",
+          "fa": "سر راه باک را پر کنم؟",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سکوت و خواب",
+      "subtitle": "خواب‌آلودگی را تشخیص بده و با لحن مناسب درخواست کن.",
+      "cards": [
+        {
+          "en": "You look sleepy.",
+          "fa": "خواب‌آلود به نظر می‌رسی.",
+          "tile": 31
+        },
+        {
+          "en": "Would you like to take a nap?",
+          "fa": "می‌خواهی چرت بزنی؟",
+          "tile": 31
+        },
+        {
+          "en": "Could you not make noise?",
+          "fa": "ممکن است سروصدا نکنی؟",
+          "tile": 33
+        },
+        {
+          "en": "I’d like to take a nap.",
+          "fa": "می‌خواهم چرتی بزنم.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن و شروع کردن",
+      "subtitle": "وقتی پرسشی نیست، پیشنهاد شروع بده.",
+      "cards": [
+        {
+          "en": "Have you got any questions?",
+          "fa": "سؤالی داری؟",
+          "tile": 26
+        },
+        {
+          "en": "I haven’t got any questions.",
+          "fa": "سؤالی ندارم.",
+          "tile": 26
+        },
+        {
+          "en": "Shall I ask you?",
+          "fa": "سؤال بپرسم؟",
+          "tile": 32
+        },
+        {
+          "en": "I haven’t got any questions. Let’s start.",
+          "fa": "سؤالی ندارم. شروع کنیم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مالکیت و پیشنهاد",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " haven’t / hasn’t got [anything].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’d like information about ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[topic]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where shall I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[put / sit]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Shall we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[activity]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[join me]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "key",
+        "case",
+        "space",
+        "red-eye flight",
+        "tuition fees",
+        "excursion",
+        "petrol station",
+        "fill up the tank",
+        "sleepy",
+        "take a nap"
+      ],
+      "exercises": [
+        {
+          "prompt": "Where shall I ___?",
+          "answer": "sit",
+          "fa": "کجا بنشینم؟"
+        },
+        {
+          "prompt": "I haven’t got ___ money.",
+          "answer": "any",
+          "fa": "پولی ندارم."
+        },
+        {
+          "prompt": "Let’s ___ the tank.",
+          "answer": "fill up",
+          "fa": "بیا باک را پر کنیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "جایی در محفظهٔ بالای سرم نیست؛ چمدانم را کجا بگذارم؟",
+          "answer": "There isn’t any space in the locker over my head. Where shall I put my case?"
+        },
+        {
+          "fa": "چند زبان می‌توانی صحبت کنی؟",
+          "answer": "How many languages can you speak?"
+        },
+        {
+          "fa": "چه بازی کنیم؟",
+          "answer": "What shall we play?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دربارهٔ پروازهای شبانه اطلاعات می‌خواهم.",
+          "answer": "I’d like some information about red-eye flights."
+        },
+        {
+          "fa": "ممکن است سروصدا نکنی؟ می‌خواهم چرت بزنم.",
+          "answer": "Could you not make noise? I’d like to take a nap."
+        },
+        {
+          "fa": "سؤالی ندارم، شروع کنیم.",
+          "answer": "I haven’t got any questions. Let’s start."
+        }
+      ]
+    }
+  ]
+}
