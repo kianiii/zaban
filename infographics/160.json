@@ -1,0 +1,708 @@
+{
+  "lessonId": 160,
+  "title": "امیدوار بودم، حمایت و تضاد · was hoping / support / despite",
+  "atlas": {
+    "path": "/infographics/160-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "امید مؤدبانه: was hoping",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I was hoping you would help me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوار بودم کمکم کنی.",
+      "use": "was hoping + فاعل + would برای درخواست مؤدبانه دربارهٔ خواسته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was hoping you would lend me some money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوار بودم کمی پول قرض بدهی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was hoping you would agree with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوار بودم موافق باشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was hoping you could come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوار بودم بتوانی بیایی."
+        }
+      ],
+      "swap": "I was hoping + subject + would / could…",
+      "mistake": {
+        "wrong": "I was hoping you help me.",
+        "right": "I was hoping you would help me.",
+        "note": "برای درخواست نرم‌تر از would استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست قرض: lend",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I was hoping you would lend me this money until payday.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوار بودم تا روز حقوق این پول را قرض بدهی.",
+      "use": "lend = قرض‌دادن؛ ساختار: lend + شخص + چیز.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you lend me your pen?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی خودکارت را قرض بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "He lent me some money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او کمی پول به من قرض داد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll lend you my book.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کتابم را به تو قرض می‌دهم."
+        }
+      ],
+      "swap": "lend + person + thing.",
+      "mistake": {
+        "wrong": "Can you borrow me money?",
+        "right": "Can you lend me money?",
+        "note": "borrow یعنی قرض گرفتن؛ lend یعنی قرض دادن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حمایت کردن: stand by / go to bat",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I was hoping you would stand by me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوار بودم حمایتم کنی.",
+      "use": "stand by someone و go to bat for someone یعنی حمایت کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She stood by her friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او از دوستش حمایت کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you go to bat for me at work?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی در محل کار پشتم باشی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll stand by you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حمایتت می‌کنم."
+        }
+      ],
+      "swap": "stand by / go to bat for + person.",
+      "mistake": {
+        "wrong": "I stand with you me.",
+        "right": "I’ll stand by you.",
+        "note": "عبارت را همراه مفعول شخصی بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "علی‌رغم: despite / in spite of",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Despite the rain, we arrived.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با وجود باران، رسیدیم.",
+      "use": "despite و in spite of پیش از اسم یا فعل ing می‌آیند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Despite all the problems, we finished.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با وجود همهٔ مشکلات، تمام کردیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "In spite of being tired, she came.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با وجود خستگی، آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Despite trying, we failed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با وجود تلاش، شکست خوردیم."
+        }
+      ],
+      "swap": "despite / in spite of + noun / -ing.",
+      "mistake": {
+        "wrong": "Despite of the rain…",
+        "right": "Despite the rain…",
+        "note": "بعد از despite از of استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با وجود اینکه: despite the fact that",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Despite the fact that it rained, we arrived.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با وجود اینکه باران می‌بارید، رسیدیم.",
+      "use": "برای آوردن جملهٔ کامل از despite the fact that استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Despite the fact that we tried, we failed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با وجود اینکه تلاش کردیم، شکست خوردیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "In spite of the fact that prices rose, we bought it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با وجود اینکه قیمت‌ها بالا رفت، خریدیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Despite the fact that he was annoyed, he helped.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با وجود اینکه دلخور بود، کمک کرد."
+        }
+      ],
+      "swap": "Despite the fact that + subject + verb.",
+      "mistake": {
+        "wrong": "Despite that it rained…",
+        "right": "Despite the fact that it rained…",
+        "note": "برای جملهٔ کامل fact that بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دلخوری و ایجاد آشوب",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’m annoyed with you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از تو دلخورم.",
+      "use": "annoyed with شخص؛ set the cat among the pigeons یعنی آشوب به پا کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is annoyed with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او از من دلخور است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Stop setting the cat among the pigeons.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دست از به‌هم‌ریختن اوضاع بردار."
+        },
+        {
+          "parts": [
+            {
+              "text": "He annoyed his boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او رئیسش را ناراحت کرد."
+        }
+      ],
+      "swap": "annoyed with + person.",
+      "mistake": {
+        "wrong": "I’m annoyed to you.",
+        "right": "I’m annoyed with you.",
+        "note": "برای شخص از with استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درخواست و موافقت",
+      "subtitle": "امیدها و درخواست‌های مؤدبانه.",
+      "cards": [
+        {
+          "en": "lend me money",
+          "fa": "به من پول قرض دادن",
+          "tile": 6
+        },
+        {
+          "en": "agree with my idea",
+          "fa": "با نظرم موافق بودن",
+          "tile": 7
+        },
+        {
+          "en": "reject a proposal",
+          "fa": "پیشنهاد را رد کردن",
+          "tile": 8
+        },
+        {
+          "en": "give a discount",
+          "fa": "تخفیف دادن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حمایت و دلخوری",
+      "subtitle": "کمک کردن یا ناراحت‌شدن.",
+      "cards": [
+        {
+          "en": "stand by me",
+          "fa": "حمایتم کردن",
+          "tile": 10
+        },
+        {
+          "en": "go to bat for me",
+          "fa": "پشتم بودن",
+          "tile": 11
+        },
+        {
+          "en": "be annoyed with you",
+          "fa": "از تو دلخور بودن",
+          "tile": 12
+        },
+        {
+          "en": "set the cat among the pigeons",
+          "fa": "آشوب به پا کردن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و نتیجه",
+      "subtitle": "پروژه، توافق و پیامد.",
+      "cards": [
+        {
+          "en": "conclude a contract",
+          "fa": "قرارداد بستن",
+          "tile": 14
+        },
+        {
+          "en": "come to an agreement",
+          "fa": "به توافق رسیدن",
+          "tile": 15
+        },
+        {
+          "en": "achieve a goal",
+          "fa": "به هدف رسیدن",
+          "tile": 16
+        },
+        {
+          "en": "to no avail",
+          "fa": "بی‌فایده",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست حمایت",
+      "subtitle": "خواست خود را مؤدبانه مطرح کن.",
+      "cards": [
+        {
+          "en": "I was hoping you would…",
+          "fa": "امیدوار بودم تو…",
+          "tile": 0
+        },
+        {
+          "en": "…lend me this money.",
+          "fa": "…این پول را قرض بدهی.",
+          "tile": 1
+        },
+        {
+          "en": "I was hoping you would agree.",
+          "fa": "امیدوار بودم موافقت کنی.",
+          "tile": 0
+        },
+        {
+          "en": "Could you stand by me?",
+          "fa": "می‌توانی حمایتم کنی؟",
+          "tile": 2
+        },
+        {
+          "en": "I’m annoyed with you.",
+          "fa": "از تو دلخورم.",
+          "tile": 5
+        },
+        {
+          "en": "I’m afraid that’s out of the question.",
+          "fa": "متأسفانه امکانش نیست.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "با وجود دشواری",
+      "subtitle": "تضاد را با despite درست بساز.",
+      "cards": [
+        {
+          "en": "Despite the rain…",
+          "fa": "با وجود باران…",
+          "tile": 3
+        },
+        {
+          "en": "…we arrived safely.",
+          "fa": "…سالم رسیدیم.",
+          "tile": 19
+        },
+        {
+          "en": "In spite of all the problems…",
+          "fa": "با وجود همهٔ مشکلات…",
+          "tile": 3
+        },
+        {
+          "en": "…we finished the project.",
+          "fa": "…پروژه را تمام کردیم.",
+          "tile": 20
+        },
+        {
+          "en": "Despite the fact…",
+          "fa": "با وجود اینکه تلاش کردیم…",
+          "tile": 4
+        },
+        {
+          "en": "…it was to no avail.",
+          "fa": "…بی‌فایده بود.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "despite یا despite the fact that؟",
+      "subtitle": "اسم/ing را از جملهٔ کامل تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "اسم یا فعل ing",
+          "left": {
+            "en": "Despite the rain, we arrived.",
+            "fa": "با وجود باران، رسیدیم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "In spite of being tired, she came.",
+            "fa": "با وجود خستگی، آمد.",
+            "tile": 3
+          },
+          "rule": "despite / in spite of + noun / -ing."
+        },
+        {
+          "title": "جملهٔ کامل",
+          "left": {
+            "en": "Despite the fact that it rained, we arrived.",
+            "fa": "با وجود اینکه باران آمد، رسیدیم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "In spite of the fact that we tried, we failed.",
+            "fa": "با وجود اینکه تلاش کردیم، شکست خوردیم.",
+            "tile": 4
+          },
+          "rule": "despite the fact that + clause."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "lend یا borrow؟",
+      "subtitle": "جهت انتقال پول یا وسیله را مشخص کن.",
+      "comparisons": [
+        {
+          "title": "قرض دادن",
+          "left": {
+            "en": "I’ll lend you my book.",
+            "fa": "کتابم را به تو قرض می‌دهم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "She lent me some money.",
+            "fa": "او پولی به من قرض داد.",
+            "tile": 1
+          },
+          "rule": "lend = give temporarily."
+        },
+        {
+          "title": "قرض گرفتن",
+          "left": {
+            "en": "Can I borrow your pen?",
+            "fa": "می‌توانم خودکارت را قرض بگیرم؟",
+            "tile": 21
+          },
+          "right": {
+            "en": "He borrowed money from me.",
+            "fa": "او از من پول قرض گرفت.",
+            "tile": 21
+          },
+          "rule": "borrow = receive temporarily."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "امیدوار بودم حمایتم کنی",
+      "subtitle": "درخواست کمک در محل کار.",
+      "cards": [
+        {
+          "en": "I was hoping you would go to bat for me.",
+          "fa": "امیدوار بودم پشتم باشی.",
+          "tile": 0
+        },
+        {
+          "en": "I asked about the contract.",
+          "fa": "دربارهٔ قرارداد پرسیدم.",
+          "tile": 14
+        },
+        {
+          "en": "I’m annoyed with the delay.",
+          "fa": "از تأخیر دلخورم.",
+          "tile": 5
+        },
+        {
+          "en": "I’ll stand by you.",
+          "fa": "حمایتت می‌کنم.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "با وجود مشکلات",
+      "subtitle": "تلاش و نتیجه را با ساختار تضاد تعریف کن.",
+      "cards": [
+        {
+          "en": "We had many problems.",
+          "fa": "مشکلات زیادی داشتیم.",
+          "tile": 22
+        },
+        {
+          "en": "Despite the problems, we kept trying.",
+          "fa": "با وجود مشکلات، تلاش کردیم.",
+          "tile": 3
+        },
+        {
+          "en": "We finished the project.",
+          "fa": "پروژه را تمام کردیم.",
+          "tile": 16
+        },
+        {
+          "en": "It wasn’t to no avail.",
+          "fa": "بی‌فایده نبود.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و تضاد",
+      "formulas": [
+        [
+          {
+            "text": "I was hoping you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would help]",
+            "tone": "variable"
+          },
+          {
+            "text": " me.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[lend me]",
+            "tone": "variable"
+          },
+          {
+            "text": " some money?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Despite the rain, we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[arrived]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m annoyed ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "was hoping",
+        "lend / borrow",
+        "stand by",
+        "despite",
+        "annoyed with",
+        "to no avail"
+      ],
+      "exercises": [
+        {
+          "prompt": "Could you ___ me some money?",
+          "answer": "lend",
+          "fa": "می‌توانی کمی پول به من قرض بدهی؟"
+        },
+        {
+          "prompt": "___ the rain, we arrived.",
+          "answer": "Despite",
+          "fa": "با وجود باران، رسیدیم."
+        },
+        {
+          "prompt": "I’m annoyed ___ you.",
+          "answer": "with",
+          "fa": "از تو دلخورم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "امیدوار بودم کمکم کنی.",
+          "answer": "I was hoping you would help me."
+        },
+        {
+          "fa": "با وجود همهٔ مشکلات، پروژه را تمام کردیم.",
+          "answer": "In spite of all the problems, we finished the project."
+        },
+        {
+          "fa": "از تو دلخورم.",
+          "answer": "I’m annoyed with you."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "امیدوار بودم با نظرم موافق باشی.",
+          "answer": "I was hoping you would agree with my idea."
+        },
+        {
+          "fa": "با وجود اینکه تلاش کردیم، شکست خوردیم.",
+          "answer": "Despite the fact that we tried, we failed."
+        },
+        {
+          "fa": "می‌توانی حمایتم کنی؟",
+          "answer": "Could you stand by me?"
+        }
+      ]
+    }
+  ]
+}
