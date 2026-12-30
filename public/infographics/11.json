@@ -1,0 +1,1060 @@
+{
+  "lessonId": 11,
+  "title": "مرور · حال، خبر و وجود چیزها",
+  "atlas": {
+    "path": "/infographics/11-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "ظاهر + صفت: برداشتت را بگو",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "You look ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[adjective]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به نظر ... می‌رسی.",
+      "use": "look + صفت برای توصیف ظاهر یا حالِ به‌نظررسیده می‌آید؛ بعدش صفت می‌گذاریم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look angry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "عصبانی به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look happy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوشحال به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look worried.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران به نظر می‌رسی."
+        }
+      ],
+      "swap": "صفت را عوض کن؛ برای سؤال بپرس: What’s the matter?",
+      "mistake": {
+        "wrong": "You look angrily.",
+        "right": "You look angry.",
+        "note": "بعد از look در این معنی صفت می‌آید، نه قید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حال را با about یا with کامل کن",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "be worried ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[about someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " / be angry [with someone]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نگرانِ کسی بودن / از کسی عصبانی بودن",
+      "use": "worried about نگرانی را به موضوع وصل می‌کند؛ angry with شخصی را که از او عصبانی هستی نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m worried about my sister.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران خواهرم هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you angry with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دست من عصبانی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who is your colleague angry with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همکارت از دست چه کسی عصبانی است؟"
+        }
+      ],
+      "swap": "پس از worried از about و پس از angry از with استفاده کن.",
+      "mistake": {
+        "wrong": "I’m worried with my brother.",
+        "right": "I’m worried about my brother.",
+        "note": "ترکیب رایج worried about است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود و تعداد را بپرس",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "Is there ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a singular thing]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / Are there [any plural things]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... هست؟",
+      "use": "Is there با اسم مفرد؛ Are there با اسم جمع. در سؤال جمع معمولاً any می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there a balcony here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا بالکن هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any chairs in that room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آن اتاق صندلی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any flights to London?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پروازی به لندن هست؟"
+        }
+      ],
+      "swap": "مفرد: Is there a…? جمع: Are there any…?",
+      "mistake": {
+        "wrong": "Are there a balcony?",
+        "right": "Is there a balcony?",
+        "note": "بالکن مفرد است؛ با Is there بپرس."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود مثبت را بگو",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "There is [a singular thing].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک چیز هست یا چند چیز هستند.",
+      "use": "There is برای مفرد و There are برای جمع است. در مثبت جمع، some پیش از اسم می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is a balcony in the kitchen.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آشپزخانه بالکن هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some cupboards under the sink.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند کابینت زیر سینک هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some glasses on the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند لیوان روی میز هست."
+        }
+      ],
+      "swap": "فعل را با مفرد یا جمع بودن اسم هماهنگ کن.",
+      "mistake": {
+        "wrong": "There is some cupboards.",
+        "right": "There are some cupboards.",
+        "note": "cupboards جمع است؛ فعل are لازم دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال و منفی جمع",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "Are there any [plural things]? / There aren’t any [plural things].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... هستند؟ / هیچ ... نیستند.",
+      "use": "در سؤال جمع any و در منفی جمع aren’t any به کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are there any chairs in that room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آن اتاق صندلی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any flights to London?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پروازی به لندن هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "There aren’t any seats here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا هیچ صندلی‌ای نیست."
+        }
+      ],
+      "swap": "اسم جمع را جایگزین کن؛ any را نگه دار.",
+      "mistake": {
+        "wrong": "Are there some chairs?",
+        "right": "Are there any chairs?",
+        "note": "در پرسش‌های خنثی با اسم جمع معمولاً any می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خبر بگیر و سلام برسان",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Any news ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[from someone]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / Say hello [to someone].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از ... چه خبر؟ / به ... سلام برسان.",
+      "use": "Any news? کوتاه و محاوره‌ای است. Say hello to + شخص؛ برای پاسخ می‌توان گفت No news یا OK, I will.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Any news from your brother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از برادرت چه خبر؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Say hello to your friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به دوستت سلام برسان."
+        },
+        {
+          "parts": [
+            {
+              "text": "No news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبری نیست."
+        }
+      ],
+      "swap": "برای شخص، from در خبر و to در سلام استفاده می‌شود.",
+      "mistake": {
+        "wrong": "Say hello your friend.",
+        "right": "Say hello to your friend.",
+        "note": "پس از say hello برای مخاطب، to لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تحویل دادن یا نشان دادن چیزی",
+      "tile": 35,
+      "formula": [
+        {
+          "text": "Here’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your item]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بفرمایید، این هم ... شما.",
+      "use": "Here’s مخفف Here is است و برای نشان دادن یا تحویل چیزی به کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Here’s your recorder.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید، این هم ضبط‌صوتتان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here’s your passport.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید، این هم گذرنامه‌تان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here’s your ring.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید، این هم انگشترتان."
+        }
+      ],
+      "swap": "your را پیش از چیزی که متعلق به مخاطب است بگذار.",
+      "mistake": {
+        "wrong": "Here’s you passport.",
+        "right": "Here’s your passport.",
+        "note": "your صفت ملکی است و پیش از اسم می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال مودبانه برای وضعیت و آشنایی",
+      "tile": 6,
+      "formula": [
+        {
+          "text": "What’s the matter? / Nice to meet you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[too]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چی شده؟ / از آشنایی با شما خوشوقتم.",
+      "use": "What’s the matter? از حال کسی می‌پرسد. Nice to meet you برای دیدار نخست؛ پاسخ: Nice to meet you too.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look sad. What’s the matter?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "غمگین به نظر می‌رسی. چی شده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Nice to meet you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از آشنایی با شما خوشوقتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Nice to meet you too.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "من هم از آشنایی با شما خوشوقتم."
+        }
+      ],
+      "swap": "برای پاسخ به Nice to meet you، too را اضافه کن."
+    },
+    {
+      "kind": "vocabulary",
+      "title": "صفت‌های حال و ظاهر",
+      "subtitle": "پس از look، صفت می‌آید.",
+      "cards": [
+        {
+          "en": "angry",
+          "fa": "عصبانی",
+          "tile": 1
+        },
+        {
+          "en": "worried",
+          "fa": "نگران",
+          "tile": 3
+        },
+        {
+          "en": "sad",
+          "fa": "غمگین",
+          "tile": 4
+        },
+        {
+          "en": "happy",
+          "fa": "خوشحال",
+          "tile": 5
+        },
+        {
+          "en": "solemn",
+          "fa": "عبوس / جدی",
+          "tile": 2
+        },
+        {
+          "en": "troubled",
+          "fa": "آشفته / گرفتار",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اتاق، وسیله و رفت‌وآمد",
+      "subtitle": "اسم‌ها را با مکان و کاربری‌شان به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "living room",
+          "fa": "اتاق نشیمن",
+          "tile": 8
+        },
+        {
+          "en": "kitchen",
+          "fa": "آشپزخانه",
+          "tile": 10
+        },
+        {
+          "en": "balcony",
+          "fa": "بالکن",
+          "tile": 12
+        },
+        {
+          "en": "cupboard",
+          "fa": "کابینت",
+          "tile": 9
+        },
+        {
+          "en": "sink",
+          "fa": "سینک",
+          "tile": 14
+        },
+        {
+          "en": "seat / aisle",
+          "fa": "صندلی / راهرو هواپیما",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر، سفر و وسایل شخصی",
+      "subtitle": "هر تصویر یک واژهٔ مرتبط را یادآوری می‌کند.",
+      "cards": [
+        {
+          "en": "news",
+          "fa": "خبر",
+          "tile": 0
+        },
+        {
+          "en": "flight",
+          "fa": "پرواز",
+          "tile": 32
+        },
+        {
+          "en": "ticket",
+          "fa": "بلیت",
+          "tile": 33
+        },
+        {
+          "en": "passport",
+          "fa": "گذرنامه",
+          "tile": 35
+        },
+        {
+          "en": "recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 15
+        },
+        {
+          "en": "ring",
+          "fa": "انگشتر",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کار، تحصیل و برنامه",
+      "subtitle": "عبارت‌های جلسه‌های قبلی در مرور امروز.",
+      "cards": [
+        {
+          "en": "qualification",
+          "fa": "مدرک تحصیلی",
+          "tile": 18
+        },
+        {
+          "en": "job / profession",
+          "fa": "شغل / حرفه",
+          "tile": 17
+        },
+        {
+          "en": "be born in Iran",
+          "fa": "در ایران به دنیا آمدن",
+          "tile": 19
+        },
+        {
+          "en": "on leave",
+          "fa": "در مرخصی",
+          "tile": 20
+        },
+        {
+          "en": "on holiday",
+          "fa": "در تعطیلات",
+          "tile": 21
+        },
+        {
+          "en": "on a mission",
+          "fa": "در مأموریت",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · حال و حرف اضافه",
+      "subtitle": "حرف اضافه یا فعل را با معنی جمله انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "نگران یا عصبانی",
+          "left": {
+            "en": "worried about",
+            "fa": "نگرانِ موضوع / شخص",
+            "tile": 3
+          },
+          "right": {
+            "en": "angry with",
+            "fa": "عصبانی از شخص",
+            "tile": 1
+          },
+          "rule": "worried about؛ angry with"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مفرد و جمع",
+      "subtitle": "حرف اضافه یا فعل را با معنی جمله انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "مفرد یا جمع",
+          "left": {
+            "en": "There is a balcony.",
+            "fa": "یک بالکن هست.",
+            "tile": 12
+          },
+          "right": {
+            "en": "There are some chairs.",
+            "fa": "چند صندلی هست.",
+            "tile": 11
+          },
+          "rule": "is + اسم مفرد؛ are + اسم جمع"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · خبر",
+      "subtitle": "حرف اضافه یا فعل را با معنی جمله انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "پرسش یا پاسخ خبر",
+          "left": {
+            "en": "Any news from your boss?",
+            "fa": "از رئیست چه خبر؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "No news.",
+            "fa": "خبری نیست.",
+            "tile": 0
+          },
+          "rule": "پرسش کوتاه Any news?؛ پاسخ کوتاه No news."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازدید از خانه · صندلی",
+      "subtitle": "سؤال و پاسخ مثبت را تمرین کن.",
+      "cards": [
+        {
+          "en": "Are there any chairs in that room?",
+          "fa": "در آن اتاق صندلی هست؟",
+          "tile": 11
+        },
+        {
+          "en": "There are some chairs in the living room.",
+          "fa": "در اتاق نشیمن چند صندلی هست.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازدید از خانه · جای نشستن",
+      "subtitle": "از کنار پنجره و راهرو بپرس.",
+      "cards": [
+        {
+          "en": "Are there any seats by the window?",
+          "fa": "کنار پنجره صندلی هست؟",
+          "tile": 12
+        },
+        {
+          "en": "There aren’t any seats here.",
+          "fa": "اینجا صندلی‌ای نیست.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر خانواده و حالشان",
+      "subtitle": "خبر کوتاه را با نگرانی و برنامهٔ روزمره ترکیب کن.",
+      "cards": [
+        {
+          "en": "Any news from your fiancé(e)?",
+          "fa": "از نامزدت چه خبر؟",
+          "tile": 0
+        },
+        {
+          "en": "No news. I’m worried about my mother.",
+          "fa": "خبری نیست. نگران مادرم هستم.",
+          "tile": 3
+        },
+        {
+          "en": "Is your son on holiday?",
+          "fa": "پسرت تعطیلات است؟",
+          "tile": 21
+        },
+        {
+          "en": "Is your brother on leave?",
+          "fa": "برادرت مرخصی است؟",
+          "tile": 20
+        },
+        {
+          "en": "Is your mother on a mission?",
+          "fa": "مادرت مأموریت است؟",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "وسایل خانه و سفر",
+      "subtitle": "There is/are را برای چیزهای واقعی به کار ببر.",
+      "cards": [
+        {
+          "en": "Are there any glasses in the cupboards?",
+          "fa": "در کابینت‌ها لیوان هست؟",
+          "tile": 14
+        },
+        {
+          "en": "There are some glasses on the table.",
+          "fa": "چند لیوان روی میز هست.",
+          "tile": 14
+        },
+        {
+          "en": "Are there any car parks in the street?",
+          "fa": "در خیابان پارکینگ هست؟",
+          "tile": 30
+        },
+        {
+          "en": "There are some car parks in my building.",
+          "fa": "در ساختمانم پارکینگ هست.",
+          "tile": 30
+        },
+        {
+          "en": "Are there any flights to London?",
+          "fa": "پروازی به لندن هست؟",
+          "tile": 32
+        },
+        {
+          "en": "There are some flights to Manchester.",
+          "fa": "پروازهایی به منچستر هست.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · الگو و واژه",
+      "formulas": [
+        [
+          {
+            "text": "You look ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[adjective]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m worried ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[about someone]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Are you angry ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with someone]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is there ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a singular thing]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Are there any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural things]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There are some ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural things]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "angry with",
+        "worried about",
+        "Any news?",
+        "on leave",
+        "on holiday",
+        "balcony",
+        "cupboard",
+        "flight",
+        "ticket"
+      ],
+      "exercises": [
+        {
+          "prompt": "You look ___. (غمگین)",
+          "answer": "sad",
+          "fa": "غمگین به نظر می‌رسی."
+        },
+        {
+          "prompt": "I’m worried ___ my sister.",
+          "answer": "about",
+          "fa": "نگران خواهرم هستم."
+        },
+        {
+          "prompt": "Are there ___ seats here?",
+          "answer": "any",
+          "fa": "اینجا صندلی هست؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از برادرت چه خبر؟",
+          "answer": "Any news from your brother?"
+        },
+        {
+          "fa": "از دست من عصبانی هستی؟",
+          "answer": "Are you angry with me?"
+        },
+        {
+          "fa": "در آشپزخانه بالکن هست.",
+          "answer": "There is a balcony in the kitchen."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "به همه سلام برسان.",
+          "answer": "Say hello to everybody."
+        },
+        {
+          "fa": "بفرمایید، این هم گذرنامه‌تان.",
+          "answer": "Here’s your passport."
+        },
+        {
+          "fa": "پروازی به لندن هست؟",
+          "answer": "Are there any flights to London?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · آشنایی",
+      "subtitle": "پاسخ متقابل به احوالپرسی.",
+      "cards": [
+        {
+          "en": "A: Nice to meet you.",
+          "fa": "الف: از آشنایی با شما خوشوقتم.",
+          "tile": 6
+        },
+        {
+          "en": "B: Nice to meet you too.",
+          "fa": "ب: من هم از آشنایی با شما خوشوقتم.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · بازدید خانه",
+      "subtitle": "در خانه دربارهٔ اتاق و بالکن گفت‌وگو کن.",
+      "cards": [
+        {
+          "en": "A: Here’s the living room.",
+          "fa": "الف: بفرمایید، این اتاق نشیمن است.",
+          "tile": 8
+        },
+        {
+          "en": "B: Is there a balcony here?",
+          "fa": "ب: اینجا بالکن هست؟",
+          "tile": 12
+        },
+        {
+          "en": "A: Yes. There is a balcony in the kitchen.",
+          "fa": "الف: بله. در آشپزخانه بالکن هست.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جمله‌های مرور · حال و نگرانی",
+      "subtitle": "جمله‌های متن ویس را کامل و با صدای بلند بخوان.",
+      "cards": [
+        {
+          "en": "You look solemn. What’s the matter?",
+          "fa": "عبوس به نظر می‌رسی. چی شده؟",
+          "tile": 2
+        },
+        {
+          "en": "You look depressed. What’s the matter?",
+          "fa": "افسرده به نظر می‌رسی. چی شده؟",
+          "tile": 4
+        },
+        {
+          "en": "You look anxious. What’s the matter?",
+          "fa": "مضطرب به نظر می‌رسی. چی شده؟",
+          "tile": 3
+        },
+        {
+          "en": "You look troubled. What’s the matter?",
+          "fa": "گرفتار به نظر می‌رسی. چی شده؟",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جمله‌های مرور · افراد و احساسات",
+      "subtitle": "جمله‌های متن ویس را کامل و با صدای بلند بخوان.",
+      "cards": [
+        {
+          "en": "Are you worried about your colleague?",
+          "fa": "نگران همکارت هستی؟",
+          "tile": 3
+        },
+        {
+          "en": "Who is your mother worried about?",
+          "fa": "مادرت نگران چه کسی است؟",
+          "tile": 7
+        },
+        {
+          "en": "Who is your sister worried about?",
+          "fa": "خواهرت نگران چه کسی است؟",
+          "tile": 7
+        },
+        {
+          "en": "Who is your colleague angry with?",
+          "fa": "همکارت از دست چه کسی عصبانی است؟",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جمله‌های مرور · خانه و آشنایی",
+      "subtitle": "جمله‌های متن ویس را کامل و با صدای بلند بخوان.",
+      "cards": [
+        {
+          "en": "Here’s the living room.",
+          "fa": "بفرمایید، این هم اتاق نشیمن.",
+          "tile": 8
+        },
+        {
+          "en": "It’s very small, but there are some chairs in here.",
+          "fa": "خیلی کوچک است، اما چند صندلی اینجا هست.",
+          "tile": 11
+        },
+        {
+          "en": "What’s your qualification? What’s your job?",
+          "fa": "مدرک تحصیلی‌ات چیست؟ شغلت چیست؟",
+          "tile": 18
+        },
+        {
+          "en": "What’s your profession? I was born in Iran.",
+          "fa": "حرفه‌ات چیست؟ من در ایران به دنیا آمدم.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل و جمع‌بندی",
+      "subtitle": "از جمله‌های کوتاه برای مکالمهٔ روزانه استفاده کن.",
+      "cards": [
+        {
+          "en": "Any news? — No news.",
+          "fa": "چه خبر؟ — خبری نیست.",
+          "tile": 0
+        },
+        {
+          "en": "Say hello to your friend.",
+          "fa": "به دوستت سلام برسان.",
+          "tile": 7
+        },
+        {
+          "en": "OK, I will.",
+          "fa": "باشه، چشم.",
+          "tile": 22
+        },
+        {
+          "en": "Nice to meet you too.",
+          "fa": "من هم از آشنایی با شما خوشوقتم.",
+          "tile": 6
+        }
+      ]
+    }
+  ]
+}
