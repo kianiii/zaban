@@ -1,0 +1,740 @@
+{
+  "lessonId": 73,
+  "title": "تقریباً و دیدار اتفاقی · حدس بزن کی؟",
+  "atlas": {
+    "path": "/infographics/73-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای خبر هیجان‌انگیز بگو حدس بزن کی را دیدم",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Guess ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[who I saw]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[yesterday]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حدس بزن دیروز چه کسی را دیدم.",
+      "use": "در جملهٔ غیرمستقیم، guess who + فاعل + فعل؛ ترتیب پرسشی مستقیم نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Guess who I saw yesterday!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حدس بزن دیروز چه کسی را دیدم!"
+        },
+        {
+          "parts": [
+            {
+              "text": "Guess who I ran into last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حدس بزن دیشب به چه کسی برخوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Guess who I saw at the party.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حدس بزن در مهمانی چه کسی را دیدم."
+        }
+      ],
+      "swap": "Guess who + subject + verb.",
+      "mistake": {
+        "wrong": "Guess who did I see?",
+        "right": "Guess who I saw.",
+        "note": "در جملهٔ وابسته ترتیب فاعل و فعل حفظ می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برخورد اتفاقی را با run into بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[I]",
+          "tone": "variable"
+        },
+        {
+          "text": " ran into ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my old friend]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اتفاقی به دوستم برخوردم.",
+      "use": "run into یا bump into برای دیدار تصادفی و غیرمنتظره.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I ran into my old friend last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب اتفاقی به دوست قدیمی‌ام برخوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I bumped into Katy in the street.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در خیابان اتفاقی به کیتی برخوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I ran into a problem yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز با مشکلی روبه‌رو شدم."
+        }
+      ],
+      "swap": "run into a person/problem; bump into a person.",
+      "mistake": {
+        "wrong": "I runned into my friend.",
+        "right": "I ran into my friend.",
+        "note": "گذشتهٔ run بی‌قاعده است: ran."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو اسم آشناست اما چهره یادت نیست",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "The name rings a bell, but ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I can’t place the face]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اسمش آشناست اما چهره‌اش یادم نمی‌آید.",
+      "use": "ring a bell یعنی آشنا به نظر رسیدن؛ put a face to a name یعنی چهره را به اسم ربط دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The name rings a bell.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اسمش به گوشم آشناست."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t put a face to the name.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم چهره را به اسم ربط بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "His face is familiar, but I can’t remember his name.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چهره‌اش آشناست اما اسمش را یادم نمی‌آید."
+        }
+      ],
+      "swap": "a name rings a bell; put a face to a name.",
+      "mistake": {
+        "wrong": "The name is ringing a bell to me.",
+        "right": "The name rings a bell.",
+        "note": "این عبارت اصطلاحی با ring a bell است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تقریباً انجام‌شدن را با almost بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " almost ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نزدیک بود ... .",
+      "use": "almost + فعل گذشته برای کاری که نزدیک بود رخ دهد ولی رخ نداد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I almost fell down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود زمین بخورم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I almost drowned.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود غرق شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I almost lost the game.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود بازی را ببازم."
+        }
+      ],
+      "swap": "almost پیش از فعل اصلی.",
+      "mistake": {
+        "wrong": "I almost was fall down.",
+        "right": "I almost fell down.",
+        "note": "بعد از almost فعل را در زمان مناسب بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری را که در آستانه‌اش بودی با was about to بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I was about to]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[leave my case]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در آستانهٔ ... بودم.",
+      "use": "was/were about to برای کاری که آمادهٔ شروع بود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was about to leave my case.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود چمدانم را جا بگذارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We were about to miss the flight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود پرواز را از دست بدهیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was about to fall down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آستانهٔ زمین‌خوردن بودم."
+        }
+      ],
+      "swap": "was/were about to + فعل ساده.",
+      "mistake": {
+        "wrong": "I was about to leaving.",
+        "right": "I was about to leave.",
+        "note": "پس از about to شکل سادهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تقریباً و در آستانه را مقایسه کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[I almost fell]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I was about to fall]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نزدیک بود بیفتم / در آستانهٔ افتادن بودم.",
+      "use": "almost نتیجهٔ نزدیک را می‌گوید؛ about to آمادگی برای شروع را.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I almost went the wrong way.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود راه اشتباه بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was about to go the wrong way.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آستانهٔ رفتن به راه اشتباه بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I almost had an accident.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود تصادف کنم."
+        }
+      ],
+      "swap": "almost + فعل گذشته؛ was/were about to + فعل ساده.",
+      "mistake": {
+        "wrong": "I almost to fall.",
+        "right": "I almost fell.",
+        "note": "ساختار این دو عبارت فرق دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برخورد و دیدار",
+      "subtitle": "عبارت‌هایی برای دیدار اتفاقی یا شناختن کسی.",
+      "cards": [
+        {
+          "en": "run into a friend",
+          "fa": "اتفاقی به دوستی برخوردن",
+          "tile": 6
+        },
+        {
+          "en": "bump into someone",
+          "fa": "به کسی برخوردن",
+          "tile": 29
+        },
+        {
+          "en": "meet at a party",
+          "fa": "در مهمانی دیدن",
+          "tile": 3
+        },
+        {
+          "en": "recognize a face",
+          "fa": "چهره‌ای را شناختن",
+          "tile": 8
+        },
+        {
+          "en": "remember a name",
+          "fa": "اسمی را به یاد آوردن",
+          "tile": 24
+        },
+        {
+          "en": "a familiar face",
+          "fa": "چهره‌ای آشنا",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خطر و اتفاق",
+      "subtitle": "وقتی چیزی نزدیک بود رخ دهد.",
+      "cards": [
+        {
+          "en": "fall down",
+          "fa": "زمین خوردن",
+          "tile": 11
+        },
+        {
+          "en": "drown",
+          "fa": "غرق شدن",
+          "tile": 10
+        },
+        {
+          "en": "lose a game",
+          "fa": "بازی را باختن",
+          "tile": 12
+        },
+        {
+          "en": "go the wrong way",
+          "fa": "راه اشتباه رفتن",
+          "tile": 13
+        },
+        {
+          "en": "have an accident",
+          "fa": "تصادف کردن",
+          "tile": 14
+        },
+        {
+          "en": "miss a flight",
+          "fa": "از پرواز جا ماندن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "almost + فعل گذشته",
+      "subtitle": "اتفاق نیفتاد، اما فاصله‌اش کم بود.",
+      "cards": [
+        {
+          "en": "almost fell down",
+          "fa": "نزدیک بود بیفتد",
+          "tile": 11
+        },
+        {
+          "en": "almost drowned",
+          "fa": "نزدیک بود غرق شود",
+          "tile": 10
+        },
+        {
+          "en": "almost won",
+          "fa": "نزدیک بود ببرد",
+          "tile": 12
+        },
+        {
+          "en": "almost lost the game",
+          "fa": "نزدیک بود بازی را ببازد",
+          "tile": 12
+        },
+        {
+          "en": "almost forgot",
+          "fa": "نزدیک بود فراموش کند",
+          "tile": 9
+        },
+        {
+          "en": "almost left my case",
+          "fa": "نزدیک بود چمدانم را جا بگذارم",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "was / were about to",
+      "subtitle": "در آستانهٔ انجام کاری در گذشته.",
+      "cards": [
+        {
+          "en": "was about to leave",
+          "fa": "نزدیک بود برود",
+          "tile": 14
+        },
+        {
+          "en": "was about to fall",
+          "fa": "در آستانهٔ افتادن بود",
+          "tile": 11
+        },
+        {
+          "en": "were about to miss the flight",
+          "fa": "نزدیک بود جا بمانیم",
+          "tile": 17
+        },
+        {
+          "en": "was about to forget",
+          "fa": "نزدیک بود فراموش کند",
+          "tile": 9
+        },
+        {
+          "en": "was about to call",
+          "fa": "نزدیک بود زنگ بزند",
+          "tile": 15
+        },
+        {
+          "en": "was about to go",
+          "fa": "در آستانهٔ رفتن بود",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "اسم را می‌شناسم، چهره را نه",
+      "subtitle": "حافظه ممکن است با اسم یا چهره یکی از آن دو را بازیابی کند.",
+      "comparisons": [
+        {
+          "title": "اسم آشناست",
+          "left": {
+            "en": "The name rings a bell.",
+            "fa": "اسمش آشناست.",
+            "tile": 7
+          },
+          "right": {
+            "en": "I can’t remember her name.",
+            "fa": "اسمش یادم نمی‌آید.",
+            "tile": 24
+          },
+          "rule": "ring a bell = آشنا به نظر رسیدن"
+        },
+        {
+          "title": "چهره را به اسم ربط بده",
+          "left": {
+            "en": "Her face is familiar.",
+            "fa": "چهره‌اش آشناست.",
+            "tile": 8
+          },
+          "right": {
+            "en": "I can’t put a face to the name.",
+            "fa": "چهره را به اسم ربط نمی‌دهم.",
+            "tile": 8
+          },
+          "rule": "put a face to a name"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دوست قدیمی در مهمانی",
+      "subtitle": "از دیدار اتفاقی و واکنش خودت بگو.",
+      "cards": [
+        {
+          "en": "I was invited to the party last night.",
+          "fa": "دیشب به مهمانی دعوت شدم.",
+          "tile": 3
+        },
+        {
+          "en": "Guess who I saw among the guests!",
+          "fa": "حدس بزن میان مهمان‌ها چه کسی را دیدم!",
+          "tile": 0
+        },
+        {
+          "en": "I ran into my old friend.",
+          "fa": "اتفاقی به دوست قدیمی‌ام برخوردم.",
+          "tile": 6
+        },
+        {
+          "en": "The name rings a bell.",
+          "fa": "اسمش به گوشم آشناست.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نزدیک بود جا بمانم",
+      "subtitle": "almost و about to را در موقعیت‌های مشابه مرور کن.",
+      "cards": [
+        {
+          "en": "I almost left my recorder.",
+          "fa": "نزدیک بود ضبط‌صوتم را جا بگذارم.",
+          "tile": 15
+        },
+        {
+          "en": "I was about to leave my case.",
+          "fa": "در آستانهٔ جاگذاشتن چمدانم بودم.",
+          "tile": 18
+        },
+        {
+          "en": "I almost missed the flight.",
+          "fa": "نزدیک بود از پرواز جا بمانم.",
+          "tile": 17
+        },
+        {
+          "en": "I was about to go the wrong way.",
+          "fa": "نزدیک بود راه اشتباه بروم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · almost و about to",
+      "formulas": [
+        [
+          {
+            "text": "Guess ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[who I saw]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[yesterday]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " almost ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were about to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "ran into",
+        "rings a bell",
+        "almost fell",
+        "about to leave",
+        "miss the flight",
+        "familiar face"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ fell down.",
+          "answer": "almost",
+          "fa": "نزدیک بود زمین بخورم."
+        },
+        {
+          "prompt": "I was about ___ leave.",
+          "answer": "to",
+          "fa": "در آستانهٔ رفتن بودم."
+        },
+        {
+          "prompt": "I ___ into an old friend.",
+          "answer": "ran",
+          "fa": "اتفاقی به دوستی قدیمی برخوردم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حدس بزن دیشب چه کسی را دیدم!",
+          "answer": "Guess who I saw last night!"
+        },
+        {
+          "fa": "اتفاقی به دوست قدیمی‌ام برخوردم.",
+          "answer": "I ran into my old friend."
+        },
+        {
+          "fa": "اسمش آشناست اما چهره‌اش یادم نمی‌آید.",
+          "answer": "The name rings a bell, but I can’t put a face to it."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نزدیک بود غرق شوم.",
+          "answer": "I almost drowned."
+        },
+        {
+          "fa": "در آستانهٔ از دست‌دادن پرواز بودیم.",
+          "answer": "We were about to miss the flight."
+        },
+        {
+          "fa": "نزدیک بود راه اشتباه بروم.",
+          "answer": "I almost went the wrong way."
+        }
+      ]
+    }
+  ]
+}
