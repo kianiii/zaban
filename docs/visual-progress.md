@@ -27,3 +27,4 @@
 | ۲۱ | مالکیت · have got و has got | [پیش‌نمایش](previews/overview-21.png) | [۲۰ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-21.png) |
 | ۲۲ | اطلاعات سفر · مقصد و زمان حرکت | [پیش‌نمایش](previews/overview-22.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-22.png) |
 | ۲۳ | مالکیت · خانواده، کار و ارتباط‌ها | [پیش‌نمایش](previews/overview-23.png) | [۲۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-23.png) |
+| ۲۴ | مالکیت · دارایی، زندگی و شخصیت | [پیش‌نمایش](previews/overview-24.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-24.png) |
