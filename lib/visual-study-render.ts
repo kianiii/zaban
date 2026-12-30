@@ -1,3 +1,4 @@
+import { poster } from "./visual-poster";
 import type { Segment, VisualCard, VisualStudy, VisualSlide } from "./visual-study-types";
 
 const W = 1080;
@@ -5,7 +6,7 @@ const H = 1920;
 const M = 48;
 const C = W - M * 2;
 const colors = {
-  background: "#fbfaf4", ink: "#21314b", muted: "#52667b", blue: "#1c5db4", orange: "#c25411",
+  background: "#f8f8ff", ink: "#21314b", muted: "#52667b", blue: "#1c5db4", orange: "#c25411",
   green: "#19734e", purple: "#7245a3", red: "#b12d42", line: "#e4e6e9", white: "#ffffff",
 };
 
@@ -114,11 +115,11 @@ function painter(ctx: CanvasRenderingContext2D, font: string, document: VisualSt
   const category = slide.kind === "pattern" ? "الگوهای جمله‌سازی" : slide.kind === "vocabulary" ? "لغات تصویری" : slide.kind === "chunks" ? "ترکیب‌ها" : slide.kind === "story" ? "داستان تصویری" : slide.kind === "memory" ? "تکنیک حافظه" : "مرور سریع";
   const accent = slide.kind === "pattern" ? colors.blue : slide.kind === "vocabulary" || slide.kind === "chunks" ? colors.green : colors.purple;
   ctx.fillStyle = colors.background; ctx.fillRect(0, 0, W, H);
-  box(0, 0, W, 140, "#e8eff8", 0);
-  text(`ویس ${document.lessonId} · ${category}`, M, 24, C - 175, { size: 36, rtl: true, color: accent, weight: 900 });
+  box(0, 0, W, 140, "#572498", 30);
+  text(`ویس ${document.lessonId} · ${category}`, M, 24, C - 175, { size: 36, rtl: true, color: "#fff", weight: 900 });
   box(W - 186, 24, 138, 76, "#ffffff", 26);
   text(`${page + 1}/${document.slides.length}`, W - 169, 43, 113, { size: 31, color: accent, weight: 850 });
-  text(document.title.split(" · ")[0], M, 83, C - 10, { size: 35, weight: 750 });
+  text(document.title.split(" · ")[0], M, 83, C - 10, { size: 35, weight: 750, color: "#fff" });
   let y = 172;
   y += text(slide.title, M, y, C, { size: 59, weight: 900, color: accent, rtl: true }) + 16;
 
@@ -261,12 +262,13 @@ function painter(ctx: CanvasRenderingContext2D, font: string, document: VisualSt
   text("مرور امروز  ←  فردا  ←  سه روز بعد", M, 1854, C, { size: 34, rtl: true, color: colors.muted, weight: 750 });
 }
 
-export async function renderVisualSlide(study: VisualStudy, page: number) {
+export async function renderVisualSlide(study: VisualStudy, page: number, landscape = false) {
   const [atlas] = await Promise.all([loadAtlas(study.atlas.path), document.fonts.ready]);
   const canvas = document.createElement("canvas");
-  canvas.width = W; canvas.height = H;
+  canvas.width = landscape ? 3072 : W; canvas.height = landscape ? 2048 : H;
   const ctx = canvas.getContext("2d");
   if (!ctx) throw new Error("Canvas unavailable");
-  painter(ctx, getComputedStyle(document.body).fontFamily || "Tahoma, sans-serif", study, study.slides[page], page, atlas);
+  if (landscape) poster(ctx, study, atlas);
+  else painter(ctx, getComputedStyle(document.body).fontFamily || "Tahoma, sans-serif", study, study.slides[page], page, atlas);
   return new Promise<Blob>((resolve, reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error("PNG rendering failed")), "image/png"));
 }

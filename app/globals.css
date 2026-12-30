@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --font-vazir: "Vazirmatn Variable";
   --bg: #f3ead8;
   --bg-soft: #fff8ec;
   --card: #fffdf7;
@@ -256,3 +257,5 @@ textarea {
     font-size: 15px;
   }
 }
+.visual-study-button[aria-pressed=false] { background:#eee8fa; color:#572498; }
+.visual-study-image[width="3072"] {max-width:100%;}

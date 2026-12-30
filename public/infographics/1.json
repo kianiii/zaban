@@ -67,6 +67,7 @@
       "swap":"برای تأکید روی همه، all را بعد از are اضافه کن: They are all fine.",
       "mistake":{"wrong":"They is fine.","right":"They are fine.","note":"برای they از are استفاده می‌شود."}
     },
+    {"kind": "pattern", "title": "از احوال کسی جویا شو", "tile": 24, "formula": [{"text": "She asked after ", "tone": "fixed"}, {"text": "[person].", "tone": "variable"}], "meaning": "او حالِ … را پرسید.", "use": "وقتی کسی سراغ فرد دیگری را گرفته، برای تعریف ماجرا از asked after استفاده کن.", "examples": [{"parts": [{"text": "She asked after ", "tone": "fixed"}, {"text": "you.", "tone": "variable"}], "fa": "او حال تو را پرسید."}, {"parts": [{"text": "She asked after ", "tone": "fixed"}, {"text": "my parents.", "tone": "variable"}], "fa": "او احوال پدر و مادرم را پرسید."}, {"parts": [{"text": "She asked after ", "tone": "fixed"}, {"text": "our teacher.", "tone": "variable"}], "fa": "او حال معلممان را پرسید."}], "swap": "به جای you نام یک نفر یا ضمیر مفعولی مثل him بگذار.", "mistake": {"wrong": "She asked after he.", "right": "She asked after him.", "note": "بعد از after ضمیر مفعولی می‌آید."}},
     {
       "kind":"vocabulary","title":"خانواده · نسل‌ها","subtitle":"تصویرِ هر شخص را با واژه و معنی فارسی پیوند بده.",
       "cards":[{"en":"mother","fa":"مادر","tile":0},{"en":"father","fa":"پدر","tile":1},{"en":"brother","fa":"برادر","tile":2},{"en":"sister","fa":"خواهر","tile":3},{"en":"grandfather","fa":"پدربزرگ","tile":4},{"en":"grandmother","fa":"مادربزرگ","tile":5}]

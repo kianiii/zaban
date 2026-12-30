@@ -1,9 +1,9 @@
-const fs = require('fs');
-const path = require('path');
-const os = require('os');
-const http = require('http');
-const cp = require('child_process');
-const sharp = require('sharp');
+import fs from 'fs';
+import path from 'path';
+import os from 'os';
+import http from 'http';
+import cp from 'child_process';
+import sharp from 'sharp';
 
 const root = path.resolve('out');
 const mime = { '.js':'application/javascript', '.css':'text/css', '.html':'text/html; charset=utf-8', '.txt':'text/plain', '.json':'application/json', '.webp':'image/webp', '.png':'image/png', '.woff2':'font/woff2' };
@@ -34,7 +34,7 @@ async function main() {
     await new Promise((resolve,reject) => { socket.onopen=resolve; socket.onerror=reject; });
     let seq=0;
     const pending = new Map();
-    socket.onmessage=({data})=>{ const message=JSON.parse(data); if(message.id && pending.has(message.id)) { const {resolve,reject}=pending.get(message.id); pending.delete(message.id); message.error ? reject(new Error(JSON.stringify(message.error))) : resolve(message.result); } };
+    socket.onmessage=({data})=>{ const message=JSON.parse(data); if(message.id && pending.has(message.id)) { const {resolve,reject}=pending.get(message.id); pending.delete(message.id); if (message.error) reject(new Error(JSON.stringify(message.error))); else resolve(message.result); } };
     const command=(method,params={})=>new Promise((resolve,reject)=>{ const id=++seq; pending.set(id,{resolve,reject}); socket.send(JSON.stringify({id,method,params})); });
     const evaluate=async expression=>{ const result=await command('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true}); if(result.exceptionDetails)throw new Error(JSON.stringify(result.exceptionDetails)); return result.result.value; };
     await command('Page.enable');

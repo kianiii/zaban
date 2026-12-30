@@ -1,12 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Vazirmatn } from "next/font/google";
+import "@fontsource-variable/vazirmatn";
 import { Shell } from "@/components/Shell";
 import "./globals.css";
 
-const vazir = Vazirmatn({
-  subsets: ["arabic", "latin"],
-  variable: "--font-vazir",
-});
 
 export const metadata: Metadata = {
   title: "پیگیری مطالعه Eteach",
@@ -29,7 +25,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fa" dir="rtl">
-      <body className={`${vazir.variable} ${vazir.className} antialiased`}>
+      <body className="antialiased">
         <Shell>{children}</Shell>
       </body>
     </html>

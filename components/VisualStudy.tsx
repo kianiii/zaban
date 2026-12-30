@@ -6,6 +6,7 @@ import type { VisualStudy as Study } from "@/lib/visual-study-types";
 
 export function VisualStudy({ lessonId }: { lessonId: number }) {
   const [study, setStudy] = useState<Study | null>(null);
+  const [landscape, setLandscape] = useState(false);
   const [page, setPage] = useState(0);
   const [url, setUrl] = useState("");
   const [error, setError] = useState("");
@@ -28,13 +29,13 @@ export function VisualStudy({ lessonId }: { lessonId: number }) {
     let objectUrl = "";
     setUrl("");
     setError("");
-    void renderVisualSlide(study, page).then(blob => {
+    void renderVisualSlide(study, page, landscape).then(blob => {
       if (!active) return;
       objectUrl = URL.createObjectURL(blob);
       setUrl(objectUrl);
-    }).catch(() => { if (active) setError("ساخت تصویر ممکن نشد. دوباره تلاش کن."); });
+    }).catch(error => { console.error(error); if (active) setError("ساخت تصویر ممکن نشد. دوباره تلاش کن."); });
     return () => { active = false; if (objectUrl) URL.revokeObjectURL(objectUrl); };
-  }, [study, page, retry]);
+  }, [study, page, retry, landscape]);
 
   function navigate(next: number) {
     if (!study || next < 0 || next >= study.slides.length) return;
@@ -49,27 +50,31 @@ export function VisualStudy({ lessonId }: { lessonId: number }) {
           <h2 className="m-0 text-[1.3rem] font-black text-[var(--teal)]">اینفوگرافیک تصویری ویس</h2>
           <p className="subtitle">الگوهای جمله‌سازی، لغت‌ها، ترکیب‌ها و مرور فعال</p>
         </div>
-        {url ? <a className="visual-study-button" href={url} download={`eteach-${lessonId}-${page + 1}.png`}>ذخیره تصویر</a> : null}
+        {url ? <a className="visual-study-button" href={url} download={`eteach-${lessonId}-${landscape ? "poster" : page + 1}.png`}>ذخیره تصویر</a> : null}
       </header>
       {study ? (
         <>
-          <div className="visual-study-navigation">
+          <div className="flex gap-2 my-3">
+            <button type="button" className="visual-study-button" aria-pressed={!landscape} onClick={() => setLandscape(false)}>صفحات موبایل</button>
+            <button type="button" className="visual-study-button" aria-pressed={landscape} onClick={() => setLandscape(true)}>پوستر افقی</button>
+          </div>
+          {!landscape && <div className="visual-study-navigation">
             <button type="button" className="visual-study-button" disabled={page === 0} onClick={() => navigate(page - 1)}>قبلی</button>
             <label className="sr-only" htmlFor={`visual-slide-${lessonId}`}>انتخاب تصویر</label>
             <select id={`visual-slide-${lessonId}`} value={page} onChange={event => navigate(Number(event.target.value))}>
               {study.slides.map((slide, index) => <option key={index} value={index}>{index + 1}/{study.slides.length} · {slide.title}</option>)}
             </select>
             <button type="button" className="visual-study-button" disabled={page === study.slides.length - 1} onClick={() => navigate(page + 1)}>بعدی</button>
-          </div>
+          </div>}
           {url ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img className="visual-study-image" src={url} width={1080} height={1920} alt={`تصویر ${page + 1}: ${study.slides[page].title}`} />
+            <img className="visual-study-image" src={url} width={landscape ? 3072 : 1080} height={landscape ? 2048 : 1920} alt={landscape ? "پوستر افقی" : `تصویر ${page + 1}: ${study.slides[page].title}`} />
           ) : !error ? <div className="visual-study-loading" aria-live="polite">در حال آماده‌سازی تصویر...</div> : null}
-          <div className="visual-study-navigation mt-3">
+          {!landscape && <div className="visual-study-navigation mt-3">
             <button type="button" className="visual-study-button" disabled={page === 0} onClick={() => navigate(page - 1)}>تصویر قبلی</button>
             <span className="font-bold">{page + 1} از {study.slides.length}</span>
             <button type="button" className="visual-study-button" disabled={page === study.slides.length - 1} onClick={() => navigate(page + 1)}>تصویر بعدی</button>
-          </div>
+          </div>}
         </>
       ) : !error ? <p className="subtitle">در حال بارگذاری اینفوگرافیک...</p> : null}
       {error ? <div className="memory-card" role="alert"><p>{error}</p><button className="visual-study-button" type="button" onClick={() => { setError(""); setRetry(value => value + 1); }}>تلاش مجدد</button></div> : null}
