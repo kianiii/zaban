@@ -1,0 +1,873 @@
+{
+  "lessonId": 22,
+  "title": "اطلاعات سفر · مقصد و زمان حرکت",
+  "atlas": {
+    "path": "/infographics/22-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "اطلاعات مودبانه بخواه",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "I would like some information about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[topic]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دربارهٔ ... اطلاعات می‌خواهم.",
+      "use": "information غیرقابل‌شمارش است؛ some information بگو. برای درخواست مودبانه از I would like استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like some information about trains.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ قطارها اطلاعات می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like information about flights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ پروازها اطلاعات می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like information about classes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ کلاس‌ها اطلاعات می‌خواهم."
+        }
+      ],
+      "swap": "موضوع را پس از about بیاور.",
+      "mistake": {
+        "wrong": "I’d like an information about flights.",
+        "right": "I’d like some information about flights.",
+        "note": "information غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نوع اطلاعات را بپرس",
+      "tile": 12,
+      "formula": [
+        {
+          "text": "What kind / sort of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[information]",
+          "tone": "variable"
+        },
+        {
+          "text": " would you like?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه نوع اطلاعاتی می‌خواهید؟",
+      "use": "What kind of و What sort of هر دو برای پرسیدن نوع یا دسته‌اند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What kind of information would you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع اطلاعاتی می‌خواهید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What sort of information do you need?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه جور اطلاعاتی لازم دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What kind of excursion are you interested in?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به چه نوع گردش یک‌روزه‌ای علاقه دارید؟"
+        }
+      ],
+      "swap": "عبارت کامل: What kind/sort of + اسم.",
+      "mistake": {
+        "wrong": "What kind information would you like?",
+        "right": "What kind of information would you like?",
+        "note": "پس از kind یا sort، of بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مقصد و زمان سفر را بپرس",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "Where / When would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[go]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / کی می‌خواهید بروید؟",
+      "use": "برای پیشنهاد مقصد یا زمان، از Where/When would you like to go? استفاده کن. Where to? در گفت‌وگوی سریع کوتاه‌شده است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where would you like to go?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا می‌خواهید بروید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When would you like to go?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌خواهید بروید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to go to London.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم به لندن بروم."
+        }
+      ],
+      "swap": "برای مقصد to + شهر؛ برای زمان، روز یا بازه را بیاور.",
+      "mistake": {
+        "wrong": "Where would you like go?",
+        "right": "Where would you like to go?",
+        "note": "پس از would like، to + فعل لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ساعت حرکت را اعلام کن",
+      "tile": 15,
+      "formula": [
+        {
+          "text": "There is [one] at [time].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یکی ساعت ... هست. / دوتا ساعت ... هستند.",
+      "use": "There is با یک سرویس؛ There are با چند سرویس. ساعت دقیق با at می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is one at 6:40.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یکی ساعت ۶:۴۰ هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is one at 10:20.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یکی ساعت ۱۰:۲۰ هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are two: one at 8 and one at 11.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دو تا هست: یکی ساعت ۸ و یکی ۱۱."
+        }
+      ],
+      "swap": "مفرد: there is؛ جمع: there are.",
+      "mistake": {
+        "wrong": "There are one at 6:40.",
+        "right": "There is one at 6:40.",
+        "note": "one مفرد است و با there is می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بازهٔ روز را با حرف اضافه بگو",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "[in the morning / afternoon / evening]",
+          "tone": "variable"
+        },
+        {
+          "text": " · [at night / midnight / dawn]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "صبح / بعدازظهر / غروب · شب / نیمه‌شب / سحر",
+      "use": "in برای morning, afternoon و evening؛ at برای night, midnight و dawn. ساعت مشخص با at: at 6:40.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "In the morning, about 8:20.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صبح، حدود ۸:۲۰."
+        },
+        {
+          "parts": [
+            {
+              "text": "In the evening, about 6.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "غروب، حدود ۶."
+        },
+        {
+          "parts": [
+            {
+              "text": "At night, about 10.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شب، حدود ۱۰."
+        }
+      ],
+      "swap": "about برای زمان تقریبی؛ at برای ساعت دقیق.",
+      "mistake": {
+        "wrong": "At the evening.",
+        "right": "In the evening.",
+        "note": "ترکیب رایج برای این بخش روز in the evening است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روز و تاریخ را مشخص کن",
+      "tile": 21,
+      "formula": [
+        {
+          "text": "[This Friday]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [next Friday] / [the day after tomorrow]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این جمعه / جمعهٔ بعد / پس‌فردا",
+      "use": "برای روز مشخص از on استفاده می‌کنیم: on Friday؛ اما this/next Friday معمولاً بدون on می‌آیند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like to go this Friday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم این جمعه بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What about next Friday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جمعهٔ بعد چطور؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "The day after tomorrow.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پس‌فردا."
+        }
+      ],
+      "swap": "this/next بدون حرف اضافه؛ on Friday بدون this/next.",
+      "mistake": {
+        "wrong": "on next Friday (in this simple pattern)",
+        "right": "next Friday",
+        "note": "با next و this، معمولاً on را حذف می‌کنیم."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بلیت را تحویل بده و تشکر کن",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "Here’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your ticket]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / Thank you [very much].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این هم بلیتتان. / خیلی ممنونم.",
+      "use": "Here’s هنگام تحویل دادن بلیت؛ پاسخ طبیعی به تشکر: You’re welcome.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Here’s your ticket.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید، این هم بلیتتان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thank you very much indeed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً خیلی ممنونم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’re welcome.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواهش می‌کنم."
+        }
+      ],
+      "swap": "مالکیت مخاطب را با your بیان کن.",
+      "mistake": {
+        "wrong": "Here is you ticket.",
+        "right": "Here is your ticket.",
+        "note": "your پیش از اسم می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسیله‌های سفر و مسیر",
+      "subtitle": "نوع سرویس را در درخواست اطلاعات مشخص کن.",
+      "cards": [
+        {
+          "en": "train",
+          "fa": "قطار",
+          "tile": 1
+        },
+        {
+          "en": "flight",
+          "fa": "پرواز",
+          "tile": 2
+        },
+        {
+          "en": "plane",
+          "fa": "هواپیما",
+          "tile": 26
+        },
+        {
+          "en": "coach",
+          "fa": "اتوبوس بین‌شهری",
+          "tile": 3
+        },
+        {
+          "en": "departure",
+          "fa": "حرکت / خروج",
+          "tile": 24
+        },
+        {
+          "en": "arrival",
+          "fa": "ورود / رسیدن",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اطلاعاتی که می‌توان پرسید",
+      "subtitle": "topic را پس از about جایگزین کن.",
+      "cards": [
+        {
+          "en": "your job",
+          "fa": "کار شما",
+          "tile": 4
+        },
+        {
+          "en": "your products",
+          "fa": "محصولات شما",
+          "tile": 5
+        },
+        {
+          "en": "your classes",
+          "fa": "کلاس‌های شما",
+          "tile": 6
+        },
+        {
+          "en": "tuition fees",
+          "fa": "شهریه‌ها",
+          "tile": 7
+        },
+        {
+          "en": "excursions",
+          "fa": "گردش‌های یک‌روزه",
+          "tile": 11
+        },
+        {
+          "en": "methods",
+          "fa": "روش‌ها",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "روز و ساعت حرکت",
+      "subtitle": "پیش از زمان مناسب، حرف اضافهٔ درست بگذار.",
+      "cards": [
+        {
+          "en": "the day after tomorrow",
+          "fa": "پس‌فردا",
+          "tile": 21
+        },
+        {
+          "en": "next week",
+          "fa": "هفتهٔ بعد",
+          "tile": 21
+        },
+        {
+          "en": "this Friday",
+          "fa": "این جمعه",
+          "tile": 22
+        },
+        {
+          "en": "next Friday",
+          "fa": "جمعهٔ بعد",
+          "tile": 22
+        },
+        {
+          "en": "at midnight",
+          "fa": "نیمه‌شب",
+          "tile": 15
+        },
+        {
+          "en": "at dawn",
+          "fa": "سحر",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · زمان روز",
+      "subtitle": "حرف اضافه یا تعداد را با موقعیت جور کن.",
+      "comparisons": [
+        {
+          "title": "in یا at",
+          "left": {
+            "en": "in the evening",
+            "fa": "غروب",
+            "tile": 17
+          },
+          "right": {
+            "en": "at night",
+            "fa": "شب",
+            "tile": 18
+          },
+          "rule": "in the morning/afternoon/evening؛ at night/midnight/dawn."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مفرد و جمع",
+      "subtitle": "حرف اضافه یا تعداد را با موقعیت جور کن.",
+      "comparisons": [
+        {
+          "title": "یک سرویس یا چند سرویس",
+          "left": {
+            "en": "There is one at 6:40.",
+            "fa": "یکی ساعت ۶:۴۰ هست.",
+            "tile": 15
+          },
+          "right": {
+            "en": "There are two.",
+            "fa": "دو تا هستند.",
+            "tile": 15
+          },
+          "rule": "There is مفرد؛ There are جمع."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · روز هفته",
+      "subtitle": "حرف اضافه یا تعداد را با موقعیت جور کن.",
+      "comparisons": [
+        {
+          "title": "تاریخ نزدیک",
+          "left": {
+            "en": "this Friday",
+            "fa": "این جمعه",
+            "tile": 22
+          },
+          "right": {
+            "en": "next Friday",
+            "fa": "جمعهٔ بعد",
+            "tile": 22
+          },
+          "rule": "با this/next معمولاً on نمی‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · اطلاعات قطار",
+      "subtitle": "برای مقصد و زمان بپرس و ساعت حرکت را دریافت کن.",
+      "cards": [
+        {
+          "en": "A: Excuse me!",
+          "fa": "الف: ببخشید!",
+          "tile": 0
+        },
+        {
+          "en": "B: Yes, can I help you?",
+          "fa": "ب: بله، می‌توانم کمکتان کنم؟",
+          "tile": 0
+        },
+        {
+          "en": "A: I’d like some information about trains, please.",
+          "fa": "الف: دربارهٔ قطارها اطلاعات می‌خواهم، لطفاً.",
+          "tile": 1
+        },
+        {
+          "en": "B: Where would you like to go?",
+          "fa": "ب: کجا می‌خواهید بروید؟",
+          "tile": 8
+        },
+        {
+          "en": "A: To London.",
+          "fa": "الف: به لندن.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · انتخاب زمان",
+      "subtitle": "روز و بخش روز را روشن کن.",
+      "cards": [
+        {
+          "en": "B: When would you like to go?",
+          "fa": "ب: کی می‌خواهید بروید؟",
+          "tile": 15
+        },
+        {
+          "en": "A: Tomorrow.",
+          "fa": "الف: فردا.",
+          "tile": 21
+        },
+        {
+          "en": "B: Morning or afternoon?",
+          "fa": "ب: صبح یا بعدازظهر؟",
+          "tile": 17
+        },
+        {
+          "en": "A: In the evening, about 6 o’clock.",
+          "fa": "الف: غروب، حدود ساعت ۶.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · ساعت قطار و بلیت",
+      "subtitle": "زمان حرکت را بگو و بلیت را تحویل بده.",
+      "cards": [
+        {
+          "en": "There is one at 6:40.",
+          "fa": "یکی ساعت ۶:۴۰ هست.",
+          "tile": 15
+        },
+        {
+          "en": "Here’s your ticket.",
+          "fa": "بفرمایید، این هم بلیتتان.",
+          "tile": 23
+        },
+        {
+          "en": "Thank you very much indeed.",
+          "fa": "واقعاً خیلی ممنونم.",
+          "tile": 34
+        },
+        {
+          "en": "You’re welcome.",
+          "fa": "خواهش می‌کنم.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ساعت‌های دیگر",
+      "subtitle": "نمونه‌های ساعت را با یک یا چند سرویس بگو.",
+      "cards": [
+        {
+          "en": "There is one at 10:20.",
+          "fa": "یکی ساعت ۱۰:۲۰ هست.",
+          "tile": 15
+        },
+        {
+          "en": "There are two: one at 8:00 and the other at 11:00.",
+          "fa": "دو تا هستند: یکی ۸ و دیگری ۱۱.",
+          "tile": 15
+        },
+        {
+          "en": "There are three: one at 11:00 and the others at 9:00 or 8:00.",
+          "fa": "سه تا هستند: یکی ۱۱ و بقیه ۹ یا ۸.",
+          "tile": 15
+        },
+        {
+          "en": "In the afternoon, about 4.",
+          "fa": "بعدازظهر، حدود ۴.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در فرودگاه",
+      "subtitle": "arrival، departure و jetway را برای بخش‌های سفر یاد بگیر.",
+      "cards": [
+        {
+          "en": "departure",
+          "fa": "حرکت / خروج",
+          "tile": 24
+        },
+        {
+          "en": "arrival",
+          "fa": "ورود / رسیدن",
+          "tile": 25
+        },
+        {
+          "en": "jetway",
+          "fa": "پل اتصال به هواپیما",
+          "tile": 26
+        },
+        {
+          "en": "coach",
+          "fa": "اتوبوس بین‌شهری",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست اطلاعات سفر",
+      "formulas": [
+        [
+          {
+            "text": "I would like some information about ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[topic]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where / When would you like to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[go]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There is one at ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[time]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There are two: one at ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[time]",
+            "tone": "variable"
+          },
+          {
+            "text": " and the other at [time].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Here’s your ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[ticket]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "train",
+        "flight / plane",
+        "coach",
+        "departure",
+        "arrival",
+        "excursion",
+        "tuition fees",
+        "this Friday",
+        "next week",
+        "in the evening",
+        "at night",
+        "at dawn"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’d like some ___ about trains.",
+          "answer": "information",
+          "fa": "دربارهٔ قطارها اطلاعات می‌خواهم."
+        },
+        {
+          "prompt": "There ___ one at 6:40.",
+          "answer": "is",
+          "fa": "یکی ساعت ۶:۴۰ هست."
+        },
+        {
+          "prompt": "___ the evening, about 6.",
+          "answer": "In",
+          "fa": "غروب، حدود ۶."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دربارهٔ پروازها اطلاعات می‌خواهم.",
+          "answer": "I would like some information about flights."
+        },
+        {
+          "fa": "کجا می‌خواهید بروید؟",
+          "answer": "Where would you like to go?"
+        },
+        {
+          "fa": "پس‌فردا.",
+          "answer": "The day after tomorrow."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "صبح یا بعدازظهر؟",
+          "answer": "Morning or afternoon?"
+        },
+        {
+          "fa": "یکی ساعت ۱۰:۲۰ هست.",
+          "answer": "There is one at 10:20."
+        },
+        {
+          "fa": "این هم بلیتتان.",
+          "answer": "Here’s your ticket."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اطلاعات دربارهٔ موضوع‌های دیگر",
+      "subtitle": "پس از information about، موضوع را با عبارت کوتاه بیان کن.",
+      "cards": [
+        {
+          "en": "I’d like some information about your job.",
+          "fa": "دربارهٔ کارتان اطلاعات می‌خواهم.",
+          "tile": 4
+        },
+        {
+          "en": "I’d like some information about your mother.",
+          "fa": "دربارهٔ مادرتان اطلاعات می‌خواهم.",
+          "tile": 9
+        },
+        {
+          "en": "I’d like some information about your methods.",
+          "fa": "دربارهٔ روش‌هایتان اطلاعات می‌خواهم.",
+          "tile": 12
+        }
+      ]
+    }
+  ]
+}
