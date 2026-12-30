@@ -120,3 +120,4 @@
 | ۱۱۴ | سؤال مؤدبانه و یادآوری · by any chance | [پیش‌نمایش](previews/overview-114.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-114.png) |
 | ۱۱۵ | پرسش غیرمستقیم و دانسته · by any chance | [پیش‌نمایش](previews/overview-115.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-115.png) |
 | ۱۱۶ | برداشت، اطمینان و آینده · Somehow I thought | [پیش‌نمایش](previews/overview-116.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-116.png) |
+| ۱۱۷ | حال‌پرسی و بهبود · Are you all right? | [پیش‌نمایش](previews/overview-117.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-117.png) |
