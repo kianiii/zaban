@@ -75,3 +75,4 @@
 | ۶۹ | حال کامل استمراری · چه مدتی است؟ | [پیش‌نمایش](previews/overview-69.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-69.png) |
 | ۷۰ | پیشنهاد و معرفی · Let me | [پیش‌نمایش](previews/overview-70.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-70.png) |
 | ۷۱ | آشنایی و حدس · همان‌جا یا اشتباه؟ | [پیش‌نمایش](previews/overview-71.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-71.png) |
+| ۷۲ | تقریباً و در آستانه · انتظار و نگرانی | [پیش‌نمایش](previews/overview-72.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-72.png) |
