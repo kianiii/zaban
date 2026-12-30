@@ -1,0 +1,765 @@
+{
+  "lessonId": 32,
+  "title": "اجازه و درخواست · می‌توانم؟",
+  "atlas": {
+    "path": "/infographics/32-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "اجازه بگیر جایی بنشینی",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Is it OK if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sit here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی ندارد اگر ...؟",
+      "use": "Is it OK if I + فعل ساده برای اجازهٔ مودبانه؛ پاسخ مثبت: Yes, of course/certainly.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I sit here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد اینجا بنشینم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I lock the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد در را قفل کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I come with you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد با تو بیایم؟"
+        }
+      ],
+      "swap": "پس از if فعل ساده بیاید.",
+      "mistake": {
+        "wrong": "Is it OK if I sitting here?",
+        "right": "Is it OK if I sit here?",
+        "note": "پس از if در این ساخت، فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ خالی بودن جا بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Is this ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[seat / bed]",
+          "tone": "variable"
+        },
+        {
+          "text": " [free]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این صندلی / تخت خالی است؟",
+      "use": "free دربارهٔ جا یعنی خالی؛ دربارهٔ شخص یعنی آزاد یا بیکار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Excuse me, is this seat free?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ببخشید، این صندلی خالی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is this bed free?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این تخت خالی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your house vacant?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خانه‌ات خالی است؟"
+        }
+      ],
+      "swap": "vacant برای مکانِ خالی؛ free برای صندلی یا زمان.",
+      "mistake": {
+        "wrong": "Is this seat vacant?",
+        "right": "Is this seat free?",
+        "note": "برای پرسیدن دربارهٔ صندلی، free طبیعی‌تر است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی وقت دارد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Are you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[free]",
+          "tone": "variable"
+        },
+        {
+          "text": " to [do something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "وقت داری که ...؟",
+      "use": "free to + فعل ساده می‌پرسد آیا وقت یا آمادگی انجام کار را داری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you free to stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت داری اینجا بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you free to translate this text?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت داری این متن را ترجمه کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you free to eat dinner together?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت داری با هم شام بخوریم؟"
+        }
+      ],
+      "swap": "پس از free to فعل ساده بیاید.",
+      "mistake": {
+        "wrong": "Are you free for translate this?",
+        "right": "Are you free to translate this?",
+        "note": "ساخت رایج free to + فعل است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازهٔ قرض گرفتن بخواه",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "May I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[borrow]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم ... را قرض بگیرم؟",
+      "use": "May I برای درخواست مؤدبانه؛ borrow چیزی را از کسی موقت گرفتن است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "May I borrow your car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم ماشینت را قرض بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "May I borrow your recorder?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم ضبط‌صوتت را قرض بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "May I borrow your hair dryer?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم سشوارت را قرض بگیرم؟"
+        }
+      ],
+      "swap": "borrow چیزی؛ lend چیزی را به کسی قرض دادن.",
+      "mistake": {
+        "wrong": "May I borrow to your car?",
+        "right": "May I borrow your car?",
+        "note": "borrow مستقیم مفعول می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت قرض گرفتن را بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "May I borrow it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for a period]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم آن را برای ... قرض بگیرم؟",
+      "use": "for مدت زمان را می‌آورد؛ until + زمان می‌گوید تا چه زمانی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "May I borrow it for ten minutes?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم آن را ده دقیقه قرض بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "May I borrow ten pounds until tomorrow?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم ده پوند تا فردا قرض بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "May I borrow ten pounds until payday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم تا روز حقوق ده پوند قرض بگیرم؟"
+        }
+      ],
+      "swap": "for ten minutes؛ until tomorrow/payday.",
+      "mistake": {
+        "wrong": "May I borrow it until ten minutes?",
+        "right": "May I borrow it for ten minutes?",
+        "note": "for با مدت زمان می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ لباس اجازه بگیر",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Is it OK if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[try on]",
+          "tone": "variable"
+        },
+        {
+          "text": " [this T-shirt]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی ندارد اگر ... را پرو کنم؟",
+      "use": "try on برای پرو کردن لباس؛ عبارت دو بخشی را با ضمیر جدا کن: try it on.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I try on this T-shirt?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد این تی‌شرت را پرو کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I cancel the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد جلسه را لغو کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I postpone the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد جلسه را عقب بیندازم؟"
+        }
+      ],
+      "swap": "try on a shirt؛ try it on.",
+      "mistake": {
+        "wrong": "try on it",
+        "right": "try it on",
+        "note": "با ضمیر، آن را میان try و on بگذار."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اجازه و پاسخ مودبانه",
+      "subtitle": "برای درخواست و پاسخ، این تکه‌عبارت‌ها را به کار ببر.",
+      "cards": [
+        {
+          "en": "Is it OK if I…?",
+          "fa": "اشکالی دارد اگر…؟",
+          "tile": 0
+        },
+        {
+          "en": "May I…?",
+          "fa": "می‌توانم…؟",
+          "tile": 3
+        },
+        {
+          "en": "Yes, of course.",
+          "fa": "بله، البته.",
+          "tile": 6
+        },
+        {
+          "en": "Yes, certainly.",
+          "fa": "بله، حتماً.",
+          "tile": 6
+        },
+        {
+          "en": "Excuse me.",
+          "fa": "ببخشید.",
+          "tile": 7
+        },
+        {
+          "en": "borrow",
+          "fa": "قرض گرفتن",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و مکان",
+      "subtitle": "کلمه‌های رایج برای خالی بودن و مدت.",
+      "cards": [
+        {
+          "en": "seat",
+          "fa": "صندلی",
+          "tile": 1
+        },
+        {
+          "en": "bed",
+          "fa": "تخت",
+          "tile": 8
+        },
+        {
+          "en": "free",
+          "fa": "خالی / آزاد",
+          "tile": 1
+        },
+        {
+          "en": "vacant",
+          "fa": "خالی",
+          "tile": 8
+        },
+        {
+          "en": "for ten minutes",
+          "fa": "برای ده دقیقه",
+          "tile": 4
+        },
+        {
+          "en": "until tomorrow",
+          "fa": "تا فردا",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اجازه در موقعیت‌های روزمره",
+      "subtitle": "ساخت اجازه را با فعل‌های متفاوت تمرین کن.",
+      "cards": [
+        {
+          "en": "sit here",
+          "fa": "اینجا نشستن",
+          "tile": 0
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 9
+        },
+        {
+          "en": "come with you",
+          "fa": "با تو آمدن",
+          "tile": 10
+        },
+        {
+          "en": "swim here",
+          "fa": "اینجا شنا کردن",
+          "tile": 11
+        },
+        {
+          "en": "serve dinner late",
+          "fa": "شام را دیر سرو کردن",
+          "tile": 12
+        },
+        {
+          "en": "translate this text",
+          "fa": "این متن را ترجمه کردن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چیزی قرض بگیر",
+      "subtitle": "وسایل و پول را با borrow درخواست کن.",
+      "cards": [
+        {
+          "en": "borrow your car",
+          "fa": "ماشینت را قرض گرفتن",
+          "tile": 14
+        },
+        {
+          "en": "borrow your recorder",
+          "fa": "ضبط‌صوتت را قرض گرفتن",
+          "tile": 15
+        },
+        {
+          "en": "borrow your hair dryer",
+          "fa": "سشوارت را قرض گرفتن",
+          "tile": 16
+        },
+        {
+          "en": "borrow ten pounds",
+          "fa": "ده پوند قرض گرفتن",
+          "tile": 17
+        },
+        {
+          "en": "for a minute",
+          "fa": "آن را یک دقیقه قرض گرفتن",
+          "tile": 18
+        },
+        {
+          "en": "until payday",
+          "fa": "آن را تا روز حقوق قرض گرفتن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · جای خالی",
+      "subtitle": "free چند معنی نزدیک دارد؛ با اسم آن را تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "جای خالی",
+          "left": {
+            "en": "Is this seat free?",
+            "fa": "این صندلی خالی است؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Is your house vacant?",
+            "fa": "خانه‌ات خالی است؟",
+            "tile": 8
+          },
+          "rule": "free برای صندلی؛ vacant بیشتر برای خانه یا ملک."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · وقت آزاد",
+      "subtitle": "free چند معنی نزدیک دارد؛ با اسم آن را تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "وقت آزاد",
+          "left": {
+            "en": "Are you free?",
+            "fa": "وقت داری؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "Are you free to eat together?",
+            "fa": "وقت داری با هم غذا بخوریم؟",
+            "tile": 2
+          },
+          "rule": "free to + فعل ساده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مدت و پایان",
+      "subtitle": "free چند معنی نزدیک دارد؛ با اسم آن را تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "مدت و پایان",
+          "left": {
+            "en": "for ten minutes",
+            "fa": "برای ده دقیقه",
+            "tile": 4
+          },
+          "right": {
+            "en": "until tomorrow",
+            "fa": "تا فردا",
+            "tile": 4
+          },
+          "rule": "for مدت را می‌گوید؛ until پایان زمان را."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "صندلی و تخت خالی",
+      "subtitle": "با ادب اجازه بگیر و به پاسخ گوش بده.",
+      "cards": [
+        {
+          "en": "Excuse me, is this seat free?",
+          "fa": "ببخشید، این صندلی خالی است؟",
+          "tile": 1
+        },
+        {
+          "en": "I would like to sit here.",
+          "fa": "می‌خواهم اینجا بنشینم.",
+          "tile": 0
+        },
+        {
+          "en": "Yes, of course.",
+          "fa": "بله، البته.",
+          "tile": 6
+        },
+        {
+          "en": "Is this bed free?",
+          "fa": "این تخت خالی است؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست برای پوشاک و برنامه",
+      "subtitle": "برای پرو کردن یا جابه‌جایی برنامه اجازه بخواه.",
+      "cards": [
+        {
+          "en": "Is it OK if I try on this T-shirt?",
+          "fa": "اشکالی ندارد این تی‌شرت را پرو کنم؟",
+          "tile": 5
+        },
+        {
+          "en": "Is it OK if I cancel the meeting?",
+          "fa": "اشکالی ندارد جلسه را لغو کنم؟",
+          "tile": 20
+        },
+        {
+          "en": "Is it OK if I postpone the meeting?",
+          "fa": "اشکالی ندارد جلسه را عقب بیندازم؟",
+          "tile": 21
+        },
+        {
+          "en": "Yes, certainly.",
+          "fa": "بله، حتماً.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرض گرفتن وسیله یا پول",
+      "subtitle": "برای مدت کوتاه یا تا زمان مشخص چیزی بخواه.",
+      "cards": [
+        {
+          "en": "May I borrow your car?",
+          "fa": "می‌توانم ماشینت را قرض بگیرم؟",
+          "tile": 14
+        },
+        {
+          "en": "May I borrow it for ten minutes?",
+          "fa": "می‌توانم آن را ده دقیقه قرض بگیرم؟",
+          "tile": 18
+        },
+        {
+          "en": "May I borrow ten pounds until tomorrow?",
+          "fa": "می‌توانم ده پوند تا فردا قرض بگیرم؟",
+          "tile": 17
+        },
+        {
+          "en": "May I borrow ten pounds until payday?",
+          "fa": "می‌توانم تا روز حقوق ده پوند قرض بگیرم؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست اجازه",
+      "formulas": [
+        [
+          {
+            "text": "Is it OK if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "May I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[borrow]",
+            "tone": "variable"
+          },
+          {
+            "text": " [something]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Are you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[free]",
+            "tone": "variable"
+          },
+          {
+            "text": " to [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[borrow]",
+            "tone": "variable"
+          },
+          {
+            "text": " it [for / until] [time].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "free",
+        "vacant",
+        "borrow",
+        "try on",
+        "for ten minutes",
+        "until tomorrow"
+      ],
+      "exercises": [
+        {
+          "prompt": "May I ___ your car?",
+          "answer": "borrow",
+          "fa": "می‌توانم ماشینت را قرض بگیرم؟"
+        },
+        {
+          "prompt": "Is it OK if I ___ here?",
+          "answer": "sit",
+          "fa": "اشکالی ندارد اینجا بنشینم؟"
+        },
+        {
+          "prompt": "May I borrow it ___ tomorrow?",
+          "answer": "until",
+          "fa": "می‌توانم آن را تا فردا قرض بگیرم؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ببخشید، این صندلی خالی است؟",
+          "answer": "Excuse me, is this seat free?"
+        },
+        {
+          "fa": "اشکالی ندارد اگر با تو بیایم؟",
+          "answer": "Is it OK if I come with you?"
+        },
+        {
+          "fa": "وقت داری با هم شام بخوریم؟",
+          "answer": "Are you free to eat dinner together?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانم ضبط‌صوتت را قرض بگیرم؟",
+          "answer": "May I borrow your recorder?"
+        },
+        {
+          "fa": "می‌توانم آن را ده دقیقه قرض بگیرم؟",
+          "answer": "May I borrow it for ten minutes?"
+        },
+        {
+          "fa": "اشکالی ندارد در را قفل کنم؟",
+          "answer": "Is it OK if I lock the door?"
+        }
+      ]
+    }
+  ]
+}
