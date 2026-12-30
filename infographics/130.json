@@ -1,0 +1,772 @@
+{
+  "lessonId": 130,
+  "title": "علت، تصمیم و خلاصه · What made you…?",
+  "atlas": {
+    "path": "/infographics/130-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با What made you… علت را بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What made you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[change your mind]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی باعث شد نظرت را عوض کنی؟",
+      "use": "What made + شخص + فعل ساده برای پرسیدن علت یک تصمیم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What made you change your mind?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد نظرت را عوض کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What made you sell the house?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد خانه را بفروشی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What made you break up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد جدا شوید؟"
+        }
+      ],
+      "swap": "What made + person + base verb?",
+      "mistake": {
+        "wrong": "What made you to sell it?",
+        "right": "What made you sell it?",
+        "note": "پس از made فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "Last time + past plan",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Last time I saw you, you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were planning to get married]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آخرین بار قصد داشتی ازدواج کنی.",
+      "use": "last time + past simple؛ برنامهٔ در جریان با was/were planning.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Last time I saw you, you were planning to study abroad.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آخرین بار قصد تحصیل خارج داشتی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Yesterday, you were planning to let her go.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز قصد داشتی مرخصش کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Last time we met, you were planning to expand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آخرین دیدار قصد توسعه داشتی."
+        }
+      ],
+      "swap": "last time + past simple; was/were planning to…",
+      "mistake": {
+        "wrong": "You planned to get married.",
+        "right": "You were planning to get married.",
+        "note": "برای برنامهٔ آن زمان از was/were planning استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با what it boils down to خلاصه کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What it boils down to is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I changed my mind]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خلاصه اینکه نظرم را عوض کردم.",
+      "use": "what it boils down to is… برای بیان نتیجهٔ اصلی یا خلاصهٔ بحث.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What it boils down to is that I changed my mind.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خلاصه اینکه نظرم را عوض کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It boils down to a simple choice.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خلاصه به یک انتخاب ساده می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "What it boils down to is that it wasn’t a good idea.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خلاصه اینکه فکر خوبی نبود."
+        }
+      ],
+      "swap": "What it boils down to is (that) + clause.",
+      "mistake": {
+        "wrong": "What boils down is…",
+        "right": "What it boils down to is…",
+        "note": "to بخشی از عبارت ثابت است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو که داستان را کوتاه می‌کنی",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "To cut a long story short, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[changed my mind]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خلاصه بگویم، نظرم را عوض کردم.",
+      "use": "این عبارت برای رسیدن به اصل مطلب و حذف جزئیات است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "To cut a long story short, I resigned.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خلاصه بگویم، استعفا دادم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s a long story; let’s drop the subject.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داستانش طولانی است؛ بگذریم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t want to bore you with all the details.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم با جزئیات خسته‌ات کنم."
+        }
+      ],
+      "swap": "To cut a long story short, + conclusion.",
+      "mistake": {
+        "wrong": "Cut long story short…",
+        "right": "To cut a long story short…",
+        "note": "a را در عبارت ثابت نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از decide to و instead برای انتخاب تازه بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I decided ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to study medicine instead]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تصمیم گرفتم به‌جایش پزشکی بخوانم.",
+      "use": "decide to + فعل؛ instead نشان می‌دهد گزینه‌ای جایگزین شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I decided to study medicine instead.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تصمیم گرفتم به‌جایش پزشکی بخوانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I decided to resign instead.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تصمیم گرفتم به‌جایش استعفا بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I changed my mind and sold the house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نظرم عوض شد و خانه را فروختم."
+        }
+      ],
+      "swap": "decide to + verb + instead.",
+      "mistake": {
+        "wrong": "I decided study medicine.",
+        "right": "I decided to study medicine.",
+        "note": "بعد از decide از to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشته را با should have مرور کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[should have told]",
+          "tone": "variable"
+        },
+        {
+          "text": " me about it.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید درباره‌اش به من می‌گفتی.",
+      "use": "should have + شکل سوم فعل برای کاری که در گذشته بهتر بود انجام می‌شد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You should have told me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به من می‌گفتی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should have mentioned it earlier.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید زودتر مطرحش می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should have kept your promise.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به قولت عمل می‌کردی."
+        }
+      ],
+      "swap": "should have + past participle.",
+      "mistake": {
+        "wrong": "You should told me.",
+        "right": "You should have told me.",
+        "note": "پس از should have شکل سوم فعل بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "علت و رابطه",
+      "subtitle": "تصمیم‌ها، جدایی و ناامیدی.",
+      "cards": [
+        {
+          "en": "change your mind",
+          "fa": "نظرت را عوض کردن",
+          "tile": 6
+        },
+        {
+          "en": "break up",
+          "fa": "از هم جدا شدن",
+          "tile": 7
+        },
+        {
+          "en": "bosom friends",
+          "fa": "دوستان صمیمی",
+          "tile": 8
+        },
+        {
+          "en": "let someone down",
+          "fa": "کسی را ناامید کردن",
+          "tile": 9
+        },
+        {
+          "en": "bounce a cheque",
+          "fa": "چک را برگشت زدن",
+          "tile": 10
+        },
+        {
+          "en": "be on the same wavelength",
+          "fa": "هم‌فکر بودن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "داستان و نتیجه",
+      "subtitle": "برای گفتن اصل ماجرا و نظر نهایی.",
+      "cards": [
+        {
+          "en": "a long story",
+          "fa": "داستان طولانی",
+          "tile": 12
+        },
+        {
+          "en": "drop the subject",
+          "fa": "از موضوع گذشتن",
+          "tile": 13
+        },
+        {
+          "en": "cut a long story short",
+          "fa": "خلاصه‌کردن داستان",
+          "tile": 3
+        },
+        {
+          "en": "boil down to",
+          "fa": "خلاصه‌شدن به",
+          "tile": 2
+        },
+        {
+          "en": "bore someone",
+          "fa": "کسی را خسته‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "take your time",
+          "fa": "وقتت را گرفتن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تصمیم و کار",
+      "subtitle": "کار، تحصیل و تغییر مسیر.",
+      "cards": [
+        {
+          "en": "study law",
+          "fa": "حقوق خواندن",
+          "tile": 16
+        },
+        {
+          "en": "invest in a company",
+          "fa": "در شرکت سرمایه‌گذاری کردن",
+          "tile": 17
+        },
+        {
+          "en": "go bankrupt",
+          "fa": "ورشکست‌شدن",
+          "tile": 18
+        },
+        {
+          "en": "resign",
+          "fa": "استعفا دادن",
+          "tile": 19
+        },
+        {
+          "en": "expand a company",
+          "fa": "شرکت را گسترش دادن",
+          "tile": 20
+        },
+        {
+          "en": "study medicine instead",
+          "fa": "به‌جایش پزشکی خواندن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پاسخ به سؤال علت",
+      "subtitle": "از علت تصمیم تا نتیجهٔ ماجرا.",
+      "cards": [
+        {
+          "en": "What made it happen?",
+          "fa": "چه چیزی باعثش شد؟",
+          "tile": 0
+        },
+        {
+          "en": "As it turned out…",
+          "fa": "دست بر قضا…",
+          "tile": 22
+        },
+        {
+          "en": "If I remember correctly…",
+          "fa": "اگر درست یادم باشد…",
+          "tile": 23
+        },
+        {
+          "en": "Whatever made you…?",
+          "fa": "چه چیزی باعث شد…؟",
+          "tile": 0
+        },
+        {
+          "en": "You were definitely going to…",
+          "fa": "قطعاً قصد داشتی…",
+          "tile": 1
+        },
+        {
+          "en": "What it boils down to is…",
+          "fa": "خلاصه اینکه…",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گفت‌وگو را کوتاه کن",
+      "subtitle": "جزئیات را کنار بگذار و نتیجه بگو.",
+      "cards": [
+        {
+          "en": "It’s a long story.",
+          "fa": "داستانش طولانی است.",
+          "tile": 12
+        },
+        {
+          "en": "Let’s drop the subject.",
+          "fa": "بگذریم.",
+          "tile": 13
+        },
+        {
+          "en": "To cut a long story short…",
+          "fa": "خلاصه بگویم…",
+          "tile": 3
+        },
+        {
+          "en": "I don’t want to bore you.",
+          "fa": "نمی‌خواهم خسته‌ات کنم.",
+          "tile": 14
+        },
+        {
+          "en": "I don’t want to take your time.",
+          "fa": "نمی‌خواهم وقتت را بگیرم.",
+          "tile": 15
+        },
+        {
+          "en": "That’s good to hear.",
+          "fa": "خوشحالم این را می‌شنوم.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "What made… یا whatever made…؟",
+      "subtitle": "یک سؤال علت مستقیم را با پرسش تعجبی مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "سؤال مستقیم",
+          "left": {
+            "en": "What made you change your mind?",
+            "fa": "چه چیزی نظرت را عوض کرد؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "What made you sell the house?",
+            "fa": "چه چیزی باعث شد خانه را بفروشی؟",
+            "tile": 25
+          },
+          "rule": "What made + person + base verb."
+        },
+        {
+          "title": "تعجب از نتیجه",
+          "left": {
+            "en": "Whatever made you break up?",
+            "fa": "چه چیزی باعث شد جدا شوید؟",
+            "tile": 7
+          },
+          "right": {
+            "en": "Whatever made you let me down?",
+            "fa": "چه چیزی باعث شد ناامیدم کنی؟",
+            "tile": 9
+          },
+          "rule": "Whatever made…? = چه چیزی بالاخره باعث شد…؟"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "خلاصه یا کنارگذاشتن موضوع؟",
+      "subtitle": "هر دو گفت‌وگو را کوتاه می‌کنند، اما کارکردشان فرق دارد.",
+      "comparisons": [
+        {
+          "title": "گفتن نتیجه",
+          "left": {
+            "en": "To cut a long story short, I resigned.",
+            "fa": "خلاصه بگویم، استعفا دادم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "What it boils down to is I changed jobs.",
+            "fa": "خلاصه اینکه کارم را عوض کردم.",
+            "tile": 2
+          },
+          "rule": "هر دو اصل نتیجه را می‌گویند."
+        },
+        {
+          "title": "پایان‌دادن بحث",
+          "left": {
+            "en": "Let’s drop the subject.",
+            "fa": "بگذریم از موضوع.",
+            "tile": 13
+          },
+          "right": {
+            "en": "I don’t want to bore you with details.",
+            "fa": "نمی‌خواهم با جزئیات خسته‌ات کنم.",
+            "tile": 14
+          },
+          "rule": "drop the subject پایان بحث؛ bore with details علت کوتاه‌کردن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دو دوست پس از مدت‌ها",
+      "subtitle": "یکی از دوست قدیمی می‌پرسد چرا برنامهٔ تحصیلش عوض شده.",
+      "cards": [
+        {
+          "en": "Last time I saw you, you were planning to study law.",
+          "fa": "دفعهٔ قبل که دیدمت قصد داشتی حقوق بخوانی.",
+          "tile": 16
+        },
+        {
+          "en": "What made it happen?",
+          "fa": "چه چیزی باعثش شد؟",
+          "tile": 0
+        },
+        {
+          "en": "As it turned out, I chose medicine instead.",
+          "fa": "دست بر قضا، به‌جایش پزشکی انتخاب کردم.",
+          "tile": 22
+        },
+        {
+          "en": "To cut a long story short, it wasn’t for me.",
+          "fa": "خلاصه بگویم، مناسبم نبود.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پایان یک نامزدی",
+      "subtitle": "فردی توضیح می‌دهد چرا تصمیمش را تغییر داده است.",
+      "cards": [
+        {
+          "en": "If I remember correctly, you were going to propose.",
+          "fa": "اگر درست یادم باشد، قصد داشتی خواستگاری کنی.",
+          "tile": 23
+        },
+        {
+          "en": "Whatever made you change your mind?",
+          "fa": "چه چیزی باعث شد نظرت را عوض کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "What it boils down to is we weren’t on the same wavelength.",
+          "fa": "خلاصه اینکه هم‌فکر نبودیم.",
+          "tile": 11
+        },
+        {
+          "en": "It’s a long story. Let’s drop the subject.",
+          "fa": "داستانش طولانی است. بگذریم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · علت و نتیجه",
+      "formulas": [
+        [
+          {
+            "text": "What made you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[change your mind]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What it boils down to is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[I decided instead]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[should have told]",
+            "tone": "variable"
+          },
+          {
+            "text": " me.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "as it turned out",
+        "change my mind",
+        "boil down to",
+        "cut a long story short",
+        "let down",
+        "go bankrupt"
+      ],
+      "exercises": [
+        {
+          "prompt": "What made you ___ the house?",
+          "answer": "sell",
+          "fa": "چه چیزی باعث شد خانه را بفروشی؟"
+        },
+        {
+          "prompt": "I decided ___ study medicine.",
+          "answer": "to",
+          "fa": "تصمیم گرفتم پزشکی بخوانم."
+        },
+        {
+          "prompt": "You should ___ told me.",
+          "answer": "have",
+          "fa": "باید به من می‌گفتی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه چیزی باعث شد نظرت را عوض کنی؟",
+          "answer": "What made you change your mind?"
+        },
+        {
+          "fa": "خلاصه بگویم، استعفا دادم.",
+          "answer": "To cut a long story short, I resigned."
+        },
+        {
+          "fa": "باید درباره‌اش به من می‌گفتی.",
+          "answer": "You should have told me about it."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دفعهٔ قبل قصد داشتی شرکتت را گسترش بدهی.",
+          "answer": "Last time I saw you, you were planning to expand your company."
+        },
+        {
+          "fa": "دست بر قضا، نظرم عوض شد.",
+          "answer": "As it turned out, I changed my mind."
+        },
+        {
+          "fa": "داستانش طولانی است، بگذریم.",
+          "answer": "It’s a long story; let’s drop the subject."
+        }
+      ]
+    }
+  ]
+}
