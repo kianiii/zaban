@@ -1,0 +1,1337 @@
+{
+  "lessonId": 10,
+  "title": "Here’s your key · بفرمایید، این هم کلیدتان",
+  "atlas": {
+    "path": "/infographics/10-atlas.webp",
+    "columns": 6,
+    "rows": 7
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مکان را با خانه یا هتل معرفی کن",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "This is a nice ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[flat / hotel / room].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "این یک آپارتمان / هتل / اتاق خوب است.",
+      "use": "This is برای معرفی چیزی که نشان می‌دهی به کار می‌رود؛ nice صفت پیش از اسم است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "This is a nice ",
+              "tone": "fixed"
+            },
+            {
+              "text": "flat.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "این آپارتمان خوبی است."
+        },
+        {
+          "parts": [
+            {
+              "text": "This is a nice ",
+              "tone": "fixed"
+            },
+            {
+              "text": "hotel.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "این هتل خوبی است."
+        },
+        {
+          "parts": [
+            {
+              "text": "This is a nice ",
+              "tone": "fixed"
+            },
+            {
+              "text": "room.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "این اتاق خوبی است."
+        }
+      ],
+      "swap": "پس از nice یک اسم مفرد بگذار.",
+      "mistake": {
+        "wrong": "This is nice flat.",
+        "right": "This is a nice flat.",
+        "note": "پیش از اسم مفرد قابل‌شمارش، a لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چیزی را به کسی بده",
+      "tile": 38,
+      "formula": [
+        {
+          "text": "Here you are. / Here’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your item].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "بفرمایید؛ این هم ... شما.",
+      "use": "Here you are هنگام تحویل دادن چیزی است؛ Here’s + اسم برای نشان دادن یا تحویل وسیله می‌آید. Here you go نیز محاوره‌ای است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Here’s your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "key.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بفرمایید، این هم کلیدتان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here’s the ",
+              "tone": "fixed"
+            },
+            {
+              "text": "menu.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بفرمایید، این هم منو."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "go.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بفرمایید."
+        }
+      ],
+      "swap": "برای وسیلهٔ متعلق به مخاطب، your را پیش از اسم بگذار.",
+      "mistake": {
+        "wrong": "Here is you key.",
+        "right": "Here is your key.",
+        "note": "your صفت ملکی پیش از اسم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود یک وسیله یا اتاق را بگو",
+      "tile": 6,
+      "formula": [
+        {
+          "text": "There is a ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[room / item] [place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "یک ... در ... هست.",
+      "use": "There is برای اسم مفرد است. در فهرست، a را با هر اسم مفرد تکرار کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "living room.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "یک اتاق نشیمن هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "kitchen.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "یک آشپزخانه هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "bedroom and a bathroom.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "یک اتاق خواب و یک حمام هست."
+        }
+      ],
+      "swap": "اسم مفرد و مکان را جایگزین کن؛ bathroom و toilet دو فضا/وسیلهٔ متفاوت‌اند.",
+      "mistake": {
+        "wrong": "There are a kitchen.",
+        "right": "There is a kitchen.",
+        "note": "kitchen مفرد است؛ پس There is می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود یک وسیله را سؤال کن",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "Is there a ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[singular item / place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا یک ... هست؟",
+      "use": "برای پرسش دربارهٔ یک اسم مفرد، Is there a ...? به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "balcony?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بالکن هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "telephone in the kitchen?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "تلفنی در آشپزخانه هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "fridge in the kitchen?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "یخچالی در آشپزخانه هست؟"
+        }
+      ],
+      "swap": "پیش از پاسخ مثبت بگو Yes, there is؛ پاسخ منفی No, there isn’t.",
+      "mistake": {
+        "wrong": "Are there a balcony?",
+        "right": "Is there a balcony?",
+        "note": "balcony مفرد است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نبودن یک وسیله را بگو",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "There isn’t a ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[singular item] [place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "یک ... در ... نیست.",
+      "use": "There isn’t کوتاه‌شدهٔ There is not است و برای اسم مفرد می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There isn’t a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "telephone here.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اینجا تلفنی نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There isn’t a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "TV in the room.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "در اتاق تلویزیونی نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There isn’t a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "balcony in the bedroom.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "در اتاق خواب بالکنی نیست."
+        }
+      ],
+      "swap": "برای پاسخ کوتاه بگو No, there isn’t.",
+      "mistake": {
+        "wrong": "There aren’t a TV here.",
+        "right": "There isn’t a TV here.",
+        "note": "TV مفرد است و There isn’t می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود چند وسیله را بگو",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "There are some ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[plural items] [place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "چند ... در ... هست.",
+      "use": "There are some در جملهٔ مثبت با اسم قابل‌شمارش جمع می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There are some ",
+              "tone": "fixed"
+            },
+            {
+              "text": "cupboards in the kitchen.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند کابینت در آشپزخانه هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some ",
+              "tone": "fixed"
+            },
+            {
+              "text": "plates in the kitchen.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند بشقاب در آشپزخانه هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some ",
+              "tone": "fixed"
+            },
+            {
+              "text": "chairs in the living room.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند صندلی در اتاق نشیمن هست."
+        }
+      ],
+      "swap": "جمع اسم را با مکان همراه کن؛ cupboard و cabinet دو نام منطقه‌ای‌اند.",
+      "mistake": {
+        "wrong": "There is some cupboards under the sink.",
+        "right": "There are some cupboards under the sink.",
+        "note": "cupboards جمع است؛ there are می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس آیا چند وسیله هست",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "Are there any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[plural items] [place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... در ... هست؟",
+      "use": "برای سؤال دربارهٔ چند چیز از Are there any + اسم جمع استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are there any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "cupboards in the kitchen?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "کابینتی در آشپزخانه هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "plates in the cupboards?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بشقابی در کابینت‌ها هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "chairs in here?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اینجا صندلی هست؟"
+        }
+      ],
+      "swap": "در پاسخ منفی از No, there aren’t استفاده کن.",
+      "mistake": {
+        "wrong": "Are there any plate in the cupboard?",
+        "right": "Are there any plates in the cupboards?",
+        "note": "پس از any در این پرسش اسم جمع می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نبودن چند وسیله را بگو",
+      "tile": 20,
+      "formula": [
+        {
+          "text": "There aren’t any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[plural items] [place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "هیچ ... در ... نیست.",
+      "use": "There aren’t any برای نفی اسم‌های قابل‌شمارش جمع است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There aren’t any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "glasses.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "لیوانی نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There aren’t any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "chairs here.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اینجا صندلی‌ای نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There aren’t any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "chairs in the living room.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "در اتاق نشیمن صندلی‌ای نیست."
+        }
+      ],
+      "swap": "برای اسم مفرد بگو There isn’t a ...",
+      "mistake": {
+        "wrong": "There isn’t any chairs here.",
+        "right": "There aren’t any chairs here.",
+        "note": "chairs جمع است؛ پس aren’t به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان را با زیر و بالای چیزی بگو",
+      "tile": 33,
+      "formula": [
+        {
+          "text": "There are some cupboards ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[under / over] the sink.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "چند کابینت زیر / بالای سینک هست.",
+      "use": "under یعنی زیر و over یعنی بالای چیزی. in برای داخل و on برای روی سطح است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There are some cupboards ",
+              "tone": "fixed"
+            },
+            {
+              "text": "under the sink.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند کابینت زیر سینک هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some cupboards ",
+              "tone": "fixed"
+            },
+            {
+              "text": "over the sink.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند کابینت بالای سینک هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some spoons ",
+              "tone": "fixed"
+            },
+            {
+              "text": "on the table.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند قاشق روی میز هست."
+        }
+      ],
+      "swap": "مکان را دقیق کن: in the cupboards، under/over the sink، on the table.",
+      "mistake": {
+        "wrong": "There are cupboards under sink.",
+        "right": "There are cupboards under the sink.",
+        "note": "پیش از sink مفرد the می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان یا نزدیک‌ترین جا را بپرس",
+      "tile": 35,
+      "formula": [
+        {
+          "text": "Where is the ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "... کجاست؟",
+      "use": "برای پرسیدن مکان با Where is the ...? شروع کن؛ nearest یعنی نزدیک‌ترین.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where is the ",
+              "tone": "fixed"
+            },
+            {
+              "text": "toilet?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دستشویی کجاست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where is the ",
+              "tone": "fixed"
+            },
+            {
+              "text": "hotel?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "هتل کجاست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where is the nearest ",
+              "tone": "fixed"
+            },
+            {
+              "text": "supermarket?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نزدیک‌ترین سوپرمارکت کجاست؟"
+        }
+      ],
+      "swap": "پس از Where is the، اسم مکان را بیاور. The John اصطلاح محاوره‌ای آمریکایی برای دستشویی است.",
+      "mistake": {
+        "wrong": "Where the hotel is?",
+        "right": "Where is the hotel?",
+        "note": "در پرسش مستقیم is پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اندازه را توصیف کن",
+      "tile": 27,
+      "formula": [
+        {
+          "text": "It is very ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[small / large / big].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "خیلی کوچک / بزرگ است.",
+      "use": "very شدت صفت را بالا می‌برد. در پاسخ متعادل، It isn’t very large but... یعنی خیلی بزرگ نیست، اما...",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It is very ",
+              "tone": "fixed"
+            },
+            {
+              "text": "small.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "خیلی کوچک است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It is very ",
+              "tone": "fixed"
+            },
+            {
+              "text": "large.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "خیلی بزرگ است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It isn’t very ",
+              "tone": "fixed"
+            },
+            {
+              "text": "large, but it has a kitchen.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "خیلی بزرگ نیست، اما آشپزخانه دارد."
+        }
+      ],
+      "swap": "برای منفی از isn’t استفاده کن؛ large و big هر دو بزرگ هستند.",
+      "mistake": {
+        "wrong": "It very small.",
+        "right": "It is very small.",
+        "note": "در جملهٔ خبری صفت به فعل be نیاز دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اقامت و معرفی مکان",
+      "subtitle": "نام اقامتگاه و فضاهای اصلی را بشناس.",
+      "cards": [
+        {
+          "en": "flat",
+          "fa": "آپارتمان؛ مسکن (UK)",
+          "tile": 0
+        },
+        {
+          "en": "apartment",
+          "fa": "آپارتمان (US)",
+          "tile": 1
+        },
+        {
+          "en": "housing agency",
+          "fa": "بنگاه؛ مشاور املاک",
+          "tile": 2
+        },
+        {
+          "en": "hotel",
+          "fa": "هتل",
+          "tile": 3
+        },
+        {
+          "en": "room",
+          "fa": "اتاق",
+          "tile": 4
+        },
+        {
+          "en": "living room",
+          "fa": "اتاق نشیمن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اتاق‌ها و طرح خانه",
+      "subtitle": "از plan برای نقشهٔ خانه و map برای نقشهٔ جغرافیایی استفاده کن.",
+      "cards": [
+        {
+          "en": "kitchen",
+          "fa": "آشپزخانه",
+          "tile": 8
+        },
+        {
+          "en": "bedroom",
+          "fa": "اتاق خواب",
+          "tile": 9
+        },
+        {
+          "en": "bathroom",
+          "fa": "حمام",
+          "tile": 10
+        },
+        {
+          "en": "toilet",
+          "fa": "دستشویی",
+          "tile": 11,
+          "note": "The John اصطلاح محاوره‌ای آمریکایی برای دستشویی است."
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حمام، بالکن و نقشه",
+      "subtitle": "از plan برای نقشهٔ خانه و map برای نقشهٔ جغرافیایی استفاده کن.",
+      "cards": [
+        {
+          "en": "balcony",
+          "fa": "بالکن",
+          "tile": 12
+        },
+        {
+          "en": "plan",
+          "fa": "نقشهٔ خانه؛ طرح",
+          "tile": 6
+        },
+        {
+          "en": "map",
+          "fa": "نقشهٔ جغرافیایی",
+          "tile": 31
+        },
+        {
+          "en": "classroom",
+          "fa": "کلاس درس",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل و تحویل دادن",
+      "subtitle": "Here’s your ... را هنگام تحویل وسیله به کار ببر.",
+      "cards": [
+        {
+          "en": "key",
+          "fa": "کلید",
+          "tile": 5
+        },
+        {
+          "en": "passport",
+          "fa": "گذرنامه",
+          "tile": 23
+        },
+        {
+          "en": "ring",
+          "fa": "انگشتر؛ حلقه",
+          "tile": 22
+        },
+        {
+          "en": "wallet",
+          "fa": "کیف پول",
+          "tile": 24
+        },
+        {
+          "en": "case / suitcase",
+          "fa": "چمدان",
+          "tile": 25
+        },
+        {
+          "en": "menu",
+          "fa": "منو",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل آشپزخانه",
+      "subtitle": "اسم مفرد با a می‌آید؛ برای چند وسیله از some و جمع استفاده کن.",
+      "cards": [
+        {
+          "en": "fridge",
+          "fa": "یخچال",
+          "tile": 14
+        },
+        {
+          "en": "cooker",
+          "fa": "اجاق گاز",
+          "tile": 15
+        },
+        {
+          "en": "cupboard / cabinet",
+          "fa": "کابینت",
+          "tile": 16,
+          "note": "cupboard رایج در UK؛ cabinet در US"
+        },
+        {
+          "en": "sink",
+          "fa": "سینک ظرف‌شویی",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل خانه",
+      "subtitle": "اسم مفرد با a می‌آید؛ برای چند وسیله از some و جمع استفاده کن.",
+      "cards": [
+        {
+          "en": "plate",
+          "fa": "بشقاب",
+          "tile": 18
+        },
+        {
+          "en": "telephone",
+          "fa": "تلفن",
+          "tile": 13
+        },
+        {
+          "en": "TV",
+          "fa": "تلویزیون",
+          "tile": 40
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اندازه و واژه‌های تکمیلی",
+      "subtitle": "large و big هر دو به معنی بزرگ هستند؛ twice یعنی دو بار.",
+      "cards": [
+        {
+          "en": "small",
+          "fa": "کوچک",
+          "tile": 27
+        },
+        {
+          "en": "large",
+          "fa": "بزرگ؛ وسیع",
+          "tile": 28
+        },
+        {
+          "en": "big",
+          "fa": "بزرگ",
+          "tile": 29
+        },
+        {
+          "en": "twice",
+          "fa": "دو بار",
+          "tile": 30
+        },
+        {
+          "en": "here you are",
+          "fa": "بفرمایید؛ این هم",
+          "tile": 38
+        },
+        {
+          "en": "Here you go",
+          "fa": "بفرمایید (محاوره‌ای)",
+          "tile": 38
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Plan و map",
+      "subtitle": "هر دو نقشه‌اند اما چیزهای متفاوتی نشان می‌دهند.",
+      "comparisons": [
+        {
+          "title": "نقشهٔ خانه و نقشهٔ جغرافیایی",
+          "left": {
+            "en": "plan",
+            "fa": "طرح یا نقشهٔ خانه",
+            "tile": 6
+          },
+          "right": {
+            "en": "map",
+            "fa": "نقشهٔ مکان‌ها",
+            "tile": 31
+          },
+          "rule": "Here’s the plan = این هم نقشهٔ خانه؛ map برای نقشهٔ جغرافیایی است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Cupboard و cabinet",
+      "subtitle": "دو نام منطقه‌ای برای محل نگهداری ظرف‌ها.",
+      "comparisons": [
+        {
+          "title": "British English و American English",
+          "left": {
+            "en": "cupboard",
+            "fa": "رایج در بریتانیا",
+            "tile": 16
+          },
+          "right": {
+            "en": "cabinet",
+            "fa": "رایج در آمریکا",
+            "tile": 16
+          },
+          "rule": "هر دو کابینت یا قفسهٔ نگهداری وسایل آشپزخانه هستند."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های آماده · تحویل وسیله",
+      "subtitle": "به زمان تحویل و ساختار اسم دقت کن.",
+      "cards": [
+        {
+          "en": "Here you are.",
+          "fa": "بفرمایید.",
+          "tile": 38
+        },
+        {
+          "en": "Here’s your key.",
+          "fa": "بفرمایید، این هم کلیدتان.",
+          "tile": 5
+        },
+        {
+          "en": "Here’s your passport.",
+          "fa": "بفرمایید، این هم گذرنامه‌تان.",
+          "tile": 23
+        },
+        {
+          "en": "Here’s your wallet.",
+          "fa": "بفرمایید، این هم کیف پولتان.",
+          "tile": 24
+        },
+        {
+          "en": "Here’s your case.",
+          "fa": "بفرمایید، این هم چمدانتان.",
+          "tile": 25
+        },
+        {
+          "en": "Here you go.",
+          "fa": "بفرمایید.",
+          "tile": 38
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های آماده · فضا و اندازه",
+      "subtitle": "مکان، وسیله و اندازه را در جملهٔ کامل به کار ببر.",
+      "cards": [
+        {
+          "en": "a living room, a kitchen, a bedroom",
+          "fa": "اتاق نشیمن، آشپزخانه، اتاق خواب",
+          "tile": 7
+        },
+        {
+          "en": "There is a cooker and a fridge.",
+          "fa": "اجاق گاز و یخچال هست.",
+          "tile": 15
+        },
+        {
+          "en": "There are some cupboards under the sink.",
+          "fa": "چند کابینت زیر سینک هست.",
+          "tile": 16
+        },
+        {
+          "en": "There are some plates in the cupboards.",
+          "fa": "چند بشقاب در کابینت‌ها هست.",
+          "tile": 18
+        },
+        {
+          "en": "It isn’t very large.",
+          "fa": "خیلی بزرگ نیست.",
+          "tile": 28
+        },
+        {
+          "en": "There is a balcony.",
+          "fa": "بالکن هست.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازدید از خانه · معرفی",
+      "subtitle": "گفت‌وگو را اجرا کن؛ یک نفر خانه را نشان می‌دهد و دیگری دربارهٔ امکانات می‌پرسد.",
+      "cards": [
+        {
+          "en": "A: This is a nice flat, Mrs. Welkins. Here’s the plan.",
+          "fa": "خانم ولکینز، این آپارتمان خوبی است. این هم نقشه.",
+          "tile": 0
+        },
+        {
+          "en": "A: This is a living room, a kitchen, a bedroom, a bathroom and a toilet.",
+          "fa": "اینجا اتاق نشیمن، آشپزخانه، اتاق خواب، حمام و دستشویی است.",
+          "tile": 7
+        },
+        {
+          "en": "B: Is there a balcony in the bedroom?",
+          "fa": "در اتاق خواب بالکن هست؟",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازدید از خانه · امکانات",
+      "subtitle": "گفت‌وگو را اجرا کن؛ یک نفر خانه را نشان می‌دهد و دیگری دربارهٔ امکانات می‌پرسد.",
+      "cards": [
+        {
+          "en": "A: No, there is a balcony in the kitchen.",
+          "fa": "نه، در آشپزخانه بالکن هست.",
+          "tile": 12
+        },
+        {
+          "en": "B: Is there a telephone in the kitchen?",
+          "fa": "تلفنی در آشپزخانه هست؟",
+          "tile": 13
+        },
+        {
+          "en": "A: No, there isn’t a telephone. Here’s the kitchen.",
+          "fa": "نه، تلفنی نیست. این هم آشپزخانه.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازدید از خانه · بخش دوم",
+      "subtitle": "دربارهٔ اندازه، کابینت‌ها و صندلی‌ها گفت‌وگو کن.",
+      "cards": [
+        {
+          "en": "B: It’s very small.",
+          "fa": "خیلی کوچک است.",
+          "tile": 27
+        },
+        {
+          "en": "A: It isn’t very large, but there is a cooker and a fridge.",
+          "fa": "خیلی بزرگ نیست، اما اجاق و یخچال هست.",
+          "tile": 15
+        },
+        {
+          "en": "A: There are some cupboards under the sink.",
+          "fa": "چند کابینت زیر سینک هست.",
+          "tile": 16
+        },
+        {
+          "en": "B: Are there any plates?",
+          "fa": "بشقابی هست؟",
+          "tile": 18
+        },
+        {
+          "en": "A: Yes, there are. Are there any chairs in here?",
+          "fa": "بله. اینجا صندلی هست؟",
+          "tile": 19
+        },
+        {
+          "en": "B: No, there aren’t, but there are some in the living room.",
+          "fa": "نه، اما چند تا در اتاق نشیمن هست.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در خانه · وسایل و نشانی",
+      "subtitle": "پاسخ کوتاه را با سؤال کامل تمرین کن.",
+      "cards": [
+        {
+          "en": "A: There aren’t any glasses.",
+          "fa": "هیچ لیوانی نیست.",
+          "tile": 20
+        },
+        {
+          "en": "B: Yes, there are some in the cupboards.",
+          "fa": "چرا، چند لیوان در کابینت‌ها هست.",
+          "tile": 16
+        },
+        {
+          "en": "A: Where is the toilet?",
+          "fa": "دستشویی کجاست؟",
+          "tile": 11
+        },
+        {
+          "en": "B: It’s near the kitchen.",
+          "fa": "نزدیک آشپزخانه است.",
+          "tile": 35
+        },
+        {
+          "en": "A: Is there a TV here?",
+          "fa": "اینجا تلویزیون هست؟",
+          "tile": 40
+        },
+        {
+          "en": "B: No, there isn’t.",
+          "fa": "نه، نیست.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · Easy come, easy go",
+      "subtitle": "وقتی چیزی آسان به دست بیاید و آسان هم از دست برود، این ضرب‌المثل را می‌گویند.",
+      "cards": [
+        {
+          "en": "Easy come, easy go.",
+          "fa": "بادآورده را باد می‌برد.",
+          "tile": 40
+        },
+        {
+          "en": "Something gained easily may be lost easily.",
+          "fa": "چیزی که آسان به دست آید ممکن است آسان از دست برود.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · There is / There are",
+      "formulas": [
+        [
+          {
+            "text": "There is a ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[singular noun].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "There isn’t a ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[singular noun].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "There are some ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural nouns].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "Are there any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural nouns]?",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "There aren’t any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural nouns].",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "living room",
+        "balcony",
+        "telephone",
+        "fridge",
+        "cooker",
+        "cupboard",
+        "sink",
+        "plate",
+        "chair",
+        "glasses"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ there a balcony?",
+          "answer": "Is",
+          "fa": "بالکن هست؟"
+        },
+        {
+          "prompt": "There ___ some cupboards under the sink.",
+          "answer": "are",
+          "fa": "چند کابینت زیر سینک هست."
+        },
+        {
+          "prompt": "There aren’t ___ glasses.",
+          "answer": "any",
+          "fa": "هیچ لیوانی نیست."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فارسی به انگلیسی",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بفرمایید، این هم کلیدتان.",
+          "answer": "Here’s your key."
+        },
+        {
+          "fa": "آیا اجاقی در آشپزخانه هست؟",
+          "answer": "Is there a cooker in the kitchen?"
+        },
+        {
+          "fa": "هیچ صندلی‌ای اینجا نیست.",
+          "answer": "There aren’t any chairs here."
+        },
+        {
+          "fa": "نزدیک‌ترین هتل کجاست؟",
+          "answer": "Where is the nearest hotel?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بفرمایید · برنامه، حلقه و منو",
+      "subtitle": "برای رساندن یا نشان دادن وسیله از Here’s و Here you go استفاده کن.",
+      "cards": [
+        {
+          "en": "Here’s the plan.",
+          "fa": "بفرمایید، این هم نقشهٔ خانه.",
+          "tile": 6
+        },
+        {
+          "en": "Here’s your ring.",
+          "fa": "بفرمایید، این هم انگشترتان.",
+          "tile": 22
+        },
+        {
+          "en": "Here’s the menu.",
+          "fa": "بفرمایید، این هم منو.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اندازه و کلاس",
+      "subtitle": "اندازه را با صفت و ظرفیت اتاق را با seats بیان کن.",
+      "cards": [
+        {
+          "en": "It isn’t very small.",
+          "fa": "خیلی کوچک نیست.",
+          "tile": 27
+        },
+        {
+          "en": "It isn’t very large, but there are some seats in the classroom.",
+          "fa": "خیلی بزرگ نیست، اما چند جای نشستن در کلاس هست.",
+          "tile": 19
+        },
+        {
+          "en": "Here is your classroom.",
+          "fa": "بفرمایید، این هم کلاس درس شما.",
+          "tile": 0
+        }
+      ]
+    }
+  ]
+}
