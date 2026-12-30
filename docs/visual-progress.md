@@ -30,3 +30,4 @@
 | ۲۴ | مالکیت · دارایی، زندگی و شخصیت | [پیش‌نمایش](previews/overview-24.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-24.png) |
 | ۲۵ | مرور · مالکیت، درخواست و برنامه | [پیش‌نمایش](previews/overview-25.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-25.png) |
 | ۲۶ | گمرک · گذرنامه و اظهار کالا | [پیش‌نمایش](previews/overview-26.png) | [۲۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-26.png) |
+| ۲۷ | فروشگاه · نمایش، قیمت و انتخاب | [پیش‌نمایش](previews/overview-27.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-27.png) |
