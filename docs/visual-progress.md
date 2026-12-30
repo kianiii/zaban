@@ -122,3 +122,4 @@
 | ۱۱۶ | برداشت، اطمینان و آینده · Somehow I thought | [پیش‌نمایش](previews/overview-116.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-116.png) |
 | ۱۱۷ | حال‌پرسی و بهبود · Are you all right? | [پیش‌نمایش](previews/overview-117.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-117.png) |
 | ۱۱۸ | پیشنهاد کمک و پاسخ · Can I do anything to help? | [پیش‌نمایش](previews/overview-118.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-118.png) |
+| ۱۱۹ | خاطره، قول و ناامیدی · remember doing | [پیش‌نمایش](previews/overview-119.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-119.png) |
