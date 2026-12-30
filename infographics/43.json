@@ -1,0 +1,637 @@
+{
+  "lessonId": 43,
+  "title": "حال ساده و آینده · عادت و برنامه",
+  "atlas": {
+    "path": "/infographics/43-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "عادت آخر هفته را بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " do [at weekends]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آخر هفته‌ها معمولاً چه کار می‌کند؟",
+      "use": "حال ساده دربارهٔ عادت؛ at weekends و on Fridays نشانه‌های تکرار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What do you do at weekends?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آخر هفته‌ها چه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What do you do on Fridays?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جمعه‌ها چه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What does your father do every night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت هر شب چه کار می‌کند؟"
+        }
+      ],
+      "swap": "do با جمع و I/you؛ does با he/she.",
+      "mistake": {
+        "wrong": "What does your father does?",
+        "right": "What does your father do?",
+        "note": "پس از does، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برنامهٔ امشب یا تعطیلات را بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] doing [tonight / this weekend]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امشب / این آخر هفته چه برنامه‌ای دارد؟",
+      "use": "حال استمراری برای برنامهٔ مشخص در آینده؛ زمان آینده را اضافه کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you doing this weekend?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این آخر هفته چه برنامه‌ای داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your husband doing tonight?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شوهرت امشب چه برنامه‌ای دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where is your father going this summer?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت این تابستان کجا می‌رود؟"
+        }
+      ],
+      "swap": "tonight / this weekend / this summer.",
+      "mistake": {
+        "wrong": "What you are doing this weekend?",
+        "right": "What are you doing this weekend?",
+        "note": "be در سؤال پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ قصد آینده بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What / When ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] gonna [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کار / کی قصد دارد ...؟",
+      "use": "gonna شکل محاوره‌ای going to؛ قصد آینده را می‌پرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you gonna do tomorrow?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فردا قصد داری چه کار کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When are you gonna call your mother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌خواهی به مادرت زنگ بزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your father gonna do tonight?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت امشب قصد دارد چه کار کند؟"
+        }
+      ],
+      "swap": "gonna + فعل پایه.",
+      "mistake": {
+        "wrong": "When you gonna call?",
+        "right": "When are you gonna call?",
+        "note": "در سؤال be را پیش از فاعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عادت را از برنامهٔ این دوره جدا کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Simple present: every year]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [Present continuous: this year].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر سال ... / امسال ...",
+      "use": "حال ساده برای عادت؛ حال استمراری برای برنامهٔ مشخص این هفته/سال.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I buy a ring for her every year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر سال برایش حلقه می‌خرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am buying a ring for her this year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امسال برایش حلقه می‌خرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My husband invites you every week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شوهرم هر هفته دعوتت می‌کند."
+        }
+      ],
+      "swap": "every year عادت؛ this year برنامهٔ جاری.",
+      "mistake": {
+        "wrong": "I am buy a ring every year.",
+        "right": "I buy a ring every year.",
+        "note": "عادت تکراری با حال ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روزهای هفته و زمان را درست وصل کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[on Fridays]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [at weekends] / [this Friday].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "جمعه‌ها / آخر هفته‌ها / این جمعه.",
+      "use": "on با روز مشخص یا جمع روز؛ at weekends برای آخر هفته به‌طور کلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What do you do on Fridays?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جمعه‌ها چه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What do you do at weekends?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آخر هفته‌ها چه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are you doing this Friday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این جمعه چه برنامه‌ای داری؟"
+        }
+      ],
+      "swap": "every Friday/on Fridays برای عادت؛ this Friday برای این نوبت.",
+      "mistake": {
+        "wrong": "in Friday",
+        "right": "on Friday",
+        "note": "روزهای هفته با on می‌آیند."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "عبارت‌های زمان",
+      "subtitle": "عادت را از برنامهٔ مشخص تشخیص بده.",
+      "cards": [
+        {
+          "en": "at weekends",
+          "fa": "آخر هفته‌ها",
+          "tile": 5
+        },
+        {
+          "en": "on Fridays",
+          "fa": "جمعه‌ها",
+          "tile": 6
+        },
+        {
+          "en": "every night",
+          "fa": "هر شب",
+          "tile": 7
+        },
+        {
+          "en": "this weekend",
+          "fa": "این آخر هفته",
+          "tile": 8
+        },
+        {
+          "en": "tonight",
+          "fa": "امشب",
+          "tile": 9
+        },
+        {
+          "en": "this summer",
+          "fa": "این تابستان",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و کارها",
+      "subtitle": "فعل‌های رایج برای وقت‌گذرانی و برنامه‌ریزی.",
+      "cards": [
+        {
+          "en": "visit my mother",
+          "fa": "به مادرم سر زدن",
+          "tile": 11
+        },
+        {
+          "en": "invite someone",
+          "fa": "کسی را دعوت کردن",
+          "tile": 12
+        },
+        {
+          "en": "buy a ring",
+          "fa": "حلقه خریدن",
+          "tile": 13
+        },
+        {
+          "en": "go to Manchester",
+          "fa": "به منچستر رفتن",
+          "tile": 14
+        },
+        {
+          "en": "cancel a meeting",
+          "fa": "جلسه را لغو کردن",
+          "tile": 15
+        },
+        {
+          "en": "call your mother",
+          "fa": "به مادرت زنگ زدن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سه جور زمان آینده و عادت",
+      "subtitle": "یک کار را با قصد، برنامه یا عادت بیان کن.",
+      "cards": [
+        {
+          "en": "gonna buy a ring this year",
+          "fa": "قصد خرید حلقه امسال",
+          "tile": 13
+        },
+        {
+          "en": "buying a ring this year",
+          "fa": "امسال حلقه خریدن",
+          "tile": 13
+        },
+        {
+          "en": "buy a ring every year",
+          "fa": "هر سال حلقه خریدن",
+          "tile": 13
+        },
+        {
+          "en": "gonna visit her tonight",
+          "fa": "قصد دیدن او امشب",
+          "tile": 11
+        },
+        {
+          "en": "visiting her tonight",
+          "fa": "امشب به دیدارش رفتن",
+          "tile": 11
+        },
+        {
+          "en": "visit her every night",
+          "fa": "هر شب به دیدارش رفتن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · عادت هفتگی",
+      "subtitle": "عبارت زمان فعل مناسب را نشان می‌دهد.",
+      "comparisons": [
+        {
+          "title": "عادت هفتگی",
+          "left": {
+            "en": "What do you do at weekends?",
+            "fa": "آخر هفته‌ها چه می‌کنی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "What does your father do every night?",
+            "fa": "پدرت هر شب چه می‌کند؟",
+            "tile": 0
+          },
+          "rule": "حال ساده برای عادت."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · برنامهٔ مشخص",
+      "subtitle": "عبارت زمان فعل مناسب را نشان می‌دهد.",
+      "comparisons": [
+        {
+          "title": "برنامهٔ مشخص",
+          "left": {
+            "en": "What are you doing this weekend?",
+            "fa": "این آخر هفته چه برنامه‌ای داری؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "When are you calling your mother?",
+            "fa": "کی به مادرت زنگ می‌زنی؟",
+            "tile": 1
+          },
+          "rule": "حال استمراری برای برنامهٔ قطعی."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قصد",
+      "subtitle": "عبارت زمان فعل مناسب را نشان می‌دهد.",
+      "comparisons": [
+        {
+          "title": "قصد",
+          "left": {
+            "en": "What are you gonna do tomorrow?",
+            "fa": "فردا قصد داری چه کار کنی؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "When are you gonna call?",
+            "fa": "کی قصد داری زنگ بزنی؟",
+            "tile": 2
+          },
+          "rule": "going to/gonna برای قصد آینده."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامهٔ هفته و آخر هفته",
+      "subtitle": "عادت را کنار برنامهٔ نزدیک مقایسه کن.",
+      "cards": [
+        {
+          "en": "What do you do at weekends?",
+          "fa": "آخر هفته‌ها چه کار می‌کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "What are you doing this weekend?",
+          "fa": "این آخر هفته چه برنامه‌ای داری؟",
+          "tile": 1
+        },
+        {
+          "en": "I am visiting my mother tonight.",
+          "fa": "امشب به مادرم سر می‌زنم.",
+          "tile": 11
+        },
+        {
+          "en": "I visit my mother every night.",
+          "fa": "هر شب به مادرم سر می‌زنم.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوت و خرید",
+      "subtitle": "برنامه و عادت را در مثال‌های روزمره ببین.",
+      "cards": [
+        {
+          "en": "My husband invites you every week.",
+          "fa": "شوهرم هر هفته دعوتت می‌کند.",
+          "tile": 12
+        },
+        {
+          "en": "My husband is inviting you this week.",
+          "fa": "شوهرم این هفته دعوتت می‌کند.",
+          "tile": 12
+        },
+        {
+          "en": "I buy a ring for her every year.",
+          "fa": "هر سال برایش حلقه می‌خرم.",
+          "tile": 13
+        },
+        {
+          "en": "I am buying a ring for her this year.",
+          "fa": "امسال برایش حلقه می‌خرم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · عادت یا برنامه",
+      "formulas": [
+        [
+          {
+            "text": "What do / does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " do [every week]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What am / is / are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " doing [tonight]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What am / is / are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " gonna [do]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Simple present: every year]",
+            "tone": "variable"
+          },
+          {
+            "text": " / [Present continuous: this year].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "at weekends",
+        "on Fridays",
+        "this weekend",
+        "tonight",
+        "every year",
+        "this year"
+      ],
+      "exercises": [
+        {
+          "prompt": "What ___ you do on Fridays?",
+          "answer": "do",
+          "fa": "جمعه‌ها چه کار می‌کنی؟"
+        },
+        {
+          "prompt": "What ___ you doing tonight?",
+          "answer": "are",
+          "fa": "امشب چه برنامه‌ای داری؟"
+        },
+        {
+          "prompt": "When are you gonna ___ your mother?",
+          "answer": "call",
+          "fa": "کی می‌خواهی به مادرت زنگ بزنی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "آخر هفته‌ها چه کار می‌کنی؟",
+          "answer": "What do you do at weekends?"
+        },
+        {
+          "fa": "این آخر هفته چه برنامه‌ای داری؟",
+          "answer": "What are you doing this weekend?"
+        },
+        {
+          "fa": "هر سال برایش حلقه می‌خرم.",
+          "answer": "I buy a ring for her every year."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کی می‌خواهی به مادرت زنگ بزنی؟",
+          "answer": "When are you gonna call your mother?"
+        },
+        {
+          "fa": "شوهرم این هفته دعوتت می‌کند.",
+          "answer": "My husband is inviting you this week."
+        },
+        {
+          "fa": "پدرت هر تابستان کجا می‌رود؟",
+          "answer": "Where does your father go every summer?"
+        }
+      ]
+    }
+  ]
+}
