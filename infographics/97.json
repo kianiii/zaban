@@ -1,0 +1,781 @@
+{
+  "lessonId": 97,
+  "title": "برنامه و پیشنهاد · would like و کارهای دیگران",
+  "atlas": {
+    "path": "/infographics/97-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برنامهٔ نزدیک را با حال استمراری بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[leaving]",
+          "tone": "variable"
+        },
+        {
+          "text": " soon.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به‌زودی می‌روم.",
+      "use": "حال استمراری برای برنامه یا ترتیب مشخص آینده هم به‌کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m leaving for the north.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم می‌روم شمال."
+        },
+        {
+          "parts": [
+            {
+              "text": "When are you leaving?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌روی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother has left already.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم قبلاً رفته است."
+        }
+      ],
+      "swap": "am/is/are + ing برای برنامه؛ has left برای رفتنِ انجام‌شده.",
+      "mistake": {
+        "wrong": "When you are leaving?",
+        "right": "When are you leaving?",
+        "note": "برای سؤال، فعل be را پیش از فاعل بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با would like مؤدبانه ترجیح را بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would you like to order]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری چه سفارش بدهی؟",
+      "use": "would like از want مؤدبانه‌تر است و با اسم یا to + فعل می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you like to order?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه سفارش بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who would you like to invite?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه کسی را دعوت کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where would you like to park?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری کجا پارک کنی؟"
+        }
+      ],
+      "swap": "would like + noun / to + base verb.",
+      "mistake": {
+        "wrong": "What you would like to order?",
+        "right": "What would you like to order?",
+        "note": "در سؤال، would پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس طرف مقابل می‌خواهد تو چه‌کار کنی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[me to buy]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری برایت چه بخرم؟",
+      "use": "would like + شخص + to + فعل برای درخواست کار از شخص دیگر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you like me to buy?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری برایت چه بخرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where would you like me to park?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری کجا پارک کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When would you like me to wake you up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری کی بیدارت کنم؟"
+        }
+      ],
+      "swap": "would like + object + to + verb.",
+      "mistake": {
+        "wrong": "What would you like that I buy?",
+        "right": "What would you like me to buy?",
+        "note": "بعد از would like، مفعول و سپس to + فعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد بده کسی را جایی ببری",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[me to give you a lift]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری تو را برسانم؟",
+      "use": "Would you like me to…? برای پیشنهاد مؤدبانهٔ کمک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like me to give you a lift?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری تو را برسانم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like me to put you through?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی وصلتان کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like me to drop you off?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری پیاده‌ات کنم؟"
+        }
+      ],
+      "swap": "Would you like me to + base verb?",
+      "mistake": {
+        "wrong": "Would you like that I give you a lift?",
+        "right": "Would you like me to give you a lift?",
+        "note": "برای پیشنهاد، me را پیش از to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کجا یا با چه کسی وصل کنند",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Who would you like me to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[put through]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهی به چه کسی وصل کنم؟",
+      "use": "put someone through یعنی تماس تلفنی را به فرد یا اتاقی وصل کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you put me through to room ten?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود من را به اتاق ده وصل کنید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who would you like me to put through?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی به چه کسی وصل کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll put you through to the manager.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به مدیر وصلتان می‌کنم."
+        }
+      ],
+      "swap": "put someone through to + person/room.",
+      "mistake": {
+        "wrong": "put through me to room ten",
+        "right": "put me through to room ten",
+        "note": "ضمیر مفعولی میان put و through می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وقتی نمی‌دانی، پاسخ طبیعی بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[haven’t got any idea]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Search me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نظری ندارم. / واقعاً نمی‌دانم.",
+      "use": "search me محاوره‌ای است و یعنی نمی‌دانم؛ بافت گفت‌وگو را در نظر بگیر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got any idea.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ نظری ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Search me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً نمی‌دانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It makes no difference to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای من فرقی نمی‌کند."
+        }
+      ],
+      "swap": "Search me = I don’t know (informal).",
+      "mistake": {
+        "wrong": "I haven’t any idea of it.",
+        "right": "I haven’t got any idea.",
+        "note": "عبارت محاوره‌ای را به همین شکل به خاطر بسپار."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و رفت‌وآمد",
+      "subtitle": "زمان و مقصد رفتن را مشخص کن.",
+      "cards": [
+        {
+          "en": "leave soon",
+          "fa": "به‌زودی رفتن",
+          "tile": 0
+        },
+        {
+          "en": "go to London",
+          "fa": "به لندن رفتن",
+          "tile": 18
+        },
+        {
+          "en": "get off here",
+          "fa": "اینجا پیاده‌شدن",
+          "tile": 19
+        },
+        {
+          "en": "drop you off",
+          "fa": "پیاده‌ات کردن",
+          "tile": 23
+        },
+        {
+          "en": "give you a lift",
+          "fa": "تو را رساندن",
+          "tile": 23
+        },
+        {
+          "en": "through the woods",
+          "fa": "از میان جنگل",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قرار و انتخاب",
+      "subtitle": "بپرس طرف مقابل چه چیزی را ترجیح می‌دهد.",
+      "cards": [
+        {
+          "en": "order a steak",
+          "fa": "استیک سفارش‌دادن",
+          "tile": 1
+        },
+        {
+          "en": "invite a friend",
+          "fa": "دوستی را دعوت‌کردن",
+          "tile": 9
+        },
+        {
+          "en": "park the car",
+          "fa": "ماشین را پارک‌کردن",
+          "tile": 5
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 6
+        },
+        {
+          "en": "buy a souvenir",
+          "fa": "سوغاتی خریدن",
+          "tile": 10
+        },
+        {
+          "en": "wake up early",
+          "fa": "زود بیدارشدن",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهایی که برایت انجام می‌دهم",
+      "subtitle": "me، you و اسم‌های دیگر مفعولِ would like هستند.",
+      "cards": [
+        {
+          "en": "me to buy it",
+          "fa": "من بخرمش",
+          "tile": 10
+        },
+        {
+          "en": "me to invite her",
+          "fa": "من دعوتش کنم",
+          "tile": 9
+        },
+        {
+          "en": "me to wake you",
+          "fa": "من بیدارت کنم",
+          "tile": 14
+        },
+        {
+          "en": "me to cut your hair",
+          "fa": "من موهایت را کوتاه کنم",
+          "tile": 12
+        },
+        {
+          "en": "me to decorate here",
+          "fa": "من اینجا را تزئین کنم",
+          "tile": 3
+        },
+        {
+          "en": "me to make you happy",
+          "fa": "من خوشحالت کنم",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "What / Where / Who would you like…?",
+      "subtitle": "واژهٔ پرسشی را به درخواست مؤدبانه وصل کن.",
+      "cards": [
+        {
+          "en": "What would you like to order?",
+          "fa": "چه سفارش می‌دهی؟",
+          "tile": 1
+        },
+        {
+          "en": "Who would you like to invite?",
+          "fa": "چه کسی را دعوت می‌کنی؟",
+          "tile": 9
+        },
+        {
+          "en": "Where would you like to park?",
+          "fa": "کجا پارک می‌کنی؟",
+          "tile": 5
+        },
+        {
+          "en": "When would you like to leave?",
+          "fa": "کی می‌خواهی بروی؟",
+          "tile": 0
+        },
+        {
+          "en": "how to cut your hair",
+          "fa": "موهایت را چطور کوتاه کنیم؟",
+          "tile": 12
+        },
+        {
+          "en": "What would you like to buy?",
+          "fa": "چه می‌خواهی بخری؟",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "Would you like me to…?",
+      "subtitle": "پیشنهاد کمک را مؤدبانه بساز.",
+      "cards": [
+        {
+          "en": "me to give you a lift",
+          "fa": "تو را برسانم",
+          "tile": 23
+        },
+        {
+          "en": "me to drop you off",
+          "fa": "پیاده‌ات کنم",
+          "tile": 23
+        },
+        {
+          "en": "me to wake you up",
+          "fa": "بیدارت کنم",
+          "tile": 14
+        },
+        {
+          "en": "me to call you",
+          "fa": "بهت زنگ بزنم",
+          "tile": 8
+        },
+        {
+          "en": "me to put you through",
+          "fa": "وصلت کنم",
+          "tile": 4
+        },
+        {
+          "en": "me to bring a souvenir",
+          "fa": "سوغاتی بیاورم",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گذاشتن، رساندن و تماس",
+      "subtitle": "افعال عبارتی را با مفعول مناسب به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "put the sofa here",
+          "fa": "مبل را اینجا بگذار",
+          "tile": 7
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را بچین",
+          "tile": 6
+        },
+        {
+          "en": "put me through",
+          "fa": "من را وصل کن",
+          "tile": 4
+        },
+        {
+          "en": "drop you off",
+          "fa": "پیاده‌ات کن",
+          "tile": 23
+        },
+        {
+          "en": "give you a lift",
+          "fa": "تو را برسان",
+          "tile": 23
+        },
+        {
+          "en": "get off the bus",
+          "fa": "از اتوبوس پیاده‌شو",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "چه کسی کار را انجام می‌دهد؟",
+      "subtitle": "جایگاه فاعل و مفعول را با دقت ببین.",
+      "comparisons": [
+        {
+          "title": "خودت انجام می‌دهی",
+          "left": {
+            "en": "Where would you like to park?",
+            "fa": "کجا دوست داری پارک کنی؟",
+            "tile": 5
+          },
+          "right": {
+            "en": "How would you like to decorate?",
+            "fa": "چطور دوست داری تزئین کنی؟",
+            "tile": 3
+          },
+          "rule": "would like + to + verb"
+        },
+        {
+          "title": "از من می‌خواهی انجام بدهم",
+          "left": {
+            "en": "Where would you like me to park?",
+            "fa": "کجا دوست داری پارک کنم؟",
+            "tile": 5
+          },
+          "right": {
+            "en": "How would you like me to decorate?",
+            "fa": "چطور دوست داری من تزئین کنم؟",
+            "tile": 3
+          },
+          "rule": "would like + object + to + verb"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامهٔ رفتن",
+      "subtitle": "زمان رفتن مشخص نیست، پس نظر همراهت را می‌پرسی.",
+      "cards": [
+        {
+          "en": "When would you like to leave?",
+          "fa": "کی دوست داری بروی؟",
+          "tile": 0
+        },
+        {
+          "en": "Whenever you’d like is fine with me.",
+          "fa": "هر وقت تو بخواهی برایم خوب است.",
+          "tile": 35
+        },
+        {
+          "en": "Would you like me to give you a lift?",
+          "fa": "دوست داری تو را برسانم؟",
+          "tile": 23
+        },
+        {
+          "en": "No, it makes no difference.",
+          "fa": "نه، فرقی نمی‌کند.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تماس با اتاق ده",
+      "subtitle": "از پذیرش می‌خواهی تماس را به اتاقی وصل کند.",
+      "cards": [
+        {
+          "en": "Could you put me through to room ten?",
+          "fa": "می‌شود به اتاق ده وصل کنید؟",
+          "tile": 4
+        },
+        {
+          "en": "Who would you like me to put through?",
+          "fa": "می‌خواهی به چه کسی وصل کنم؟",
+          "tile": 4
+        },
+        {
+          "en": "I haven’t got any idea.",
+          "fa": "نظری ندارم.",
+          "tile": 33
+        },
+        {
+          "en": "Search me!",
+          "fa": "واقعاً نمی‌دانم!",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · خواسته و پیشنهاد",
+      "formulas": [
+        [
+          {
+            "text": "What would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[me to buy]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[me to give you a lift]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who would you like me to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[put through]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "leave",
+        "invite",
+        "drop off",
+        "put through",
+        "Search me"
+      ],
+      "exercises": [
+        {
+          "prompt": "What would you like me ___ buy?",
+          "answer": "to",
+          "fa": "دوست داری برایت چه بخرم؟"
+        },
+        {
+          "prompt": "Would you like me to give you a ___?",
+          "answer": "lift",
+          "fa": "دوست داری تو را برسانم؟"
+        },
+        {
+          "prompt": "Could you put me ___ to room ten?",
+          "answer": "through",
+          "fa": "می‌شود من را به اتاق ده وصل کنید؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوست داری چه سفارش بدهی؟",
+          "answer": "What would you like to order?"
+        },
+        {
+          "fa": "دوست داری کجا پارک کنم؟",
+          "answer": "Where would you like me to park?"
+        },
+        {
+          "fa": "می‌شود من را به اتاق ده وصل کنید؟",
+          "answer": "Could you put me through to room ten?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوست داری تو را برسانم؟",
+          "answer": "Would you like me to give you a lift?"
+        },
+        {
+          "fa": "نظری ندارم.",
+          "answer": "I haven’t got any idea."
+        },
+        {
+          "fa": "کی دوست داری بروی؟",
+          "answer": "When would you like to leave?"
+        }
+      ]
+    }
+  ]
+}
