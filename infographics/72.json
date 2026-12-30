@@ -1,0 +1,740 @@
+{
+  "lessonId": 72,
+  "title": "تقریباً و در آستانه · انتظار و نگرانی",
+  "atlas": {
+    "path": "/infographics/72-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بگو کاری در آستانهٔ انجام است",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " be about to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همین الان می‌خواهم ... / در آستانهٔ ... هستم.",
+      "use": "be about to برای کاری که خیلی زود رخ می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is about to leave.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در آستانهٔ رفتن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am about to call your mother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان می‌خواهم به مادرت زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The party is about to start.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمانی همین الان شروع می‌شود."
+        }
+      ],
+      "swap": "am/is/are + about to + فعل ساده.",
+      "mistake": {
+        "wrong": "She is about leaving.",
+        "right": "She is about to leave.",
+        "note": "پس از about to از شکل سادهٔ فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کاری تقریباً انجام شده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " almost ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past verb / has done it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تقریباً ... کردم / انجام داده‌ام.",
+      "use": "almost یعنی نزدیک به انجام‌شدن، اما لزوماً کامل نشده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I almost left my case at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود چمدانم را در خانه جا بگذارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She almost missed the bus.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود از اتوبوس جا بماند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have almost finished looking for her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تقریباً جست‌وجو برای او را تمام کرده‌ام."
+        }
+      ],
+      "swap": "almost پیش از فعل اصلی یا قسمت سوم می‌آید.",
+      "mistake": {
+        "wrong": "I am almost to leave.",
+        "right": "I am about to leave.",
+        "note": "برای کاری که همین الان انجام می‌شود از about to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ نگرانی‌ات حرف بزن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I am worried / concerned about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نگرانِ ... هستم.",
+      "use": "worried about و concerned about برای بیان نگرانی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am worried about my brother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران برادرم هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am concerned about my mother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران مادرم هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have a butterfly in my stomach.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلشوره دارم."
+        }
+      ],
+      "swap": "worried/concerned + about + person or issue.",
+      "mistake": {
+        "wrong": "I am worried for my mother.",
+        "right": "I am worried about my mother.",
+        "note": "عبارت رایج worried about است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ انتظار گذشته حرف بزن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[She]",
+          "tone": "variable"
+        },
+        {
+          "text": " should have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[arrived]",
+          "tone": "variable"
+        },
+        {
+          "text": " by now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او باید تا حالا رسیده باشد.",
+      "use": "should have + قسمت سوم برای کاری که انتظار می‌رفت تا الان انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She should have arrived by now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او باید تا حالا رسیده باشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should have called me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به من زنگ می‌زدی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should have reminded me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به من یادآوری می‌کردی."
+        }
+      ],
+      "swap": "should have + past participle + by now.",
+      "mistake": {
+        "wrong": "She should have arrive by now.",
+        "right": "She should have arrived by now.",
+        "note": "بعد از should have قسمت سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ حدس گذشته بگو must have",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[He]",
+          "tone": "variable"
+        },
+        {
+          "text": " must have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[gotten stuck in traffic]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً در ترافیک گیر کرده است.",
+      "use": "must have + قسمت سوم برای حدس قوی دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He must have gotten stuck in traffic.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً در ترافیک گیر کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She must have gone to lunch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً برای ناهار رفته است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I must have forgotten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً فراموش کرده‌ام."
+        }
+      ],
+      "swap": "must have + past participle = حدس قوی.",
+      "mistake": {
+        "wrong": "He must got stuck in traffic.",
+        "right": "He must have gotten stuck in traffic.",
+        "note": "must have را با قسمت سوم همراه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "همان مکان یا کار را با as مقایسه کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[She works in]",
+          "tone": "variable"
+        },
+        {
+          "text": " the same ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[department]",
+          "tone": "variable"
+        },
+        {
+          "text": " as ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I do]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او در همان بخشی کار می‌کند که من.",
+      "use": "the same + اسم + as برای شباهت و مقایسه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We live on the same floor as my brother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در همان طبقه‌ای زندگی می‌کنیم که برادرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She teaches at the same university as my father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در همان دانشگاهی تدریس می‌کند که پدرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You play in the same theater as my brother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در همان تئاتری بازی می‌کنی که برادرم."
+        }
+      ],
+      "swap": "the same + noun + as + شخص/جمله.",
+      "mistake": {
+        "wrong": "same department than my father",
+        "right": "the same department as my father",
+        "note": "پس از same از as استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نگرانی و احساس",
+      "subtitle": "با عبارت‌های ساده احساست را بیان کن.",
+      "cards": [
+        {
+          "en": "worried about",
+          "fa": "نگرانِ",
+          "tile": 7
+        },
+        {
+          "en": "concerned about",
+          "fa": "دلواپسِ",
+          "tile": 7
+        },
+        {
+          "en": "butterflies in my stomach",
+          "fa": "دلشوره داشتن",
+          "tile": 8
+        },
+        {
+          "en": "angry with you",
+          "fa": "از تو عصبانی",
+          "tile": 32
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 5
+        },
+        {
+          "en": "apologize",
+          "fa": "عذرخواهی کردن",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پیداکردن و رسیدن",
+      "subtitle": "فعل‌های جست‌وجو و حرکت در این گفت‌وگو.",
+      "cards": [
+        {
+          "en": "look for someone",
+          "fa": "دنبال کسی گشتن",
+          "tile": 15
+        },
+        {
+          "en": "get stuck in traffic",
+          "fa": "در ترافیک گیر کردن",
+          "tile": 27
+        },
+        {
+          "en": "go to lunch",
+          "fa": "برای ناهار رفتن",
+          "tile": 9
+        },
+        {
+          "en": "leave a case",
+          "fa": "چمدانی را جاگذاشتن",
+          "tile": 4
+        },
+        {
+          "en": "arrive home",
+          "fa": "به خانه رسیدن",
+          "tile": 13
+        },
+        {
+          "en": "remind someone",
+          "fa": "به کسی یادآوری کردن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کاری که هر لحظه ممکن است رخ دهد",
+      "subtitle": "be about to و any minute now برای آیندهٔ خیلی نزدیک.",
+      "cards": [
+        {
+          "en": "be about to leave",
+          "fa": "در آستانهٔ رفتن",
+          "tile": 14
+        },
+        {
+          "en": "be about to call",
+          "fa": "همین الان زنگ زدن",
+          "tile": 10
+        },
+        {
+          "en": "be about to start",
+          "fa": "در آستانهٔ شروع",
+          "tile": 11
+        },
+        {
+          "en": "coming any minute now",
+          "fa": "هر لحظه می‌رسد",
+          "tile": 2
+        },
+        {
+          "en": "showing up any minute",
+          "fa": "هر لحظه سر می‌رسد",
+          "tile": 14
+        },
+        {
+          "en": "almost finished",
+          "fa": "تقریباً تمام شده",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حدس یا انتظار؟",
+      "subtitle": "must have و should have به برداشت متفاوتی اشاره می‌کنند.",
+      "cards": [
+        {
+          "en": "must have forgotten",
+          "fa": "حتماً فراموش کرده",
+          "tile": 5
+        },
+        {
+          "en": "must have gone to lunch",
+          "fa": "حتماً رفته ناهار",
+          "tile": 9
+        },
+        {
+          "en": "should have called",
+          "fa": "باید زنگ می‌زد",
+          "tile": 10
+        },
+        {
+          "en": "should have arrived by now",
+          "fa": "باید تا حالا رسیده باشد",
+          "tile": 13
+        },
+        {
+          "en": "should have invited her",
+          "fa": "باید دعوتش می‌کرد",
+          "tile": 11
+        },
+        {
+          "en": "must have left it at home",
+          "fa": "حتماً در خانه جا گذاشته",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "نزدیک به حال یا حدس دربارهٔ گذشته؟",
+      "subtitle": "عبارت کمکی زمان و معنی جمله را روشن می‌کند.",
+      "comparisons": [
+        {
+          "title": "آیندهٔ نزدیک",
+          "left": {
+            "en": "She is about to leave.",
+            "fa": "او در آستانهٔ رفتن است.",
+            "tile": 14
+          },
+          "right": {
+            "en": "The party is about to start.",
+            "fa": "مهمانی همین الان شروع می‌شود.",
+            "tile": 11
+          },
+          "rule": "be about to + فعل ساده"
+        },
+        {
+          "title": "گذشتهٔ محتمل",
+          "left": {
+            "en": "He must have gotten stuck.",
+            "fa": "حتماً گیر کرده است.",
+            "tile": 27
+          },
+          "right": {
+            "en": "She should have arrived by now.",
+            "fa": "او باید تا حالا رسیده باشد.",
+            "tile": 13
+          },
+          "rule": "must/should have + قسمت سوم"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دنبال مادرت می‌گردم",
+      "subtitle": "نگرانی را با یک حدس و یک انتظار همراه کن.",
+      "cards": [
+        {
+          "en": "I have been looking for your mother for two hours.",
+          "fa": "دو ساعت است دنبال مادرت می‌گردم.",
+          "tile": 15
+        },
+        {
+          "en": "She was here.",
+          "fa": "او اینجا بود.",
+          "tile": 13
+        },
+        {
+          "en": "She must have gone to lunch.",
+          "fa": "حتماً برای ناهار رفته است.",
+          "tile": 9
+        },
+        {
+          "en": "She should have arrived by now.",
+          "fa": "او باید تا حالا رسیده باشد.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چمدان در خانه",
+      "subtitle": "حدس بزن کجا گذاشته شده و چه کاری نزدیک است.",
+      "cards": [
+        {
+          "en": "I almost left my case at home.",
+          "fa": "نزدیک بود چمدانم را در خانه جا بگذارم.",
+          "tile": 4
+        },
+        {
+          "en": "You must have left it at the airport.",
+          "fa": "حتماً آن را در فرودگاه جا گذاشته‌ای.",
+          "tile": 3
+        },
+        {
+          "en": "I am about to call the airport.",
+          "fa": "همین الان به فرودگاه زنگ می‌زنم.",
+          "tile": 10
+        },
+        {
+          "en": "You should have reminded me.",
+          "fa": "باید به من یادآوری می‌کردی.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · about to و modal perfect",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " be about to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " must have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " should have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": " by now.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "almost",
+        "worried about",
+        "stuck in traffic",
+        "gone to lunch",
+        "arrived by now",
+        "same floor as"
+      ],
+      "exercises": [
+        {
+          "prompt": "She is about ___ leave.",
+          "answer": "to",
+          "fa": "او در آستانهٔ رفتن است."
+        },
+        {
+          "prompt": "He must have ___ in traffic.",
+          "answer": "gotten stuck",
+          "fa": "حتماً در ترافیک گیر کرده است."
+        },
+        {
+          "prompt": "She should have ___ by now.",
+          "answer": "arrived",
+          "fa": "او باید تا حالا رسیده باشد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "همین الان می‌خواهم به مادرت زنگ بزنم.",
+          "answer": "I am about to call your mother."
+        },
+        {
+          "fa": "حتماً در ترافیک گیر کرده است.",
+          "answer": "He must have gotten stuck in traffic."
+        },
+        {
+          "fa": "او باید تا حالا رسیده باشد.",
+          "answer": "She should have arrived by now."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نگران مادرم هستم.",
+          "answer": "I am concerned about my mother."
+        },
+        {
+          "fa": "او در همان طبقه‌ای زندگی می‌کند که برادرم.",
+          "answer": "She lives on the same floor as my brother."
+        },
+        {
+          "fa": "نزدیک بود چمدانم را در خانه جا بگذارم.",
+          "answer": "I almost left my case at home."
+        }
+      ]
+    }
+  ]
+}
