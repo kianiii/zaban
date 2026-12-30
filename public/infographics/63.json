@@ -1,0 +1,716 @@
+{
+  "lessonId": 63,
+  "title": "حال کامل و گذشتهٔ ساده · تجربه یا زمان؟",
+  "atlas": {
+    "path": "/infographics/63-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کاری را انجام داده‌ای؟ بپرس با have/has",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... کرده‌ای؟",
+      "use": "پرسش دربارهٔ نتیجه یا تجربه؛ زمان دقیق را نمی‌گوییم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you locked the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را قفل کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you seen this film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این فیلم را دیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your father enjoyed the class?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت از کلاس لذت برده است؟"
+        }
+      ],
+      "swap": "have برای I/you/we/they؛ has برای he/she/it.",
+      "mistake": {
+        "wrong": "Did you locked the door?",
+        "right": "Have you locked the door?",
+        "note": "پس از have/has قسمت سوم می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ نتیجه یا تجربه سؤال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "What / Why / Where have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی / چرا / کجا ... کرده‌ای؟",
+      "use": "واژهٔ پرسشی + have/has + فاعل + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What have you bought for me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برایم چه خریده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why have you washed the dishes?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا ظرف‌ها را شسته‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where have you parked the car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماشین را کجا پارک کرده‌ای؟"
+        }
+      ],
+      "swap": "Wh + have/has + subject + past participle.",
+      "mistake": {
+        "wrong": "What you have bought?",
+        "right": "What have you bought?",
+        "note": "have/has را پیش از فاعل قرار بده."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان مشخص گذشته را با گذشتهٔ ساده بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[yesterday / last night]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیروز / دیشب ... کرد.",
+      "use": "گذشتهٔ ساده برای عمل تمام‌شده در زمانی مشخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you lock the door yesterday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز در را قفل کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I saw the film last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب فیلم را دیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I bought a necklace last year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پارسال گردنبندی خریدم."
+        }
+      ],
+      "swap": "yesterday / last night / last year → گذشتهٔ ساده.",
+      "mistake": {
+        "wrong": "Did you locked the door yesterday?",
+        "right": "Did you lock the door yesterday?",
+        "note": "پس از did فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو زمان را کنار هم مقایسه کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[I have bought]",
+          "tone": "variable"
+        },
+        {
+          "text": " it. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I bought]",
+          "tone": "variable"
+        },
+        {
+          "text": " it yesterday.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خریده‌ام / دیروز خریدم.",
+      "use": "حال کامل بدون زمان مشخص؛ گذشتهٔ ساده همراه زمان مشخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have bought everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همه‌چیز را خریده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I bought everything last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب همه‌چیز را خریدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have arrived.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رسیده‌ام."
+        }
+      ],
+      "swap": "زمان مشخص را اضافه کن تا گذشتهٔ ساده لازم شود.",
+      "mistake": {
+        "wrong": "I have bought it yesterday.",
+        "right": "I bought it yesterday.",
+        "note": "با yesterday از حال کامل استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "انجام شدن یا نشدن را بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I have]",
+          "tone": "variable"
+        },
+        {
+          "text": " / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[haven’t]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کرده‌ام / ... نکرده‌ام.",
+      "use": "have/has not برای منفی حال کامل؛ قسمت سوم ثابت می‌ماند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have turned off the lights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چراغ‌ها را خاموش کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t torn your letter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نامه‌ات را پاره نکرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have recorded the class.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلاس را ضبط کرده‌ام."
+        }
+      ],
+      "swap": "haven’t با I/you/we/they؛ hasn’t با he/she/it.",
+      "mistake": {
+        "wrong": "I haven’t tore your letter.",
+        "right": "I haven’t torn your letter.",
+        "note": "در حال کامل قسمت سوم فعل لازم است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای خانه",
+      "subtitle": "نتیجهٔ کارهای روزمره را با حال کامل بگو.",
+      "cards": [
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 1
+        },
+        {
+          "en": "wash the dishes",
+          "fa": "ظرف‌ها را شستن",
+          "tile": 5
+        },
+        {
+          "en": "turn off the lights",
+          "fa": "چراغ‌ها را خاموش کردن",
+          "tile": 8
+        },
+        {
+          "en": "park the car",
+          "fa": "ماشین را پارک کردن",
+          "tile": 4
+        },
+        {
+          "en": "change my T-shirt",
+          "fa": "تی‌شرت عوض کردن",
+          "tile": 9
+        },
+        {
+          "en": "serve dinner",
+          "fa": "شام سرو کردن",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خرید و کارهای دیگر",
+      "subtitle": "فعل‌های دیدن، خریدن، پرداخت و خواندن.",
+      "cards": [
+        {
+          "en": "see a film",
+          "fa": "فیلم دیدن",
+          "tile": 2
+        },
+        {
+          "en": "buy a ring",
+          "fa": "انگشتر خریدن",
+          "tile": 6
+        },
+        {
+          "en": "pay money",
+          "fa": "پول پرداخت کردن",
+          "tile": 7
+        },
+        {
+          "en": "tear a letter",
+          "fa": "نامه را پاره کردن",
+          "tile": 11
+        },
+        {
+          "en": "record the class",
+          "fa": "کلاس را ضبط کردن",
+          "tile": 15
+        },
+        {
+          "en": "read a notice",
+          "fa": "اطلاعیه خواندن",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "شکل سوم فعل‌ها",
+      "subtitle": "برای حال کامل، شکل سوم را به کار ببر.",
+      "cards": [
+        {
+          "en": "see → seen",
+          "fa": "دیدن",
+          "tile": 2
+        },
+        {
+          "en": "buy → bought",
+          "fa": "خریدن",
+          "tile": 6
+        },
+        {
+          "en": "eat → eaten",
+          "fa": "خوردن",
+          "tile": 3
+        },
+        {
+          "en": "tear → torn",
+          "fa": "پاره کردن",
+          "tile": 11
+        },
+        {
+          "en": "read → read",
+          "fa": "خواندن",
+          "tile": 17
+        },
+        {
+          "en": "arrive → arrived",
+          "fa": "رسیدن",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "زمان‌های مشخص گذشته",
+      "subtitle": "این عبارت‌ها معمولاً با گذشتهٔ ساده می‌آیند.",
+      "cards": [
+        {
+          "en": "yesterday",
+          "fa": "دیروز",
+          "tile": 13
+        },
+        {
+          "en": "last night",
+          "fa": "دیشب",
+          "tile": 19
+        },
+        {
+          "en": "last week",
+          "fa": "هفتهٔ پیش",
+          "tile": 13
+        },
+        {
+          "en": "last year",
+          "fa": "پارسال",
+          "tile": 13
+        },
+        {
+          "en": "10 minutes ago",
+          "fa": "۱۰ دقیقه پیش",
+          "tile": 19
+        },
+        {
+          "en": "at the party",
+          "fa": "در مهمانی",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "حال کامل یا گذشتهٔ ساده؟",
+      "subtitle": "زمان قیدشده مشخص می‌کند چه ساختاری لازم است.",
+      "comparisons": [
+        {
+          "title": "نتیجهٔ اکنون",
+          "left": {
+            "en": "I have locked the door.",
+            "fa": "در را قفل کرده‌ام.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I have seen this film.",
+            "fa": "این فیلم را دیده‌ام.",
+            "tile": 2
+          },
+          "rule": "have/has + قسمت سوم؛ زمان دقیق ذکر نمی‌شود."
+        },
+        {
+          "title": "زمان گذشتهٔ مشخص",
+          "left": {
+            "en": "I locked the door yesterday.",
+            "fa": "دیروز در را قفل کردم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I saw the film last night.",
+            "fa": "دیشب فیلم را دیدم.",
+            "tile": 2
+          },
+          "rule": "گذشتهٔ ساده + زمان مشخص."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در خانه",
+      "subtitle": "ببین کدام کار انجام شده و کدام زمان مشخص دارد.",
+      "cards": [
+        {
+          "en": "I have locked the door.",
+          "fa": "در را قفل کرده‌ام.",
+          "tile": 1
+        },
+        {
+          "en": "Have you washed the dishes?",
+          "fa": "ظرف‌ها را شسته‌ای؟",
+          "tile": 5
+        },
+        {
+          "en": "I turned off the lights last night.",
+          "fa": "دیشب چراغ‌ها را خاموش کردم.",
+          "tile": 8
+        },
+        {
+          "en": "I have changed my T-shirt.",
+          "fa": "تی‌شرت عوض کرده‌ام.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خرید و خبر",
+      "subtitle": "هدیه و پیغام را با حال کامل یا گذشتهٔ ساده بیان کن.",
+      "cards": [
+        {
+          "en": "I have bought a ring for you.",
+          "fa": "برای تو انگشتری خریده‌ام.",
+          "tile": 6
+        },
+        {
+          "en": "I bought a necklace last year.",
+          "fa": "پارسال گردنبندی خریدم.",
+          "tile": 6
+        },
+        {
+          "en": "I have read your notice.",
+          "fa": "اطلاعیه‌ات را خوانده‌ام.",
+          "tile": 29
+        },
+        {
+          "en": "I recorded the class last week.",
+          "fa": "هفتهٔ پیش کلاس را ضبط کردم.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال کامل و گذشته",
+      "formulas": [
+        [
+          {
+            "text": "Have / Has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What / Why have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[yesterday / last night]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "seen",
+        "bought",
+        "eaten",
+        "torn",
+        "read",
+        "arrived"
+      ],
+      "exercises": [
+        {
+          "prompt": "Have you ___ the door?",
+          "answer": "locked",
+          "fa": "در را قفل کرده‌ای؟"
+        },
+        {
+          "prompt": "Did you ___ it yesterday?",
+          "answer": "buy",
+          "fa": "دیروز آن را خریدی؟"
+        },
+        {
+          "prompt": "I have ___ the class.",
+          "answer": "recorded",
+          "fa": "کلاس را ضبط کرده‌ام."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "این فیلم را دیده‌ای؟",
+          "answer": "Have you seen this film?"
+        },
+        {
+          "fa": "دیشب شام خوردی؟",
+          "answer": "Did you eat dinner last night?"
+        },
+        {
+          "fa": "برایم چه خریده‌ای؟",
+          "answer": "What have you bought for me?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چراغ‌ها را خاموش کرده‌ام.",
+          "answer": "I have turned off the lights."
+        },
+        {
+          "fa": "پارسال برایت گردنبندی خریدم.",
+          "answer": "I bought a necklace for you last year."
+        },
+        {
+          "fa": "نامه‌ات را پاره نکرده‌ام.",
+          "answer": "I haven’t torn your letter."
+        }
+      ]
+    }
+  ]
+}

@@ -66,3 +66,4 @@
 | ۶۰ | گذشتهٔ استمراری · تا چه ساعتی؟ | [پیش‌نمایش](previews/overview-60.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-60.png) |
 | ۶۱ | مجهول و گذشته · پرسش و پاسخ | [پیش‌نمایش](previews/overview-61.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-61.png) |
 | ۶۲ | حال کامل · تجربه و نتیجه | [پیش‌نمایش](previews/overview-62.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-62.png) |
+| ۶۳ | حال کامل و گذشتهٔ ساده · تجربه یا زمان؟ | [پیش‌نمایش](previews/overview-63.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-63.png) |
