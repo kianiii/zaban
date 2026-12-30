@@ -1,0 +1,790 @@
+{
+  "lessonId": 94,
+  "title": "سلیقه و اندازه · suit، too و enough",
+  "atlas": {
+    "path": "/infographics/94-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "نظر کسی را دربارهٔ چیزی بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "How do you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the bicycle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوچرخه چطور است؟",
+      "use": "How do you like…? برای پرسیدن برداشت فعلی از چیزی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How do you like the steak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "استیک چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you like this room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این اتاق چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you like my cooking?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آشپزی من چطور است؟"
+        }
+      ],
+      "swap": "How do you like + noun?",
+      "mistake": {
+        "wrong": "How you like the room?",
+        "right": "How do you like the room?",
+        "note": "در سؤال، do را پیش از فاعل بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ گذشته نظر بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "How ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[did]",
+          "tone": "variable"
+        },
+        {
+          "text": " you like the party last night?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مهمانی دیشب چطور بود؟",
+      "use": "برای تجربهٔ تمام‌شده از گذشتهٔ ساده استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How did you like the film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فیلم چطور بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How did you like the party?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمانی چطور بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How did you like the bicycle I bought?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوچرخه‌ای که خریدم چطور بود؟"
+        }
+      ],
+      "swap": "now: do you like; past: did you like.",
+      "mistake": {
+        "wrong": "How do you liked the party?",
+        "right": "How did you like the party?",
+        "note": "پس از did فعل ساده بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چیزی به کسی می‌آید یا نه",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Does this color ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[suit]",
+          "tone": "variable"
+        },
+        {
+          "text": " me?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این رنگ به من می‌آید؟",
+      "use": "suit یعنی از نظر ظاهر یا اندازه مناسب بودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Does it suit me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به من می‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "This color suits you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این رنگ بهت می‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Does this hairstyle suit me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این مدل مو به من می‌آید؟"
+        }
+      ],
+      "swap": "suit + person; سوم‌شخص مفرد: suits.",
+      "mistake": {
+        "wrong": "Does this color suits me?",
+        "right": "Does this color suit me?",
+        "note": "با does، فعل اصلی بدون s می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "too و enough را درست به کار ببر",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "It is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[too tight]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / Is it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[large enough]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خیلی تنگ است. / به‌اندازهٔ کافی بزرگ است؟",
+      "use": "too پیش از صفت یعنی بیش از حد؛ enough پس از صفت یعنی به‌اندازهٔ کافی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It is too loose.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی گشاد است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It is too short.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی کوتاه است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it large enough?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به‌اندازهٔ کافی بزرگ است؟"
+        }
+      ],
+      "swap": "too + adjective; adjective + enough.",
+      "mistake": {
+        "wrong": "Is it enough large?",
+        "right": "Is it large enough?",
+        "note": "enough پس از صفت می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ درجهٔ مزه یا اندازه سؤال کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Is it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[salty enough]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / Is it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[too heavy]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمکش کافی است؟ / خیلی سنگین است؟",
+      "use": "برای پرسش از کفایت enough و برای بیش‌ازحد بودن too را به‌کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is it salty enough?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمکش کافی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it too heavy?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی سنگین است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it thick enough?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به‌اندازهٔ کافی ضخیم است؟"
+        }
+      ],
+      "swap": "too = بیش از حد؛ enough = کافی.",
+      "mistake": {
+        "wrong": "It is too salty enough.",
+        "right": "It is too salty. / Is it salty enough?",
+        "note": "too و enough را برای یک صفت هم‌زمان نگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تجربهٔ تکراری یا نداشته را بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[already]",
+          "tone": "variable"
+        },
+        {
+          "text": " seen it three times.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قبلاً سه بار دیده‌ام.",
+      "use": "already برای کاری که انجام شده؛ never برای تجربه‌ای که هیچ‌وقت نداشته‌ای.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have already seen it three times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبلاً سه بار دیده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have never smoked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ‌وقت سیگار نکشیده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you seen the film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فیلم را دیده‌ای؟"
+        }
+      ],
+      "swap": "have/has + already/never + past participle.",
+      "mistake": {
+        "wrong": "I have saw it already.",
+        "right": "I have already seen it.",
+        "note": "بعد از have شکل سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نظر دربارهٔ وسیله و خوراک",
+      "subtitle": "از دوچرخه تا غذا، نظر طرف مقابل را بپرس.",
+      "cards": [
+        {
+          "en": "a bicycle",
+          "fa": "دوچرخه",
+          "tile": 0
+        },
+        {
+          "en": "a steak",
+          "fa": "استیک",
+          "tile": 1
+        },
+        {
+          "en": "a T-shirt",
+          "fa": "تی‌شرت",
+          "tile": 2
+        },
+        {
+          "en": "a recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 10
+        },
+        {
+          "en": "the room",
+          "fa": "اتاق",
+          "tile": 3
+        },
+        {
+          "en": "my cooking",
+          "fa": "آشپزی من",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ظاهر و اندازه",
+      "subtitle": "برای انتخاب لباس و مدل، ویژگی را بسنج.",
+      "cards": [
+        {
+          "en": "too loose",
+          "fa": "خیلی گشاد",
+          "tile": 7
+        },
+        {
+          "en": "too tight",
+          "fa": "خیلی تنگ",
+          "tile": 8
+        },
+        {
+          "en": "too short",
+          "fa": "خیلی کوتاه",
+          "tile": 9
+        },
+        {
+          "en": "too long",
+          "fa": "خیلی بلند",
+          "tile": 14
+        },
+        {
+          "en": "too large",
+          "fa": "خیلی بزرگ",
+          "tile": 15
+        },
+        {
+          "en": "thick enough",
+          "fa": "به‌اندازهٔ کافی ضخیم",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رنگ، مدل و حس",
+      "subtitle": "توصیف و پسندیدن را از هم جدا کن.",
+      "cards": [
+        {
+          "en": "this color",
+          "fa": "این رنگ",
+          "tile": 11
+        },
+        {
+          "en": "this hairstyle",
+          "fa": "این مدل مو",
+          "tile": 12
+        },
+        {
+          "en": "the taste",
+          "fa": "مزه",
+          "tile": 7
+        },
+        {
+          "en": "salty",
+          "fa": "شور",
+          "tile": 13
+        },
+        {
+          "en": "heavy",
+          "fa": "سنگین",
+          "tile": 15
+        },
+        {
+          "en": "fabulous",
+          "fa": "معرکه",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سؤال دربارهٔ نظر",
+      "subtitle": "با حال یا گذشته، نظر را دربارهٔ تجربه بپرس.",
+      "cards": [
+        {
+          "en": "How do you like the bike?",
+          "fa": "دوچرخه چطور است؟",
+          "tile": 0
+        },
+        {
+          "en": "How do you like the room?",
+          "fa": "اتاق چطور است؟",
+          "tile": 3
+        },
+        {
+          "en": "How did you like the film?",
+          "fa": "فیلم چطور بود؟",
+          "tile": 18
+        },
+        {
+          "en": "How did you like the party?",
+          "fa": "مهمانی چطور بود؟",
+          "tile": 9
+        },
+        {
+          "en": "It’s fine.",
+          "fa": "خوبه.",
+          "tile": 23
+        },
+        {
+          "en": "It’s fantastic.",
+          "fa": "محشره.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مناسب بودن برای کسی",
+      "subtitle": "فاعلِ مناسب را با suit بیاور.",
+      "cards": [
+        {
+          "en": "Does it suit me?",
+          "fa": "به من می‌آید؟",
+          "tile": 11
+        },
+        {
+          "en": "Does this color suit me?",
+          "fa": "این رنگ به من می‌آید؟",
+          "tile": 11
+        },
+        {
+          "en": "This color suits you.",
+          "fa": "این رنگ بهت می‌آید.",
+          "tile": 11
+        },
+        {
+          "en": "Does this style suit me?",
+          "fa": "این مدل به من می‌آید؟",
+          "tile": 12
+        },
+        {
+          "en": "It looks great on you.",
+          "fa": "بهت خیلی می‌آید.",
+          "tile": 2
+        },
+        {
+          "en": "Is it large enough?",
+          "fa": "به‌اندازهٔ کافی بزرگ است؟",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست و پاسخ مؤدبانه",
+      "subtitle": "درخواست کن، تشکر کن و پاسخ کوتاه بده.",
+      "cards": [
+        {
+          "en": "Could you turn up the AC?",
+          "fa": "کولر را زیاد می‌کنی؟",
+          "tile": 4
+        },
+        {
+          "en": "Could you take a photo?",
+          "fa": "عکس می‌گیری؟",
+          "tile": 25
+        },
+        {
+          "en": "Yes, of course.",
+          "fa": "بله، حتماً.",
+          "tile": 35
+        },
+        {
+          "en": "I’m sorry for taking your time.",
+          "fa": "بابت وقتت ببخشید.",
+          "tile": 28
+        },
+        {
+          "en": "Not at all.",
+          "fa": "اصلاً، کاری نکردم.",
+          "tile": 35
+        },
+        {
+          "en": "It makes no difference.",
+          "fa": "فرقی نمی‌کند.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "too یا enough؟",
+      "subtitle": "جای واژه در جمله، معنی را روشن می‌کند.",
+      "comparisons": [
+        {
+          "title": "بیش از حد",
+          "left": {
+            "en": "It is too tight.",
+            "fa": "خیلی تنگ است.",
+            "tile": 8
+          },
+          "right": {
+            "en": "It is too salty.",
+            "fa": "خیلی شور است.",
+            "tile": 13
+          },
+          "rule": "too + صفت = بیش از حد"
+        },
+        {
+          "title": "به‌اندازهٔ کافی",
+          "left": {
+            "en": "Is it large enough?",
+            "fa": "به‌اندازهٔ کافی بزرگ است؟",
+            "tile": 15
+          },
+          "right": {
+            "en": "Is it salty enough?",
+            "fa": "نمکش کافی است؟",
+            "tile": 13
+          },
+          "rule": "صفت + enough = کافی"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خرید لباس",
+      "subtitle": "دربارهٔ رنگ و اندازه نظر می‌پرسی.",
+      "cards": [
+        {
+          "en": "How do you like this color?",
+          "fa": "این رنگ چطور است؟",
+          "tile": 11
+        },
+        {
+          "en": "Does it suit me?",
+          "fa": "به من می‌آید؟",
+          "tile": 11
+        },
+        {
+          "en": "It suits you.",
+          "fa": "بهت می‌آید.",
+          "tile": 12
+        },
+        {
+          "en": "Is it large enough?",
+          "fa": "به‌اندازهٔ کافی بزرگ است؟",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بعد از فیلم",
+      "subtitle": "دربارهٔ فیلم و مهمانی‌ای که گذشت نظر می‌پرسی.",
+      "cards": [
+        {
+          "en": "Have you seen the film?",
+          "fa": "فیلم را دیده‌ای؟",
+          "tile": 18
+        },
+        {
+          "en": "I have already seen it three times.",
+          "fa": "قبلاً سه بار دیده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "How did you like it?",
+          "fa": "چطور بود؟",
+          "tile": 18
+        },
+        {
+          "en": "It was fantastic.",
+          "fa": "محشر بود.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · سلیقه و اندازه",
+      "formulas": [
+        [
+          {
+            "text": "How do you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the room]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Does it ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[suit]",
+            "tone": "variable"
+          },
+          {
+            "text": " me?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is it ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[large enough]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "fabulous",
+        "loose",
+        "tight",
+        "salty",
+        "already",
+        "never"
+      ],
+      "exercises": [
+        {
+          "prompt": "How ___ you like the film? (گذشته)",
+          "answer": "did",
+          "fa": "فیلم چطور بود؟"
+        },
+        {
+          "prompt": "Does this color ___ me?",
+          "answer": "suit",
+          "fa": "این رنگ به من می‌آید؟"
+        },
+        {
+          "prompt": "Is it large ___?",
+          "answer": "enough",
+          "fa": "به‌اندازهٔ کافی بزرگ است؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "این رنگ به من می‌آید؟",
+          "answer": "Does this color suit me?"
+        },
+        {
+          "fa": "مهمانی دیشب چطور بود؟",
+          "answer": "How did you like the party last night?"
+        },
+        {
+          "fa": "به‌اندازهٔ کافی بزرگ است؟",
+          "answer": "Is it large enough?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قبلاً سه بار دیده‌ام.",
+          "answer": "I have already seen it three times."
+        },
+        {
+          "fa": "خیلی گشاد است.",
+          "answer": "It is too loose."
+        },
+        {
+          "fa": "بله، حتماً.",
+          "answer": "Yes, of course."
+        }
+      ]
+    }
+  ]
+}
