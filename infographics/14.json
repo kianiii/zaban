@@ -1,0 +1,964 @@
+{
+  "lessonId": 14,
+  "title": "در رستوران · سفارش مودبانه",
+  "atlas": {
+    "path": "/infographics/14-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست مودبانه با would like",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "I would like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[food / drink]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... می‌خواهم.",
+      "use": "would like از want مودبانه‌تر است. برای سفارش غذا، نام خوراکی را پس از آن بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I would like some soup.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری سوپ می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like a steak.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک استیک می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like a cup of coffee.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک فنجان قهوه می‌خواهم."
+        }
+      ],
+      "swap": "برای اسم مفرد قابل‌شمارش a/an؛ برای مقدار نامشخص یا نوشیدنی، some یا ظرف + of.",
+      "mistake": {
+        "wrong": "I would like soup bowl.",
+        "right": "I would like a bowl of soup.",
+        "note": "برای ظرف و مقدار، a bowl of soup بگو."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن خواسته و انتخاب",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "What / Which ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would you like]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی / کدام ... را می‌خواهید؟",
+      "use": "What برای انتخاب کلی؛ Which برای انتخاب از مجموعهٔ مشخص. برای سؤال کامل از would you like استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Which soup would you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کدام سوپ را میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What would you like as a main course?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای غذای اصلی چه میل دارید؟"
+        }
+      ],
+      "swap": "What کلی؛ Which از چند گزینه.",
+      "mistake": {
+        "wrong": "Which soup you would like?",
+        "right": "Which soup would you like?",
+        "note": "در سؤال، would پیش از you می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال با where، when و who را کامل کن",
+      "tile": 32,
+      "formula": [
+        {
+          "text": "Where / When / Who would you like [to + verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / کی / چه کسی را می‌خواهید ...؟",
+      "use": "پس از where و when و who جمله را کامل کن؛ بیشتر پرسش‌های درخواست به to + فعل نیاز دارند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where would you like to sit?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا می‌خواهید بنشینید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When would you like to eat?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌خواهید غذا بخورید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who would you like to invite?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی را می‌خواهید دعوت کنید؟"
+        }
+      ],
+      "swap": "پس از واژهٔ پرسشی، would you like و سپس to + فعل بیاور.",
+      "mistake": {
+        "wrong": "Where would you like?",
+        "right": "Where would you like to sit?",
+        "note": "در این پرسش، مقصد یا کار موردنظر را کامل کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مودبانه پیشنهاد بده",
+      "tile": 2,
+      "formula": [
+        {
+          "text": "Would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[an item]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... میل دارید؟",
+      "use": "Would you like? برای پیشنهاد به مخاطب است. پاسخ مثبت مودبانه: Yes, please؛ پاسخ منفی: No, thank you.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like the menu?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منو را میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like a drink?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نوشیدنی میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like some chicken?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مرغ میل دارید؟"
+        }
+      ],
+      "swap": "برای پیشنهاد، Would you like + اسم را به کار ببر.",
+      "mistake": {
+        "wrong": "Do you like a drink?",
+        "right": "Would you like a drink?",
+        "note": "Do you like دربارهٔ سلیقهٔ کلی است؛ Would you like پیشنهاد مودبانه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روش پخت یا میزان پخت را بپرس",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "How would you like your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[steak / chicken]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را چطور میل دارید؟",
+      "use": "برای پرسیدن روش پخت از How would you like your…? استفاده کن. medium و well-done میزان پخت است؛ grilled و boiled روش پخت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How would you like your steak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "استیکتان را چطور میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like it medium.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نیم‌پز می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like your chicken grilled?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مرغتان را کبابی میل دارید؟"
+        }
+      ],
+      "swap": "برای پاسخ کوتاه دربارهٔ استیک: rare، medium یا well-done.",
+      "mistake": {
+        "wrong": "I want a medium steak.",
+        "right": "I’d like my steak medium.",
+        "note": "برای سفارش مودبانه از I’d like استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن دربارهٔ مورد دیگر",
+      "tile": 35,
+      "formula": [
+        {
+          "text": "Anything else ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چیز دیگری هم ...؟",
+      "use": "Anything else? پرسش کوتاه و طبیعی پیشخدمت است. در این کاربرد anything یک واژه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Anything else?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیز دیگری میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Anything else for you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیز دیگری برایتان بیاورم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "No, thank you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نه، ممنون."
+        }
+      ],
+      "swap": "پاسخ منفی مودبانه: No, thank you.",
+      "mistake": {
+        "wrong": "Any things else?",
+        "right": "Anything else?",
+        "note": "عبارت ثابت Anything else? به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تحویل دادن منو و تشکر",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "Here you are. / Here is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the menu]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بفرمایید. / این هم منو.",
+      "use": "Here you are هنگام تحویل دادن چیزی؛ بعد از تشکر می‌توان گفت You’re welcome، That’s alright یا My pleasure.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Here you are.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here is the menu.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این هم منو."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thank you very much indeed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً خیلی ممنونم."
+        }
+      ],
+      "swap": "پس از گرفتن منو تشکر کن؛ پاسخ مودبانه را کوتاه بگو.",
+      "mistake": {
+        "wrong": "Here is you menu.",
+        "right": "Here is your menu.",
+        "note": "your پیش از اسم و برای مالکیت است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پیش‌غذا، سوپ و غذای اصلی",
+      "subtitle": "نام غذا را با مقداردهنده یا a/an درست سفارش بده.",
+      "cards": [
+        {
+          "en": "menu",
+          "fa": "منو",
+          "tile": 0
+        },
+        {
+          "en": "soup",
+          "fa": "سوپ",
+          "tile": 2
+        },
+        {
+          "en": "onion soup",
+          "fa": "سوپ پیاز",
+          "tile": 3
+        },
+        {
+          "en": "main course",
+          "fa": "غذای اصلی",
+          "tile": 17
+        },
+        {
+          "en": "steak",
+          "fa": "استیک",
+          "tile": 4
+        },
+        {
+          "en": "appetizer",
+          "fa": "پیش‌غذا",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "غذاهای اصلی و سبزیجات",
+      "subtitle": "گزینه‌ها را در پرسش What / Which جایگزین کن.",
+      "cards": [
+        {
+          "en": "hamburger",
+          "fa": "همبرگر",
+          "tile": 5
+        },
+        {
+          "en": "sandwich",
+          "fa": "ساندویچ",
+          "tile": 6
+        },
+        {
+          "en": "chicken",
+          "fa": "مرغ",
+          "tile": 7
+        },
+        {
+          "en": "fish",
+          "fa": "ماهی",
+          "tile": 8
+        },
+        {
+          "en": "salad",
+          "fa": "سالاد",
+          "tile": 9
+        },
+        {
+          "en": "vegetables",
+          "fa": "سبزیجات",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نوشیدنی و خوراکی‌های بیشتر",
+      "subtitle": "در سفارش نوشیدنی و انتخاب سبزی‌ها از این اسم‌ها کمک بگیر.",
+      "cards": [
+        {
+          "en": "cola",
+          "fa": "نوشابهٔ کولا",
+          "tile": 13
+        },
+        {
+          "en": "7UP",
+          "fa": "نوشابهٔ سون‌آپ",
+          "tile": 13
+        },
+        {
+          "en": "a cup of coffee",
+          "fa": "یک فنجان قهوه",
+          "tile": 12
+        },
+        {
+          "en": "eggplant / aubergine",
+          "fa": "بادمجان",
+          "tile": 11
+        },
+        {
+          "en": "perfume",
+          "fa": "عطر",
+          "tile": 31
+        },
+        {
+          "en": "client / customer",
+          "fa": "مشتری",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "روش پخت و میزان پخت",
+      "subtitle": "روش آماده‌سازی غذا را با ترجمهٔ دقیق به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "boiled",
+          "fa": "آب‌پز",
+          "tile": 25
+        },
+        {
+          "en": "fried",
+          "fa": "سرخ‌شده",
+          "tile": 23,
+          "note": "املای درست fried است، نه fired."
+        },
+        {
+          "en": "grilled",
+          "fa": "کبابی / گریل‌شده",
+          "tile": 24
+        },
+        {
+          "en": "poached",
+          "fa": "پخته در آب داغ با حرارت ملایم",
+          "tile": 26
+        },
+        {
+          "en": "rare",
+          "fa": "کم‌پخت",
+          "tile": 4
+        },
+        {
+          "en": "well-done",
+          "fa": "کاملاً پخته",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · درخواست یا پیشنهاد",
+      "subtitle": "چه کسی چه چیزی را می‌خواهد؟",
+      "comparisons": [
+        {
+          "title": "خواستن مودبانه",
+          "left": {
+            "en": "I would like…",
+            "fa": "من ... می‌خواهم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "Would you like…?",
+            "fa": "... میل دارید؟",
+            "tile": 2
+          },
+          "rule": "I برای خواستهٔ خودم؛ Would you برای پیشنهاد به مخاطب."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · What یا Which",
+      "subtitle": "چه کسی چه چیزی را می‌خواهد؟",
+      "comparisons": [
+        {
+          "title": "گزینهٔ کلی یا مشخص",
+          "left": {
+            "en": "What would you like?",
+            "fa": "چه میل دارید؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Which soup would you like?",
+            "fa": "کدام سوپ را می‌خواهید؟",
+            "tile": 2
+          },
+          "rule": "What کلی؛ Which از گزینه‌های مشخص."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · روش یا میزان پخت",
+      "subtitle": "چه کسی چه چیزی را می‌خواهد؟",
+      "comparisons": [
+        {
+          "title": "پخت یا میزان پخت",
+          "left": {
+            "en": "grilled / boiled",
+            "fa": "کبابی / آب‌پز",
+            "tile": 24
+          },
+          "right": {
+            "en": "rare / medium / well-done",
+            "fa": "کم‌پخت / نیم‌پز / کاملاً پخته",
+            "tile": 4
+          },
+          "rule": "روش پخت را از میزان پخت جدا کن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · خوشامد و منو",
+      "subtitle": "پیشخدمت پیشنهاد می‌دهد و مشتری سفارش اولیه می‌دهد.",
+      "cards": [
+        {
+          "en": "Waiter: How can I help you?",
+          "fa": "پیشخدمت: چه کمکی از دستم برمی‌آید؟",
+          "tile": 32
+        },
+        {
+          "en": "Customer: The menu, please.",
+          "fa": "مشتری: منو لطفاً.",
+          "tile": 0
+        },
+        {
+          "en": "Waiter: Here you are.",
+          "fa": "پیشخدمت: بفرمایید.",
+          "tile": 17
+        },
+        {
+          "en": "Customer: Thank you very much indeed.",
+          "fa": "مشتری: واقعاً خیلی ممنونم.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · سفارش غذا",
+      "subtitle": "با What و Which، انتخاب غذا را روشن کن.",
+      "cards": [
+        {
+          "en": "Waiter: What would you like?",
+          "fa": "پیشخدمت: چه میل دارید؟",
+          "tile": 1
+        },
+        {
+          "en": "Customer: I would like some onion soup.",
+          "fa": "مشتری: مقداری سوپ پیاز می‌خواهم.",
+          "tile": 3
+        },
+        {
+          "en": "Waiter: What would you like as a main course?",
+          "fa": "پیشخدمت: برای غذای اصلی چه میل دارید؟",
+          "tile": 17
+        },
+        {
+          "en": "Customer: I would like a steak.",
+          "fa": "مشتری: یک استیک می‌خواهم.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · روش پخت",
+      "subtitle": "روش پخت را بپرس و بعد پاسخ بده.",
+      "cards": [
+        {
+          "en": "Waiter: How would you like your steak?",
+          "fa": "پیشخدمت: استیکتان را چطور میل دارید؟",
+          "tile": 4
+        },
+        {
+          "en": "Customer: I’d like it medium.",
+          "fa": "مشتری: نیم‌پز می‌خواهم.",
+          "tile": 4
+        },
+        {
+          "en": "Waiter: Would you like your chicken grilled?",
+          "fa": "پیشخدمت: مرغ را کبابی میل دارید؟",
+          "tile": 7
+        },
+        {
+          "en": "Customer: Yes, please.",
+          "fa": "مشتری: بله، لطفاً.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گزینه‌های پخت برای غذا",
+      "subtitle": "boiled، fried، grilled و poached را با مادهٔ غذایی جفت کن.",
+      "cards": [
+        {
+          "en": "boiled vegetables",
+          "fa": "سبزیجات آب‌پز",
+          "tile": 25
+        },
+        {
+          "en": "fried chicken",
+          "fa": "مرغ سوخاری / سرخ‌شده",
+          "tile": 23
+        },
+        {
+          "en": "grilled steak",
+          "fa": "استیک گریل‌شده",
+          "tile": 24
+        },
+        {
+          "en": "poached fish",
+          "fa": "ماهی پخته در آب داغ با حرارت ملایم",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · نوشیدنی و پایان سفارش",
+      "subtitle": "پیشنهاد نوشیدنی و پرسش پایانی را تمرین کن.",
+      "cards": [
+        {
+          "en": "Waiter: Would you like a drink?",
+          "fa": "پیشخدمت: نوشیدنی میل دارید؟",
+          "tile": 13
+        },
+        {
+          "en": "Customer: I’d like a cup of coffee.",
+          "fa": "مشتری: یک فنجان قهوه می‌خواهم.",
+          "tile": 12
+        },
+        {
+          "en": "Waiter: Anything else?",
+          "fa": "پیشخدمت: چیز دیگری میل دارید؟",
+          "tile": 35
+        },
+        {
+          "en": "Customer: No, thank you.",
+          "fa": "مشتری: نه، ممنون.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · جمله‌های سفارش",
+      "formulas": [
+        [
+          {
+            "text": "I would like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[food / drink]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[an item]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What / Which ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would you like]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How would you like your ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[steak]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Anything else?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "menu",
+        "appetizer",
+        "main course",
+        "onion soup",
+        "steak",
+        "fried",
+        "grilled",
+        "poached",
+        "medium",
+        "well-done",
+        "anything else"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ like some soup.",
+          "answer": "would",
+          "fa": "مقداری سوپ می‌خواهم."
+        },
+        {
+          "prompt": "Would you like ___ drink?",
+          "answer": "a",
+          "fa": "نوشیدنی میل دارید؟"
+        },
+        {
+          "prompt": "Anything ___?",
+          "answer": "else",
+          "fa": "چیز دیگری میل دارید؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه میل دارید؟",
+          "answer": "What would you like?"
+        },
+        {
+          "fa": "برای غذای اصلی چه میل دارید؟",
+          "answer": "What would you like as a main course?"
+        },
+        {
+          "fa": "استیکتان را چطور میل دارید؟",
+          "answer": "How would you like your steak?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مقداری سوپ پیاز می‌خواهم.",
+          "answer": "I would like some onion soup."
+        },
+        {
+          "fa": "نوشیدنی میل دارید؟",
+          "answer": "Would you like a drink?"
+        },
+        {
+          "fa": "چیز دیگری میل دارید؟ — نه، ممنون.",
+          "answer": "Anything else? — No, thank you."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گزینه‌های کامل سفارش",
+      "subtitle": "عبارت‌های منبع را با غذای کامل و طبیعی تمرین کن.",
+      "cards": [
+        {
+          "en": "What kind of perfume would you like?",
+          "fa": "چه نوع عطری می‌خواهید؟",
+          "tile": 31
+        },
+        {
+          "en": "I’d like a salad and some green vegetables.",
+          "fa": "یک سالاد و مقداری سبزیجات سبز می‌خواهم.",
+          "tile": 10
+        },
+        {
+          "en": "I’d like some fried chicken.",
+          "fa": "مقداری مرغ سرخ‌شده می‌خواهم.",
+          "tile": 7
+        },
+        {
+          "en": "I’d like some poached fish.",
+          "fa": "مقداری ماهی پخته در آب داغ با حرارت ملایم می‌خواهم.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پاسخ به پیشنهادها",
+      "subtitle": "پاسخ‌های کوتاه و مودبانه را در جای مناسب بگو.",
+      "cards": [
+        {
+          "en": "Yes, please.",
+          "fa": "بله، لطفاً.",
+          "tile": 34
+        },
+        {
+          "en": "No, thank you.",
+          "fa": "نه، ممنون.",
+          "tile": 34
+        },
+        {
+          "en": "Here you are.",
+          "fa": "بفرمایید.",
+          "tile": 17
+        },
+        {
+          "en": "My pleasure.",
+          "fa": "با کمال میل / باعث خوشحالی من است.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "واژه‌های رستوران",
+      "subtitle": "عنوان کارکنان و طرف‌های گفت‌وگو را درست به کار ببر.",
+      "cards": [
+        {
+          "en": "waiter",
+          "fa": "پیشخدمت مرد",
+          "tile": 32
+        },
+        {
+          "en": "waitress",
+          "fa": "پیشخدمت زن",
+          "tile": 30
+        },
+        {
+          "en": "client / customer",
+          "fa": "مشتری",
+          "tile": 33
+        },
+        {
+          "en": "appetizer",
+          "fa": "پیش‌غذا",
+          "tile": 18
+        }
+      ]
+    }
+  ]
+}
