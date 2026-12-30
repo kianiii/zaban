@@ -1,0 +1,752 @@
+{
+  "lessonId": 71,
+  "title": "آشنایی و حدس · همان‌جا یا اشتباه؟",
+  "atlas": {
+    "path": "/infographics/71-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "آشنایی احتمالی را با سؤال یادآوری کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[work at the bank]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مگر در بانک کار نمی‌کنی؟",
+      "use": "پرسش منفی برای چیزی که گمان می‌کنی از قبل درست است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Don’t you work in the bank?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مگر در بانک کار نمی‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t you teach at the same university?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مگر در همان دانشگاه درس نمی‌دهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t you live on the high street?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مگر در خیابان اصلی زندگی نمی‌کنی؟"
+        }
+      ],
+      "swap": "Don’t you + فعل ساده؛ برای he/she از doesn’t استفاده کن.",
+      "mistake": {
+        "wrong": "Don’t you works here?",
+        "right": "Don’t you work here?",
+        "note": "پس از do/does از شکل سادهٔ فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شباهت را با the same ... as بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[We work in]",
+          "tone": "variable"
+        },
+        {
+          "text": " the same ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[bank]",
+          "tone": "variable"
+        },
+        {
+          "text": " as ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you do]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ما در همان بانک تو کار می‌کنیم.",
+      "use": "the same + اسم + as برای مقایسهٔ مشترک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We work in the same bank as you do.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ما در همان بانکی کار می‌کنیم که تو کار می‌کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "She teaches at the same university as I do.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در همان دانشگاهی تدریس می‌کند که من."
+        },
+        {
+          "parts": [
+            {
+              "text": "They go to the same school as my daughter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها به همان مدرسه‌ای می‌روند که دخترم."
+        }
+      ],
+      "swap": "the same + noun + as + comparison.",
+      "mistake": {
+        "wrong": "the same bank than you",
+        "right": "the same bank as you",
+        "note": "پس از same از as استفاده می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از نشانه‌ها حدس بزن با must have",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[She]",
+          "tone": "variable"
+        },
+        {
+          "text": " must have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[missed the bus]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً اتوبوس را از دست داده است.",
+      "use": "must have + قسمت سوم برای حدس قوی دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She must have gone out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً بیرون رفته است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She must have gotten stuck in traffic.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً در ترافیک گیر کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I must have left my case at the airport.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً چمدانم را در فرودگاه جا گذاشته‌ام."
+        }
+      ],
+      "swap": "must have + past participle = حدس قوی دربارهٔ گذشته.",
+      "mistake": {
+        "wrong": "She must has gone out.",
+        "right": "She must have gone out.",
+        "note": "پس از must از have + قسمت سوم استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کاری باید انجام می‌شد با should have",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[You]",
+          "tone": "variable"
+        },
+        {
+          "text": " should have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[locked the door]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید در را قفل می‌کردی.",
+      "use": "should have + قسمت سوم برای کاری که انتظار می‌رفت انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You should have locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید در را قفل می‌کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your father should have called me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت باید با من تماس می‌گرفت."
+        },
+        {
+          "parts": [
+            {
+              "text": "She should have arrived by now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او باید تا حالا رسیده باشد."
+        }
+      ],
+      "swap": "should have + past participle.",
+      "mistake": {
+        "wrong": "You should have lock the door.",
+        "right": "You should have locked the door.",
+        "note": "بعد از should have شکل سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قانون را با mustn’t بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[You]",
+          "tone": "variable"
+        },
+        {
+          "text": " mustn’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[carry a gun]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نباید اسلحه حمل کنی.",
+      "use": "mustn’t برای ممنوعیت؛ بعدش فعل ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You mustn’t carry a gun.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید اسلحه حمل کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You mustn’t leave your case here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید چمدانت را اینجا بگذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "You mustn’t drive too fast.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید خیلی تند رانندگی کنی."
+        }
+      ],
+      "swap": "mustn’t + base verb = ممنوع است.",
+      "mistake": {
+        "wrong": "You mustn’t to carry a gun.",
+        "right": "You mustn’t carry a gun.",
+        "note": "بعد از mustn’t فعل ساده بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اشتباه گرفتن را با confuse بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[I]",
+          "tone": "variable"
+        },
+        {
+          "text": " confused ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " with ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your brother]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تو را با برادرت اشتباه گرفتم.",
+      "use": "confuse A with B یعنی A را با B اشتباه گرفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have confused you with your brother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو را با برادرت اشتباه گرفته‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "You must have confused me with someone else.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً مرا با شخص دیگری اشتباه گرفته‌ای."
+        },
+        {
+          "parts": [
+            {
+              "text": "I confused you last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب تو را اشتباه گرفتم."
+        }
+      ],
+      "swap": "confuse + person + with + another person.",
+      "mistake": {
+        "wrong": "I confused you to your brother.",
+        "right": "I confused you with your brother.",
+        "note": "برای شخص دوم از with استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "جا و رفت‌وآمد",
+      "subtitle": "مکان‌هایی که ممکن است در آشنایی مشترک باشند.",
+      "cards": [
+        {
+          "en": "bank",
+          "fa": "بانک",
+          "tile": 2
+        },
+        {
+          "en": "staff department",
+          "fa": "بخش کارکنان",
+          "tile": 3
+        },
+        {
+          "en": "university",
+          "fa": "دانشگاه",
+          "tile": 25
+        },
+        {
+          "en": "school",
+          "fa": "مدرسه",
+          "tile": 4
+        },
+        {
+          "en": "same company",
+          "fa": "همان شرکت",
+          "tile": 26
+        },
+        {
+          "en": "high street",
+          "fa": "خیابان اصلی",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دلیل‌های دیر رسیدن",
+      "subtitle": "حدس بزن چرا کسی هنوز نیامده است.",
+      "cards": [
+        {
+          "en": "get stuck in traffic",
+          "fa": "در ترافیک گیر کردن",
+          "tile": 7
+        },
+        {
+          "en": "miss the bus",
+          "fa": "از اتوبوس جا ماندن",
+          "tile": 29
+        },
+        {
+          "en": "lose the way",
+          "fa": "راه را گم کردن",
+          "tile": 20
+        },
+        {
+          "en": "oversleep",
+          "fa": "بیش از حد خواب ماندن",
+          "tile": 12
+        },
+        {
+          "en": "go out",
+          "fa": "بیرون رفتن",
+          "tile": 22
+        },
+        {
+          "en": "leave a case behind",
+          "fa": "چمدانی را جا گذاشتن",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حدس‌های گذشته",
+      "subtitle": "must have + قسمت سوم برای نتیجه‌گیری از سرنخ.",
+      "cards": [
+        {
+          "en": "must have gone out",
+          "fa": "حتماً بیرون رفته",
+          "tile": 22
+        },
+        {
+          "en": "must have stayed home",
+          "fa": "حتماً خانه مانده",
+          "tile": 22
+        },
+        {
+          "en": "must have locked the door",
+          "fa": "حتماً در را قفل کرده",
+          "tile": 10
+        },
+        {
+          "en": "must have eaten dinner",
+          "fa": "حتماً شام خورده",
+          "tile": 11
+        },
+        {
+          "en": "must have overslept",
+          "fa": "حتماً خواب مانده",
+          "tile": 12
+        },
+        {
+          "en": "must have lost the way",
+          "fa": "حتماً راه را گم کرده",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "انتظارهای گذشته",
+      "subtitle": "should have برای کاری که بهتر بود انجام می‌شد.",
+      "cards": [
+        {
+          "en": "should have called",
+          "fa": "باید تماس می‌گرفت",
+          "tile": 13
+        },
+        {
+          "en": "should have invited you",
+          "fa": "باید دعوتت می‌کرد",
+          "tile": 1
+        },
+        {
+          "en": "should have canceled class",
+          "fa": "باید کلاس را لغو می‌کرد",
+          "tile": 25
+        },
+        {
+          "en": "should have slept earlier",
+          "fa": "باید زودتر می‌خوابید",
+          "tile": 12
+        },
+        {
+          "en": "should have arrived by now",
+          "fa": "باید تا حالا می‌رسید",
+          "tile": 24
+        },
+        {
+          "en": "should have locked the door",
+          "fa": "باید در را قفل می‌کرد",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "حدس یا انتظار؟",
+      "subtitle": "must و should برداشت یکسانی نمی‌دهند.",
+      "comparisons": [
+        {
+          "title": "حدس قوی",
+          "left": {
+            "en": "She must have gone out.",
+            "fa": "حتماً بیرون رفته است.",
+            "tile": 22
+          },
+          "right": {
+            "en": "He must have missed the bus.",
+            "fa": "حتماً از اتوبوس جا مانده.",
+            "tile": 29
+          },
+          "rule": "must have = حدس دربارهٔ گذشته"
+        },
+        {
+          "title": "انتظار یا پشیمانی",
+          "left": {
+            "en": "You should have called.",
+            "fa": "باید تماس می‌گرفتی.",
+            "tile": 13
+          },
+          "right": {
+            "en": "You should have locked the door.",
+            "fa": "باید در را قفل می‌کردی.",
+            "tile": 10
+          },
+          "rule": "should have = کاری که بهتر بود انجام شود"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آشنایی و سوءتفاهم",
+      "subtitle": "شباهت‌ها را یادآوری کن و اگر اشتباه کردی عذر بخواه.",
+      "cards": [
+        {
+          "en": "Don’t you work at the same bank?",
+          "fa": "مگر در همان بانک کار نمی‌کنی؟",
+          "tile": 2
+        },
+        {
+          "en": "I have confused you with your brother.",
+          "fa": "تو را با برادرت اشتباه گرفته‌ام.",
+          "tile": 5
+        },
+        {
+          "en": "I am sorry.",
+          "fa": "متأسفم.",
+          "tile": 19
+        },
+        {
+          "en": "I made a mistake.",
+          "fa": "اشتباه کردم.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "او کجاست؟",
+      "subtitle": "از دیر رسیدن او با modal perfect حدس بزن.",
+      "cards": [
+        {
+          "en": "She hasn’t arrived yet.",
+          "fa": "او هنوز نرسیده است.",
+          "tile": 24
+        },
+        {
+          "en": "She must have gotten stuck in traffic.",
+          "fa": "حتماً در ترافیک گیر کرده است.",
+          "tile": 7
+        },
+        {
+          "en": "She should have arrived by now.",
+          "fa": "او باید تا حالا می‌رسید.",
+          "tile": 24
+        },
+        {
+          "en": "I must have left my case at the airport.",
+          "fa": "حتماً چمدانم را در فرودگاه جا گذاشتم.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · must/should have",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " must have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " should have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "the same ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " as ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[someone]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "must have",
+        "should have",
+        "stuck in traffic",
+        "confused with",
+        "the same bank",
+        "by now"
+      ],
+      "exercises": [
+        {
+          "prompt": "She must have ___ out.",
+          "answer": "gone",
+          "fa": "حتماً بیرون رفته است."
+        },
+        {
+          "prompt": "You should have ___ me.",
+          "answer": "called",
+          "fa": "باید با من تماس می‌گرفتی."
+        },
+        {
+          "prompt": "the same bank ___ you",
+          "answer": "as",
+          "fa": "همان بانکی که تو"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حتماً در ترافیک گیر کرده است.",
+          "answer": "She must have gotten stuck in traffic."
+        },
+        {
+          "fa": "باید در را قفل می‌کردی.",
+          "answer": "You should have locked the door."
+        },
+        {
+          "fa": "ما در همان بانک تو کار می‌کنیم.",
+          "answer": "We work in the same bank as you do."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مگر در همان دانشگاه درس نمی‌دهی؟",
+          "answer": "Don’t you teach at the same university?"
+        },
+        {
+          "fa": "تو را با برادرت اشتباه گرفته‌ام.",
+          "answer": "I have confused you with your brother."
+        },
+        {
+          "fa": "حتماً چمدانم را در فرودگاه جا گذاشتم.",
+          "answer": "I must have left my case at the airport."
+        }
+      ]
+    }
+  ]
+}
