@@ -1,0 +1,777 @@
+{
+  "lessonId": 112,
+  "title": "یادآوری و فکر · remember to do و supposed to",
+  "atlas": {
+    "path": "/infographics/112-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "یادت بود کار را انجام بدهی؟",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Did you remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to feed the dog]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادت بود به سگ غذا بدهی؟",
+      "use": "remember to do برای یادآوری کاری که باید انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you remember to feed the dog?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت بود به سگ غذا بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Remember to call the dentist.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت باشد به دندان‌پزشک زنگ بزنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you remember to fill up the tank?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت بود باک را پر کنی؟"
+        }
+      ],
+      "swap": "remember to + base verb = انجام‌دادن یادت نرود.",
+      "mistake": {
+        "wrong": "Did you remember feeding the dog? (reminder)",
+        "right": "Did you remember to feed the dog?",
+        "note": "برای کاری که باید انجام شود از to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو فکر می‌کردی کسی کار را انجام می‌دهد",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I thought you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were going to feed]",
+          "tone": "variable"
+        },
+        {
+          "text": " the dog.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر کردم تو قرار است به سگ غذا بدهی.",
+      "use": "thought + جمله برای برداشت گذشته؛ was/were going to برای برنامهٔ مورد انتظار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I thought you were going to feed the dog.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردم قرار است به سگ غذا بدهی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I thought you wanted to have a party.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردم می‌خواهی مهمانی بگیری."
+        },
+        {
+          "parts": [
+            {
+              "text": "I thought you were going to fill the tank.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردم می‌خواهی باک را پر کنی."
+        }
+      ],
+      "swap": "I thought + subject + was/were going to + verb.",
+      "mistake": {
+        "wrong": "I thought that you are going to feed the dog.",
+        "right": "I thought you were going to feed the dog.",
+        "note": "در روایت گذشته، going to معمولاً به was/were going to تبدیل می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چیزی را کاملاً فراموش کرده‌ای",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[forgot all about]",
+          "tone": "variable"
+        },
+        {
+          "text": " it.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاملاً فراموشش کردم.",
+      "use": "forgot all about it برای فراموشی کامل؛ I could kick myself برای سرزنش خود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I forgot all about it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاملاً فراموشش کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I clean forgot to call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پاک یادم رفت زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I could kick myself; I forgot the appointment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خاک تو سرم، قرار را فراموش کردم."
+        }
+      ],
+      "swap": "forget all about + noun; clean forgot = کاملاً فراموش کرد.",
+      "mistake": {
+        "wrong": "I clean forgot it. (formal)",
+        "right": "I completely forgot it.",
+        "note": "clean forgot محاوره‌ای است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حال کامل را با گذشتهٔ مشخص مقایسه کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have thought]",
+          "tone": "variable"
+        },
+        {
+          "text": " about it. / I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[thought]",
+          "tone": "variable"
+        },
+        {
+          "text": " about it last night.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "درباره‌اش فکر کرده‌ام / دیشب فکر کردم.",
+      "use": "حال کامل بدون زمان تمام‌شده؛ گذشتهٔ ساده با زمان مشخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you thought about the contract?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ قرارداد فکر کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I thought about it last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب درباره‌اش فکر کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have bought everything for dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همه‌چیز را برای شام خریده‌ام."
+        }
+      ],
+      "swap": "present perfect: have + pp; last night: past simple.",
+      "mistake": {
+        "wrong": "I have thought about it last night.",
+        "right": "I thought about it last night.",
+        "note": "last night با گذشتهٔ ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کار قرار بود انجام شود",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "We ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were supposed to]",
+          "tone": "variable"
+        },
+        {
+          "text": " go on a trip.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار بود به سفر برویم.",
+      "use": "was/were supposed to برای برنامه یا وظیفهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We were supposed to go on a trip.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود به سفر برویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was supposed to call the dentist.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود به دندان‌پزشک زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You were supposed to pick up your son.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود پسرت را برداری."
+        }
+      ],
+      "swap": "was/were supposed to + base verb.",
+      "mistake": {
+        "wrong": "We supposed to go on a trip.",
+        "right": "We were supposed to go on a trip.",
+        "note": "فعل be را با فاعل هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای اشتباه‌فراموشی واکنش نشان بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[It was a good thing]",
+          "tone": "variable"
+        },
+        {
+          "text": " you reminded me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خوب شد یادآوری کردی.",
+      "use": "It was a good thing… برای سپاس یا آسودگی از یادآوری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It was a good thing you reminded me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوب شد یادآوری کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m glad you told me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوشحالم گفتی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for reminding me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که یادآوری کردی."
+        }
+      ],
+      "swap": "It was a good thing + clause.",
+      "mistake": {
+        "wrong": "It is good thing you remind me.",
+        "right": "It was a good thing you reminded me.",
+        "note": "در روایت گذشته از was و reminded استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزانه",
+      "subtitle": "از غذا دادن تا بستن قرار ملاقات.",
+      "cards": [
+        {
+          "en": "feed the dog",
+          "fa": "به سگ غذا دادن",
+          "tile": 0
+        },
+        {
+          "en": "call the dentist",
+          "fa": "به دندان‌پزشک زنگ‌زدن",
+          "tile": 3
+        },
+        {
+          "en": "cancel my appointment",
+          "fa": "قرارم را لغوکردن",
+          "tile": 3
+        },
+        {
+          "en": "pick up your son",
+          "fa": "پسرت را برداشتن",
+          "tile": 0
+        },
+        {
+          "en": "set the clock",
+          "fa": "ساعت را تنظیم‌کردن",
+          "tile": 9
+        },
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پرکردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای خرید و انبار",
+      "subtitle": "تدارک، بارگیری و قیمت‌گذاری.",
+      "cards": [
+        {
+          "en": "load the truck",
+          "fa": "کامیون را بارزدن",
+          "tile": 6
+        },
+        {
+          "en": "unload the goods",
+          "fa": "بار را خالی‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "import goods",
+          "fa": "کالا واردکردن",
+          "tile": 14
+        },
+        {
+          "en": "quote a price",
+          "fa": "قیمت‌دادن",
+          "tile": 7
+        },
+        {
+          "en": "line everything up",
+          "fa": "همه‌چیز را مرتب‌کردن",
+          "tile": 13
+        },
+        {
+          "en": "supply the party",
+          "fa": "برای مهمانی تدارک‌دیدن",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فکر و فراموشی",
+      "subtitle": "نظر یا برنامهٔ قبلی را به یاد بیاور.",
+      "cards": [
+        {
+          "en": "think about the offer",
+          "fa": "دربارهٔ پیشنهاد فکرکردن",
+          "tile": 17
+        },
+        {
+          "en": "forgot all about it",
+          "fa": "کاملاً فراموشش‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "I could kick myself",
+          "fa": "خودم را سرزنش می‌کنم",
+          "tile": 26
+        },
+        {
+          "en": "short of petrol",
+          "fa": "بنزین کم",
+          "tile": 11
+        },
+        {
+          "en": "need anything else?",
+          "fa": "چیز دیگری لازم داری؟",
+          "tile": 10
+        },
+        {
+          "en": "remember to call",
+          "fa": "یادت باشد زنگ بزنی",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "remember to…",
+      "subtitle": "چک‌لیست کارهایی که نباید فراموش شوند.",
+      "cards": [
+        {
+          "en": "feed the dog",
+          "fa": "یادت باشد به سگ غذا بدهی",
+          "tile": 0
+        },
+        {
+          "en": "call the dentist",
+          "fa": "یادت باشد به دندان‌پزشک زنگ بزنی",
+          "tile": 3
+        },
+        {
+          "en": "pick him up",
+          "fa": "یادت باشد دنبالش بروی",
+          "tile": 0
+        },
+        {
+          "en": "set the clock",
+          "fa": "یادت باشد ساعت را تنظیم کنی",
+          "tile": 9
+        },
+        {
+          "en": "fill up the tank",
+          "fa": "یادت باشد باک را پر کنی",
+          "tile": 11
+        },
+        {
+          "en": "leave food",
+          "fa": "یادت باشد غذا بگذاری",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "I thought you were going to…",
+      "subtitle": "فکر یا انتظار گذشته را با برنامه پیوند بده.",
+      "cards": [
+        {
+          "en": "thought you’d call",
+          "fa": "فکر کردم قرار است زنگ بزنی.",
+          "tile": 2
+        },
+        {
+          "en": "thought you’d feed",
+          "fa": "فکر کردم قرار است به او غذا بدهی.",
+          "tile": 0
+        },
+        {
+          "en": "wanted to go",
+          "fa": "فکر کردم می‌خواستی بروی.",
+          "tile": 10
+        },
+        {
+          "en": "thought you’d eaten",
+          "fa": "فکر کردم غذا خورده‌ای.",
+          "tile": 8
+        },
+        {
+          "en": "thought you were home",
+          "fa": "فکر کردم خانه‌ای.",
+          "tile": 16
+        },
+        {
+          "en": "thought you’d shop",
+          "fa": "فکر کردم خرید می‌کنی.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادآوری و واکنش",
+      "subtitle": "وقتی کسی کار را یادت می‌آورد، پاسخ بده.",
+      "cards": [
+        {
+          "en": "It was a good thing you reminded me.",
+          "fa": "خوب شد یادآوری کردی.",
+          "tile": 23
+        },
+        {
+          "en": "Thanks for reminding me.",
+          "fa": "ممنون که یادم انداختی.",
+          "tile": 23
+        },
+        {
+          "en": "I forgot all about it.",
+          "fa": "کاملاً فراموشش کردم.",
+          "tile": 26
+        },
+        {
+          "en": "I could kick myself.",
+          "fa": "خودم را سرزنش می‌کنم.",
+          "tile": 26
+        },
+        {
+          "en": "I’ll do it now.",
+          "fa": "الان انجامش می‌دهم.",
+          "tile": 33
+        },
+        {
+          "en": "Do you need anything else?",
+          "fa": "چیز دیگری لازم داری؟",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "تجربهٔ فکرکردن یا زمان مشخص؟",
+      "subtitle": "به زمان عبارت دقت کن تا حال کامل یا گذشتهٔ ساده را انتخاب کنی.",
+      "comparisons": [
+        {
+          "title": "تجربه تا حالا",
+          "left": {
+            "en": "Have you thought about the contract?",
+            "fa": "دربارهٔ قرارداد فکر کرده‌ای؟",
+            "tile": 17
+          },
+          "right": {
+            "en": "I have bought everything.",
+            "fa": "همه‌چیز را خریده‌ام.",
+            "tile": 10
+          },
+          "rule": "حال کامل: زمان مشخص گفته نشده."
+        },
+        {
+          "title": "گذشتهٔ مشخص",
+          "left": {
+            "en": "I thought about it last night.",
+            "fa": "دیشب درباره‌اش فکر کردم.",
+            "tile": 17
+          },
+          "right": {
+            "en": "I called the dentist yesterday.",
+            "fa": "دیروز به دندان‌پزشک زنگ زدم.",
+            "tile": 3
+          },
+          "rule": "گذشتهٔ ساده: last night / yesterday"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سگ غذا نخورده",
+      "subtitle": "هر دو فکر کرده‌اید دیگری به سگ غذا داده است.",
+      "cards": [
+        {
+          "en": "Did you remember to feed the dog?",
+          "fa": "یادت بود به سگ غذا بدهی؟",
+          "tile": 0
+        },
+        {
+          "en": "No. I thought you were going to feed him.",
+          "fa": "نه، فکر کردم تو قرار است غذا بدهی.",
+          "tile": 1
+        },
+        {
+          "en": "I forgot all about it.",
+          "fa": "کاملاً فراموشش کردم.",
+          "tile": 26
+        },
+        {
+          "en": "It was a good thing you reminded me.",
+          "fa": "خوب شد یادآوری کردی.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرار دندان‌پزشکی",
+      "subtitle": "یادت می‌آید قرار بود قرار ملاقات را لغو کنی.",
+      "cards": [
+        {
+          "en": "Did you remember to call the dentist?",
+          "fa": "یادت بود به دندان‌پزشک زنگ بزنی؟",
+          "tile": 3
+        },
+        {
+          "en": "I was supposed to cancel the appointment.",
+          "fa": "قرار بود وقت را لغو کنم.",
+          "tile": 3
+        },
+        {
+          "en": "I forgot all about it.",
+          "fa": "کاملاً فراموشش کردم.",
+          "tile": 26
+        },
+        {
+          "en": "I’ll call right now.",
+          "fa": "همین حالا زنگ می‌زنم.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · یادآوری و فکر",
+      "formulas": [
+        [
+          {
+            "text": "Did you remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to feed the dog]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I thought you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were going to feed him]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "We ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were supposed to]",
+            "tone": "variable"
+          },
+          {
+            "text": " go on a trip.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "appointment",
+        "line up",
+        "fill up",
+        "forget all about",
+        "short of petrol"
+      ],
+      "exercises": [
+        {
+          "prompt": "Did you remember ___ call the dentist?",
+          "answer": "to",
+          "fa": "یادت بود به دندان‌پزشک زنگ بزنی؟"
+        },
+        {
+          "prompt": "I thought you were going ___ call.",
+          "answer": "to",
+          "fa": "فکر کردم قرار است زنگ بزنی."
+        },
+        {
+          "prompt": "We were supposed ___ go.",
+          "answer": "to",
+          "fa": "قرار بود برویم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یادت بود به سگ غذا بدهی؟",
+          "answer": "Did you remember to feed the dog?"
+        },
+        {
+          "fa": "فکر کردم قرار است باک را پر کنی.",
+          "answer": "I thought you were going to fill up the tank."
+        },
+        {
+          "fa": "خوب شد یادآوری کردی.",
+          "answer": "It was a good thing you reminded me."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قرار بود به دندان‌پزشک زنگ بزنم.",
+          "answer": "I was supposed to call the dentist."
+        },
+        {
+          "fa": "کاملاً فراموشش کردم.",
+          "answer": "I forgot all about it."
+        },
+        {
+          "fa": "دربارهٔ پیشنهادت فکر کرده‌ای؟",
+          "answer": "Have you thought about your offer?"
+        }
+      ]
+    }
+  ]
+}
