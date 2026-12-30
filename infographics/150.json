@@ -1,0 +1,786 @@
+{
+  "lessonId": 150,
+  "title": "دعوت، برنامه و احتمال · in two minds / any chance",
+  "atlas": {
+    "path": "/infographics/150-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای تصمیم دودل باش: in two minds",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I’m in two minds ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[about staying here]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دودلم اینجا بمانم یا نه.",
+      "use": "be in two minds about + اسم یا فعل -ing برای دودلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m in two minds about staying here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دودلم اینجا بمانم یا نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "She’s in two minds about inviting them.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او برای دعوت‌کردنشان دودل است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t decide yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هنوز نمی‌توانم تصمیم بگیرم."
+        }
+      ],
+      "swap": "be in two minds about + noun / -ing.",
+      "mistake": {
+        "wrong": "I’m in two minds whether I stay.",
+        "right": "I’m in two minds about staying.",
+        "note": "پس از about از اسم یا فعل -ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تدارک مهمانی ببین: organize a party",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’m organizing a party ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for my graduation]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دارم برای فارغ‌التحصیلی‌ام مهمانی ترتیب می‌دهم.",
+      "use": "organize a party؛ on the occasion of برای بیان مناسبت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m organizing a party for my graduation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم برای فارغ‌التحصیلی‌ام مهمانی می‌گیرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re organizing a picnic this Saturday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این شنبه پیک‌نیک ترتیب می‌دهیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They organized a dinner for his retirement.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای بازنشستگی‌اش شام ترتیب دادند."
+        }
+      ],
+      "swap": "organize + event + for / on the occasion of.",
+      "mistake": {
+        "wrong": "I’m organizing a party on my birthday occasion.",
+        "right": "I’m organizing a party for my birthday.",
+        "note": "for + مناسبت کوتاه و طبیعی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دعوت را رد کن: turn down",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I hope you don’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[turn down my invitation]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم دعوتم را رد نکنی.",
+      "use": "turn down + دعوت/پیشنهاد یعنی نپذیرفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you don’t turn down my invitation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم دعوتم را رد نکنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "She turned down the offer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او پیشنهاد را رد کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He didn’t turn down the invitation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دعوت را نپذیرفت."
+        }
+      ],
+      "swap": "turn down + offer / invitation.",
+      "mistake": {
+        "wrong": "Turn down it.",
+        "right": "Turn it down.",
+        "note": "ضمیر مفعولی بین turn و down می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای برنامه: be supposed to",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I’m supposed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[work overtime]",
+          "tone": "variable"
+        },
+        {
+          "text": " on Saturday.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار است شنبه اضافه‌کاری کنم.",
+      "use": "be supposed to + فعل پایه برای برنامه یا انتظار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m supposed to work overtime.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است اضافه‌کاری کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She’s supposed to attend the festival.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است در جشنواره حاضر شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re supposed to stay home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است خانه بمانیم."
+        }
+      ],
+      "swap": "subject + be supposed to + verb.",
+      "mistake": {
+        "wrong": "I supposed to work overtime.",
+        "right": "I’m supposed to work overtime.",
+        "note": "فعل be را فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از چیزی باخبر باش: be on top of",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’m supposed to be ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[on top of all the activities]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار است حواسم به همهٔ فعالیت‌ها باشد.",
+      "use": "be on top of something یعنی از چیزی آگاه و مسلط‌بودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m on top of the schedule.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به برنامه مسلطم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She’s on top of every detail.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او حواسش به همهٔ جزئیات هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "He keeps on top of the project.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او پروژه را پیگیری می‌کند."
+        }
+      ],
+      "swap": "be on top of + noun.",
+      "mistake": {
+        "wrong": "I am supposed to be on all activities.",
+        "right": "I’m supposed to be on top of all activities.",
+        "note": "برای تسلط/پیگیری بگو on top of."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "احتمال را بپرس: Is there any chance…?",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Is there any chance of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[winning the game]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا احتمال بردن بازی هست؟",
+      "use": "Is there any chance of + اسم یا فعل -ing؟",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there any chance of winning?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال بردن هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any chance of rain?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال باران هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any chance she can come?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال دارد بتواند بیاید؟"
+        }
+      ],
+      "swap": "any chance of + noun / -ing; any chance + clause.",
+      "mistake": {
+        "wrong": "Is there chance to win?",
+        "right": "Is there any chance of winning?",
+        "note": "پس از chance of از -ing بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مهمانی و مناسبت",
+      "subtitle": "واژگان برنامه‌ریزی دورهمی.",
+      "cards": [
+        {
+          "en": "organize a party",
+          "fa": "مهمانی ترتیب دادن",
+          "tile": 1
+        },
+        {
+          "en": "throw a party",
+          "fa": "مهمانی گرفتن",
+          "tile": 6
+        },
+        {
+          "en": "picnic",
+          "fa": "پیک‌نیک",
+          "tile": 7
+        },
+        {
+          "en": "graduation",
+          "fa": "فارغ‌التحصیلی",
+          "tile": 8
+        },
+        {
+          "en": "retirement",
+          "fa": "بازنشستگی",
+          "tile": 9
+        },
+        {
+          "en": "old classmates",
+          "fa": "همکلاسی‌های قدیمی",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احتمال و تصمیم",
+      "subtitle": "عبارت‌های انتخاب و امکان.",
+      "cards": [
+        {
+          "en": "in two minds",
+          "fa": "دودل",
+          "tile": 0
+        },
+        {
+          "en": "any chance of",
+          "fa": "احتمالِ …",
+          "tile": 5
+        },
+        {
+          "en": "likelihood",
+          "fa": "احتمال",
+          "tile": 11
+        },
+        {
+          "en": "hesitate",
+          "fa": "دودل‌شدن",
+          "tile": 12
+        },
+        {
+          "en": "turn down",
+          "fa": "رد کردن",
+          "tile": 2
+        },
+        {
+          "en": "let me see",
+          "fa": "بگذار ببینم",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و برنامه",
+      "subtitle": "ترکیب‌های مربوط به وظیفه و مشغله.",
+      "cards": [
+        {
+          "en": "work overtime",
+          "fa": "اضافه‌کاری کردن",
+          "tile": 14
+        },
+        {
+          "en": "catch up on work",
+          "fa": "کارهای عقب‌مانده را جبران کردن",
+          "tile": 15
+        },
+        {
+          "en": "attend a festival",
+          "fa": "در جشنواره حاضر شدن",
+          "tile": 16
+        },
+        {
+          "en": "look into a project",
+          "fa": "پروژه را بررسی کردن",
+          "tile": 17
+        },
+        {
+          "en": "burn the midnight oil",
+          "fa": "تا دیروقت کار/درس کردن",
+          "tile": 18
+        },
+        {
+          "en": "bad-tempered",
+          "fa": "بدخلق",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دعوت به پیک‌نیک",
+      "subtitle": "دعوت را بپذیر یا با دلیل رد کن.",
+      "cards": [
+        {
+          "en": "organizing a picnic",
+          "fa": "در حال چیدن پیک‌نیک",
+          "tile": 1
+        },
+        {
+          "en": "Can you come?",
+          "fa": "می‌توانی بیایی؟",
+          "tile": 20
+        },
+        {
+          "en": "I’d love to, but…",
+          "fa": "با کمال میل، اما…",
+          "tile": 21
+        },
+        {
+          "en": "I’m supposed to work.",
+          "fa": "قرار است کار کنم.",
+          "tile": 3
+        },
+        {
+          "en": "That’s a shame.",
+          "fa": "چه حیف.",
+          "tile": 22
+        },
+        {
+          "en": "I’ll keep you posted.",
+          "fa": "در جریان می‌گذارمت.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "آیا امکانش هست؟",
+      "subtitle": "از احتمال و دودلی برای ادامهٔ برنامه بگو.",
+      "cards": [
+        {
+          "en": "Is there any chance?",
+          "fa": "احتمالی هست؟",
+          "tile": 5
+        },
+        {
+          "en": "I’m in two minds.",
+          "fa": "دودلم.",
+          "tile": 0
+        },
+        {
+          "en": "Let me see what happens.",
+          "fa": "بگذار ببینم چه می‌شود.",
+          "tile": 13
+        },
+        {
+          "en": "I’ll check my schedule.",
+          "fa": "برنامه‌ام را بررسی می‌کنم.",
+          "tile": 24
+        },
+        {
+          "en": "I’ll do my best.",
+          "fa": "نهایت تلاشم را می‌کنم.",
+          "tile": 25
+        },
+        {
+          "en": "I hope I can make it.",
+          "fa": "امیدوارم بتوانم بیایم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "in two minds یا not sure؟",
+      "subtitle": "هر دو تردید را می‌رسانند؛ in two minds بر دودلی میان دو گزینه تأکید دارد.",
+      "comparisons": [
+        {
+          "title": "میان دو انتخاب",
+          "left": {
+            "en": "I’m in two minds about staying.",
+            "fa": "دودلم بمانم یا نه.",
+            "tile": 0
+          },
+          "right": {
+            "en": "She’s in two minds about the party.",
+            "fa": "او دربارهٔ مهمانی دودل است.",
+            "tile": 0
+          },
+          "rule": "in two minds about + noun / -ing."
+        },
+        {
+          "title": "نامطمئن بودن",
+          "left": {
+            "en": "I’m not sure I can come.",
+            "fa": "مطمئن نیستم بتوانم بیایم.",
+            "tile": 27
+          },
+          "right": {
+            "en": "I’m not sure about Saturday.",
+            "fa": "دربارهٔ شنبه مطمئن نیستم.",
+            "tile": 27
+          },
+          "rule": "not sure + clause / about + noun."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "turn down یا turn it down؟",
+      "subtitle": "وقتی مفعول اسم است، هر دو ترتیب ممکن‌اند؛ ضمیر وسط فعل و particle می‌آید.",
+      "comparisons": [
+        {
+          "title": "اسم بعد از عبارت",
+          "left": {
+            "en": "Turn down the invitation.",
+            "fa": "دعوت را رد کن.",
+            "tile": 2
+          },
+          "right": {
+            "en": "She turned down the offer.",
+            "fa": "پیشنهاد را رد کرد.",
+            "tile": 2
+          },
+          "rule": "turn down + noun."
+        },
+        {
+          "title": "ضمیر بین دو بخش",
+          "left": {
+            "en": "Turn it down.",
+            "fa": "آن را رد کن.",
+            "tile": 2
+          },
+          "right": {
+            "en": "Don’t turn them down.",
+            "fa": "آن‌ها را رد نکن.",
+            "tile": 2
+          },
+          "rule": "turn + pronoun + down."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوت به پیک‌نیک",
+      "subtitle": "دوستی دعوت می‌کند، اما مهمان باید برنامه‌اش را بررسی کند.",
+      "cards": [
+        {
+          "en": "I’m organizing a picnic this Saturday.",
+          "fa": "این شنبه پیک‌نیک ترتیب می‌دهم.",
+          "tile": 1
+        },
+        {
+          "en": "Can you come?",
+          "fa": "می‌توانی بیایی؟",
+          "tile": 20
+        },
+        {
+          "en": "I’m in two minds; I’m supposed to work overtime.",
+          "fa": "دودلم؛ قرار است اضافه‌کاری کنم.",
+          "tile": 0
+        },
+        {
+          "en": "Let me see. I’ll keep you posted.",
+          "fa": "بگذار ببینم. در جریان می‌گذارمت.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمانی فارغ‌التحصیلی",
+      "subtitle": "مهمان دربارهٔ مناسبت و حضورش پاسخ می‌دهد.",
+      "cards": [
+        {
+          "en": "We’re organizing a dinner for my graduation.",
+          "fa": "برای فارغ‌التحصیلی‌ام شام ترتیب می‌دهیم.",
+          "tile": 1
+        },
+        {
+          "en": "Thanks for inviting me.",
+          "fa": "ممنون که دعوتم کردی.",
+          "tile": 28
+        },
+        {
+          "en": "I hope you won’t turn down the invitation.",
+          "fa": "امیدوارم دعوت را رد نکنی.",
+          "tile": 2
+        },
+        {
+          "en": "I’d love to come.",
+          "fa": "با کمال میل می‌آیم.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · برنامه و احتمال",
+      "formulas": [
+        [
+          {
+            "text": "I’m in two minds about ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[staying here]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m supposed to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[work overtime]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I hope you don’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[turn down my invitation]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is there any chance of ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[winning]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "organize",
+        "in two minds",
+        "supposed to",
+        "turn down",
+        "any chance",
+        "burn the midnight oil"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’m supposed ___ work Saturday.",
+          "answer": "to",
+          "fa": "قرار است شنبه کار کنم."
+        },
+        {
+          "prompt": "Turn ___ the offer.",
+          "answer": "down",
+          "fa": "پیشنهاد را رد کن."
+        },
+        {
+          "prompt": "Any chance of ___?",
+          "answer": "winning",
+          "fa": "احتمال بردن هست؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دارم برای فارغ‌التحصیلی‌ام مهمانی ترتیب می‌دهم.",
+          "answer": "I’m organizing a party for my graduation."
+        },
+        {
+          "fa": "قرار است شنبه اضافه‌کاری کنم.",
+          "answer": "I’m supposed to work overtime on Saturday."
+        },
+        {
+          "fa": "امیدوارم دعوتم را رد نکنی.",
+          "answer": "I hope you don’t turn down my invitation."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دودلم اینجا بمانم یا نه.",
+          "answer": "I’m in two minds about staying here."
+        },
+        {
+          "fa": "آیا احتمال بردن بازی هست؟",
+          "answer": "Is there any chance of winning the game?"
+        },
+        {
+          "fa": "بگذار ببینم چه می‌شود.",
+          "answer": "Let me see what happens."
+        }
+      ]
+    }
+  ]
+}
