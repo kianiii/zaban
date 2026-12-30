@@ -1,0 +1,772 @@
+{
+  "lessonId": 121,
+  "title": "اصرار، تعارف و مزاحم‌نشدن · I insist",
+  "atlas": {
+    "path": "/infographics/121-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با اصرار مؤدبانه بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Look, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[insist]",
+          "tone": "variable"
+        },
+        {
+          "text": "!",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اصرار می‌کنم!",
+      "use": "insist برای پافشاری؛ insist on + اسم یا فعل ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Look, I insist.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگاه کن، اصرار می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She insisted on paying the bill.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اصرار کرد صورت‌حساب را بپردازد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He insisted on staying for dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصرار کرد برای شام بماند."
+        }
+      ],
+      "swap": "insist (that…) / insist on + noun or -ing.",
+      "mistake": {
+        "wrong": "I insist to pay the bill.",
+        "right": "I insist on paying the bill.",
+        "note": "پس از insist on فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از mind + ing برای اعلام بی‌اشکال‌بودن بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I don’t mind ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[washing the dishes]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی ندارد ظرف‌ها را بشویم.",
+      "use": "don’t mind + ing یعنی انجام کاری برایت مسئله‌ای نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t mind washing the dishes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد ظرف‌ها را بشویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t mind paying the bill.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد صورت‌حساب را بپردازم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind staying here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا بمانی؟"
+        }
+      ],
+      "swap": "don’t mind / would you mind + verb-ing.",
+      "mistake": {
+        "wrong": "I don’t mind to wash dishes.",
+        "right": "I don’t mind washing the dishes.",
+        "note": "پس از mind فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مودبانه بگو نمی‌خواهی مزاحم شوی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I don’t want to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[put you out]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌خواهم به زحمتت بیندازم.",
+      "use": "put someone out یعنی برای کسی دردسر یا زحمت ایجاد کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t want to put you out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم به زحمتت بیندازم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t want to inconvenience you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم مزاحمت شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Sorry for troubling you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ببخشید به زحمتت انداختم."
+        }
+      ],
+      "swap": "put + person + out / inconvenience + person.",
+      "mistake": {
+        "wrong": "I don’t want put you in trouble.",
+        "right": "I don’t want to put you out.",
+        "note": "to لازم است و put you out طبیعی‌تر است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از offer و thanks طبیعی استفاده کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "It’s kind of you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to offer]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "لطف داری که پیشنهاد می‌کنی.",
+      "use": "It’s kind of you to… برای تشکر؛ پاسخ: No trouble at all.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s nice of you to offer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطف داری که پیشنهاد می‌کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "No trouble at all.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصلاً زحمتی نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m happy to give you a hand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوشحالم کمکت کنم."
+        }
+      ],
+      "swap": "It’s kind/nice of you to + verb.",
+      "mistake": {
+        "wrong": "It’s not a compliment.",
+        "right": "It’s kind of you to offer.",
+        "note": "compliment یعنی تعریف‌کردن، نه تعارف."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای رساندن کسی give someone a ride بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Would you like me to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[give you a ride]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهی برسانمت؟",
+      "use": "give someone a ride یعنی با وسیله نقلیه کسی را رساندن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like me to give you a ride?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی برسانمت؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I have your address?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم آدرست را داشته باشم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m getting back home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم برمی‌گردم خانه."
+        }
+      ],
+      "swap": "give + person + a ride.",
+      "mistake": {
+        "wrong": "Would you like me to give a ride you?",
+        "right": "Would you like me to give you a ride?",
+        "note": "ضمیر مفعولی پیش از a ride می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اصطلاح را با کاربرد درست به خاطر بسپار",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "You never take sand ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to the beach]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هیچ‌وقت با خودت شن به ساحل نمی‌بری.",
+      "use": "این عبارت می‌گوید چیزی را به جایی که از قبل همان را دارد نمی‌برند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You never take sand to the beach.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ‌وقت با خودت شن به ساحل نمی‌بری."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is no sense in paying twice.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوبار پرداخت‌کردن فایده ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can do it myself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خودم می‌توانم انجامش بدهم."
+        }
+      ],
+      "swap": "take sand to the beach = کاری بی‌مورد.",
+      "mistake": {
+        "wrong": "You take sand at the beach.",
+        "right": "You never take sand to the beach.",
+        "note": "این ضرب‌المثل دربارهٔ آوردن چیز اضافی است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اصرار، لطف و تشکر",
+      "subtitle": "برای پیشنهاد یا رد مؤدبانهٔ کمک.",
+      "cards": [
+        {
+          "en": "insist",
+          "fa": "اصرار کردن",
+          "tile": 6
+        },
+        {
+          "en": "kind of you to offer",
+          "fa": "لطف داری پیشنهاد می‌کنی.",
+          "tile": 7
+        },
+        {
+          "en": "No trouble at all.",
+          "fa": "اصلاً زحمتی نیست.",
+          "tile": 8
+        },
+        {
+          "en": "give you a hand",
+          "fa": "کمکت کردن",
+          "tile": 9
+        },
+        {
+          "en": "lend a hand",
+          "fa": "دست یاری دادن",
+          "tile": 10
+        },
+        {
+          "en": "inconvenience someone",
+          "fa": "مزاحم کسی شدن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه و مهمان",
+      "subtitle": "میزبان، مهمان و کارهایی که پیشنهاد می‌شوند.",
+      "cards": [
+        {
+          "en": "host",
+          "fa": "میزبان",
+          "tile": 12
+        },
+        {
+          "en": "guest",
+          "fa": "مهمان",
+          "tile": 13
+        },
+        {
+          "en": "stay for dinner",
+          "fa": "برای شام ماندن",
+          "tile": 14
+        },
+        {
+          "en": "wash the dishes",
+          "fa": "ظرف‌ها را شستن",
+          "tile": 15
+        },
+        {
+          "en": "move the desk",
+          "fa": "میز را جابه‌جا کردن",
+          "tile": 16
+        },
+        {
+          "en": "pay the bill",
+          "fa": "صورت‌حساب را پرداخت کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رفت‌وآمد و برنامه",
+      "subtitle": "آدرس، خانه و پیشنهاد رساندن.",
+      "cards": [
+        {
+          "en": "give someone a ride",
+          "fa": "کسی را رساندن",
+          "tile": 18
+        },
+        {
+          "en": "address",
+          "fa": "آدرس",
+          "tile": 19
+        },
+        {
+          "en": "get back home",
+          "fa": "به خانه برگشتن",
+          "tile": 20
+        },
+        {
+          "en": "be staying here",
+          "fa": "اینجا ماندن",
+          "tile": 21
+        },
+        {
+          "en": "be late",
+          "fa": "دیر بودن",
+          "tile": 22
+        },
+        {
+          "en": "be alone",
+          "fa": "تنها بودن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "رد یا قبول کمک",
+      "subtitle": "جواب‌های مودبانه برای پیشنهاد کمک.",
+      "cards": [
+        {
+          "en": "No, that’s okay.",
+          "fa": "نه، اشکالی ندارد.",
+          "tile": 8
+        },
+        {
+          "en": "I can do it myself.",
+          "fa": "خودم می‌توانم انجامش بدهم.",
+          "tile": 24
+        },
+        {
+          "en": "I can cope with it.",
+          "fa": "از پسش برمی‌آیم.",
+          "tile": 25
+        },
+        {
+          "en": "nice of you to offer",
+          "fa": "لطف داری که پیشنهاد می‌کنی.",
+          "tile": 7
+        },
+        {
+          "en": "I’m happy to give you a hand.",
+          "fa": "خوشحالم کمکت کنم.",
+          "tile": 9
+        },
+        {
+          "en": "put you out",
+          "fa": "به زحمت انداختن",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اصرار و برنامه",
+      "subtitle": "اصرار را با زمان و کار مورد نظر کامل کن.",
+      "cards": [
+        {
+          "en": "I insist on paying.",
+          "fa": "اصرار دارم پرداخت کنم.",
+          "tile": 0
+        },
+        {
+          "en": "Would you mind staying?",
+          "fa": "اشکالی دارد بمانی؟",
+          "tile": 1
+        },
+        {
+          "en": "I’m getting back home.",
+          "fa": "دارم برمی‌گردم خانه.",
+          "tile": 20
+        },
+        {
+          "en": "Would you like a ride?",
+          "fa": "می‌خواهی برسانمت؟",
+          "tile": 18
+        },
+        {
+          "en": "stay for dinner",
+          "fa": "برای شام ماندن",
+          "tile": 14
+        },
+        {
+          "en": "pay the bill",
+          "fa": "صورت‌حساب را پرداخت کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "mind یا insist؟",
+      "subtitle": "یکی بی‌اشکال‌بودن را می‌سنجد؛ دیگری پافشاری می‌کند.",
+      "comparisons": [
+        {
+          "title": "بی‌اشکال‌بودن",
+          "left": {
+            "en": "I don’t mind washing up.",
+            "fa": "اشکالی ندارد ظرف‌ها را بشویم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "Would you mind staying?",
+            "fa": "اشکالی دارد بمانی؟",
+            "tile": 1
+          },
+          "rule": "mind + ing برای سنجیدن رضایت یا مزاحمت."
+        },
+        {
+          "title": "اصرار",
+          "left": {
+            "en": "I insist on paying.",
+            "fa": "اصرار دارم پرداخت کنم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "She insisted on helping.",
+            "fa": "او اصرار کرد کمک کند.",
+            "tile": 0
+          },
+          "rule": "insist on + اسم یا فعل ing."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "تعارف یا تعریف؟",
+      "subtitle": "compliment و offer معنی‌های جدا دارند.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد لطف",
+          "left": {
+            "en": "It’s kind of you to offer.",
+            "fa": "لطف داری پیشنهاد می‌کنی.",
+            "tile": 7
+          },
+          "right": {
+            "en": "No trouble at all.",
+            "fa": "اصلاً زحمتی نیست.",
+            "tile": 8
+          },
+          "rule": "offer = پیشنهاد؛ پاسخِ تشکر می‌تواند no trouble باشد."
+        },
+        {
+          "title": "تعریف‌کردن",
+          "left": {
+            "en": "That’s a lovely dress.",
+            "fa": "چه لباس زیبایی!",
+            "tile": 26
+          },
+          "right": {
+            "en": "Thanks for the compliment.",
+            "fa": "ممنون از تعریفت.",
+            "tile": 27
+          },
+          "rule": "compliment یعنی تعریف از کسی یا چیزی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "میزبان اصرار می‌کند کمک کند",
+      "subtitle": "مهمان نمی‌خواهد مزاحم شود، اما میزبان اصرار دارد.",
+      "cards": [
+        {
+          "en": "Would you like me to move that desk?",
+          "fa": "می‌خواهی آن میز را جابه‌جا کنم؟",
+          "tile": 16
+        },
+        {
+          "en": "I don’t want to put you out. You have guests.",
+          "fa": "نمی‌خواهم به زحمتت بیندازم. مهمان داری.",
+          "tile": 13
+        },
+        {
+          "en": "No trouble at all. I insist on helping.",
+          "fa": "اصلاً زحمتی نیست. اصرار دارم کمک کنم.",
+          "tile": 0
+        },
+        {
+          "en": "It’s really kind of you to offer.",
+          "fa": "واقعاً لطف داری که پیشنهاد می‌کنی.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برگشتن به خانه",
+      "subtitle": "مهمان می‌خواهد به خانهٔ تنها ماندهٔ مادرش برگردد.",
+      "cards": [
+        {
+          "en": "Are you staying here for dinner?",
+          "fa": "برای شام اینجا می‌مانی؟",
+          "tile": 14
+        },
+        {
+          "en": "I’m getting back home. My mom is alone.",
+          "fa": "دارم برمی‌گردم خانه؛ مادرم تنهاست.",
+          "tile": 20
+        },
+        {
+          "en": "Would you like me to give you a ride?",
+          "fa": "می‌خواهی برسانمت؟",
+          "tile": 18
+        },
+        {
+          "en": "Thanks, but I can do it myself.",
+          "fa": "ممنون، اما خودم می‌توانم بروم.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اصرار و بی‌زحمتی",
+      "formulas": [
+        [
+          {
+            "text": "I insist on ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[paying the bill]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I don’t mind ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[washing the dishes]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I don’t want to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[put you out]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "insist on",
+        "mind",
+        "put you out",
+        "give a ride",
+        "No trouble at all",
+        "compliment"
+      ],
+      "exercises": [
+        {
+          "prompt": "I insist ___ paying.",
+          "answer": "on",
+          "fa": "اصرار دارم پرداخت کنم."
+        },
+        {
+          "prompt": "I don’t mind ___ the dishes.",
+          "answer": "washing",
+          "fa": "اشکالی ندارد ظرف‌ها را بشویم."
+        },
+        {
+          "prompt": "I don’t want to put you ___.",
+          "answer": "out",
+          "fa": "نمی‌خواهم به زحمتت بیندازم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اصرار دارم صورت‌حساب را بپردازم.",
+          "answer": "I insist on paying the bill."
+        },
+        {
+          "fa": "اشکالی ندارد ظرف‌ها را بشویم.",
+          "answer": "I don’t mind washing the dishes."
+        },
+        {
+          "fa": "لطف داری که پیشنهاد می‌کنی.",
+          "answer": "It’s kind of you to offer."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نمی‌خواهم به زحمتت بیندازم.",
+          "answer": "I don’t want to put you out."
+        },
+        {
+          "fa": "می‌خواهی برسانمت؟",
+          "answer": "Would you like me to give you a ride?"
+        },
+        {
+          "fa": "هیچ‌وقت با خودت شن به ساحل نمی‌بری.",
+          "answer": "You never take sand to the beach."
+        }
+      ]
+    }
+  ]
+}
