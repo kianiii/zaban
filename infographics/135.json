@@ -1,0 +1,786 @@
+{
+  "lessonId": 135,
+  "title": "تغییر، قصد و ارتباط · whatever made you / since",
+  "atlas": {
+    "path": "/infographics/135-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مجاز بودن: Is it allowed to…?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Is it allowed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[smoke here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا اینجا سیگار کشیدن مجاز است؟",
+      "use": "Is + gerund + allowed? یا Is it allowed to + فعل؟ برای پرسیدن مجاز بودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is smoking allowed here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آیا اینجا سیگار کشیدن مجاز است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it allowed to take photos here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آیا اینجا عکس گرفتن مجاز است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is feeding the animals allowed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آیا غذا دادن به حیوانات مجاز است؟"
+        }
+      ],
+      "swap": "Is + activity-ing + allowed? / Is it allowed to + verb?",
+      "mistake": {
+        "wrong": "Is allowed to smoke here?",
+        "right": "Is smoking allowed here?",
+        "note": "برای پرسش مجهول، فعل be را پیش از فاعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه داشتن: be allowed to",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Are you allowed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take pictures here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه داری اینجا عکس بگیری؟",
+      "use": "فاعل + am/is/are allowed to + فعل پایه؛ دربارهٔ داشتن اجازه می‌پرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you allowed to take pictures here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه داری اینجا عکس بگیری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are students allowed to take notes?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دانش‌آموزان اجازه دارند یادداشت بردارند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "People aren’t allowed to park here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مردم اجازه ندارند اینجا پارک کنند."
+        }
+      ],
+      "swap": "subject + be allowed to + base verb.",
+      "mistake": {
+        "wrong": "Are you allowed take photos?",
+        "right": "Are you allowed to take photos?",
+        "note": "بعد از allowed در این ساختار to لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه دادن به کسی: allow + person + to",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Does your father allow you to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stay out late]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پدرت اجازه می‌دهد تا دیر وقت بیرون بمانی؟",
+      "use": "allow + مفعول شخص + to + فعل پایه؛ do/does را در سؤال به‌کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Does your father allow you to stay out late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت اجازه می‌دهد تا دیر وقت بیرون بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My boss allows us to take a break.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیسم به ما اجازه می‌دهد استراحت کنیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They don’t allow visitors to enter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به بازدیدکنندگان اجازهٔ ورود نمی‌دهند."
+        }
+      ],
+      "swap": "allow + someone + to do something.",
+      "mistake": {
+        "wrong": "Does your father allows you to leave?",
+        "right": "Does your father allow you to leave?",
+        "note": "پس از does، allow شکل پایه می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه دادن برای فعالیت: allow + -ing",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Does this pool allow ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[diving]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این استخر اجازهٔ شیرجه‌زدن می‌دهد؟",
+      "use": "allow + gerund برای نام‌بردن از فعالیت مجاز؛ فاعل معمولاً قانون یا مکان است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Does this pool allow diving?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این استخر اجازهٔ شیرجه‌زدن می‌دهد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "The museum allows taking photos.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موزه اجازهٔ عکس‌گرفتن می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "This road doesn’t allow parking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این جاده اجازهٔ پارک‌کردن نمی‌دهد."
+        }
+      ],
+      "swap": "allow + activity-ing.",
+      "mistake": {
+        "wrong": "The pool allows to dive.",
+        "right": "The pool allows diving.",
+        "note": "پس از allow بدون مفعول شخص، فعالیت را با -ing بیان کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مجاز یا اجازه‌دادن؟",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Photography is allowed here, but the staff ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[allow visitors to take photos]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "جمله را با فاعل درست بساز.",
+      "use": "be allowed to = مجازبودن؛ allow someone to = اجازه‌دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are photos allowed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "عکس مجاز است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "The museum allows photos.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موزه اجازهٔ عکس می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Visitors are allowed in.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بازدیدکنندگان اجازهٔ ورود دارند."
+        }
+      ],
+      "swap": "activity is allowed; allow a person to act.",
+      "mistake": {
+        "wrong": "The museum is allow photos.",
+        "right": "The museum allows photos.",
+        "note": "با museum فاعل، از allow استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازهٔ گروهی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Are people ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[allowed]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا مردم اجازه دارند؟",
+      "use": "Are + جمع + allowed?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are people allowed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مردم اجازه دارند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are guests allowed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمان‌ها اجازه دارند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are staff allowed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کارکنان اجازه دارند؟"
+        }
+      ],
+      "swap": "Are + plural subject + allowed?",
+      "mistake": {
+        "wrong": "People allowed?",
+        "right": "Are people allowed?",
+        "note": "are در آغاز سؤال می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قانون و مکان",
+      "subtitle": "عبارت‌های مکان و فعالیت‌های رایج.",
+      "cards": [
+        {
+          "en": "museum",
+          "fa": "موزه",
+          "tile": 6
+        },
+        {
+          "en": "hospital",
+          "fa": "بیمارستان",
+          "tile": 7
+        },
+        {
+          "en": "swimming pool",
+          "fa": "استخر",
+          "tile": 8
+        },
+        {
+          "en": "classroom",
+          "fa": "کلاس",
+          "tile": 9
+        },
+        {
+          "en": "parking",
+          "fa": "پارک‌کردن",
+          "tile": 10
+        },
+        {
+          "en": "take photos",
+          "fa": "عکس گرفتن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل و فعالیت‌ها",
+      "subtitle": "واژه‌های کاربردی برای مقررات و سفر.",
+      "cards": [
+        {
+          "en": "backpack",
+          "fa": "کوله‌پشتی",
+          "tile": 12
+        },
+        {
+          "en": "belongings",
+          "fa": "وسایل شخصی",
+          "tile": 13
+        },
+        {
+          "en": "locker",
+          "fa": "کمد قفل‌دار",
+          "tile": 14
+        },
+        {
+          "en": "tent",
+          "fa": "چادر",
+          "tile": 15
+        },
+        {
+          "en": "overtime",
+          "fa": "اضافه‌کاری",
+          "tile": 16
+        },
+        {
+          "en": "take time off",
+          "fa": "مرخصی گرفتن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پرسش دربارهٔ اجازه",
+      "subtitle": "چند ترکیب پرتکرار با allowed و allow.",
+      "cards": [
+        {
+          "en": "smoking allowed",
+          "fa": "سیگارکشیدن مجاز",
+          "tile": 0
+        },
+        {
+          "en": "allowed to carry a bag",
+          "fa": "مجاز به حمل کیف",
+          "tile": 12
+        },
+        {
+          "en": "allow surfing",
+          "fa": "اجازهٔ موج‌سواری دادن",
+          "tile": 18
+        },
+        {
+          "en": "allow guests in",
+          "fa": "اجازهٔ ورود به مهمان‌ها",
+          "tile": 19
+        },
+        {
+          "en": "allowed to stay late",
+          "fa": "مجاز به دیرماندن",
+          "tile": 16
+        },
+        {
+          "en": "take notes",
+          "fa": "یادداشت‌برداری",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تابلوها و مقررات",
+      "subtitle": "پرسش کن و دربارهٔ فعالیت مجاز جواب بده.",
+      "cards": [
+        {
+          "en": "smoking allowed?",
+          "fa": "سیگار مجاز است؟",
+          "tile": 0
+        },
+        {
+          "en": "No smoking",
+          "fa": "سیگارکشیدن ممنوع",
+          "tile": 21
+        },
+        {
+          "en": "Are photos allowed?",
+          "fa": "عکس‌گرفتن مجاز است؟",
+          "tile": 11
+        },
+        {
+          "en": "Is diving allowed?",
+          "fa": "شیرجه مجاز است؟",
+          "tile": 22
+        },
+        {
+          "en": "Are backpacks allowed?",
+          "fa": "کوله‌پشتی مجاز است؟",
+          "tile": 12
+        },
+        {
+          "en": "Where can I put my belongings?",
+          "fa": "وسایلم را کجا بگذارم؟",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اجازه در خانه و کار",
+      "subtitle": "فاعل را مشخص کن: اجازه‌دهنده، یا اجازه‌گیرنده.",
+      "cards": [
+        {
+          "en": "allow you out",
+          "fa": "اجازهٔ بیرون‌رفتن",
+          "tile": 23
+        },
+        {
+          "en": "allowed to take a day off",
+          "fa": "مجاز به یک روز مرخصی",
+          "tile": 17
+        },
+        {
+          "en": "allow staff late",
+          "fa": "اجازهٔ دیرماندن کارکنان",
+          "tile": 16
+        },
+        {
+          "en": "allowed to renew a contract",
+          "fa": "مجاز به تمدید قرارداد",
+          "tile": 24
+        },
+        {
+          "en": "allow notes",
+          "fa": "اجازهٔ یادداشت",
+          "tile": 20
+        },
+        {
+          "en": "allowed to park here",
+          "fa": "مجاز به پارک اینجا",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "be allowed to یا allow؟",
+      "subtitle": "یک ساختار دربارهٔ دارندهٔ اجازه است؛ دیگری اجازه‌دهنده را نام می‌برد.",
+      "comparisons": [
+        {
+          "title": "دارندهٔ اجازه",
+          "left": {
+            "en": "I’m allowed to take photos.",
+            "fa": "اجازه دارم عکس بگیرم.",
+            "tile": 11
+          },
+          "right": {
+            "en": "Guests are allowed to enter.",
+            "fa": "مهمان‌ها اجازهٔ ورود دارند.",
+            "tile": 19
+          },
+          "rule": "فاعل + be allowed to + فعل پایه."
+        },
+        {
+          "title": "اجازه‌دهنده",
+          "left": {
+            "en": "The museum allows photos.",
+            "fa": "موزه اجازهٔ عکس‌گرفتن می‌دهد.",
+            "tile": 11
+          },
+          "right": {
+            "en": "They allow guests to enter.",
+            "fa": "به مهمان‌ها اجازهٔ ورود می‌دهند.",
+            "tile": 19
+          },
+          "rule": "allow + فعالیت -ing/اسم، یا allow + شخص + to + فعل."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "allow doing یا allow someone to do؟",
+      "subtitle": "حضور مفعول شخص، انتخاب ساختار را عوض می‌کند.",
+      "comparisons": [
+        {
+          "title": "فعالیت بدون شخص",
+          "left": {
+            "en": "The pool allows diving.",
+            "fa": "استخر اجازهٔ شیرجه می‌دهد.",
+            "tile": 22
+          },
+          "right": {
+            "en": "The museum allows photography.",
+            "fa": "موزه اجازهٔ عکاسی می‌دهد.",
+            "tile": 11
+          },
+          "rule": "allow + gerund یا اسم فعالیت."
+        },
+        {
+          "title": "شخصی که اجازه می‌گیرد",
+          "left": {
+            "en": "They allow us to dive.",
+            "fa": "به ما اجازه می‌دهند شیرجه بزنیم.",
+            "tile": 22
+          },
+          "right": {
+            "en": "The museum allows visitors to take photos.",
+            "fa": "موزه به بازدیدکنندگان اجازهٔ عکس می‌دهد.",
+            "tile": 11
+          },
+          "rule": "allow + person + to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در موزه",
+      "subtitle": "بازدیدکننده پیش از انجام کارها مقررات را می‌پرسد.",
+      "cards": [
+        {
+          "en": "Is taking photos allowed here?",
+          "fa": "اینجا عکس‌گرفتن مجاز است؟",
+          "tile": 11
+        },
+        {
+          "en": "Yes, visitors are allowed to take photos.",
+          "fa": "بله، بازدیدکنندگان اجازهٔ عکس دارند.",
+          "tile": 11
+        },
+        {
+          "en": "Are backpacks allowed inside?",
+          "fa": "کوله‌پشتی داخل مجاز است؟",
+          "tile": 12
+        },
+        {
+          "en": "No. You can put your belongings in a locker.",
+          "fa": "نه. می‌توانی وسایلت را در کمد بگذاری.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قانون محل کار",
+      "subtitle": "کارمند دربارهٔ ساعت اضافه‌کاری و مرخصی سؤال می‌کند.",
+      "cards": [
+        {
+          "en": "Are staff allowed to work late?",
+          "fa": "کارکنان اجازه دارند دیر بمانند؟",
+          "tile": 16
+        },
+        {
+          "en": "The manager allows us to work overtime.",
+          "fa": "مدیر اجازه می‌دهد اضافه‌کاری کنیم.",
+          "tile": 16
+        },
+        {
+          "en": "Am I allowed to take two days off?",
+          "fa": "اجازه دارم دو روز مرخصی بگیرم؟",
+          "tile": 17
+        },
+        {
+          "en": "Yes, but ask your supervisor first.",
+          "fa": "بله، اما اول از سرپرستت بپرس.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اجازه",
+      "formulas": [
+        [
+          {
+            "text": "Is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[smoking]",
+            "tone": "variable"
+          },
+          {
+            "text": " allowed here?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Are you allowed to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[take photos]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Does your boss allow you to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[take a day off]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "The pool allows ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[diving]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "allowed",
+        "allow someone to",
+        "allow doing",
+        "belongings",
+        "locker",
+        "take time off"
+      ],
+      "exercises": [
+        {
+          "prompt": "Are you ___ to park here?",
+          "answer": "allowed",
+          "fa": "اجازه داری اینجا پارک کنی؟"
+        },
+        {
+          "prompt": "My boss allows me ___ leave early.",
+          "answer": "to",
+          "fa": "رئیسم اجازه می‌دهد زودتر بروم."
+        },
+        {
+          "prompt": "This pool allows ___.",
+          "answer": "diving",
+          "fa": "این استخر اجازهٔ شیرجه می‌دهد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اینجا عکس‌گرفتن مجاز است؟",
+          "answer": "Is taking photos allowed here?"
+        },
+        {
+          "fa": "اجازه داری کوله‌پشتی را ببری؟",
+          "answer": "Are you allowed to carry a backpack?"
+        },
+        {
+          "fa": "پدرت اجازه می‌دهد دیر بیرون بمانی؟",
+          "answer": "Does your father allow you to stay out late?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مهمان‌ها اجازه دارند اینجا پارک کنند؟",
+          "answer": "Are guests allowed to park here?"
+        },
+        {
+          "fa": "این استخر اجازهٔ شیرجه‌زدن می‌دهد؟",
+          "answer": "Does this pool allow diving?"
+        },
+        {
+          "fa": "اجازه دارم دو روز مرخصی بگیرم؟",
+          "answer": "Am I allowed to take two days off?"
+        }
+      ]
+    }
+  ]
+}
