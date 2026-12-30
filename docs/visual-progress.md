@@ -51,3 +51,4 @@
 | ۴۵ | مرور · عادت و بسامد | [پیش‌نمایش](previews/overview-45.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-45.png) |
 | ۴۶ | رفت‌وآمد · هزینه و مدت | [پیش‌نمایش](previews/overview-46.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-46.png) |
 | ۴۷ | سلامت · مشکل و پیشنهاد | [پیش‌نمایش](previews/overview-47.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-47.png) |
+| ۴۸ | مرور · وضعیت گذشته و پیشنهاد | [پیش‌نمایش](previews/overview-48.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-48.png) |

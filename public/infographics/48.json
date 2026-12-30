@@ -1,0 +1,624 @@
+{
+  "lessonId": 48,
+  "title": "مرور · وضعیت گذشته و پیشنهاد",
+  "atlas": {
+    "path": "/infographics/48-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "وضعیت گذشته را با was و were بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[I / he / she]",
+          "tone": "variable"
+        },
+        {
+          "text": " was [tired]. [You / we / they] were [busy].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... خسته / گرفتار بود.",
+      "use": "was با I/he/she/it؛ were با you/we/they و جمع.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was tired.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خسته بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She was at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خانه بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "They were busy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها گرفتار بودند."
+        }
+      ],
+      "swap": "was مفرد؛ were جمع و you.",
+      "mistake": {
+        "wrong": "They was busy.",
+        "right": "They were busy.",
+        "note": "فاعل جمع با were می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشته را منفی یا پرسشی کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " wasn’t / weren’t [place / adjective].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نبود.",
+      "use": "برای سؤال was/were را پیش از فاعل بگذار؛ منفی: wasn’t/weren’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He wasn’t well.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حال او خوب نبود."
+        },
+        {
+          "parts": [
+            {
+              "text": "Were you at the party?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمانی بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Was your mother at home?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت خانه بود؟"
+        }
+      ],
+      "swap": "Was + مفرد؛ Were + جمع.",
+      "mistake": {
+        "wrong": "Did she was tired?",
+        "right": "Was she tired?",
+        "note": "was/were خود فعل کمکی‌اند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چه مدت طول می‌کشد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How long does it take ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to do something]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر طول می‌کشد؟",
+      "use": "it takes + مدت؛ منفی doesn’t take so long.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long does it take?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر طول می‌کشد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It takes one hour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک ساعت طول می‌کشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It doesn’t take so long.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زیاد طول نمی‌کشد."
+        }
+      ],
+      "swap": "it takes 20 minutes / one hour.",
+      "mistake": {
+        "wrong": "How long it takes?",
+        "right": "How long does it take?",
+        "note": "در سؤال حال ساده از does استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سلامت و پیشنهاد را مرور کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have got [a symptom]. Why don’t you [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نشانه دارد. چرا ... نمی‌کنی؟",
+      "use": "have got برای نشانه؛ Why don’t you برای پیشنهاد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got a cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرماخورده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you take a painkiller?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا مسکن نمی‌خوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I am taking you to a doctor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم تو را پیش پزشک می‌برم."
+        }
+      ],
+      "swap": "painkiller یک واژه؛ see/take + فعل پایه.",
+      "mistake": {
+        "wrong": "Why don’t you taking it?",
+        "right": "Why don’t you take it?",
+        "note": "پس از don’t شکل سادهٔ فعل بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عادت و رفت‌وآمد را مرور کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "How often do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر چند وقت یک‌بار ...؟",
+      "use": "حال ساده برای عادت؛ by car/by metro، on foot روش رفت‌وآمد است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How often do you come to the office by car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر چند وقت با ماشین به اداره می‌آیی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "He often takes a taxi.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اغلب تاکسی می‌گیرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father often comes here on foot.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم اغلب پیاده به اینجا می‌آید."
+        }
+      ],
+      "swap": "by car/metro؛ on foot.",
+      "mistake": {
+        "wrong": "He often take a taxi.",
+        "right": "He often takes a taxi.",
+        "note": "سوم‌شخص مفرد به فعل s می‌گیرد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حال و پیشنهاد",
+      "subtitle": "عبارت‌های توصیف حال و کمک گرفتن.",
+      "cards": [
+        {
+          "en": "under the weather",
+          "fa": "کسالت داشتن",
+          "tile": 5
+        },
+        {
+          "en": "down",
+          "fa": "حال خوش نداشتن",
+          "tile": 6
+        },
+        {
+          "en": "off color",
+          "fa": "رنگ‌پریده / ناخوش",
+          "tile": 7
+        },
+        {
+          "en": "painkiller",
+          "fa": "مسکن",
+          "tile": 8
+        },
+        {
+          "en": "nag",
+          "fa": "غر زدن",
+          "tile": 9
+        },
+        {
+          "en": "bring up a subject",
+          "fa": "موضوع را مطرح کردن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رفت‌وآمد و زمان",
+      "subtitle": "چند روش و مدت رایج.",
+      "cards": [
+        {
+          "en": "by car",
+          "fa": "با ماشین",
+          "tile": 11
+        },
+        {
+          "en": "by metro",
+          "fa": "با مترو",
+          "tile": 12
+        },
+        {
+          "en": "on foot",
+          "fa": "پیاده",
+          "tile": 13
+        },
+        {
+          "en": "take a taxi",
+          "fa": "تاکسی گرفتن",
+          "tile": 14
+        },
+        {
+          "en": "one hour",
+          "fa": "یک ساعت",
+          "tile": 15
+        },
+        {
+          "en": "a glass of water",
+          "fa": "یک لیوان آب",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "وضعیت و پیشنهاد",
+      "subtitle": "مشکل را بگو و راهی برای کمک پیشنهاد کن.",
+      "cards": [
+        {
+          "en": "What’s wrong?",
+          "fa": "چه شده؟",
+          "tile": 17
+        },
+        {
+          "en": "I have got a cold.",
+          "fa": "سرماخورده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "take a painkiller",
+          "fa": "مسکن خوردن",
+          "tile": 8
+        },
+        {
+          "en": "take someone to a doctor",
+          "fa": "کسی را پیش پزشک بردن",
+          "tile": 19
+        },
+        {
+          "en": "bring up this subject",
+          "fa": "این موضوع را مطرح کردن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · گذشته",
+      "subtitle": "was/were وضعیت گذشته؛ take و have got حال را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "گذشته",
+          "left": {
+            "en": "She was at home.",
+            "fa": "او خانه بود.",
+            "tile": 0
+          },
+          "right": {
+            "en": "They were busy.",
+            "fa": "آن‌ها گرفتار بودند.",
+            "tile": 0
+          },
+          "rule": "was مفرد؛ were جمع یا you."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مدت",
+      "subtitle": "was/were وضعیت گذشته؛ take و have got حال را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "مدت",
+          "left": {
+            "en": "It takes one hour.",
+            "fa": "یک ساعت طول می‌کشد.",
+            "tile": 2
+          },
+          "right": {
+            "en": "It doesn’t take so long.",
+            "fa": "زیاد طول نمی‌کشد.",
+            "tile": 2
+          },
+          "rule": "حال سادهٔ take برای مدت معمول."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پیشنهاد",
+      "subtitle": "was/were وضعیت گذشته؛ take و have got حال را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد",
+          "left": {
+            "en": "Why don’t you take a painkiller?",
+            "fa": "چرا مسکن نمی‌خوری؟",
+            "tile": 3
+          },
+          "right": {
+            "en": "I’m taking you to a doctor.",
+            "fa": "دارم تو را پیش پزشک می‌برم.",
+            "tile": 19
+          },
+          "rule": "پیشنهاد با why don’t؛ اقدام جاری با be + ing."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "حال بد و کمک",
+      "subtitle": "نشانه را بگو و پیشنهاد درمان بده.",
+      "cards": [
+        {
+          "en": "You are off color. What’s wrong?",
+          "fa": "رنگت پریده؛ چه شده؟",
+          "tile": 7
+        },
+        {
+          "en": "I have got a cold.",
+          "fa": "سرماخورده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "Why don’t you take a painkiller?",
+          "fa": "چرا مسکن نمی‌خوری؟",
+          "tile": 8
+        },
+        {
+          "en": "I am taking you to a doctor.",
+          "fa": "دارم تو را پیش پزشک می‌برم.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آمدن به اداره",
+      "subtitle": "عادت رفت‌وآمد و زمان رسیدن را مرور کن.",
+      "cards": [
+        {
+          "en": "Do you often come to the office by car or by metro?",
+          "fa": "اغلب با ماشین به اداره می‌آیی یا مترو؟",
+          "tile": 11
+        },
+        {
+          "en": "He often takes a taxi.",
+          "fa": "او اغلب تاکسی می‌گیرد.",
+          "tile": 14
+        },
+        {
+          "en": "My father often comes here on foot.",
+          "fa": "پدرم اغلب پیاده به اینجا می‌آید.",
+          "tile": 13
+        },
+        {
+          "en": "How long does it take?",
+          "fa": "چقدر طول می‌کشد؟",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشته و عادت",
+      "formulas": [
+        [
+          {
+            "text": "[I / he / she]",
+            "tone": "variable"
+          },
+          {
+            "text": " was [adjective].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[You / we / they]",
+            "tone": "variable"
+          },
+          {
+            "text": " were [adjective].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How long does it take ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to do]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Why don’t you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "was",
+        "were",
+        "under the weather",
+        "by car",
+        "on foot",
+        "one hour"
+      ],
+      "exercises": [
+        {
+          "prompt": "They ___ busy.",
+          "answer": "were",
+          "fa": "آن‌ها گرفتار بودند."
+        },
+        {
+          "prompt": "How long ___ it take?",
+          "answer": "does",
+          "fa": "چقدر طول می‌کشد؟"
+        },
+        {
+          "prompt": "Why don’t you ___ a doctor?",
+          "answer": "see",
+          "fa": "چرا به پزشک مراجعه نمی‌کنی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "آن‌ها گرفتار بودند.",
+          "answer": "They were busy."
+        },
+        {
+          "fa": "چرا مسکن نمی‌خوری؟",
+          "answer": "Why don’t you take a painkiller?"
+        },
+        {
+          "fa": "او اغلب تاکسی می‌گیرد.",
+          "answer": "He often takes a taxi."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چقدر طول می‌کشد؟",
+          "answer": "How long does it take?"
+        },
+        {
+          "fa": "پدرم اغلب پیاده به اینجا می‌آید.",
+          "answer": "My father often comes here on foot."
+        },
+        {
+          "fa": "حال او خوب نبود.",
+          "answer": "He wasn’t well."
+        }
+      ]
+    }
+  ]
+}
