@@ -1,0 +1,772 @@
+{
+  "lessonId": 122,
+  "title": "پیشنهاد کمک و توانایی · cope with it",
+  "atlas": {
+    "path": "/infographics/122-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کمک با give a hand",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Would you like me to give you a hand ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[moving the desk]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهی کمک کنم میز را جابه‌جا کنی؟",
+      "use": "give someone a hand یعنی کمک‌کردن؛ help + someone + فعل ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like me to help you move the desk?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی کمک کنم میز را جابه‌جا کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me give you a hand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار کمکت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like me to help you up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی کمکت کنم بلند شوی؟"
+        }
+      ],
+      "swap": "give someone a hand / help someone + base verb.",
+      "mistake": {
+        "wrong": "Help you to moving it?",
+        "right": "Help you move it?",
+        "note": "بعد از help + مفعول، فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از cope with برای توانایی استفاده کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cope with the rest]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از پس بقیه‌اش برمی‌آیم.",
+      "use": "cope with + اسم/ضمیر برای از پس کاری برآمدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can cope with it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از پسش برمی‌آیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t manage the rest.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از پس بقیه‌اش برنمی‌آیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have done it ten times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا ده بار انجامش داده‌ام."
+        }
+      ],
+      "swap": "cope with + noun/pronoun.",
+      "mistake": {
+        "wrong": "I can cope it.",
+        "right": "I can cope with it.",
+        "note": "with را حذف نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری ساده است: a piece of cake",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a piece of cake]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مثل آب خوردن است.",
+      "use": "a piece of cake برای کاری خیلی آسان؛ it can mean an actual cake too.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Moving this box is a piece of cake.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جابه‌جاکردن این جعبه مثل آب خوردن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t worry. I can manage it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران نباش، از پسش برمی‌آیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have done this many times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این کار را بارها انجام داده‌ام."
+        }
+      ],
+      "swap": "It’s a piece of cake = بسیار آسان است.",
+      "mistake": {
+        "wrong": "It’s piece of cake.",
+        "right": "It’s a piece of cake.",
+        "note": "پیش از piece از a استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو انجام یک کار بی‌فایده است",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "There is no sense in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[serving tea]",
+          "tone": "variable"
+        },
+        {
+          "text": " if I’m here.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "وقتی من هستم، چای‌آوردن فایده ندارد.",
+      "use": "There is no sense in + verb-ing برای بی‌فایده‌بودن کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is no sense in serving tea alone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنهایی چای‌آوردن فایده ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is no sense in taking out the garbage.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیرون‌بردن زباله فایده ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is no sense in paying the bill yourself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خودت صورت‌حساب را بدهی فایده ندارد."
+        }
+      ],
+      "swap": "There is no sense in + verb-ing.",
+      "mistake": {
+        "wrong": "There is no sense to serve tea.",
+        "right": "There is no sense in serving tea.",
+        "note": "بعد از in فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حال بد را با off color و dizzy توصیف کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "You look ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[off color]",
+          "tone": "variable"
+        },
+        {
+          "text": ". I feel a bit dizzy.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "رنگت پریده؛ کمی سرگیجه دارم.",
+      "use": "off color یعنی ناخوش به نظر رسیدن؛ dizzy یعنی سرگیجه‌دار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look off color.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رنگت پریده به نظر می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I feel a bit dizzy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمی سرگیجه دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have a stomachache.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "معده‌درد دارم."
+        }
+      ],
+      "swap": "look off color / feel dizzy / have a stomachache.",
+      "mistake": {
+        "wrong": "I am down means I feel dizzy.",
+        "right": "I feel a bit dizzy.",
+        "note": "down معمولاً حال بد یا خلق پایین است، نه سرگیجه."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مهمانی و پرداخت را پیشنهاد کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my treat]",
+          "tone": "variable"
+        },
+        {
+          "text": " tonight.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امشب مهمان منی.",
+      "use": "my treat یعنی من هزینه را می‌دهم؛ give someone a lift یعنی رساندن با ماشین.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s my treat tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب مهمان منی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like a lift home?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی برسانمت خانه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Hopefully next time!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ان‌شاءالله دفعهٔ بعد!"
+        }
+      ],
+      "swap": "It’s my treat = من حساب می‌کنم.",
+      "mistake": {
+        "wrong": "It’s my treatment tonight.",
+        "right": "It’s my treat tonight.",
+        "note": "treat در این عبارت یعنی مهمان‌کردن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کمک و توانایی",
+      "subtitle": "دست یاری، دشواری و از پس کار برآمدن.",
+      "cards": [
+        {
+          "en": "give someone a hand",
+          "fa": "به کسی کمک کردن",
+          "tile": 0
+        },
+        {
+          "en": "cope with",
+          "fa": "از پس چیزی برآمدن",
+          "tile": 1
+        },
+        {
+          "en": "manage the rest",
+          "fa": "از پس بقیه برآمدن",
+          "tile": 6
+        },
+        {
+          "en": "a piece of cake",
+          "fa": "مثل آب خوردن",
+          "tile": 2
+        },
+        {
+          "en": "fully tied up",
+          "fa": "کاملاً گرفتار",
+          "tile": 7
+        },
+        {
+          "en": "short of time",
+          "fa": "وقت کم داشتن",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه و پذیرایی",
+      "subtitle": "جابه‌جایی، نوشیدنی و شام.",
+      "cards": [
+        {
+          "en": "move a desk",
+          "fa": "میز را جابه‌جا کردن",
+          "tile": 9
+        },
+        {
+          "en": "move the fridge upstairs",
+          "fa": "یخچال را از پله بالا بردن",
+          "tile": 10
+        },
+        {
+          "en": "serve tea",
+          "fa": "چای سرو کردن",
+          "tile": 11
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 12
+        },
+        {
+          "en": "take out the garbage",
+          "fa": "زباله را بیرون بردن",
+          "tile": 13
+        },
+        {
+          "en": "dinner is my treat",
+          "fa": "شام مهمان من",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حال و خانواده",
+      "subtitle": "نشانه‌های حال بد و چند عبارت محاوره‌ای.",
+      "cards": [
+        {
+          "en": "off color",
+          "fa": "کمی ناخوش / رنگ‌پریده",
+          "tile": 14
+        },
+        {
+          "en": "feel dizzy",
+          "fa": "سرگیجه داشتن",
+          "tile": 15
+        },
+        {
+          "en": "stomachache",
+          "fa": "معده‌درد",
+          "tile": 16
+        },
+        {
+          "en": "be in the family way",
+          "fa": "باردار بودن (ملایم/قدیمی)",
+          "tile": 17
+        },
+        {
+          "en": "up the duff",
+          "fa": "باردار بودن (عامیانهٔ بریتانیایی)",
+          "tile": 18
+        },
+        {
+          "en": "my cheeks are burning",
+          "fa": "از خجالت سرخ شدن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کارهای سنگین",
+      "subtitle": "با کمک یا به‌تنهایی انجام‌دادن کار.",
+      "cards": [
+        {
+          "en": "give you a hand",
+          "fa": "کمکت کنم",
+          "tile": 0
+        },
+        {
+          "en": "move it upstairs",
+          "fa": "از پله بالا بردنش",
+          "tile": 10
+        },
+        {
+          "en": "carry the rest",
+          "fa": "بقیه را بردن",
+          "tile": 6
+        },
+        {
+          "en": "cope with it",
+          "fa": "از پسش برآمدن",
+          "tile": 1
+        },
+        {
+          "en": "a piece of cake",
+          "fa": "کاری آسان",
+          "tile": 2
+        },
+        {
+          "en": "I can do it myself.",
+          "fa": "خودم انجامش می‌دهم.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پذیرایی و برنامه",
+      "subtitle": "پیشنهاد کمک، غذا و رساندن به خانه.",
+      "cards": [
+        {
+          "en": "serve the tea",
+          "fa": "چای سرو کردن",
+          "tile": 11
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 12
+        },
+        {
+          "en": "It’s my treat.",
+          "fa": "مهمان من.",
+          "tile": 5
+        },
+        {
+          "en": "give you a lift home",
+          "fa": "برسانمت خانه",
+          "tile": 21
+        },
+        {
+          "en": "fully tied up",
+          "fa": "کاملاً گرفتار",
+          "tile": 7
+        },
+        {
+          "en": "Hopefully next time!",
+          "fa": "ان‌شاءالله دفعهٔ بعد!",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "توانایی یا دشواری؟",
+      "subtitle": "یک عبارت توانستن را می‌رساند؛ دیگری کار را آسان توصیف می‌کند.",
+      "comparisons": [
+        {
+          "title": "توانایی و انجام کار",
+          "left": {
+            "en": "I can cope with it.",
+            "fa": "از پسش برمی‌آیم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I can manage the rest.",
+            "fa": "از پس بقیه‌اش برمی‌آیم.",
+            "tile": 6
+          },
+          "rule": "cope with و manage دربارهٔ توانایی انجام کارند."
+        },
+        {
+          "title": "آسان‌بودن کار",
+          "left": {
+            "en": "It’s a piece of cake.",
+            "fa": "مثل آب خوردن است.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I’ve done it ten times.",
+            "fa": "ده بار انجامش داده‌ام.",
+            "tile": 23
+          },
+          "rule": "piece of cake = بسیار آسان؛ تجربه می‌تواند دلیل اطمینان باشد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مهمان‌کردن یا فقط پیشنهاد؟",
+      "subtitle": "my treat را از پیشنهاد همراهی جدا کن.",
+      "comparisons": [
+        {
+          "title": "من حساب می‌کنم",
+          "left": {
+            "en": "It’s my treat tonight.",
+            "fa": "امشب مهمان منی.",
+            "tile": 5
+          },
+          "right": {
+            "en": "I’ll pay the bill.",
+            "fa": "من صورت‌حساب را می‌پردازم.",
+            "tile": 24
+          },
+          "rule": "my treat = هزینه را گوینده می‌پردازد."
+        },
+        {
+          "title": "پیشنهاد رساندن",
+          "left": {
+            "en": "Would you like a lift home?",
+            "fa": "می‌خواهی برسانمت خانه؟",
+            "tile": 21
+          },
+          "right": {
+            "en": "I’m getting back home.",
+            "fa": "دارم برمی‌گردم خانه.",
+            "tile": 20
+          },
+          "rule": "give someone a lift = با وسیله رساندن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "یخچال را از پله بالا ببریم؟",
+      "subtitle": "یک نفر به‌تنهایی جابه‌جا می‌کند و دیگری کمک پیشنهاد می‌دهد.",
+      "cards": [
+        {
+          "en": "Would you like me to give you a hand moving the fridge upstairs?",
+          "fa": "می‌خواهی کمک کنم یخچال را از پله بالا ببری؟",
+          "tile": 10
+        },
+        {
+          "en": "Don’t worry. It’s a piece of cake.",
+          "fa": "نگران نباش. مثل آب خوردن است.",
+          "tile": 2
+        },
+        {
+          "en": "Can you manage the rest?",
+          "fa": "از پس بقیه‌اش برمی‌آیی؟",
+          "tile": 6
+        },
+        {
+          "en": "I can cope with it. I’ve done this ten times.",
+          "fa": "از پسش برمی‌آیم. ده بار انجامش داده‌ام.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام مهمان من",
+      "subtitle": "میزبان چای و شام را آماده می‌کند و مهمان تعارف می‌کند.",
+      "cards": [
+        {
+          "en": "Are you eating dinner? I’ve just cooked it.",
+          "fa": "شام می‌خوری؟ تازه درستش کرده‌ام.",
+          "tile": 25
+        },
+        {
+          "en": "I don’t have much appetite.",
+          "fa": "اشتها ندارم.",
+          "tile": 26
+        },
+        {
+          "en": "It’s no trouble. It’s my treat tonight.",
+          "fa": "زحمتی نیست. امشب مهمان منی.",
+          "tile": 5
+        },
+        {
+          "en": "Thanks. Hopefully next time!",
+          "fa": "ممنون. ان‌شاءالله دفعهٔ بعد!",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · توانایی و پذیرایی",
+      "formulas": [
+        [
+          {
+            "text": "I can ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[cope with it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a piece of cake]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[my treat]",
+            "tone": "variable"
+          },
+          {
+            "text": " tonight.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "give a hand",
+        "fully tied up",
+        "off color",
+        "dizzy",
+        "a piece of cake",
+        "my treat"
+      ],
+      "exercises": [
+        {
+          "prompt": "I can cope ___ the rest.",
+          "answer": "with",
+          "fa": "از پس بقیه‌اش برمی‌آیم."
+        },
+        {
+          "prompt": "There is no sense ___ serving tea.",
+          "answer": "in",
+          "fa": "چای سروکردن فایده ندارد."
+        },
+        {
+          "prompt": "It’s ___ treat tonight.",
+          "answer": "my",
+          "fa": "امشب مهمان منی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از پسش برمی‌آیم.",
+          "answer": "I can cope with it."
+        },
+        {
+          "fa": "مثل آب خوردن است.",
+          "answer": "It’s a piece of cake."
+        },
+        {
+          "fa": "می‌خواهی کمک کنم میز را جابه‌جا کنی؟",
+          "answer": "Would you like me to give you a hand moving the desk?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "وقتی من اینجا هستم، چای‌آوردن فایده ندارد.",
+          "answer": "There is no sense in serving tea if I’m here."
+        },
+        {
+          "fa": "امشب شام مهمان منی.",
+          "answer": "Dinner is my treat tonight."
+        },
+        {
+          "fa": "رنگت پریده؛ کمی سرگیجه دارم.",
+          "answer": "You look off color. I feel a bit dizzy."
+        }
+      ]
+    }
+  ]
+}
