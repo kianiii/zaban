@@ -1,0 +1,769 @@
+{
+  "lessonId": 99,
+  "title": "درخواست و اجازه · Do you mind if I…?",
+  "atlas": {
+    "path": "/infographics/99-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست را با Do you mind if I شروع کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[park here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد اینجا پارک کنم؟",
+      "use": "Do you mind if I…? برای اجازه‌گرفتن؛ پاسخ مثبت یعنی اشکالی ندارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I open the window?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد پنجره را باز کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I sit here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا بنشینم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I call you later?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد بعداً زنگ بزنم؟"
+        }
+      ],
+      "swap": "Do you mind if I + present simple?",
+      "mistake": {
+        "wrong": "Do you mind if I will park here?",
+        "right": "Do you mind if I park here?",
+        "note": "بعد از if از حال ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با would you mind مؤدبانه خواهش کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Would you mind ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[opening the window]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است پنجره را باز کنی؟",
+      "use": "Would you mind + verb-ing برای درخواست مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you mind opening the window?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است پنجره را باز کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind helping me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است کمکم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind waiting a moment?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است کمی صبر کنی؟"
+        }
+      ],
+      "swap": "Would you mind + verb-ing?",
+      "mistake": {
+        "wrong": "Would you mind to open the window?",
+        "right": "Would you mind opening the window?",
+        "note": "بعد از mind در این درخواست فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد بده کاری را برای کسی انجام دهی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[me to order dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری برای شام سفارش بدهم؟",
+      "use": "would like + object + to + verb برای خواسته یا پیشنهاد انجام کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you like me to order?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه سفارش بدهم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where would you like me to park?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری کجا پارک کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who would you like me to invite?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه کسی را دعوت کنم؟"
+        }
+      ],
+      "swap": "would like + me + to + base verb.",
+      "mistake": {
+        "wrong": "Where would like me to park?",
+        "right": "Where would you like me to park?",
+        "note": "would را پیش از فاعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "انتخاب را به طرف مقابل واگذار کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Whatever]",
+          "tone": "variable"
+        },
+        {
+          "text": " you order is fine with me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر چه سفارش بدهی برایم خوب است.",
+      "use": "whatever/wherever/whoever + جمله، انتخاب را آزاد می‌گذارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Whatever you order is fine with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هرچه سفارش بدهی برایم خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Wherever you park is fine.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر جا پارک کنی خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Whoever you invite is fine with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر کسی را دعوت کنی برایم خوب است."
+        }
+      ],
+      "swap": "free choice + is fine with me.",
+      "mistake": {
+        "wrong": "Whatever you order are fine.",
+        "right": "Whatever you order is fine.",
+        "note": "بند whatever در این ساختار فاعل مفرد است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اصرار یا علاقهٔ قوی را بیان کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I have no strong feelings about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the date]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دربارهٔ تاریخ نظر محکمی ندارم.",
+      "use": "have strong feelings about + اسم یا فعل ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have no strong feelings about the model.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ مدل اصراری ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has strong feelings about the date.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دربارهٔ تاریخ نظر محکمی دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have no strong feelings about staying here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصراری به ماندن اینجا ندارم."
+        }
+      ],
+      "swap": "strong feelings about + noun/verb-ing.",
+      "mistake": {
+        "wrong": "strong feeling about stay here",
+        "right": "strong feelings about staying here",
+        "note": "پس از about از اسم یا فعل ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو موضوع به تو مربوط نیست",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[none of my business]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به من مربوط نیست.",
+      "use": "none of my business یعنی موضوع شخصی دیگر است و دخالت تو نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s none of my business.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به من مربوط نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "It makes no difference to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای من فرقی نمی‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "There isn’t enough space in the living room.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در پذیرایی فضای کافی نیست."
+        }
+      ],
+      "swap": "none of my business = به من مربوط نیست.",
+      "mistake": {
+        "wrong": "It is no my business.",
+        "right": "It is none of my business.",
+        "note": "عبارت ثابت none of my business است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اجازه و درخواست",
+      "subtitle": "از اجازه‌گرفتن تا خواهش مؤدبانه.",
+      "cards": [
+        {
+          "en": "Do you mind if I…?",
+          "fa": "اشکالی دارد اگر…؟",
+          "tile": 0
+        },
+        {
+          "en": "Would you mind…?",
+          "fa": "ممکن است…؟",
+          "tile": 1
+        },
+        {
+          "en": "open the window",
+          "fa": "پنجره را بازکردن",
+          "tile": 27
+        },
+        {
+          "en": "help me",
+          "fa": "کمکم‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "wait a moment",
+          "fa": "کمی صبرکردن",
+          "tile": 1
+        },
+        {
+          "en": "do me a favor",
+          "fa": "لطفی در حقم‌کردن",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه و پذیرایی",
+      "subtitle": "جای وسایل و فضای موجود را مشخص کن.",
+      "cards": [
+        {
+          "en": "the sofa",
+          "fa": "کاناپه",
+          "tile": 7
+        },
+        {
+          "en": "the living room",
+          "fa": "پذیرایی",
+          "tile": 3
+        },
+        {
+          "en": "any space",
+          "fa": "فضایی",
+          "tile": 33
+        },
+        {
+          "en": "park the car",
+          "fa": "ماشین را پارک‌کردن",
+          "tile": 5
+        },
+        {
+          "en": "cut my hair",
+          "fa": "موهایم را کوتاه‌کردن",
+          "tile": 12
+        },
+        {
+          "en": "open the window",
+          "fa": "پنجره را بازکردن",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نظر و برنامه",
+      "subtitle": "انتخاب‌ها را آزاد بگذار یا نظر محکم را بیان کن.",
+      "cards": [
+        {
+          "en": "strong feelings",
+          "fa": "نظر قوی",
+          "tile": 35
+        },
+        {
+          "en": "none of my business",
+          "fa": "به من مربوط نیست",
+          "tile": 35
+        },
+        {
+          "en": "next Friday",
+          "fa": "جمعهٔ آینده",
+          "tile": 25
+        },
+        {
+          "en": "a casual party",
+          "fa": "مهمانی خودمانی",
+          "tile": 9
+        },
+        {
+          "en": "investment",
+          "fa": "سرمایه‌گذاری",
+          "tile": 26
+        },
+        {
+          "en": "no difference",
+          "fa": "بدون تفاوت",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اجازه‌گرفتن",
+      "subtitle": "if I + حال ساده بعد از Do you mind می‌آید.",
+      "cards": [
+        {
+          "en": "Do you mind if I sit here?",
+          "fa": "اشکالی دارد اینجا بنشینم؟",
+          "tile": 6
+        },
+        {
+          "en": "Mind if I park?",
+          "fa": "اشکالی دارد اینجا پارک کنم؟",
+          "tile": 5
+        },
+        {
+          "en": "Mind if I call?",
+          "fa": "اشکالی دارد بعداً زنگ بزنم؟",
+          "tile": 8
+        },
+        {
+          "en": "Would you mind helping me?",
+          "fa": "ممکن است کمکم کنی؟",
+          "tile": 14
+        },
+        {
+          "en": "Would you mind waiting?",
+          "fa": "ممکن است صبر کنی؟",
+          "tile": 1
+        },
+        {
+          "en": "Would you mind opening it?",
+          "fa": "ممکن است بازش کنی؟",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "واگذاری انتخاب",
+      "subtitle": "طرف مقابل را آزاد بگذار تا تصمیم بگیرد.",
+      "cards": [
+        {
+          "en": "Whatever you order",
+          "fa": "هرچه سفارش بدهی",
+          "tile": 1
+        },
+        {
+          "en": "Wherever you park",
+          "fa": "هرجا پارک کنی",
+          "tile": 5
+        },
+        {
+          "en": "Whoever you invite",
+          "fa": "هر کس را دعوت کنی",
+          "tile": 9
+        },
+        {
+          "en": "However you cut it",
+          "fa": "هر طور کوتاهش کنی",
+          "tile": 12
+        },
+        {
+          "en": "is fine with me",
+          "fa": "برایم خوب است",
+          "tile": 35
+        },
+        {
+          "en": "go ahead",
+          "fa": "بفرما / انجام بده",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نظر و اصرار",
+      "subtitle": "دربارهٔ چیزی احساس یا نظر قوی داشتن را بگو.",
+      "cards": [
+        {
+          "en": "strong feelings about the model",
+          "fa": "اصرار دربارهٔ مدل",
+          "tile": 12
+        },
+        {
+          "en": "strong feelings about the date",
+          "fa": "نظر دربارهٔ تاریخ",
+          "tile": 25
+        },
+        {
+          "en": "no feelings about staying",
+          "fa": "اصراری به ماندن ندارم",
+          "tile": 7
+        },
+        {
+          "en": "It makes no difference.",
+          "fa": "فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "It’s none of my business.",
+          "fa": "به من مربوط نیست.",
+          "tile": 35
+        },
+        {
+          "en": "Do me a favor.",
+          "fa": "لطفی بکن.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "بعد از mind چه می‌آید؟",
+      "subtitle": "دو ساختار درخواست را با فعل درست کامل کن.",
+      "comparisons": [
+        {
+          "title": "اجازه",
+          "left": {
+            "en": "Do you mind if I park?",
+            "fa": "اشکالی دارد پارک کنم؟",
+            "tile": 5
+          },
+          "right": {
+            "en": "Do you mind if I sit?",
+            "fa": "اشکالی دارد بنشینم؟",
+            "tile": 6
+          },
+          "rule": "if I + فعل حال ساده"
+        },
+        {
+          "title": "خواهش",
+          "left": {
+            "en": "Would you mind helping?",
+            "fa": "ممکن است کمک کنی؟",
+            "tile": 14
+          },
+          "right": {
+            "en": "Would you mind waiting?",
+            "fa": "ممکن است صبر کنی؟",
+            "tile": 1
+          },
+          "rule": "Would you mind + verb-ing"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفارش شام",
+      "subtitle": "سفارش را به میزبان می‌سپاری و به انتخابش احترام می‌گذاری.",
+      "cards": [
+        {
+          "en": "What would you like me to order for dinner?",
+          "fa": "دوست داری برای شام چه سفارش بدهم؟",
+          "tile": 1
+        },
+        {
+          "en": "Whatever you would like is fine with me.",
+          "fa": "هر چه دوست داری برایم خوب است.",
+          "tile": 35
+        },
+        {
+          "en": "Would you mind ordering the tea too?",
+          "fa": "ممکن است چای را هم سفارش بدهی؟",
+          "tile": 1
+        },
+        {
+          "en": "Go ahead.",
+          "fa": "بفرما.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چیدن پذیرایی",
+      "subtitle": "جای کاناپه و مدل را با سلیقهٔ طرف مقابل هماهنگ می‌کنی.",
+      "cards": [
+        {
+          "en": "Where would you like me to put the sofa?",
+          "fa": "دوست داری کاناپه را کجا بگذارم؟",
+          "tile": 7
+        },
+        {
+          "en": "There isn’t enough space in the living room.",
+          "fa": "در پذیرایی فضای کافی نیست.",
+          "tile": 3
+        },
+        {
+          "en": "Wherever you think is fine.",
+          "fa": "هر جا فکر می‌کنی خوب است.",
+          "tile": 35
+        },
+        {
+          "en": "I have no strong feelings about the model.",
+          "fa": "دربارهٔ مدل اصراری ندارم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و نظر",
+      "formulas": [
+        [
+          {
+            "text": "Do you mind if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[park here]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you mind ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[helping me]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Whatever you order ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[is fine with me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "favor",
+        "strong feelings",
+        "none of my business",
+        "go ahead",
+        "space"
+      ],
+      "exercises": [
+        {
+          "prompt": "Do you mind if I ___ here? (پارک)",
+          "answer": "park",
+          "fa": "اشکالی دارد اینجا پارک کنم؟"
+        },
+        {
+          "prompt": "Would you mind ___ me? (کمک‌کردن)",
+          "answer": "helping",
+          "fa": "ممکن است کمکم کنی؟"
+        },
+        {
+          "prompt": "Whatever you order ___ fine.",
+          "answer": "is",
+          "fa": "هر چه سفارش بدهی خوب است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اشکالی دارد اینجا بنشینم؟",
+          "answer": "Do you mind if I sit here?"
+        },
+        {
+          "fa": "دوست داری برای شام چه سفارش بدهم؟",
+          "answer": "What would you like me to order for dinner?"
+        },
+        {
+          "fa": "به من مربوط نیست.",
+          "answer": "It’s none of my business."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هر جا پارک کنی برایم خوب است.",
+          "answer": "Wherever you park is fine with me."
+        },
+        {
+          "fa": "ممکن است کمکم کنی؟",
+          "answer": "Would you mind helping me?"
+        },
+        {
+          "fa": "در پذیرایی فضای کافی نیست.",
+          "answer": "There isn’t enough space in the living room."
+        }
+      ]
+    }
+  ]
+}

@@ -102,3 +102,4 @@
 | ۹۶ | فهمیدن و رضایت · گذشتهٔ کامل و اصطلاح‌ها | [پیش‌نمایش](previews/overview-96.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-96.png) |
 | ۹۷ | برنامه و پیشنهاد · would like و کارهای دیگران | [پیش‌نمایش](previews/overview-97.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-97.png) |
 | ۹۸ | انتخاب آزاد · whoever و wherever | [پیش‌نمایش](previews/overview-98.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-98.png) |
+| ۹۹ | درخواست و اجازه · Do you mind if I…? | [پیش‌نمایش](previews/overview-99.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-99.png) |
