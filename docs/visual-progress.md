@@ -36,3 +36,4 @@
 | ۳۰ | حال استمراری · کارهای روزمره | [پیش‌نمایش](previews/overview-30.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-30.png) |
 | ۳۱ | حال استمراری · تماشا و اقامت | [پیش‌نمایش](previews/overview-31.png) | [۲۰ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-31.png) |
 | ۳۲ | اجازه و درخواست · می‌توانم؟ | [پیش‌نمایش](previews/overview-32.png) | [۱۹ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-32.png) |
+| ۳۳ | مرور · درخواست، مالکیت و پیشنهاد | [پیش‌نمایش](previews/overview-33.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-33.png) |

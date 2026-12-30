@@ -1,0 +1,728 @@
+{
+  "lessonId": 33,
+  "title": "مرور · درخواست، مالکیت و پیشنهاد",
+  "atlas": {
+    "path": "/infographics/33-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ کار در جریان بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What / Why ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] [verb-ing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه / چرا ... دارد ... می‌کند؟",
+      "use": "واژهٔ پرسشی + am/is/are + فاعل + فعل ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why are you laughing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا داری می‌خندی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are you doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why is your mother reading my letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا مادرت دارد نامه‌هایم را می‌خواند؟"
+        }
+      ],
+      "swap": "What دربارهٔ کار؛ Why دربارهٔ دلیل.",
+      "mistake": {
+        "wrong": "Why you are laughing?",
+        "right": "Why are you laughing?",
+        "note": "be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مالکیت و نبودن چیزی را بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has got [something]. / haven’t got [anything].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارم / ندارم.",
+      "use": "have got مالکیت؛ در منفی any به‌جای some می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got any problems.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ مشکلی ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You have got a husband.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو شوهر داری."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your brother hasn’t got a house in Toronto.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت در تورنتو خانه ندارد."
+        }
+      ],
+      "swap": "I/you/we/they have؛ he/she has.",
+      "mistake": {
+        "wrong": "He haven’t got a house.",
+        "right": "He hasn’t got a house.",
+        "note": "has برای سوم‌شخص مفرد است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه بگیر یا درخواست مؤدبانه کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Is it OK if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / Could you [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد اگر ...؟ / ممکن است ...؟",
+      "use": "Is it OK if I + فعل ساده برای اجازه؛ Could you + فعل ساده برای درخواست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is it OK if I park here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا پارک کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you clip my nails?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است ناخن‌هایم را بگیری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you not pinch me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است نیشگونم نگیری؟"
+        }
+      ],
+      "swap": "برای اجازه از I؛ برای درخواست از you استفاده کن.",
+      "mistake": {
+        "wrong": "Could you to help me?",
+        "right": "Could you help me?",
+        "note": "پس از could فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وقت و امکان کار را بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Are you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[free]",
+          "tone": "variable"
+        },
+        {
+          "text": " to [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "وقت داری که ...؟",
+      "use": "free to + فعل ساده دربارهٔ وقت یا آمادگی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you free to eat dinner together?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت داری با هم شام بخوریم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you free to type my letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت داری نامه‌هایم را تایپ کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you free to help me today?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امروز وقت داری کمکم کنی؟"
+        }
+      ],
+      "swap": "free to + مصدر بدون to دوم.",
+      "mistake": {
+        "wrong": "Are you free for type?",
+        "right": "Are you free to type?",
+        "note": "ساخت درست free to + فعل است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد بده یا بپرس چه‌کار کنی",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Where / Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[shall I]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / با چه کسی ... کنم؟",
+      "use": "shall I برای پیشنهاد یا راهنمایی دربارهٔ کار خود گوینده به‌کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where shall I park?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا پارک کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who shall I dance with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با چه کسی برقصم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I call you later?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعداً به تو زنگ بزنم؟"
+        }
+      ],
+      "swap": "Where مکان؛ Who شخص را می‌پرسد.",
+      "mistake": {
+        "wrong": "Where I shall park?",
+        "right": "Where shall I park?",
+        "note": "در سؤال، shall پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود داشتن را در منفی بیان کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "There isn’t / aren’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[any]",
+          "tone": "variable"
+        },
+        {
+          "text": " [noun].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... وجود ندارد.",
+      "use": "there is برای مفرد؛ there are برای جمع؛ در منفی any می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There aren’t any car parks in the street.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در خیابان جای پارکی وجود ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There isn’t any milk left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شیر باقی نمانده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "There aren’t any meetings tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب جلسه‌ای نیست."
+        }
+      ],
+      "swap": "isn’t + مفرد؛ aren’t + جمع.",
+      "mistake": {
+        "wrong": "There isn’t any car parks.",
+        "right": "There aren’t any car parks.",
+        "note": "با اسم جمع از are استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های روزمره",
+      "subtitle": "فعل‌ها و عبارت‌های پرتکرار مرور را بشناس.",
+      "cards": [
+        {
+          "en": "laugh",
+          "fa": "خندیدن",
+          "tile": 6
+        },
+        {
+          "en": "clap",
+          "fa": "دست زدن",
+          "tile": 7
+        },
+        {
+          "en": "dance",
+          "fa": "رقصیدن",
+          "tile": 8
+        },
+        {
+          "en": "clip nails",
+          "fa": "ناخن گرفتن",
+          "tile": 9
+        },
+        {
+          "en": "pinch",
+          "fa": "نیشگون گرفتن",
+          "tile": 10
+        },
+        {
+          "en": "call",
+          "fa": "زنگ زدن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه و کارهای روزمره",
+      "subtitle": "جا، وسیله و کارهای قابل‌درخواست.",
+      "cards": [
+        {
+          "en": "park",
+          "fa": "پارک کردن",
+          "tile": 12
+        },
+        {
+          "en": "car park",
+          "fa": "جای پارک",
+          "tile": 13
+        },
+        {
+          "en": "type letters",
+          "fa": "نامه تایپ کردن",
+          "tile": 14
+        },
+        {
+          "en": "read letters",
+          "fa": "نامه خواندن",
+          "tile": 15
+        },
+        {
+          "en": "postpone a meeting",
+          "fa": "جلسه را عقب انداختن",
+          "tile": 16
+        },
+        {
+          "en": "leftovers",
+          "fa": "غذای باقی‌مانده",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش‌های پی‌درپی",
+      "subtitle": "عبارت over and over یعنی بارها و بارها.",
+      "cards": [
+        {
+          "en": "calling me over and over",
+          "fa": "مدام به من زنگ زدن",
+          "tile": 11
+        },
+        {
+          "en": "pinching me over and over",
+          "fa": "مدام نیشگونم گرفتن",
+          "tile": 10
+        },
+        {
+          "en": "reading the letters over and over",
+          "fa": "مدام نامه‌ها را خواندن",
+          "tile": 15
+        },
+        {
+          "en": "I haven’t got your friend’s number.",
+          "fa": "شمارهٔ دوستت را ندارم.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اجازه",
+      "subtitle": "هر ساخت، فاعل و هدف متفاوتی دارد.",
+      "comparisons": [
+        {
+          "title": "اجازه",
+          "left": {
+            "en": "Is it OK if I park here?",
+            "fa": "اشکالی دارد اینجا پارک کنم؟",
+            "tile": 12
+          },
+          "right": {
+            "en": "Is it OK if I postpone the meeting?",
+            "fa": "اشکالی دارد جلسه را عقب بیندازم؟",
+            "tile": 16
+          },
+          "rule": "I برای کاری که اجازه‌اش را می‌خواهم."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · درخواست",
+      "subtitle": "هر ساخت، فاعل و هدف متفاوتی دارد.",
+      "comparisons": [
+        {
+          "title": "درخواست",
+          "left": {
+            "en": "Could you clip my nails?",
+            "fa": "ممکن است ناخن‌هایم را بگیری؟",
+            "tile": 9
+          },
+          "right": {
+            "en": "Could you not pinch me?",
+            "fa": "ممکن است نیشگونم نگیری؟",
+            "tile": 10
+          },
+          "rule": "Could you برای درخواست از مخاطب."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پیشنهاد",
+      "subtitle": "هر ساخت، فاعل و هدف متفاوتی دارد.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد",
+          "left": {
+            "en": "Where shall I park?",
+            "fa": "کجا پارک کنم؟",
+            "tile": 12
+          },
+          "right": {
+            "en": "Who shall I dance with?",
+            "fa": "با چه کسی برقصم؟",
+            "tile": 8
+          },
+          "rule": "shall I برای راهنمایی یا پیشنهاد دربارهٔ کار خودم."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرار شام و برنامه",
+      "subtitle": "منفی have got و درخواست وقت را در گفت‌وگو مرور کن.",
+      "cards": [
+        {
+          "en": "I haven’t got any meetings tonight.",
+          "fa": "امشب جلسه‌ای ندارم.",
+          "tile": 19
+        },
+        {
+          "en": "Are you free to eat dinner together?",
+          "fa": "وقت داری با هم شام بخوریم؟",
+          "tile": 20
+        },
+        {
+          "en": "Is it OK if I serve the leftovers?",
+          "fa": "اشکالی دارد غذای باقی‌مانده را سرو کنم؟",
+          "tile": 17
+        },
+        {
+          "en": "There isn’t anything for dinner.",
+          "fa": "برای شام چیزی نداریم.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خانه و پارک",
+      "subtitle": "اجازه و پیشنهاد را با موقعیت خانه و خیابان به کار ببر.",
+      "cards": [
+        {
+          "en": "Is it OK if I park here?",
+          "fa": "اشکالی دارد اینجا پارک کنم؟",
+          "tile": 12
+        },
+        {
+          "en": "There aren’t any car parks in the street.",
+          "fa": "در خیابان جای پارکی نیست.",
+          "tile": 13
+        },
+        {
+          "en": "Where shall I park?",
+          "fa": "کجا پارک کنم؟",
+          "tile": 12
+        },
+        {
+          "en": "Is it OK if I put my recorder on the table?",
+          "fa": "اشکالی ندارد ضبط‌صوتم را روی میز بگذارم؟",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مرور رفتار و مرزبندی",
+      "subtitle": "با سؤال و درخواست، موقعیت را روشن کن.",
+      "cards": [
+        {
+          "en": "Why are you laughing?",
+          "fa": "چرا داری می‌خندی؟",
+          "tile": 6
+        },
+        {
+          "en": "Could you not pinch me?",
+          "fa": "ممکن است نیشگونم نگیری؟",
+          "tile": 10
+        },
+        {
+          "en": "Is your mother clapping for me?",
+          "fa": "مادرت دارد برای من دست می‌زند؟",
+          "tile": 7
+        },
+        {
+          "en": "Who shall I dance with?",
+          "fa": "با چه کسی برقصم؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · الگوهای ترکیبی",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has got [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is it OK if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where / Who shall I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There isn’t / aren’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[any]",
+            "tone": "variable"
+          },
+          {
+            "text": " [noun].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "have got",
+        "free to",
+        "over and over",
+        "leftovers",
+        "car park",
+        "postpone"
+      ],
+      "exercises": [
+        {
+          "prompt": "There ___ any car parks here.",
+          "answer": "aren’t",
+          "fa": "اینجا جای پارکی نیست."
+        },
+        {
+          "prompt": "___ you free to eat together?",
+          "answer": "Are",
+          "fa": "وقت داری با هم غذا بخوریم؟"
+        },
+        {
+          "prompt": "Where ___ I park?",
+          "answer": "shall",
+          "fa": "کجا پارک کنم؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "امشب جلسه‌ای ندارم؛ وقت داری با هم شام بخوریم؟",
+          "answer": "I haven’t got any meetings tonight; are you free to eat dinner together?"
+        },
+        {
+          "fa": "اشکالی دارد جلسه را عقب بیندازم؟",
+          "answer": "Is it OK if I postpone the meeting?"
+        },
+        {
+          "fa": "چرا مادرت دارد نامه‌هایم را می‌خواند؟",
+          "answer": "Why is your mother reading my letters?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کجا پارک کنم؟",
+          "answer": "Where shall I park?"
+        },
+        {
+          "fa": "ممکن است نیشگونم نگیری؟",
+          "answer": "Could you not pinch me?"
+        },
+        {
+          "fa": "در خیابان جای پارکی وجود ندارد.",
+          "answer": "There aren’t any car parks in the street."
+        }
+      ]
+    }
+  ]
+}
