@@ -1,0 +1,697 @@
+{
+  "lessonId": 40,
+  "title": "حال ساده · سلیقه و علاقه",
+  "atlas": {
+    "path": "/infographics/40-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "علاقه و سلیقه را با like بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " like / likes [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را دوست دارم / دارد.",
+      "use": "I/you/we/they + like؛ he/she/it + likes.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I like films.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فیلم دوست دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father likes cooking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم آشپزی را دوست دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My children like flowers.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایم گل دوست دارند."
+        }
+      ],
+      "swap": "سوم‌شخص مفرد s می‌گیرد.",
+      "mistake": {
+        "wrong": "She like theater.",
+        "right": "She likes theater.",
+        "note": "در سوم‌شخص مفرد به like، s اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ علاقه سؤال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do / Does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " like [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... را دوست دارد؟",
+      "use": "Do با I/you/we/they و جمع؛ does با he/she/it و مفرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you like films?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فیلم دوست داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your mother like teaching?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت تدریس را دوست دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do your children like this food?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایت این غذا را دوست دارند؟"
+        }
+      ],
+      "swap": "پس از does، فعل بدون s می‌آید.",
+      "mistake": {
+        "wrong": "Does she likes flowers?",
+        "right": "Does she like flowers?",
+        "note": "does خودش s سوم‌شخص را دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ نوع مورد علاقه بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What kind of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[noun]",
+          "tone": "variable"
+        },
+        {
+          "text": " do / does [subject] like?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه نوع ... را دوست دارد؟",
+      "use": "What kind of پیش از اسم؛ do/does را با فاعل هماهنگ کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What kind of food do you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع غذایی دوست داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What kind of flowers does your father like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت چه نوع گلی دوست دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What kind of food does your wife like best?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسرت چه نوع غذایی را بیشتر دوست دارد؟"
+        }
+      ],
+      "swap": "what kind of + اسم.",
+      "mistake": {
+        "wrong": "What kind food do you like?",
+        "right": "What kind of food do you like?",
+        "note": "of بخشی از عبارت what kind of است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ شخص یا چیز مورد علاقه بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Who / What do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " like?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی / چه چیزی را دوست دارد؟",
+      "use": "Who برای شخص؛ What برای چیز؛ do/does با فاعل هماهنگ می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who do you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی را دوست داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What does your brother like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت چه چیزی را دوست دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who do your children like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایت چه کسی را دوست دارند؟"
+        }
+      ],
+      "swap": "who شخص؛ what چیز.",
+      "mistake": {
+        "wrong": "Who does your children like?",
+        "right": "Who do your children like?",
+        "note": "فاعل جمع با do می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بیشتر از همه را بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Who / What do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " like [best]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را بیشتر از همه دوست دارد؟",
+      "use": "best می‌تواند پس از مفعول بیاید تا علاقهٔ برتر را بپرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who do you like best?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی را بیشتر از همه دوست داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What do you like best?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی را بیشتر از همه دوست داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who does your mother like best?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت چه کسی را بیشتر از همه دوست دارد؟"
+        }
+      ],
+      "swap": "best در پایان پرسش می‌آید.",
+      "mistake": {
+        "wrong": "Who best does she like?",
+        "right": "Who does she like best?",
+        "note": "best معمولاً پایان جمله قرار می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "علاقه به فعالیت را بیان کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "like / likes ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کردن را دوست دارد.",
+      "use": "پس از like برای فعالیت، فعل ing می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I like driving.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رانندگی را دوست دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She likes playing the piano.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او پیانو زدن را دوست دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you like walking?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیاده‌روی را دوست داری؟"
+        }
+      ],
+      "swap": "like + اسم یا فعل ing.",
+      "mistake": {
+        "wrong": "I like drive.",
+        "right": "I like driving.",
+        "note": "برای فعالیت پس از like، ing به‌کار ببر."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سرگرمی و سلیقه",
+      "subtitle": "چند موضوع رایج برای صحبت دربارهٔ علاقه.",
+      "cards": [
+        {
+          "en": "film",
+          "fa": "فیلم",
+          "tile": 6
+        },
+        {
+          "en": "horror film",
+          "fa": "فیلم ترسناک",
+          "tile": 7
+        },
+        {
+          "en": "theater",
+          "fa": "تئاتر",
+          "tile": 8
+        },
+        {
+          "en": "flowers",
+          "fa": "گل‌ها",
+          "tile": 9
+        },
+        {
+          "en": "cooking",
+          "fa": "آشپزی",
+          "tile": 10
+        },
+        {
+          "en": "dancing",
+          "fa": "رقص",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و زندگی",
+      "subtitle": "علاقه‌ها را دربارهٔ شغل، کشور و آب‌وهوا بیان کن.",
+      "cards": [
+        {
+          "en": "job",
+          "fa": "شغل",
+          "tile": 12
+        },
+        {
+          "en": "class",
+          "fa": "کلاس",
+          "tile": 13
+        },
+        {
+          "en": "country",
+          "fa": "کشور",
+          "tile": 14
+        },
+        {
+          "en": "climate",
+          "fa": "آب‌وهوا",
+          "tile": 15
+        },
+        {
+          "en": "food",
+          "fa": "غذا",
+          "tile": 16
+        },
+        {
+          "en": "family",
+          "fa": "خانواده",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "فعالیت‌های مورد علاقه",
+      "subtitle": "بعد از like فعل ing بیاور.",
+      "cards": [
+        {
+          "en": "like driving",
+          "fa": "رانندگی را دوست داشتن",
+          "tile": 18
+        },
+        {
+          "en": "like walking",
+          "fa": "پیاده‌روی را دوست داشتن",
+          "tile": 19
+        },
+        {
+          "en": "like teaching",
+          "fa": "تدریس را دوست داشتن",
+          "tile": 20
+        },
+        {
+          "en": "like working",
+          "fa": "کار کردن را دوست داشتن",
+          "tile": 21
+        },
+        {
+          "en": "like playing the piano",
+          "fa": "پیانو زدن را دوست داشتن",
+          "tile": 22
+        },
+        {
+          "en": "like cooking",
+          "fa": "آشپزی را دوست داشتن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · فاعل مفرد",
+      "subtitle": "فاعل جمله شکل فعل را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "فاعل مفرد",
+          "left": {
+            "en": "My father likes cooking.",
+            "fa": "پدرم آشپزی را دوست دارد.",
+            "tile": 0
+          },
+          "right": {
+            "en": "My daughter likes flowers.",
+            "fa": "دخترم گل دوست دارد.",
+            "tile": 9
+          },
+          "rule": "he/she/it و اسم مفرد: likes."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · فاعل جمع",
+      "subtitle": "فاعل جمله شکل فعل را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "فاعل جمع",
+          "left": {
+            "en": "My children like films.",
+            "fa": "بچه‌هایم فیلم دوست دارند.",
+            "tile": 17
+          },
+          "right": {
+            "en": "Peter and Janet like theater.",
+            "fa": "پیتر و جانت تئاتر دوست دارند.",
+            "tile": 8
+          },
+          "rule": "I/you/we/they و اسم جمع: like."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · سؤال با does",
+      "subtitle": "فاعل جمله شکل فعل را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "سؤال با does",
+          "left": {
+            "en": "Does your mother like teaching?",
+            "fa": "مادرت تدریس را دوست دارد؟",
+            "tile": 20
+          },
+          "right": {
+            "en": "What does your wife like best?",
+            "fa": "همسرت چه چیزی را بیشتر دوست دارد؟",
+            "tile": 16
+          },
+          "rule": "بعد از does، فعل پایه like می‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سلیقهٔ خانواده",
+      "subtitle": "دربارهٔ فیلم، گل و غذا گفت‌وگو کن.",
+      "cards": [
+        {
+          "en": "My father likes films.",
+          "fa": "پدرم فیلم دوست دارد.",
+          "tile": 6
+        },
+        {
+          "en": "My daughter likes her job.",
+          "fa": "دخترم شغلش را دوست دارد.",
+          "tile": 12
+        },
+        {
+          "en": "My children like this food.",
+          "fa": "بچه‌هایم این غذا را دوست دارند.",
+          "tile": 16
+        },
+        {
+          "en": "On the contrary, my brother likes theater.",
+          "fa": "برعکس، برادرم تئاتر دوست دارد.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرس‌وجو دربارهٔ علایق",
+      "subtitle": "از who، what و what kind of برای جزئیات استفاده کن.",
+      "cards": [
+        {
+          "en": "Do you like films?",
+          "fa": "فیلم دوست داری؟",
+          "tile": 6
+        },
+        {
+          "en": "What kind of films do you like?",
+          "fa": "چه نوع فیلمی دوست داری؟",
+          "tile": 7
+        },
+        {
+          "en": "Who does your brother like?",
+          "fa": "برادرت چه کسی را دوست دارد؟",
+          "tile": 3
+        },
+        {
+          "en": "What do you like best?",
+          "fa": "چه چیزی را بیشتر از همه دوست داری؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · like و likes",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " like / likes [noun].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " like [noun]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What kind of ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " do / does [subject] like?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "like / likes ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "films",
+        "food",
+        "climate",
+        "cooking",
+        "walking",
+        "best"
+      ],
+      "exercises": [
+        {
+          "prompt": "My father ___ cooking.",
+          "answer": "likes",
+          "fa": "پدرم آشپزی را دوست دارد."
+        },
+        {
+          "prompt": "___ your children like this food?",
+          "answer": "Do",
+          "fa": "بچه‌هایت این غذا را دوست دارند؟"
+        },
+        {
+          "prompt": "She likes ___ the piano.",
+          "answer": "playing",
+          "fa": "او پیانو زدن را دوست دارد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرم آشپزی را دوست دارد.",
+          "answer": "My father likes cooking."
+        },
+        {
+          "fa": "چه نوع غذایی دوست داری؟",
+          "answer": "What kind of food do you like?"
+        },
+        {
+          "fa": "بچه‌هایت این غذا را دوست دارند؟",
+          "answer": "Do your children like this food?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مادرت تدریس را دوست دارد؟",
+          "answer": "Does your mother like teaching?"
+        },
+        {
+          "fa": "چه کسی را بیشتر از همه دوست داری؟",
+          "answer": "Who do you like best?"
+        },
+        {
+          "fa": "من پیاده‌روی را دوست دارم.",
+          "answer": "I like walking."
+        }
+      ]
+    }
+  ]
+}
