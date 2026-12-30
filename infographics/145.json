@@ -1,0 +1,786 @@
+{
+  "lessonId": 145,
+  "title": "دعوت و تضاد · interested in / although / though",
+  "atlas": {
+    "path": "/infographics/145-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دعوت مودبانه: Would you be interested in…?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Would you be interested in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going on a trip]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دلت می‌خواهد به سفر بروی؟",
+      "use": "Would you be interested in + اسم یا فعل -ing برای دعوت مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you be interested in going on a trip?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلت می‌خواهد به سفر بروی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you be interested in seeing a film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلت می‌خواهد فیلم ببینیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you be interested in eating out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلت می‌خواهد بیرون غذا بخوریم؟"
+        }
+      ],
+      "swap": "be interested in + noun / verb-ing.",
+      "mistake": {
+        "wrong": "Would you be interested to go?",
+        "right": "Would you be interested in going?",
+        "note": "پس از حرف اضافهٔ in فعل -ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دعوت را مؤدبانه رد کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’d love to, but I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have to study]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با کمال میل، اما باید درس بخوانم.",
+      "use": "I’d love to, but… برای پذیرش مودبانهٔ پیشنهاد همراه با عذر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d love to, but I have to study.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با کمال میل، اما باید درس بخوانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d love to, but I have to stay home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با کمال میل، اما باید خانه بمانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d love to, but I’m busy tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با کمال میل، اما امشب سرم شلوغ است."
+        }
+      ],
+      "swap": "I’d love to, but + reason.",
+      "mistake": {
+        "wrong": "I’d love, but I can’t.",
+        "right": "I’d love to, but I can’t.",
+        "note": "to جای فعل پیشنهادشده را می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تشکر از دعوت",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Thanks for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[inviting me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممنون که دعوتم کردی.",
+      "use": "Thanks for + اسم یا فعل -ing برای تشکر از دعوت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Thanks for inviting me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که دعوتم کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for your invitation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون از دعوتت."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for calling.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که زنگ زدی."
+        }
+      ],
+      "swap": "Thanks for + noun / verb-ing.",
+      "mistake": {
+        "wrong": "Thanks for invite me.",
+        "right": "Thanks for inviting me.",
+        "note": "پس از for فعل -ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با although تضاد بساز",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Although the weather was stormy, we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[went on a trip]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با اینکه هوا طوفانی بود، سفر رفتیم.",
+      "use": "Although + جملهٔ وابسته؛ سپس نتیجهٔ مخالف انتظار را بگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Although it was stormy, we went out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با اینکه طوفانی بود، بیرون رفتیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Although I had a cold, I went to work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با اینکه سرماخورده بودم، سر کار رفتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Although she was worried, she stayed calm.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با اینکه نگران بود، آرام ماند."
+        }
+      ],
+      "swap": "Although + clause, main clause.",
+      "mistake": {
+        "wrong": "Although it was stormy, but we went.",
+        "right": "Although it was stormy, we went.",
+        "note": "although و but را برای یک تضاد با هم نیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "though را برای تضاد به کار ببر",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I went on a trip, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[though the weather was stormy]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سفر رفتم، با اینکه هوا طوفانی بود.",
+      "use": "though در آغاز یا پایان جمله برای تضاد می‌آید؛ لحنش محاوره‌ای‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I went out, though it was cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیرون رفتم، با اینکه هوا سرد بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "Maybe another time, though.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شاید یک وقت دیگر، با این حال."
+        },
+        {
+          "parts": [
+            {
+              "text": "He was guilty, though I forgave him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقصر بود، با این حال بخشیدمش."
+        }
+      ],
+      "swap": "main clause + though + contrasting clause.",
+      "mistake": {
+        "wrong": "Though the weather was stormy, but we went.",
+        "right": "Though the weather was stormy, we went.",
+        "note": "با though نیز but نیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با کمال خونسردی: as cool as a cucumber",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "He stayed ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[as cool as a cucumber]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او خیلی خونسرد ماند.",
+      "use": "as cool as a cucumber یعنی بسیار خونسرد؛ turn a blind eye یعنی چشم‌پوشی‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He stayed as cool as a cucumber.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خیلی خونسرد ماند."
+        },
+        {
+          "parts": [
+            {
+              "text": "She didn’t turn a hair.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اصلاً جا نخورد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll turn a blind eye this time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این بار چشم‌پوشی می‌کنم."
+        }
+      ],
+      "swap": "as cool as a cucumber; turn a blind eye.",
+      "mistake": {
+        "wrong": "He was cool as cucumber.",
+        "right": "He was as cool as a cucumber.",
+        "note": "در این اصطلاح as … as بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "علاقه و دعوت",
+      "subtitle": "عبارت‌های علاقه و برنامه‌ریزی.",
+      "cards": [
+        {
+          "en": "be interested in",
+          "fa": "علاقه‌مند بودن به",
+          "tile": 0
+        },
+        {
+          "en": "spicy food",
+          "fa": "غذای تند",
+          "tile": 6
+        },
+        {
+          "en": "humid weather",
+          "fa": "هوای شرجی",
+          "tile": 7
+        },
+        {
+          "en": "go for a drive",
+          "fa": "برای رانندگی بیرون رفتن",
+          "tile": 8
+        },
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 9
+        },
+        {
+          "en": "some other time",
+          "fa": "یک وقت دیگر",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پذیرش و رد دعوت",
+      "subtitle": "چند پاسخ مؤدبانه و طبیعی.",
+      "cards": [
+        {
+          "en": "I’d love to",
+          "fa": "با کمال میل",
+          "tile": 1
+        },
+        {
+          "en": "I have to study",
+          "fa": "باید درس بخوانم",
+          "tile": 11
+        },
+        {
+          "en": "That’s a pity",
+          "fa": "چه حیف",
+          "tile": 12
+        },
+        {
+          "en": "What a shame",
+          "fa": "چه حیف",
+          "tile": 12
+        },
+        {
+          "en": "thanks for inviting me",
+          "fa": "ممنون که دعوتم کردی",
+          "tile": 2
+        },
+        {
+          "en": "maybe another time",
+          "fa": "شاید یک وقت دیگر",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خونسردی و واکنش",
+      "subtitle": "اصطلاح‌های گفتاری برای احساس و رفتار.",
+      "cards": [
+        {
+          "en": "as cool as a cucumber",
+          "fa": "خیلی خونسرد",
+          "tile": 13
+        },
+        {
+          "en": "turn a hair",
+          "fa": "جا خوردن",
+          "tile": 14
+        },
+        {
+          "en": "turn a blind eye",
+          "fa": "چشم‌پوشی کردن",
+          "tile": 15
+        },
+        {
+          "en": "pretend to be okay",
+          "fa": "وانمود به خوب‌بودن",
+          "tile": 16
+        },
+        {
+          "en": "sick at heart",
+          "fa": "دل‌گرفته",
+          "tile": 17
+        },
+        {
+          "en": "make a loss",
+          "fa": "ضرر کردن",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دعوت به بیرون",
+      "subtitle": "دعوت را مطرح کن و پاسخ محترمانه بده.",
+      "cards": [
+        {
+          "en": "interested in a film?",
+          "fa": "مایل به فیلم؟",
+          "tile": 0
+        },
+        {
+          "en": "I’d love to, but…",
+          "fa": "با کمال میل، اما…",
+          "tile": 1
+        },
+        {
+          "en": "That’s a pity.",
+          "fa": "چه حیف.",
+          "tile": 12
+        },
+        {
+          "en": "Maybe some other time.",
+          "fa": "شاید یک وقت دیگر.",
+          "tile": 10
+        },
+        {
+          "en": "Thanks for inviting me.",
+          "fa": "ممنون که دعوتم کردی.",
+          "tile": 2
+        },
+        {
+          "en": "another day?",
+          "fa": "یک روز دیگر؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "با وجود آن شرایط",
+      "subtitle": "با تضاد، نتیجهٔ غیرمنتظره را بیان کن.",
+      "cards": [
+        {
+          "en": "Although it was stormy",
+          "fa": "با اینکه طوفانی بود",
+          "tile": 3
+        },
+        {
+          "en": "we went on a trip",
+          "fa": "سفر رفتیم",
+          "tile": 20
+        },
+        {
+          "en": "though I had a cold",
+          "fa": "با اینکه سرماخورده بودم",
+          "tile": 4
+        },
+        {
+          "en": "I stayed calm",
+          "fa": "آرام ماندم",
+          "tile": 13
+        },
+        {
+          "en": "he didn’t turn a hair",
+          "fa": "اصلاً جا نخورد",
+          "tile": 14
+        },
+        {
+          "en": "I turned a blind eye",
+          "fa": "چشم‌پوشی کردم",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "although یا though؟",
+      "subtitle": "هر دو تضاد را می‌سازند؛ although بیشتر در آغاز جمله و though در گفتار منعطف‌تر است.",
+      "comparisons": [
+        {
+          "title": "although در آغاز",
+          "left": {
+            "en": "Although it was cold, we went out.",
+            "fa": "با اینکه سرد بود، بیرون رفتیم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Although she was busy, she came.",
+            "fa": "با اینکه مشغول بود، آمد.",
+            "tile": 3
+          },
+          "rule": "Although + clause, main clause؛ بدون but."
+        },
+        {
+          "title": "though در پایان یا میان جمله",
+          "left": {
+            "en": "We went out, though it was cold.",
+            "fa": "بیرون رفتیم، با اینکه سرد بود.",
+            "tile": 4
+          },
+          "right": {
+            "en": "Maybe another time, though.",
+            "fa": "شاید یک وقت دیگر، با این حال.",
+            "tile": 10
+          },
+          "rule": "though می‌تواند در پایان هم بیاید."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "interested in یا interested to؟",
+      "subtitle": "وقتی علاقه به فعالیت را می‌گویی، in پس از آن با -ing می‌آید.",
+      "comparisons": [
+        {
+          "title": "اسم",
+          "left": {
+            "en": "I’m interested in spicy food.",
+            "fa": "به غذای تند علاقه دارم.",
+            "tile": 6
+          },
+          "right": {
+            "en": "She’s interested in travel.",
+            "fa": "به سفر علاقه دارد.",
+            "tile": 21
+          },
+          "rule": "be interested in + noun."
+        },
+        {
+          "title": "فعالیت",
+          "left": {
+            "en": "I’m interested in cooking.",
+            "fa": "به آشپزی علاقه دارم.",
+            "tile": 22
+          },
+          "right": {
+            "en": "Would you be interested in going?",
+            "fa": "دلت می‌خواهد بروی؟",
+            "tile": 0
+          },
+          "rule": "be interested in + verb-ing."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرار فیلم",
+      "subtitle": "دعوتی مطرح می‌شود، اما برنامهٔ درسی مانع است.",
+      "cards": [
+        {
+          "en": "Would you be interested in seeing a film Saturday?",
+          "fa": "دلت می‌خواهد شنبه فیلم ببینیم؟",
+          "tile": 0
+        },
+        {
+          "en": "I’d love to, but I have to study.",
+          "fa": "با کمال میل، اما باید درس بخوانم.",
+          "tile": 1
+        },
+        {
+          "en": "That’s a pity. Maybe some other time.",
+          "fa": "چه حیف. شاید یک وقت دیگر.",
+          "tile": 12
+        },
+        {
+          "en": "Thanks for inviting me.",
+          "fa": "ممنون که دعوتم کردی.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "با وجود طوفان",
+      "subtitle": "دوستان تصمیم می‌گیرند با اینکه هوا بد است سفر کنند.",
+      "cards": [
+        {
+          "en": "Although the weather is stormy, shall we go?",
+          "fa": "با اینکه هوا طوفانی است، برویم؟",
+          "tile": 3
+        },
+        {
+          "en": "I’d love to. I’m interested in the countryside.",
+          "fa": "با کمال میل. به حومه علاقه دارم.",
+          "tile": 0
+        },
+        {
+          "en": "He stayed as cool as a cucumber.",
+          "fa": "او خیلی خونسرد ماند.",
+          "tile": 13
+        },
+        {
+          "en": "Though the trip was rough, we had fun.",
+          "fa": "با اینکه سفر سخت بود، خوش گذشت.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · دعوت و تضاد",
+      "formulas": [
+        [
+          {
+            "text": "Would you be interested in ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[going out]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’d love to, but I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[have to study]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Although it was stormy, we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[went out]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Thanks for ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[inviting me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "interested in",
+        "I’d love to",
+        "some other time",
+        "although",
+        "though",
+        "turn a blind eye"
+      ],
+      "exercises": [
+        {
+          "prompt": "Would you be interested ___ going?",
+          "answer": "in",
+          "fa": "دلت می‌خواهد بروی؟"
+        },
+        {
+          "prompt": "Thanks for ___ me.",
+          "answer": "inviting",
+          "fa": "ممنون که دعوتم کردی."
+        },
+        {
+          "prompt": "Although it was cold, we ___.",
+          "answer": "went",
+          "fa": "با اینکه سرد بود، بیرون رفتیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دلت می‌خواهد بیرون شام بخوریم؟",
+          "answer": "Would you be interested in eating dinner out?"
+        },
+        {
+          "fa": "با کمال میل، اما باید درس بخوانم.",
+          "answer": "I’d love to, but I have to study."
+        },
+        {
+          "fa": "ممنون که دعوتم کردی.",
+          "answer": "Thanks for inviting me."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "با اینکه هوا طوفانی بود، سفر رفتیم.",
+          "answer": "Although the weather was stormy, we went on a trip."
+        },
+        {
+          "fa": "شاید یک وقت دیگر.",
+          "answer": "Maybe some other time."
+        },
+        {
+          "fa": "این بار چشم‌پوشی می‌کنم.",
+          "answer": "I’ll turn a blind eye this time."
+        }
+      ]
+    }
+  ]
+}
