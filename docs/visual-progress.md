@@ -70,3 +70,4 @@
 | ۶۴ | حال کامل · همین الان، قبلاً، هیچ‌وقت | [پیش‌نمایش](previews/overview-64.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-64.png) |
 | ۶۵ | حال کامل · همین الان و هشدار | [پیش‌نمایش](previews/overview-65.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-65.png) |
 | ۶۶ | سفر · چند روز و چند کشور؟ | [پیش‌نمایش](previews/overview-66.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-66.png) |
+| ۶۷ | حال کامل · تجربه و پایان کار | [پیش‌نمایش](previews/overview-67.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-67.png) |

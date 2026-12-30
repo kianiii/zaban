@@ -1,0 +1,700 @@
+{
+  "lessonId": 67,
+  "title": "حال کامل · تجربه و پایان کار",
+  "atlas": {
+    "path": "/infographics/67-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس آیا تا حالا کاری کرده‌ای",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ever ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا حالا ... کرده‌ای؟",
+      "use": "ever در پرسش حال کامل دربارهٔ تجربهٔ هر زمانی تا امروز است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you ever seen this film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا این فیلم را دیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you ever broken your leg?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا پایت شکسته؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your father ever eaten out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت تا حالا بیرون غذا خورده؟"
+        }
+      ],
+      "swap": "ever بین فاعل و قسمت سوم می‌آید.",
+      "mistake": {
+        "wrong": "Did you ever seen this film?",
+        "right": "Have you ever seen this film?",
+        "note": "در این پرسش تجربه از have/has استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو هیچ‌وقت کاری را نکرده‌ای",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has never ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هیچ‌وقت ... نکرده‌ام.",
+      "use": "never برای تجربهٔ منفی در تمام عمر یا تا امروز.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have never eaten out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ‌وقت بیرون غذا نخورده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has never seen this film.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هیچ‌وقت این فیلم را ندیده."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father has never applied for immigration.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم هیچ‌وقت برای مهاجرت اقدام نکرده است."
+        }
+      ],
+      "swap": "never پیش از قسمت سوم؛ فعل کمکی منفی اضافه نکن.",
+      "mistake": {
+        "wrong": "I haven’t never eaten out.",
+        "right": "I have never eaten out.",
+        "note": "never خودش معنی منفی دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چه کاری انجام شده",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What has / have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کاری ... کرده است؟",
+      "use": "برای پرسیدن از تجربه یا کار انجام‌شده در زمان نامشخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What has he done?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او چه کار کرده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What have you done?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو چه کار کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many places has he seen so far?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا چند جا دیده است؟"
+        }
+      ],
+      "swap": "What + have/has + فاعل + قسمت سوم.",
+      "mistake": {
+        "wrong": "What he has done?",
+        "right": "What has he done?",
+        "note": "در سؤال have/has را پیش از فاعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چیزی هنوز تمام نشده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[The class]",
+          "tone": "variable"
+        },
+        {
+          "text": " hasn’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[finished]",
+          "tone": "variable"
+        },
+        {
+          "text": " yet.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هنوز تمام نشده است.",
+      "use": "have/hasn’t + قسمت سوم برای کاری که تا این لحظه پایان نیافته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The tour hasn’t finished yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تور هنوز تمام نشده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The meeting hasn’t finished yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه هنوز تمام نشده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Has the class finished yet?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلاس تمام شده است؟"
+        }
+      ],
+      "swap": "yet در منفی یا پرسش معمولاً در پایان می‌آید.",
+      "mistake": {
+        "wrong": "The class hasn’t finish yet.",
+        "right": "The class hasn’t finished yet.",
+        "note": "پس از hasn’t از قسمت سوم استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ مشخص را با did بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "What did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[last night]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب ... چه کار کردی؟",
+      "use": "did برای سؤال دربارهٔ وقت مشخصی در گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What did you do last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب چه کار کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What did he do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او چه کار کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did he see this film yesterday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دیروز این فیلم را دید؟"
+        }
+      ],
+      "swap": "did + فاعل + فعل ساده.",
+      "mistake": {
+        "wrong": "What did you did last night?",
+        "right": "What did you do last night?",
+        "note": "پس از did شکل سادهٔ do می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تجربه‌های زندگی",
+      "subtitle": "کارهایی که می‌توانی دربارهٔ تجربه‌شان بپرسی.",
+      "cards": [
+        {
+          "en": "see a film",
+          "fa": "فیلم دیدن",
+          "tile": 0
+        },
+        {
+          "en": "smoke a cigarette",
+          "fa": "سیگار کشیدن",
+          "tile": 1
+        },
+        {
+          "en": "go on a trip alone",
+          "fa": "تنهایی سفر رفتن",
+          "tile": 3
+        },
+        {
+          "en": "take a photo",
+          "fa": "عکس گرفتن",
+          "tile": 5
+        },
+        {
+          "en": "dance with someone",
+          "fa": "با کسی رقصیدن",
+          "tile": 7
+        },
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سفر و کار",
+      "subtitle": "مکان‌ها و کارهایی در روایت سفر و استخدام.",
+      "cards": [
+        {
+          "en": "see a country",
+          "fa": "کشوری را دیدن",
+          "tile": 9
+        },
+        {
+          "en": "visit a place",
+          "fa": "از جایی دیدن کردن",
+          "tile": 11
+        },
+        {
+          "en": "employ a secretary",
+          "fa": "منشی استخدام کردن",
+          "tile": 12
+        },
+        {
+          "en": "apply for immigration",
+          "fa": "برای مهاجرت اقدام کردن",
+          "tile": 2
+        },
+        {
+          "en": "stay in the capital",
+          "fa": "در پایتخت ماندن",
+          "tile": 10
+        },
+        {
+          "en": "finish a meeting",
+          "fa": "جلسه را تمام کردن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش دربارهٔ تجربه",
+      "subtitle": "ever + حال کامل، از زمان نامشخص تا حالا.",
+      "cards": [
+        {
+          "en": "Have you ever seen it?",
+          "fa": "تا حالا دیده‌ای؟",
+          "tile": 0
+        },
+        {
+          "en": "Has he ever been there?",
+          "fa": "تا حالا آنجا بوده؟",
+          "tile": 11
+        },
+        {
+          "en": "ever eaten out",
+          "fa": "تا حالا بیرون غذا خوردن",
+          "tile": 8
+        },
+        {
+          "en": "Have you ever broken a leg?",
+          "fa": "تا حالا پایت شکسته؟",
+          "tile": 6
+        },
+        {
+          "en": "Has she ever danced?",
+          "fa": "تا حالا رقصیده؟",
+          "tile": 7
+        },
+        {
+          "en": "Have you ever traveled alone?",
+          "fa": "تا حالا تنها سفر کرده‌ای؟",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "هنوز تمام نشده",
+      "subtitle": "yet معمولاً در پایان پرسش یا جملهٔ منفی می‌آید.",
+      "cards": [
+        {
+          "en": "hasn’t finished yet",
+          "fa": "هنوز تمام نشده",
+          "tile": 16
+        },
+        {
+          "en": "has the class finished?",
+          "fa": "کلاس تمام شده؟",
+          "tile": 14
+        },
+        {
+          "en": "the tour hasn’t ended",
+          "fa": "تور تمام نشده",
+          "tile": 11
+        },
+        {
+          "en": "the meeting is still going",
+          "fa": "جلسه هنوز ادامه دارد",
+          "tile": 16
+        },
+        {
+          "en": "has just finished",
+          "fa": "همین الان تمام شده",
+          "tile": 14
+        },
+        {
+          "en": "how many so far",
+          "fa": "تا حالا چندتا",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "تجربه یا زمان مشخص؟",
+      "subtitle": "ever و never با حال کامل؛ last night با گذشتهٔ ساده.",
+      "comparisons": [
+        {
+          "title": "تجربه تا امروز",
+          "left": {
+            "en": "Have you ever seen this film?",
+            "fa": "تا حالا این فیلم را دیده‌ای؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "I have never eaten out.",
+            "fa": "هیچ‌وقت بیرون غذا نخورده‌ام.",
+            "tile": 8
+          },
+          "rule": "ever / never + حال کامل"
+        },
+        {
+          "title": "گذشتهٔ مشخص",
+          "left": {
+            "en": "He saw it last night.",
+            "fa": "دیشب آن را دید.",
+            "tile": 0
+          },
+          "right": {
+            "en": "What did you do last night?",
+            "fa": "دیشب چه کار کردی؟",
+            "tile": 29
+          },
+          "rule": "did / فعل گذشته + زمان مشخص"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفرهای او",
+      "subtitle": "چه چیزهایی را دیده و چه چیزهایی هنوز ندیده است؟",
+      "cards": [
+        {
+          "en": "He has already seen seven countries.",
+          "fa": "او هفت کشور را دیده است.",
+          "tile": 9
+        },
+        {
+          "en": "He has stayed in the capital city.",
+          "fa": "او در پایتخت مانده است.",
+          "tile": 10
+        },
+        {
+          "en": "He has never seen Europe before.",
+          "fa": "او قبلاً هیچ‌وقت اروپا را ندیده بود.",
+          "tile": 11
+        },
+        {
+          "en": "How many places has he seen so far?",
+          "fa": "تا حالا چند جا دیده است؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جلسه تمام شده؟",
+      "subtitle": "حال کامل را برای نتیجهٔ اکنون و گذشتهٔ ساده را برای دیشب به کار ببر.",
+      "cards": [
+        {
+          "en": "The class hasn’t finished yet.",
+          "fa": "کلاس هنوز تمام نشده است.",
+          "tile": 14
+        },
+        {
+          "en": "Has the meeting finished?",
+          "fa": "جلسه تمام شده؟",
+          "tile": 16
+        },
+        {
+          "en": "The class has just finished.",
+          "fa": "کلاس همین الان تمام شده است.",
+          "tile": 14
+        },
+        {
+          "en": "What did you do last night?",
+          "fa": "دیشب چه کار کردی؟",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · ever، never، yet",
+      "formulas": [
+        [
+          {
+            "text": "Have / Has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ever ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has never ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[The class]",
+            "tone": "variable"
+          },
+          {
+            "text": " hasn’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[finished]",
+            "tone": "variable"
+          },
+          {
+            "text": " yet.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "ever",
+        "never",
+        "yet",
+        "seen",
+        "eaten out",
+        "finished"
+      ],
+      "exercises": [
+        {
+          "prompt": "Have you ___ seen this film?",
+          "answer": "ever",
+          "fa": "تا حالا این فیلم را دیده‌ای؟"
+        },
+        {
+          "prompt": "I have ___ eaten out.",
+          "answer": "never",
+          "fa": "هیچ‌وقت بیرون غذا نخورده‌ام."
+        },
+        {
+          "prompt": "The meeting hasn’t finished ___.",
+          "answer": "yet",
+          "fa": "جلسه هنوز تمام نشده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "تا حالا پایت شکسته؟",
+          "answer": "Have you ever broken your leg?"
+        },
+        {
+          "fa": "او هیچ‌وقت اروپا را ندیده است.",
+          "answer": "He has never seen Europe."
+        },
+        {
+          "fa": "جلسه هنوز تمام نشده است.",
+          "answer": "The meeting hasn’t finished yet."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "او چه کاری کرده است؟",
+          "answer": "What has he done?"
+        },
+        {
+          "fa": "دیشب چه کار کردی؟",
+          "answer": "What did you do last night?"
+        },
+        {
+          "fa": "تا حالا چند جا دیده است؟",
+          "answer": "How many places has he seen so far?"
+        }
+      ]
+    }
+  ]
+}
