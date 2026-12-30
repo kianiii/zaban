@@ -1,0 +1,768 @@
+{
+  "lessonId": 125,
+  "title": "قول، خواهش و پیگیری · count on",
+  "atlas": {
+    "path": "/infographics/125-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از count on برای قول و اعتماد بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Can I count on you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to bring this model]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم مطمئن باشم این مدل را می‌آوری؟",
+      "use": "count on + person + to + verb؛ یعنی به انجام کاری اعتمادکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to bring this model?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم روی آوردن این مدل حساب کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m counting on you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی تو حساب می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You can count on me to let you know.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی مطمئن باشی خبرت می‌کنم."
+        }
+      ],
+      "swap": "count on + person + to + base verb.",
+      "mistake": {
+        "wrong": "Can I count you to bring it?",
+        "right": "Can I count on you to bring it?",
+        "note": "on را فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مؤدبانه خواهش کن: Do you mind if…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ask you a favor]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ایرادی دارد خواهشی ازت بکنم؟",
+      "use": "Do you mind if I…? برای اجازه‌گرفتن مؤدبانه؛ جواب مثبت به درخواست معمولاً No, not at all.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask you a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ایرادی دارد خواهشی ازت بکنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I don’t buy her anything?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد برایش چیزی نخرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind helping me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد کمکم کنی؟"
+        }
+      ],
+      "swap": "Do you mind if + subject + present? / Would you mind + -ing?",
+      "mistake": {
+        "wrong": "Do you mind if I to ask?",
+        "right": "Do you mind if I ask?",
+        "note": "پس از if از جملهٔ کامل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با promise قول خبررسانی بده",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I promise I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[will let you know]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قول می‌دهم خبرت کنم.",
+      "use": "promise + جمله؛ will برای قول دربارهٔ آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I promise I’ll let you know.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم خبرت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll call you if it arrives.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر برسد بهت زنگ می‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise we’ll bring more soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم به‌زودی بیشتر بیاوریم."
+        }
+      ],
+      "swap": "promise + subject + will + verb.",
+      "mistake": {
+        "wrong": "I promise I let you know.",
+        "right": "I promise I’ll let you know.",
+        "note": "برای قولِ آینده از will استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط رسمی را با Should I… بیان کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Should I need]",
+          "tone": "fixed"
+        },
+        {
+          "text": " any help, I’ll call you.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "اگر به کمکی نیاز داشته باشم، بهت زنگ می‌زنم.",
+      "use": "Should I need شکل رسمی و کوتاه‌شدهٔ If I should need است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Should I need help, I’ll call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر کمک لازم داشتم، زنگ می‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I need help, I’ll let you know.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر کمک لازم داشتم، خبرت می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Should the model arrive, we’ll call you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر مدل برسد، بهت زنگ می‌زنیم."
+        }
+      ],
+      "swap": "Should + subject + base verb, … = If + subject + should…",
+      "mistake": {
+        "wrong": "Should I needed help, I’ll call.",
+        "right": "Should I need help, I’ll call.",
+        "note": "در وارونگی رسمی، فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان رسیدن را با realize + wh-clause بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I didn’t realize ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[when you had arrived]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "متوجه نشده بودم چه زمانی رسیده‌ای.",
+      "use": "بعد از realize، جملهٔ پرسشیِ غیرمستقیم ترتیب خبری دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize when you had arrived.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانستم چه زمانی رسیده بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "She realized that the model was out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فهمید مدل تمام شده بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize you had been invited.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانستم دعوت شده بودی."
+        }
+      ],
+      "swap": "realize + wh-word + subject + verb.",
+      "mistake": {
+        "wrong": "I didn’t realize when had you arrived.",
+        "right": "I didn’t realize when you had arrived.",
+        "note": "در سؤال درون‌جمله‌ای، فاعل پیش از فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از tire و flat tire درست بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Would you like me to help you change the ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[flat tire]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهی کمک کنم لاستیک پنچر را عوض کنی؟",
+      "use": "flat tire لاستیک پنچر؛ give someone a hand + verb-ing هم پیشنهاد کمک می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Your car has a flat tire.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماشینت لاستیک پنچر دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like me to help you change it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی کمک کنم عوضش کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I can give you a hand changing it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم در عوض‌کردنش کمکت کنم."
+        }
+      ],
+      "swap": "help + person + base / give a hand + -ing.",
+      "mistake": {
+        "wrong": "Your car tire is a window.",
+        "right": "Your car has a flat tire.",
+        "note": "برای پنچری بگو flat tire."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قول و موجودی",
+      "subtitle": "اعتماد، سفارش و خبررسانی.",
+      "cards": [
+        {
+          "en": "count on someone",
+          "fa": "روی کسی حساب کردن",
+          "tile": 0
+        },
+        {
+          "en": "promise",
+          "fa": "قول دادن",
+          "tile": 2
+        },
+        {
+          "en": "let you know",
+          "fa": "خبرت کردن",
+          "tile": 6
+        },
+        {
+          "en": "run out of a model",
+          "fa": "یک مدل را تمام کردن",
+          "tile": 7
+        },
+        {
+          "en": "expect more soon",
+          "fa": "انتظار رسیدن بیشتر",
+          "tile": 8
+        },
+        {
+          "en": "take an order",
+          "fa": "سفارش گرفتن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درخواست و دعوت",
+      "subtitle": "خواهش مؤدبانه، دعوت و کمک.",
+      "cards": [
+        {
+          "en": "ask a favor",
+          "fa": "خواهش کردن",
+          "tile": 10
+        },
+        {
+          "en": "be invited",
+          "fa": "دعوت‌شده بودن",
+          "tile": 11
+        },
+        {
+          "en": "anything particular",
+          "fa": "چیز مشخصی",
+          "tile": 12
+        },
+        {
+          "en": "help you load the truck",
+          "fa": "کمک به بارزدن کامیون",
+          "tile": 13
+        },
+        {
+          "en": "Do you mind if…?",
+          "fa": "اشکالی دارد اگر…؟",
+          "tile": 1
+        },
+        {
+          "en": "I’m just looking.",
+          "fa": "فقط دارم نگاه می‌کنم.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ماشین و رفاه",
+      "subtitle": "از لاستیک پنچر تا زندگی راحت.",
+      "cards": [
+        {
+          "en": "flat tire",
+          "fa": "لاستیک پنچر",
+          "tile": 15
+        },
+        {
+          "en": "change a tire",
+          "fa": "لاستیک عوض کردن",
+          "tile": 16
+        },
+        {
+          "en": "give a hand",
+          "fa": "کمک کردن",
+          "tile": 17
+        },
+        {
+          "en": "fit",
+          "fa": "سالم و سرحال",
+          "tile": 18
+        },
+        {
+          "en": "live off the fat of the land",
+          "fa": "در رفاه زندگی کردن",
+          "tile": 19
+        },
+        {
+          "en": "kick myself",
+          "fa": "خودم را سرزنش کردن",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قول و پیگیری",
+      "subtitle": "قول را با زمان و کاری که انتظار داریم بیاور.",
+      "cards": [
+        {
+          "en": "I’m counting on you.",
+          "fa": "روی تو حساب می‌کنم.",
+          "tile": 0
+        },
+        {
+          "en": "I promise I’ll let you know.",
+          "fa": "قول می‌دهم خبرت کنم.",
+          "tile": 2
+        },
+        {
+          "en": "We expect some in soon.",
+          "fa": "منتظریم به‌زودی برسد.",
+          "tile": 8
+        },
+        {
+          "en": "Can I count on you to bring it?",
+          "fa": "روی آوردنش حساب کنم؟",
+          "tile": 0
+        },
+        {
+          "en": "I have checked the stock.",
+          "fa": "موجودی را بررسی کرده‌ام.",
+          "tile": 21
+        },
+        {
+          "en": "I’m sure we’ll get it soon.",
+          "fa": "مطمئنم زود می‌رسد.",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "خواهش و کمک",
+      "subtitle": "با یک سؤال مؤدبانه درخواست یا کمک مطرح کن.",
+      "cards": [
+        {
+          "en": "mind if I ask?",
+          "fa": "اشکالی دارد بپرسم؟",
+          "tile": 10
+        },
+        {
+          "en": "Would you like me to help?",
+          "fa": "می‌خواهی کمکت کنم؟",
+          "tile": 17
+        },
+        {
+          "en": "change the flat tire",
+          "fa": "لاستیک پنچر را عوض کردن",
+          "tile": 16
+        },
+        {
+          "en": "give you a hand",
+          "fa": "کمکت کنم",
+          "tile": 17
+        },
+        {
+          "en": "I can cope with it.",
+          "fa": "از پسش برمی‌آیم.",
+          "tile": 23
+        },
+        {
+          "en": "No, thank you.",
+          "fa": "نه، ممنون.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "count on یا expect؟",
+      "subtitle": "اعتماد به قول را از پیش‌بینی رسیدن جدا کن.",
+      "comparisons": [
+        {
+          "title": "روی کسی حساب‌کردن",
+          "left": {
+            "en": "I’m counting on you to call.",
+            "fa": "روی زنگ‌زدنت حساب می‌کنم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "Can I count on you?",
+            "fa": "می‌توانم روی تو حساب کنم؟",
+            "tile": 0
+          },
+          "rule": "count on + person + to + action."
+        },
+        {
+          "title": "انتظار رسیدن کالا",
+          "left": {
+            "en": "We expect some in soon.",
+            "fa": "انتظار داریم به‌زودی برسد.",
+            "tile": 8
+          },
+          "right": {
+            "en": "We expect more watches.",
+            "fa": "منتظر ساعت‌های بیشتری هستیم.",
+            "tile": 6
+          },
+          "rule": "expect + noun یا expect + person + to do."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "درخواست مستقیم یا شرط رسمی؟",
+      "subtitle": "Do you mind if… برای اجازه؛ Should I… برای شرط.",
+      "comparisons": [
+        {
+          "title": "اجازه‌گرفتن",
+          "left": {
+            "en": "Do you mind if I ask a favor?",
+            "fa": "اشکالی دارد خواهشی بکنم؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Would you mind helping me?",
+            "fa": "اشکالی دارد کمکم کنی؟",
+            "tile": 1
+          },
+          "rule": "Do you mind if + جمله؛ Would you mind + ing."
+        },
+        {
+          "title": "شرط رسمی",
+          "left": {
+            "en": "If I need help, I’ll call.",
+            "fa": "اگر کمک لازم داشتم، زنگ می‌زنم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Should I need help, I’ll call.",
+            "fa": "اگر کمک لازم داشتم، زنگ می‌زنم.",
+            "tile": 3
+          },
+          "rule": "Should I need = شکل رسمی‌تر If I need."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفارش دوبارهٔ مدل",
+      "subtitle": "مشتری روی قول فروشنده حساب می‌کند و انتظار رسیدن موجودی را دارد.",
+      "cards": [
+        {
+          "en": "Are you sure you’ve run out of this model?",
+          "fa": "مطمئنی این مدل تمام شده؟",
+          "tile": 7
+        },
+        {
+          "en": "I checked the stock. We’ve taken an order.",
+          "fa": "موجودی را بررسی کردم. سفارش داده‌ایم.",
+          "tile": 21
+        },
+        {
+          "en": "We expect more very soon. I promise I’ll let you know.",
+          "fa": "به‌زودی بیشتر می‌رسد؛ قول می‌دهم خبرت کنم.",
+          "tile": 2
+        },
+        {
+          "en": "Can I count on you to bring it?",
+          "fa": "می‌توانم روی آوردنش حساب کنم؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کمک برای لاستیک پنچر",
+      "subtitle": "راننده می‌خواهد مطمئن شود می‌تواند روی کمک دوستش حساب کند.",
+      "cards": [
+        {
+          "en": "I think your car has a flat tire.",
+          "fa": "فکر کنم لاستیک ماشینت پنچر است.",
+          "tile": 15
+        },
+        {
+          "en": "mind if I ask?",
+          "fa": "اشکالی دارد بپرسم؟",
+          "tile": 10
+        },
+        {
+          "en": "Would you like me to help you change it?",
+          "fa": "می‌خواهی کمک کنم عوضش کنی؟",
+          "tile": 16
+        },
+        {
+          "en": "Thanks. I’m counting on you.",
+          "fa": "ممنون. روی تو حساب می‌کنم.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · قول و درخواست",
+      "formulas": [
+        [
+          {
+            "text": "I promise I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[will let you know]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do you mind if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[ask a favor]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Should I need help, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[I’ll call]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "count on",
+        "promise",
+        "Do you mind if",
+        "Should I need",
+        "flat tire",
+        "live off the fat of the land"
+      ],
+      "exercises": [
+        {
+          "prompt": "I promise I ___ let you know.",
+          "answer": "will",
+          "fa": "قول می‌دهم خبرت کنم."
+        },
+        {
+          "prompt": "Should I ___ help, I’ll call.",
+          "answer": "need",
+          "fa": "اگر کمک لازم داشتم، زنگ می‌زنم."
+        },
+        {
+          "prompt": "I’m counting ___ you.",
+          "answer": "on",
+          "fa": "روی تو حساب می‌کنم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قول می‌دهم خبرت کنم.",
+          "answer": "I promise I will let you know."
+        },
+        {
+          "fa": "اشکالی دارد خواهشی ازت بکنم؟",
+          "answer": "Do you mind if I ask you a favor?"
+        },
+        {
+          "fa": "اگر کمک لازم داشتم، زنگ می‌زنم.",
+          "answer": "If I need help, I’ll call."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نمی‌دانستم چه زمانی رسیده بودی.",
+          "answer": "I didn’t realize when you had arrived."
+        },
+        {
+          "fa": "ماشینت لاستیک پنچر دارد.",
+          "answer": "Your car has a flat tire."
+        },
+        {
+          "fa": "می‌توانم روی آوردن این مدل حساب کنم؟",
+          "answer": "Can I count on you to bring this model?"
+        }
+      ]
+    }
+  ]
+}
