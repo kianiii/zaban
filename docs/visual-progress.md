@@ -9,3 +9,4 @@
 | ۳ | اهل کجا هستی؟ و ملیت | [پیش‌نمایش](previews/overview-3.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-3.png) |
 | ۴ | آشنایی، تعطیلات و مرخصی کاری | [پیش‌نمایش](previews/overview-4.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-4.png) |
 | ۵ | مشخصات فردی و تحصیلات | [پیش‌نمایش](previews/overview-5.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-5.png) |
+| ۶ | مرور · خبر، سلام و مشخصات فردی | [پیش‌نمایش](previews/overview-6.png) | [۳۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-6.png) |
