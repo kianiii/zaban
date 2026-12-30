@@ -1,0 +1,772 @@
+{
+  "lessonId": 120,
+  "title": "تشکر، تعارف و پیشنهاد کمک · Would you like me to…?",
+  "atlas": {
+    "path": "/infographics/120-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای تشکر از Thanks for + ing بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Thanks for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[teaching]",
+          "tone": "variable"
+        },
+        {
+          "text": " us.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممنون که به ما درس می‌دهی.",
+      "use": "پس از thanks for، اسم یا فعل ing می‌آید؛ job well done یعنی کارت عالی بود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Thanks for sweeping the room.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که اتاق را جارو کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for teaching us.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که به ما درس دادی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Job well done! Keep up the good work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کارت عالی بود! همین‌طور ادامه بده."
+        }
+      ],
+      "swap": "Thanks for + noun / verb-ing.",
+      "mistake": {
+        "wrong": "Thanks for sweep the room.",
+        "right": "Thanks for sweeping the room.",
+        "note": "پس از for فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تعارف غذا و پیشنهاد را جدا کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[join me]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری به من ملحق شوی؟",
+      "use": "Would you like…? پیشنهاد است؛ Help yourself یعنی خودت بردار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like to join me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری به من ملحق شوی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Help yourself to some tea.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرما، چای بردار."
+        },
+        {
+          "parts": [
+            {
+              "text": "Enjoy your meal!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نوش جان!"
+        }
+      ],
+      "swap": "Would you like to + verb? / Help yourself to + noun.",
+      "mistake": {
+        "wrong": "Help yourself to join me.",
+        "right": "Would you like to join me?",
+        "note": "Help yourself برای تعارفِ برداشتن چیز است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "help + person + فعل ساده",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Would you like me to help you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[move the desk]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهی کمکت کنم میز را جابه‌جا کنی؟",
+      "use": "پس از help + مفعول، فعل ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Help me move the desk.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمکم کن میز را جابه‌جا کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Help me carry these boxes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمکم کن این جعبه‌ها را ببرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Help me set the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمکم کن میز را بچینم."
+        }
+      ],
+      "swap": "help + person + base verb.",
+      "mistake": {
+        "wrong": "Help me to moving it.",
+        "right": "Help me move it.",
+        "note": "بعد از مفعول، فعل ساده بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ساختار recommend و advise",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I recommend ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ordering the main dish]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پیشنهاد می‌کنم غذای اصلی را سفارش بدهی.",
+      "use": "recommend + ing؛ advise someone to do.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I recommend ordering this dish.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سفارش این غذا را پیشنهاد می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I advise you to avoid fat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "توصیه می‌کنم از چربی دوری کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "The doctor advised me not to lift it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دکتر گفت بلندش نکنم."
+        }
+      ],
+      "swap": "recommend + ing; advise + person + to + verb.",
+      "mistake": {
+        "wrong": "I recommend you to order it.",
+        "right": "I recommend ordering it.",
+        "note": "recommend را با ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از cope with برای از پس کاری برآمدن بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cope with it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از پسش برمی‌آیم.",
+      "use": "cope with + اسم/ضمیر؛ give someone a hand یعنی کمک‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can cope with it myself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خودم از پسش برمی‌آیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you cope with this task?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از پس این کار برمی‌آیی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me give you a hand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار کمکت کنم."
+        }
+      ],
+      "swap": "cope with + noun/pronoun.",
+      "mistake": {
+        "wrong": "I can cope it.",
+        "right": "I can cope with it.",
+        "note": "with را فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کاری به‌تنهایی لازم نیست",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "There is no sense in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[washing up by yourself]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "وقتی من هستم، خودت ظرف‌ها را بشویی چه فایده دارد؟",
+      "use": "There is no sense in + verb-ing برای بی‌فایده‌بودن کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is no sense in moving it alone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنهایی جابه‌جاکردنش فایده ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is no sense in carrying the boxes yourself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خودت جعبه‌ها را بردن فایده ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is no sense in doing it if I’m here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقتی من هستم انجامش فایده ندارد."
+        }
+      ],
+      "swap": "There is no sense in + verb-ing.",
+      "mistake": {
+        "wrong": "There is no sense to wash dishes.",
+        "right": "There is no sense in washing dishes.",
+        "note": "پس از in فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تشکر و پذیرایی",
+      "subtitle": "از تشکر تا تعارف پیش و پس از غذا.",
+      "cards": [
+        {
+          "en": "job well done",
+          "fa": "کارت عالی بود",
+          "tile": 6
+        },
+        {
+          "en": "keep up the good work",
+          "fa": "همین‌طور ادامه بده",
+          "tile": 7
+        },
+        {
+          "en": "Thanks for teaching.",
+          "fa": "ممنون از تدریست.",
+          "tile": 8
+        },
+        {
+          "en": "Help yourself.",
+          "fa": "بفرما، خودت بردار.",
+          "tile": 9
+        },
+        {
+          "en": "Enjoy your meal!",
+          "fa": "نوش جان!",
+          "tile": 10
+        },
+        {
+          "en": "Bon appétit!",
+          "fa": "نوش جان (عبارت فرانسوی)",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه و جابه‌جایی",
+      "subtitle": "کارهای خانه و وسایلی که باید جابه‌جا شوند.",
+      "cards": [
+        {
+          "en": "sweep the room",
+          "fa": "اتاق را جارو کردن",
+          "tile": 12
+        },
+        {
+          "en": "take out the garbage",
+          "fa": "زباله را بیرون بردن",
+          "tile": 13
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 14
+        },
+        {
+          "en": "move the desk",
+          "fa": "میز را جابه‌جا کردن",
+          "tile": 15
+        },
+        {
+          "en": "load the truck",
+          "fa": "کامیون را بار زدن",
+          "tile": 16
+        },
+        {
+          "en": "unload the truck",
+          "fa": "کامیون را خالی کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "لباس و کارهای روزمره",
+      "subtitle": "پوشیدن، درآوردن و آماده‌شدن.",
+      "cards": [
+        {
+          "en": "inside out",
+          "fa": "وارونه (داخل بیرون)",
+          "tile": 18
+        },
+        {
+          "en": "back to front",
+          "fa": "جلو و عقب برعکس",
+          "tile": 19
+        },
+        {
+          "en": "zip up",
+          "fa": "زیپ را بالا کشیدن",
+          "tile": 20
+        },
+        {
+          "en": "put on",
+          "fa": "پوشیدن",
+          "tile": 21
+        },
+        {
+          "en": "take off",
+          "fa": "درآوردن",
+          "tile": 22
+        },
+        {
+          "en": "fall asleep",
+          "fa": "به خواب رفتن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کمک و جابه‌جایی",
+      "subtitle": "پیشنهادهای کوتاه برای کمک‌کردن.",
+      "cards": [
+        {
+          "en": "give you a hand",
+          "fa": "کمکت کردن",
+          "tile": 24
+        },
+        {
+          "en": "move the desk upstairs",
+          "fa": "میز را از پله بالا بردن",
+          "tile": 15
+        },
+        {
+          "en": "carry boxes to storage",
+          "fa": "جعبه‌ها را به انباری بردن",
+          "tile": 25
+        },
+        {
+          "en": "sort the cards",
+          "fa": "کارت‌ها را مرتب کردن",
+          "tile": 26
+        },
+        {
+          "en": "load the truck",
+          "fa": "کامیون را بار زدن",
+          "tile": 16
+        },
+        {
+          "en": "unload the truck",
+          "fa": "کامیون را خالی کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "آمادگی و توانایی",
+      "subtitle": "زمان کم، کار سنگین و انتخاب لباس.",
+      "cards": [
+        {
+          "en": "short of time",
+          "fa": "وقت کم داشتن",
+          "tile": 28
+        },
+        {
+          "en": "I can paddle my own canoe",
+          "fa": "از پس کار خودم برمی‌آیم",
+          "tile": 29
+        },
+        {
+          "en": "put your back into it",
+          "fa": "با تمام توان انجام دادن",
+          "tile": 30
+        },
+        {
+          "en": "cope with it",
+          "fa": "از پسش برآمدن",
+          "tile": 4
+        },
+        {
+          "en": "wear it inside out",
+          "fa": "آن را وارونه پوشیدن",
+          "tile": 18
+        },
+        {
+          "en": "a Herculean task",
+          "fa": "کاری بسیار دشوار",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "تعارف یا پیشنهاد کمک؟",
+      "subtitle": "دو عبارت با کاربردهای متفاوت را اشتباه نگیر.",
+      "comparisons": [
+        {
+          "title": "تعارف برداشتن چیزی",
+          "left": {
+            "en": "Help yourself to some tea.",
+            "fa": "بفرما، چای بردار.",
+            "tile": 9
+          },
+          "right": {
+            "en": "Enjoy your meal!",
+            "fa": "نوش جان!",
+            "tile": 10
+          },
+          "rule": "Help yourself برای برداشتن؛ enjoy your meal پیش از غذا."
+        },
+        {
+          "title": "پیشنهاد همراهی یا کمک",
+          "left": {
+            "en": "Would you like to join me?",
+            "fa": "دوست داری به من ملحق شوی؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Would you like me to help you?",
+            "fa": "می‌خواهی کمکت کنم؟",
+            "tile": 2
+          },
+          "rule": "join me = همراه‌شدن؛ help you = کمک‌کردن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "recommend یا advise؟",
+      "subtitle": "ساختار دستوری هر فعل را کنار هم ببین.",
+      "comparisons": [
+        {
+          "title": "recommend",
+          "left": {
+            "en": "I recommend ordering the main dish.",
+            "fa": "سفارش غذای اصلی را پیشنهاد می‌کنم.",
+            "tile": 31
+          },
+          "right": {
+            "en": "I recommend watching that film.",
+            "fa": "دیدن آن فیلم را پیشنهاد می‌کنم.",
+            "tile": 32
+          },
+          "rule": "recommend + verb-ing."
+        },
+        {
+          "title": "advise",
+          "left": {
+            "en": "I advise you to avoid fat.",
+            "fa": "توصیه می‌کنم از چربی پرهیز کنی.",
+            "tile": 33
+          },
+          "right": {
+            "en": "I advise you not to lift it.",
+            "fa": "توصیه می‌کنم بلندش نکنی.",
+            "tile": 34
+          },
+          "rule": "advise + person + to / not to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "میز سنگین و پیشنهاد کمک",
+      "subtitle": "یک نفر کار را به‌تنهایی انجام می‌دهد؛ دوستش دست به کار می‌شود.",
+      "cards": [
+        {
+          "en": "Would you like me to help you move that desk?",
+          "fa": "می‌خواهی کمکت کنم آن میز را جابه‌جا کنی؟",
+          "tile": 2
+        },
+        {
+          "en": "No, that’s okay. I can move it myself.",
+          "fa": "نه، ممنون. خودم می‌توانم جابه‌جایش کنم.",
+          "tile": 35
+        },
+        {
+          "en": "There is no sense in moving it by yourself if I’m here.",
+          "fa": "وقتی من هستم، تنهایی جابه‌جاکردنش چه فایده‌ای دارد؟",
+          "tile": 5
+        },
+        {
+          "en": "Really, it’s nice of you to offer. Let me give you a hand.",
+          "fa": "واقعاً لطف داری که پیشنهاد می‌کنی. بگذار کمکت کنم.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پذیرایی و کارهای خانه",
+      "subtitle": "پیش از غذا تعارف می‌کنند و چند کار را با کمک انجام می‌دهند.",
+      "cards": [
+        {
+          "en": "Help yourself. Enjoy your meal!",
+          "fa": "بفرما. نوش جان!",
+          "tile": 9
+        },
+        {
+          "en": "Thanks. It was delicious.",
+          "fa": "ممنون. خیلی خوشمزه بود.",
+          "tile": 10
+        },
+        {
+          "en": "Would you like me to help you take out the garbage?",
+          "fa": "می‌خواهی کمکت کنم زباله را بیرون ببری؟",
+          "tile": 13
+        },
+        {
+          "en": "Thanks for sweeping my room. Job well done!",
+          "fa": "ممنون که اتاقم را جارو کردی. کارت عالی بود!",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · کمک و توصیه",
+      "formulas": [
+        [
+          {
+            "text": "Would you like me to help you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[move it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I recommend ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[ordering the main dish]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There is no sense in ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[doing it alone]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "give a hand",
+        "cope with",
+        "put in",
+        "job well done",
+        "inside out",
+        "Enjoy your meal"
+      ],
+      "exercises": [
+        {
+          "prompt": "Thanks for ___ the room.",
+          "answer": "sweeping",
+          "fa": "ممنون که اتاق را جارو کردی."
+        },
+        {
+          "prompt": "I recommend ___ the main dish.",
+          "answer": "ordering",
+          "fa": "سفارش غذای اصلی را پیشنهاد می‌کنم."
+        },
+        {
+          "prompt": "There is no sense ___ doing it alone.",
+          "answer": "in",
+          "fa": "تنهایی انجام‌دادنش فایده ندارد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممنون که اتاق را جارو کردی.",
+          "answer": "Thanks for sweeping the room."
+        },
+        {
+          "fa": "می‌خواهی کمکت کنم میز را جابه‌جا کنی؟",
+          "answer": "Would you like me to help you move the desk?"
+        },
+        {
+          "fa": "از پسش برمی‌آیم.",
+          "answer": "I can cope with it."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بفرما، خودت بردار.",
+          "answer": "Help yourself."
+        },
+        {
+          "fa": "توصیه می‌کنم از بلندکردن چیزهای سنگین خودداری کنی.",
+          "answer": "I advise you to avoid lifting heavy things."
+        },
+        {
+          "fa": "وقتی من اینجا هستم، تنهایی انجامش فایده ندارد.",
+          "answer": "There is no sense in doing it by yourself if I am here."
+        }
+      ]
+    }
+  ]
+}
