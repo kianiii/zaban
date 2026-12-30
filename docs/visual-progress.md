@@ -53,3 +53,4 @@
 | ۴۷ | سلامت · مشکل و پیشنهاد | [پیش‌نمایش](previews/overview-47.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-47.png) |
 | ۴۸ | مرور · وضعیت گذشته و پیشنهاد | [پیش‌نمایش](previews/overview-48.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-48.png) |
 | ۴۹ | گذشتهٔ be · was و were | [پیش‌نمایش](previews/overview-49.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-49.png) |
+| ۵۰ | گذشته · کجا و با چه کسی؟ | [پیش‌نمایش](previews/overview-50.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-50.png) |
