@@ -42,3 +42,4 @@
 | ۳۶ | مرور · برنامه و درخواست | [پیش‌نمایش](previews/overview-36.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-36.png) |
 | ۳۷ | آینده · قصد و برنامه | [پیش‌نمایش](previews/overview-37.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-37.png) |
 | ۳۸ | آینده · قصدها و برنامه‌ها | [پیش‌نمایش](previews/overview-38.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-38.png) |
+| ۳۹ | مرور · کار و برنامه‌های آینده | [پیش‌نمایش](previews/overview-39.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-39.png) |

@@ -1,0 +1,682 @@
+{
+  "lessonId": 39,
+  "title": "مرور · کار و برنامه‌های آینده",
+  "atlas": {
+    "path": "/infographics/39-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ برنامهٔ آینده بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What / Why ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] gonna [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه / چرا قصد دارد ...؟",
+      "use": "gonna شکل محاوره‌ای going to؛ پس از آن فعل ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you gonna do after retirement?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از بازنشستگی چه کار می‌خواهی بکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why are you gonna leave your job?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا می‌خواهی شغلت را ترک کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you gonna apply for immigration?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد داری برای مهاجرت اقدام کنی؟"
+        }
+      ],
+      "swap": "What دربارهٔ کار؛ Why دربارهٔ دلیل.",
+      "mistake": {
+        "wrong": "Why you gonna leave?",
+        "right": "Why are you gonna leave?",
+        "note": "در سؤال، be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مالکیت و نبودن چیزی را مرور کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has got [something]. / haven’t got [anything].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارم / ندارم.",
+      "use": "have got مالکیت؛ در منفی any به‌کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You have got a good career.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شغل خوبی داری."
+        },
+        {
+          "parts": [
+            {
+              "text": "You haven’t got any relatives.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ خویشاوندی نداری."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got her number.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شماره‌اش را دارم."
+        }
+      ],
+      "swap": "has با he/she/it؛ have با بقیه.",
+      "mistake": {
+        "wrong": "She have got a job.",
+        "right": "She has got a job.",
+        "note": "سوم‌شخص مفرد با has می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پول را پس بده و دربارهٔ مهلت بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[pay]",
+          "tone": "variable"
+        },
+        {
+          "text": " [someone] back [by a time].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا ... پول ... را پس دادن.",
+      "use": "pay someone back؛ برای مهلت تا زمان مشخص until/by + time.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you paying back my money until payday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا روز حقوق پولم را پس می‌دهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m paying your money back very soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پولت را خیلی زود پس می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m gonna get a loan from the bank.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم از بانک وام بگیرم."
+        }
+      ],
+      "swap": "pay back someone یا pay someone back.",
+      "mistake": {
+        "wrong": "pay back me",
+        "right": "pay me back",
+        "note": "با ضمیر مفعولی، ضمیر میان pay و back می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ کار و شغل حرف بزن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are [looking for] [a job].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دنبال کار می‌گردد.",
+      "use": "look for برای جست‌وجو؛ career مسیر شغلی؛ job یک شغل یا کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am looking for a job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دنبال کار می‌گردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You have got a good career.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مسیر شغلی خوبی داری."
+        },
+        {
+          "parts": [
+            {
+              "text": "My boss is gonna fire me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیسم قصد دارد اخراجم کند."
+        }
+      ],
+      "swap": "look for + اسم؛ fire someone اخراج کردن.",
+      "mistake": {
+        "wrong": "I am looking a job.",
+        "right": "I am looking for a job.",
+        "note": "در معنی جست‌وجو، for لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بعداً توضیح بده یا از کسی بخواه",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[explaining]",
+          "tone": "variable"
+        },
+        {
+          "text": " it [later]. / Could you [speak with him]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بعداً توضیح می‌دهم / ممکن است با او صحبت کنی؟",
+      "use": "later زمان آینده؛ speak with برای صحبت با فرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am explaining it later.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعداً توضیح می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you speak with him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است با او صحبت کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "As far as I know, he is gonna complain.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا جایی که می‌دانم، او قصد دارد شکایت کند."
+        }
+      ],
+      "swap": "as far as I know = تا جایی که می‌دانم.",
+      "mistake": {
+        "wrong": "I explaining it later.",
+        "right": "I am explaining it later.",
+        "note": "حال استمراری به be نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از خجالت و نگرانی حرف بزن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sorry / ashamed / worried]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "متأسفم / خجالت‌زده‌ام / نگرانم.",
+      "use": "عبارت‌های احساسی را با be + صفت به‌کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am so sorry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی متأسفم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My cheeks are burning with shame.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از خجالت صورتم می‌سوزد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you OK?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حالت خوب است؟"
+        }
+      ],
+      "swap": "be + صفت؛ feel ashamed نیز ممکن است.",
+      "mistake": {
+        "wrong": "I have sorry.",
+        "right": "I am sorry.",
+        "note": "sorry صفت است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار، پول و برنامه",
+      "subtitle": "واژه‌های مربوط به شغل و تصمیم‌های آینده.",
+      "cards": [
+        {
+          "en": "career",
+          "fa": "مسیر شغلی",
+          "tile": 6
+        },
+        {
+          "en": "job",
+          "fa": "شغل",
+          "tile": 7
+        },
+        {
+          "en": "inheritance",
+          "fa": "ارث",
+          "tile": 8
+        },
+        {
+          "en": "loan",
+          "fa": "وام",
+          "tile": 9
+        },
+        {
+          "en": "fire someone",
+          "fa": "کسی را اخراج کردن",
+          "tile": 10
+        },
+        {
+          "en": "resign",
+          "fa": "استعفا دادن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "گفت‌وگو و احساس",
+      "subtitle": "عبارت‌های پرتکرار برای توضیح و واکنش.",
+      "cards": [
+        {
+          "en": "as far as I know",
+          "fa": "تا جایی که می‌دانم",
+          "tile": 12
+        },
+        {
+          "en": "complain against",
+          "fa": "از کسی شکایت کردن",
+          "tile": 13
+        },
+        {
+          "en": "break up with",
+          "fa": "رابطه را تمام کردن",
+          "tile": 14
+        },
+        {
+          "en": "pull my leg",
+          "fa": "سر به سر گذاشتن",
+          "tile": 15
+        },
+        {
+          "en": "explain",
+          "fa": "توضیح دادن",
+          "tile": 16
+        },
+        {
+          "en": "look for",
+          "fa": "دنبال چیزی گشتن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دنبال کسی یا چیزی گشتن",
+      "subtitle": "look for با مفعول می‌آید.",
+      "cards": [
+        {
+          "en": "looking for my mother",
+          "fa": "دنبال مادرم گشتن",
+          "tile": 18
+        },
+        {
+          "en": "looking for a job",
+          "fa": "دنبال کار گشتن",
+          "tile": 7
+        },
+        {
+          "en": "got her number",
+          "fa": "شماره‌اش را داشتن",
+          "tile": 19
+        },
+        {
+          "en": "calling her and picking her up",
+          "fa": "زنگ زدن و رفتن دنبالش",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · کار",
+      "subtitle": "واژه‌ها در گفت‌وگوهای کاری نقش متفاوتی دارند.",
+      "comparisons": [
+        {
+          "title": "کار",
+          "left": {
+            "en": "I am looking for a job.",
+            "fa": "دنبال کار می‌گردم.",
+            "tile": 7
+          },
+          "right": {
+            "en": "My boss is gonna fire me.",
+            "fa": "رئیسم قصد دارد اخراجم کند.",
+            "tile": 10
+          },
+          "rule": "job کار مشخص؛ fire someone اخراج کردن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مسیر شغلی",
+      "subtitle": "واژه‌ها در گفت‌وگوهای کاری نقش متفاوتی دارند.",
+      "comparisons": [
+        {
+          "title": "مسیر شغلی",
+          "left": {
+            "en": "You have got a good career.",
+            "fa": "مسیر شغلی خوبی داری.",
+            "tile": 6
+          },
+          "right": {
+            "en": "I’m gonna open a shop.",
+            "fa": "قصد دارم مغازه‌ای باز کنم.",
+            "tile": 21
+          },
+          "rule": "career مسیر شغلی؛ job یک کار."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · دانسته و گمان",
+      "subtitle": "واژه‌ها در گفت‌وگوهای کاری نقش متفاوتی دارند.",
+      "comparisons": [
+        {
+          "title": "دانستن و گمان",
+          "left": {
+            "en": "As far as I know, he is gonna complain.",
+            "fa": "تا جایی که می‌دانم قصد شکایت دارد.",
+            "tile": 12
+          },
+          "right": {
+            "en": "I am explaining it later.",
+            "fa": "بعداً توضیح می‌دهم.",
+            "tile": 16
+          },
+          "rule": "as far as I know برای بیان دانستهٔ محدود."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کار، وام و برنامه",
+      "subtitle": "دربارهٔ آیندهٔ شغلی و پول صحبت کن.",
+      "cards": [
+        {
+          "en": "I am looking for a job.",
+          "fa": "دنبال کار می‌گردم.",
+          "tile": 7
+        },
+        {
+          "en": "You have got a good career.",
+          "fa": "مسیر شغلی خوبی داری.",
+          "tile": 6
+        },
+        {
+          "en": "I’m gonna get a loan from the bank.",
+          "fa": "قصد دارم از بانک وام بگیرم.",
+          "tile": 9
+        },
+        {
+          "en": "I am gonna open a shop in the bazaar.",
+          "fa": "قصد دارم در بازار مغازه باز کنم.",
+          "tile": 21
+        },
+        {
+          "en": "What is your father gonna do?",
+          "fa": "پدرت قصد دارد چه کار کند؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خانواده و گفت‌وگو",
+      "subtitle": "برای روشن شدن موضوع، سؤال بپرس و از کسی کمک بخواه.",
+      "cards": [
+        {
+          "en": "Where is your mother sitting?",
+          "fa": "مادرت کجا نشسته است؟",
+          "tile": 22
+        },
+        {
+          "en": "I am looking for her.",
+          "fa": "دنبالش می‌گردم.",
+          "tile": 18
+        },
+        {
+          "en": "My boyfriend is gonna break up with me.",
+          "fa": "دوست‌پسرم قصد دارد رابطه را تمام کند.",
+          "tile": 14
+        },
+        {
+          "en": "Could you speak with him?",
+          "fa": "ممکن است با او صحبت کنی؟",
+          "tile": 23
+        },
+        {
+          "en": "Shall we start?",
+          "fa": "شروع کنیم؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · کار و آینده",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has got [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are gonna [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are [looking for] [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "As far as I know, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[sentence]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "career",
+        "job",
+        "loan",
+        "inheritance",
+        "fire",
+        "resign",
+        "look for"
+      ],
+      "exercises": [
+        {
+          "prompt": "I am looking ___ a job.",
+          "answer": "for",
+          "fa": "دنبال کار می‌گردم."
+        },
+        {
+          "prompt": "He ___ gonna resign.",
+          "answer": "is",
+          "fa": "او قصد دارد استعفا بدهد."
+        },
+        {
+          "prompt": "You have got a good ___.",
+          "answer": "career",
+          "fa": "مسیر شغلی خوبی داری."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دنبال کار می‌گردم؛ تو قصد داری استعفا بدهی؟",
+          "answer": "I am looking for a job. Are you gonna resign?"
+        },
+        {
+          "fa": "قصد دارم از بانک وام بگیرم.",
+          "answer": "I am gonna get a loan from the bank."
+        },
+        {
+          "fa": "تا جایی که می‌دانم، او قصد دارد از تو شکایت کند.",
+          "answer": "As far as I know, he is gonna complain against you."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "شماره‌اش را دارم؛ به او زنگ می‌زنم و می‌روم دنبالش.",
+          "answer": "I have got her number; I am calling her and picking her up."
+        },
+        {
+          "fa": "چرا قصد داری وکیل بگیری؟",
+          "answer": "Why are you gonna hire a lawyer?"
+        },
+        {
+          "fa": "بعداً برایت توضیح می‌دهم.",
+          "answer": "I am explaining it to you later."
+        }
+      ]
+    }
+  ]
+}
