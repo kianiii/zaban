@@ -1,0 +1,777 @@
+{
+  "lessonId": 92,
+  "title": "کمک و برداشت · so that، look و sound",
+  "atlas": {
+    "path": "/infographics/92-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بگو ناچار بودی چه کار کنی",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had to swim]",
+          "tone": "variable"
+        },
+        {
+          "text": " toward the boat.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مجبور بودم به سمت قایق شنا کنم.",
+      "use": "had to برای اجبار در گذشته؛ have to برای اجبار اکنون.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I had to swim toward the boy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مجبور شدم به سمت پسر شنا کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I had to run toward the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مجبور شدم به سمت در بدوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to keep the medicine cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید دارو را سرد نگه دارم."
+        }
+      ],
+      "swap": "had to گذشتهٔ have to است.",
+      "mistake": {
+        "wrong": "I musted swim toward the boat.",
+        "right": "I had to swim toward the boat.",
+        "note": "برای اجبار گذشته از had to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چیزی را طوری انجام دادی که نتیجه‌ای بدهد",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I held him ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[so that his head stayed above water]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او را طوری نگه داشتم که سرش بالای آب بماند.",
+      "use": "so that هدف یا نتیجهٔ یک کار را بیان می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I held him so that he could breathe.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او را طوری نگه داشتم که بتواند نفس بکشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Lock the door so that he can’t open it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را طوری قفل کن که نتواند بازش کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I brought him back so that he was safe.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او را برگرداندم تا در امان باشد."
+        }
+      ],
+      "swap": "so that + فاعل + فعل.",
+      "mistake": {
+        "wrong": "I held his chest so he can breathing.",
+        "right": "I held his chest so that he could breathe.",
+        "note": "پس از so that جملهٔ کامل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چیزی را نگه دار یا برای کسی بیاور",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Keep]",
+          "tone": "variable"
+        },
+        {
+          "text": " the medicine in the refrigerator.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دارو را در یخچال نگه دار.",
+      "use": "keep برای نگهداری؛ bring back برای آوردن یا برگرداندن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Keep the medicine in the refrigerator.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارو را در یخچال نگه دار."
+        },
+        {
+          "parts": [
+            {
+              "text": "Hold the ladder, please.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً نردبان را نگه دار."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you bring it to me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود آن را برایم بیاوری؟"
+        }
+      ],
+      "swap": "keep = نگهداری؛ hold = نگه‌داشتن؛ bring back = برگرداندن.",
+      "mistake": {
+        "wrong": "Could you bring it me?",
+        "right": "Could you bring it to me?",
+        "note": "در این درخواست، to me پس از مفعول می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ظاهر و حس چیزی را با seem و look بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "The hotel ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[seems]",
+          "tone": "variable"
+        },
+        {
+          "text": " large. / You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[look]",
+          "tone": "variable"
+        },
+        {
+          "text": " tired.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هتل بزرگ به نظر می‌رسد. / خسته به نظر می‌رسی.",
+      "use": "seem برداشت کلی؛ look ظاهر؛ sound صدا یا برداشت شنیداری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look tired.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خسته به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "The hotel seems very large.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هتل خیلی بزرگ به نظر می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "That sounds like an experience.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انگار تجربه‌ای بوده است."
+        }
+      ],
+      "swap": "look + صفت برای ظاهر؛ seem + صفت برای برداشت.",
+      "mistake": {
+        "wrong": "You look like tired.",
+        "right": "You look tired.",
+        "note": "پیش از صفت، بعد از look معمولاً like نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "طعم را با taste توصیف کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[tastes]",
+          "tone": "variable"
+        },
+        {
+          "text": " salty / sour / bitter.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شور / ترش / تلخ مزه می‌دهد.",
+      "use": "taste + صفت برای توصیف مزه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It tastes salty.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شور مزه می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It tastes sour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ترش مزه می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It tastes bitter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تلخ مزه می‌دهد."
+        }
+      ],
+      "swap": "taste + adjective.",
+      "mistake": {
+        "wrong": "It tastes like bitter.",
+        "right": "It tastes bitter.",
+        "note": "برای صفت مزه از like استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فرق beach و shore و coast را بشناس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "We brought him back to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[shore]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او را به ساحل برگرداندیم.",
+      "use": "beach بخش ماسه‌ای؛ shore کنارهٔ آب؛ coast منطقهٔ ساحلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We brought him back to shore.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او را به ساحل برگرداندیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The children played on the beach.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌ها در ساحل ماسه‌ای بازی کردند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They drove along the coast.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در امتداد ناحیهٔ ساحلی رانندگی کردند."
+        }
+      ],
+      "swap": "shore = کنارهٔ آب؛ beach = ماسه؛ coast = ناحیهٔ ساحلی.",
+      "mistake": {
+        "wrong": "We swam back to the coast (waterline).",
+        "right": "We swam back to shore.",
+        "note": "برای خط کنارهٔ آب shore مناسب است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حرکت و اجبار",
+      "subtitle": "حرکت به سوی هدف و کاری که ناچار به انجامش هستی.",
+      "cards": [
+        {
+          "en": "swim toward the boy",
+          "fa": "به سوی پسر شناکردن",
+          "tile": 0
+        },
+        {
+          "en": "run toward the garden",
+          "fa": "به سوی باغ دویدن",
+          "tile": 23
+        },
+        {
+          "en": "look toward the island",
+          "fa": "به سوی جزیره نگاه‌کردن",
+          "tile": 34
+        },
+        {
+          "en": "go toward the door",
+          "fa": "به سوی در رفتن",
+          "tile": 17
+        },
+        {
+          "en": "had to swim",
+          "fa": "مجبور بود شنا کند",
+          "tile": 31
+        },
+        {
+          "en": "there was no way out",
+          "fa": "راهی برای خروج نبود",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نگه‌داشتن و برگرداندن",
+      "subtitle": "فعل‌های کاربردی برای کمک و جابه‌جایی.",
+      "cards": [
+        {
+          "en": "keep the medicine cold",
+          "fa": "دارو را سرد نگه‌داشتن",
+          "tile": 7
+        },
+        {
+          "en": "hold the hammer",
+          "fa": "چکش را نگه‌داشتن",
+          "tile": 30
+        },
+        {
+          "en": "hold the ladder",
+          "fa": "نردبان را نگه‌داشتن",
+          "tile": 27
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل‌کردن",
+          "tile": 17
+        },
+        {
+          "en": "bring him back",
+          "fa": "او را برگرداندن",
+          "tile": 32
+        },
+        {
+          "en": "bring it to me",
+          "fa": "آن را برایم آوردن",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حس و برداشت",
+      "subtitle": "با فعل مناسب دربارهٔ ظاهر، صدا و مزه حرف بزن.",
+      "cards": [
+        {
+          "en": "look tired",
+          "fa": "خسته به نظررسیدن",
+          "tile": 2
+        },
+        {
+          "en": "look angry",
+          "fa": "عصبانی به نظررسیدن",
+          "tile": 3
+        },
+        {
+          "en": "seem large",
+          "fa": "بزرگ به نظررسیدن",
+          "tile": 6
+        },
+        {
+          "en": "sound like an experience",
+          "fa": "انگار تجربه‌ای بوده",
+          "tile": 21
+        },
+        {
+          "en": "taste salty",
+          "fa": "شورمزه بودن",
+          "tile": 19
+        },
+        {
+          "en": "taste bitter",
+          "fa": "تلخمزه بودن",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "so that و نتیجه",
+      "subtitle": "یک کار را به نتیجه یا هدفش وصل کن.",
+      "cards": [
+        {
+          "en": "so that he can breathe",
+          "fa": "تا بتواند نفس بکشد",
+          "tile": 22
+        },
+        {
+          "en": "so that he can’t open it",
+          "fa": "تا نتواند بازش کند",
+          "tile": 17
+        },
+        {
+          "en": "so that his head stays up",
+          "fa": "تا سرش بالا بماند",
+          "tile": 25
+        },
+        {
+          "en": "so that he was safe",
+          "fa": "تا در امان باشد",
+          "tile": 35
+        },
+        {
+          "en": "keep it in the refrigerator",
+          "fa": "در یخچال نگهش دار",
+          "tile": 7
+        },
+        {
+          "en": "bring him back to shore",
+          "fa": "به ساحل برش گردان",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "look، seem و sound",
+      "subtitle": "برداشت را به شکل طبیعی بیان کن.",
+      "cards": [
+        {
+          "en": "You look tired.",
+          "fa": "خسته به نظر می‌رسی.",
+          "tile": 2
+        },
+        {
+          "en": "You look angry.",
+          "fa": "عصبانی به نظر می‌رسی.",
+          "tile": 3
+        },
+        {
+          "en": "The hotel seems large.",
+          "fa": "هتل بزرگ به نظر می‌رسد.",
+          "tile": 6
+        },
+        {
+          "en": "film sounds scary",
+          "fa": "فیلم ترسناک به نظر می‌رسد.",
+          "tile": 21
+        },
+        {
+          "en": "That sounds like an experience.",
+          "fa": "انگار تجربه‌ای بوده.",
+          "tile": 21
+        },
+        {
+          "en": "It tastes sour.",
+          "fa": "ترش مزه می‌دهد.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "برگرداندن و رساندن",
+      "subtitle": "bring back را با مقصد یا مفعول همراه کن.",
+      "cards": [
+        {
+          "en": "bring him back",
+          "fa": "او را برگردان",
+          "tile": 32
+        },
+        {
+          "en": "bring him back home",
+          "fa": "او را به خانه برگردان",
+          "tile": 23
+        },
+        {
+          "en": "bring it to me",
+          "fa": "آن را برایم بیاور",
+          "tile": 8
+        },
+        {
+          "en": "bring him back to shore",
+          "fa": "او را به ساحل برگردان",
+          "tile": 20
+        },
+        {
+          "en": "hold his head above water",
+          "fa": "سرش را بالای آب نگه دار",
+          "tile": 25
+        },
+        {
+          "en": "hold the ladder steady",
+          "fa": "نردبان را ثابت نگه دار",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کدام فعل حسی؟",
+      "subtitle": "فعل را با نوع اطلاعاتی که می‌دهی جور کن.",
+      "comparisons": [
+        {
+          "title": "ظاهر و برداشت",
+          "left": {
+            "en": "You look tired.",
+            "fa": "خسته به نظر می‌رسی.",
+            "tile": 2
+          },
+          "right": {
+            "en": "The hotel seems large.",
+            "fa": "هتل بزرگ به نظر می‌رسد.",
+            "tile": 6
+          },
+          "rule": "look = ظاهر؛ seem = برداشت کلی"
+        },
+        {
+          "title": "صدا و مزه",
+          "left": {
+            "en": "The film sounds scary.",
+            "fa": "فیلم ترسناک به نظر می‌رسد.",
+            "tile": 21
+          },
+          "right": {
+            "en": "It tastes sour.",
+            "fa": "ترش مزه می‌دهد.",
+            "tile": 19
+          },
+          "rule": "sound = صدا/برداشت شنیداری؛ taste = مزه"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نجات در ساحل",
+      "subtitle": "با اجبار شنا می‌کنی و پسربچه را به کنارهٔ آب می‌رسانی.",
+      "cards": [
+        {
+          "en": "I had to swim toward the boy.",
+          "fa": "مجبور شدم به سوی پسر شنا کنم.",
+          "tile": 31
+        },
+        {
+          "en": "I held him so that his head stayed above water.",
+          "fa": "او را طوری نگه داشتم که سرش بالای آب بماند.",
+          "tile": 25
+        },
+        {
+          "en": "I brought him back to shore.",
+          "fa": "او را به ساحل برگرداندم.",
+          "tile": 20
+        },
+        {
+          "en": "That sounds like an experience.",
+          "fa": "انگار تجربه‌ای بوده است.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کمک در خانه",
+      "subtitle": "وسایل را نگه دار و در را طوری قفل کن که بسته بماند.",
+      "cards": [
+        {
+          "en": "Keep the medicine in the refrigerator.",
+          "fa": "دارو را در یخچال نگه دار.",
+          "tile": 7
+        },
+        {
+          "en": "Hold the ladder for me.",
+          "fa": "نردبان را برایم نگه دار.",
+          "tile": 27
+        },
+        {
+          "en": "Could you bring it to me?",
+          "fa": "می‌شود آن را برایم بیاوری؟",
+          "tile": 8
+        },
+        {
+          "en": "Lock the door so that he can’t open it.",
+          "fa": "در را طوری قفل کن که نتواند بازش کند.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · هدف و برداشت",
+      "formulas": [
+        [
+          {
+            "text": "I had to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[swim]",
+            "tone": "variable"
+          },
+          {
+            "text": " toward the boat.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I held him ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[so that he could breathe]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "The film ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[sounds]",
+            "tone": "variable"
+          },
+          {
+            "text": " scary.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "shore",
+        "bring back",
+        "look tired",
+        "taste sour",
+        "no way out"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ to swim toward the boat. (گذشتهٔ اجبار)",
+          "answer": "had",
+          "fa": "مجبور بودم به سوی قایق شنا کنم."
+        },
+        {
+          "prompt": "I held him so that he ___ breathe.",
+          "answer": "could",
+          "fa": "او را نگه داشتم تا بتواند نفس بکشد."
+        },
+        {
+          "prompt": "It tastes ___. (شور)",
+          "answer": "salty",
+          "fa": "شور مزه می‌دهد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مجبور بودم به سوی قایق شنا کنم.",
+          "answer": "I had to swim toward the boat."
+        },
+        {
+          "fa": "او را طوری نگه داشتم که بتواند نفس بکشد.",
+          "answer": "I held him so that he could breathe."
+        },
+        {
+          "fa": "او را به ساحل برگرداندم.",
+          "answer": "I brought him back to shore."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "خسته به نظر می‌رسی.",
+          "answer": "You look tired."
+        },
+        {
+          "fa": "انگار فیلم ترسناکی است.",
+          "answer": "The film sounds scary."
+        },
+        {
+          "fa": "این تلخ مزه می‌دهد.",
+          "answer": "It tastes bitter."
+        }
+      ]
+    }
+  ]
+}
