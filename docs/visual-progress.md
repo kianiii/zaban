@@ -96,3 +96,4 @@
 | ۹۰ | دیدن و شنیدن · عمل کامل یا در جریان | [پیش‌نمایش](previews/overview-90.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-90.png) |
 | ۹۱ | اتفاق ناگهانی · گذشتهٔ استمراری و فعل حسی | [پیش‌نمایش](previews/overview-91.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-91.png) |
 | ۹۲ | کمک و برداشت · so that، look و sound | [پیش‌نمایش](previews/overview-92.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-92.png) |
+| ۹۳ | خبر و سؤال · had better و سؤال درونی | [پیش‌نمایش](previews/overview-93.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-93.png) |
