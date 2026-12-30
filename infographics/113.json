@@ -1,0 +1,765 @@
+{
+  "lessonId": 113,
+  "title": "دلیل و یادآوری · since و remember",
+  "atlas": {
+    "path": "/infographics/113-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "Since را برای دلیل به کار ببر",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Since]",
+          "tone": "variable"
+        },
+        {
+          "text": " the dishes are dirty, I’ll wash them.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از آن‌جا که ظرف‌ها کثیف‌اند، می‌شویمشان.",
+      "use": "since + جمله می‌تواند دلیل انجام کار بعدی را بیان کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Since I don’t like spicy food, I’ll order something mild.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چون غذای تند دوست ندارم، غذای ملایم سفارش می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Since my mom is cooking, I’ll set the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چون مادرم آشپزی می‌کند، میز را می‌چینم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Since you were invited, you should go.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چون دعوت شده‌ای، بهتر است بروی."
+        }
+      ],
+      "swap": "Since + reason, result.",
+      "mistake": {
+        "wrong": "Since I like spicy food.",
+        "right": "Since I don’t like spicy food, I’ll order mild food.",
+        "note": "برای جملهٔ کامل، دلیل و نتیجه را بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "since + دلیل و پیشنهاد",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Since the dishes ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[aren’t clean]",
+          "tone": "variable"
+        },
+        {
+          "text": ", we should wash them.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چون ظرف‌ها تمیز نیستند، باید بشوییمشان.",
+      "use": "Since + دلیل؛ سپس یک پیشنهاد یا نتیجه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Since the dog is hungry, feed him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چون سگ گرسنه است، به او غذا بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Since the party is canceled, call the guests.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چون مهمانی لغو شده، به مهمان‌ها زنگ بزن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Since the garbage is still here, take it out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چون زباله هنوز اینجاست، بیرون ببرش."
+        }
+      ],
+      "swap": "Since + reason, result.",
+      "mistake": {
+        "wrong": "Since dishes aren’t clean.",
+        "right": "Since the dishes aren’t clean, wash them.",
+        "note": "دلیل را به نتیجه وصل کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یادت بود کاری را انجام بدهی؟",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Did you remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to wash the dishes]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادت بود ظرف‌ها را بشویی؟",
+      "use": "remember to do برای یادآوری کاری که باید انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you remember to wake your mother up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت بود مادرت را بیدار کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Remember to put out the garbage.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت باشد زباله را بیرون بگذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you remember to fill up the tank?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت بود باک را پر کنی؟"
+        }
+      ],
+      "swap": "remember to + base verb.",
+      "mistake": {
+        "wrong": "Did you remember washing the dishes? (reminder)",
+        "right": "Did you remember to wash the dishes?",
+        "note": "برای یادآوری وظیفه از to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به یاد بیاور که کاری را انجام داده‌ای",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[changing the tire]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادم می‌آید لاستیک را عوض کردم.",
+      "use": "remember doing برای به‌یادآوردن کاری که انجام شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I remember doing it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید انجامش دادم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember setting the clock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید ساعت را تنظیم کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember washing the dishes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید ظرف‌ها را شستم."
+        }
+      ],
+      "swap": "remember doing = یادآوری عمل گذشته.",
+      "mistake": {
+        "wrong": "I remember to do it yesterday.",
+        "right": "I remember doing it yesterday.",
+        "note": "برای خاطرهٔ گذشته، فعل ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کم‌کم می‌رسند",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "The guests are coming ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in dribs and drabs]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مهمان‌ها کم‌کم دارند می‌آیند.",
+      "use": "in dribs and drabs یعنی کم‌کم یا در گروه‌های کوچک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The guests are arriving in dribs and drabs.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمان‌ها کم‌کم می‌رسند."
+        },
+        {
+          "parts": [
+            {
+              "text": "People came in dribs and drabs.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مردم کم‌کم آمدند."
+        },
+        {
+          "parts": [
+            {
+              "text": "The work is getting done in dribs and drabs.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کار کم‌کم انجام می‌شود."
+        }
+      ],
+      "swap": "in dribs and drabs = کم‌کم، پراکنده.",
+      "mistake": {
+        "wrong": "Guests are coming by dribs and drabs.",
+        "right": "Guests are coming in dribs and drabs.",
+        "note": "حرف اضافهٔ عبارت in است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو با تمام توان روی چیزی کار می‌کنی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’ll ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[put my back into]",
+          "tone": "variable"
+        },
+        {
+          "text": " my work.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با تمام توان روی کارم تمرکز می‌کنم.",
+      "use": "put your back into something یعنی برای کاری سخت تلاش‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll put my back into my job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با تمام توان روی کارم تلاش می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She put her back into the project.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او برای پروژه سخت تلاش کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We need to put our backs into it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید حسابی برایش تلاش کنیم."
+        }
+      ],
+      "swap": "put one’s back into + task.",
+      "mistake": {
+        "wrong": "put my back to my work",
+        "right": "put my back into my work",
+        "note": "حرف اضافهٔ این اصطلاح into است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای خانه",
+      "subtitle": "از ظرف‌ها تا زباله‌ها، کارها را فراموش نکن.",
+      "cards": [
+        {
+          "en": "wash the dishes",
+          "fa": "ظرف‌ها را شستن",
+          "tile": 1
+        },
+        {
+          "en": "clear the table",
+          "fa": "میز را جمع‌کردن",
+          "tile": 0
+        },
+        {
+          "en": "put out the garbage",
+          "fa": "زباله را بیرون‌گذاشتن",
+          "tile": 2
+        },
+        {
+          "en": "feed the dog",
+          "fa": "به سگ غذا دادن",
+          "tile": 26
+        },
+        {
+          "en": "set the clock",
+          "fa": "ساعت را تنظیم‌کردن",
+          "tile": 6
+        },
+        {
+          "en": "turn down the cooker",
+          "fa": "گاز را کم‌کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ماشین و خرید",
+      "subtitle": "کارهای ضروری را سر راه انجام بده.",
+      "cards": [
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پرکردن",
+          "tile": 18
+        },
+        {
+          "en": "change the tire",
+          "fa": "لاستیک را عوض‌کردن",
+          "tile": 4
+        },
+        {
+          "en": "the tire is flat",
+          "fa": "لاستیک پنچر است",
+          "tile": 4
+        },
+        {
+          "en": "buy dinner items",
+          "fa": "همه‌چیز را برای شام خریدن",
+          "tile": 17
+        },
+        {
+          "en": "short of petrol",
+          "fa": "بنزین کم",
+          "tile": 18
+        },
+        {
+          "en": "on the way",
+          "fa": "سر راه",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ترتیب و تدارک",
+      "subtitle": "برای مهمانی یا کار، هر چیزی را آماده کن.",
+      "cards": [
+        {
+          "en": "line everything up",
+          "fa": "همه‌چیز را مرتب‌کردن",
+          "tile": 13
+        },
+        {
+          "en": "adjust the channels",
+          "fa": "کانال‌ها را تنظیم‌کردن",
+          "tile": 5
+        },
+        {
+          "en": "load the truck",
+          "fa": "کامیون را بارزدن",
+          "tile": 6
+        },
+        {
+          "en": "quote a price",
+          "fa": "قیمت‌دادن",
+          "tile": 7
+        },
+        {
+          "en": "supply the party",
+          "fa": "برای مهمانی تدارک‌دیدن",
+          "tile": 13
+        },
+        {
+          "en": "call the guests",
+          "fa": "به مهمان‌ها زنگ‌زدن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادت باشد…",
+      "subtitle": "کارهای مهم را با remember to یادآوری کن.",
+      "cards": [
+        {
+          "en": "wash the dishes",
+          "fa": "یادت باشد ظرف‌ها را بشویی",
+          "tile": 1
+        },
+        {
+          "en": "feed the dog",
+          "fa": "یادت باشد سگ را غذا بدهی",
+          "tile": 26
+        },
+        {
+          "en": "put out trash",
+          "fa": "یادت باشد زباله را بیرون ببری",
+          "tile": 2
+        },
+        {
+          "en": "call dentist",
+          "fa": "یادت باشد به دندان‌پزشک زنگ بزنی",
+          "tile": 3
+        },
+        {
+          "en": "fill the tank",
+          "fa": "یادت باشد باک را پر کنی",
+          "tile": 18
+        },
+        {
+          "en": "set the clock",
+          "fa": "یادت باشد ساعت را تنظیم کنی",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از آن‌جا که…",
+      "subtitle": "دلیل را با since بگو و یک اقدام پیشنهاد کن.",
+      "cards": [
+        {
+          "en": "Since dog isn’t fed…",
+          "fa": "چون به سگ غذا نداده‌اند…",
+          "tile": 26
+        },
+        {
+          "en": "Since dishes are dirty…",
+          "fa": "چون ظرف‌ها کثیف‌اند…",
+          "tile": 1
+        },
+        {
+          "en": "Since guests arrive…",
+          "fa": "چون مهمان‌ها می‌رسند…",
+          "tile": 4
+        },
+        {
+          "en": "Since petrol is low…",
+          "fa": "چون بنزینم کم است…",
+          "tile": 18
+        },
+        {
+          "en": "one of us should do it",
+          "fa": "یکی‌مان باید انجامش دهد",
+          "tile": 33
+        },
+        {
+          "en": "I’ll do it right now.",
+          "fa": "الان انجامش می‌دهم.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "زمان و تلاش",
+      "subtitle": "از فوری‌بودن تا تلاش جدی.",
+      "cards": [
+        {
+          "en": "right now",
+          "fa": "همین الان",
+          "tile": 32
+        },
+        {
+          "en": "at present",
+          "fa": "در حال حاضر",
+          "tile": 6
+        },
+        {
+          "en": "right off the bat",
+          "fa": "بی‌درنگ",
+          "tile": 32
+        },
+        {
+          "en": "in dribs and drabs",
+          "fa": "کم‌کم",
+          "tile": 4
+        },
+        {
+          "en": "put my back into it",
+          "fa": "با تمام توان انجامش‌دادن",
+          "tile": 25
+        },
+        {
+          "en": "be short of time",
+          "fa": "وقت کم داشتن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "remember to do یا remember doing؟",
+      "subtitle": "یادآوری وظیفه را از خاطرهٔ انجام‌شده جدا کن.",
+      "comparisons": [
+        {
+          "title": "وظیفهٔ باقی‌مانده",
+          "left": {
+            "en": "Remember to wash the dishes.",
+            "fa": "یادت باشد ظرف‌ها را بشویی.",
+            "tile": 1
+          },
+          "right": {
+            "en": "Remember to fill up the tank.",
+            "fa": "یادت باشد باک را پر کنی.",
+            "tile": 18
+          },
+          "rule": "to do = یادت باشد انجام بدهی"
+        },
+        {
+          "title": "خاطرهٔ انجام‌شده",
+          "left": {
+            "en": "I remember washing the dishes.",
+            "fa": "یادم می‌آید ظرف‌ها را شستم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I remember filling the tank.",
+            "fa": "یادم می‌آید باک را پر کردم.",
+            "tile": 18
+          },
+          "rule": "doing = یادآوری انجام‌دادن"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمان‌ها دارند می‌رسند",
+      "subtitle": "خانه به‌هم‌ریخته است و هنوز ظرف‌ها شسته نشده‌اند.",
+      "cards": [
+        {
+          "en": "The guests are arriving in dribs and drabs.",
+          "fa": "مهمان‌ها کم‌کم دارند می‌رسند.",
+          "tile": 4
+        },
+        {
+          "en": "Since the dishes haven’t been washed, we should do them.",
+          "fa": "چون ظرف‌ها شسته نشده، باید بشوییمشان.",
+          "tile": 1
+        },
+        {
+          "en": "Did you remember to put out the garbage?",
+          "fa": "یادت بود زباله را بیرون بگذاری؟",
+          "tile": 2
+        },
+        {
+          "en": "I’m doing it right now.",
+          "fa": "الان انجامش می‌دهم.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "لاستیک پنچر",
+      "subtitle": "باید لاستیک را عوض کنی و یادآوری می‌شود که قبلاً قرار بود انجامش بدهی.",
+      "cards": [
+        {
+          "en": "Your car tire is flat.",
+          "fa": "لاستیک ماشینت پنچر است.",
+          "tile": 4
+        },
+        {
+          "en": "Did you remember to change it?",
+          "fa": "یادت بود عوضش کنی؟",
+          "tile": 4
+        },
+        {
+          "en": "I thought I had changed it.",
+          "fa": "فکر کردم عوضش کرده‌ام.",
+          "tile": 3
+        },
+        {
+          "en": "Since it hasn’t been changed, I’ll do it now.",
+          "fa": "چون عوض نشده، حالا انجامش می‌دهم.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · since و یادآوری",
+      "formulas": [
+        [
+          {
+            "text": "[Since]",
+            "tone": "variable"
+          },
+          {
+            "text": " the dishes are dirty, I’ll wash them.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Did you remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to feed the dog]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[changing the tire]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "dribs and drabs",
+        "right off the bat",
+        "put my back into",
+        "short of petrol",
+        "line up"
+      ],
+      "exercises": [
+        {
+          "prompt": "Since the dishes ___ been washed, do them.",
+          "answer": "haven’t",
+          "fa": "چون ظرف‌ها شسته نشده‌اند، بشویشان."
+        },
+        {
+          "prompt": "Did you remember ___ feed the dog?",
+          "answer": "to",
+          "fa": "یادت بود به سگ غذا بدهی؟"
+        },
+        {
+          "prompt": "I remember ___ the tire. (change)",
+          "answer": "changing",
+          "fa": "یادم می‌آید لاستیک را عوض کردم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از آن‌جا که ظرف‌ها شسته نشده‌اند، باید یکی‌مان انجامش دهد.",
+          "answer": "Since the dishes haven’t been washed, one of us should do it."
+        },
+        {
+          "fa": "یادت بود باک را پر کنی؟",
+          "answer": "Did you remember to fill up the tank?"
+        },
+        {
+          "fa": "مهمان‌ها کم‌کم دارند می‌آیند.",
+          "answer": "The guests are arriving in dribs and drabs."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یادم می‌آید لاستیک را عوض کردم.",
+          "answer": "I remember changing the tire."
+        },
+        {
+          "fa": "با تمام توان روی کارم تلاش می‌کنم.",
+          "answer": "I’ll put my back into my work."
+        },
+        {
+          "fa": "الان انجامش می‌دهم.",
+          "answer": "I’m doing it right now."
+        }
+      ]
+    }
+  ]
+}
