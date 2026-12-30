@@ -1,0 +1,772 @@
+{
+  "lessonId": 118,
+  "title": "پیشنهاد کمک و پاسخ · Can I do anything to help?",
+  "atlas": {
+    "path": "/infographics/118-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کمک را روشن و ساده بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Can I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do anything to help]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاری از دستم برای کمک برمی‌آید؟",
+      "use": "برای پیشنهاد کمک از can I یا what would you like me to do استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I do anything to help?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاری از دستم برمی‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What would you like me to do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی چه‌کار کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What would you like me to do in this situation?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در این شرایط می‌خواهی چه‌کار کنم؟"
+        }
+      ],
+      "swap": "Can I do anything to help? / What would you like me to do?",
+      "mistake": {
+        "wrong": "What you want me to do?",
+        "right": "What would you like me to do?",
+        "note": "در پرسش مؤدبانه would را پیش از فاعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با Shall I کمک مشخص پیشنهاد بده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Shall I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[call an ambulance]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آمبولانس خبر کنم؟",
+      "use": "Shall I + فعل ساده برای پیشنهاد انجام کاری از طرف خودت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Shall I call the police?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به پلیس زنگ بزنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I call your wife?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به همسرت زنگ بزنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I call the neighbors?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسایه‌ها را خبر کنم؟"
+        }
+      ],
+      "swap": "Shall I + base verb?",
+      "mistake": {
+        "wrong": "Shall I to call the police?",
+        "right": "Shall I call the police?",
+        "note": "بعد از shall فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای اطمینان‌بخشی از will استفاده کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Everything ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[will be all right]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همه‌چیز درست می‌شود.",
+      "use": "will برای پیش‌بینی یا اطمینان دربارهٔ آینده است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I think I’ll be all right in a few minutes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کنم تا چند دقیقهٔ دیگر خوب می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’ll be all right.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حالت خوب می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you think you’ll be all right?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کنی حالت خوب شود؟"
+        }
+      ],
+      "swap": "subject + will + be + adjective.",
+      "mistake": {
+        "wrong": "Everything will all right.",
+        "right": "Everything will be all right.",
+        "note": "پس از will در این ساختار be لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کمک را با let me + فعل ساده پیشنهاد کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Let me help you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[lie down]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بگذار کمکت کنم دراز بکشی.",
+      "use": "let me + فعل ساده برای پیشنهاد مستقیم و دوستانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me help you up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار کمکت کنم بلند شوی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me help you lie down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار کمکت کنم دراز بکشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me help you in.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار کمکت کنم بروی داخل."
+        }
+      ],
+      "swap": "Let me + base verb.",
+      "mistake": {
+        "wrong": "Let me help you to lying down.",
+        "right": "Let me help you lie down.",
+        "note": "بعد از help you می‌توانی فعل ساده بیاوری."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از بخیه و زخم درست بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Your face may need ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stitches]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است صورتت به بخیه نیاز داشته باشد.",
+      "use": "stitch فعل است؛ stitches اسم جمع برای بخیه‌ها.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I need to stitch your arm.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید دستت را بخیه کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your face needs stitches.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صورتت بخیه لازم دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is a scar on your face.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی صورتت جای زخم است."
+        }
+      ],
+      "swap": "need to stitch / need stitches.",
+      "mistake": {
+        "wrong": "Your face needs stitching a stitches.",
+        "right": "Your face needs stitches.",
+        "note": "برای نیاز به بخیه بگو need stitches."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از لطف طرف مقابل تشکر کن و پاسخ بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It’s really kind of you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to help me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خیلی لطف می‌کنی که کمکم می‌کنی.",
+      "use": "kind of you to… تشکر از کار طرف مقابل؛ پاسخ کوتاه: Don’t mention it.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s kind of you to help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطف می‌کنی کمک می‌کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t mention it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حرفش را هم نزن."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t done anything special.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کار خاصی نکرده‌ام."
+        }
+      ],
+      "swap": "It’s kind of you to + verb.",
+      "mistake": {
+        "wrong": "It is kind of you helping me.",
+        "right": "It’s kind of you to help me.",
+        "note": "پس از kind of you از to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کمک و وضعیت اضطراری",
+      "subtitle": "در صورت نیاز، کمک مناسب را پیشنهاد بده.",
+      "cards": [
+        {
+          "en": "first aid",
+          "fa": "کمک‌های اولیه",
+          "tile": 6
+        },
+        {
+          "en": "ambulance",
+          "fa": "آمبولانس",
+          "tile": 7
+        },
+        {
+          "en": "call the police",
+          "fa": "به پلیس زنگ زدن",
+          "tile": 8
+        },
+        {
+          "en": "call the neighbors",
+          "fa": "همسایه‌ها را خبر کردن",
+          "tile": 9
+        },
+        {
+          "en": "robbery",
+          "fa": "سرقت",
+          "tile": 10
+        },
+        {
+          "en": "threaten someone’s life",
+          "fa": "جان کسی را تهدید کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زخم و حرکت",
+      "subtitle": "زخم، بخیه و کاری که بعد از افتادن لازم است.",
+      "cards": [
+        {
+          "en": "scar",
+          "fa": "جای زخم",
+          "tile": 12
+        },
+        {
+          "en": "stitch (a wound)",
+          "fa": "زخم را بخیه زدن",
+          "tile": 13
+        },
+        {
+          "en": "stitches",
+          "fa": "بخیه‌ها",
+          "tile": 14
+        },
+        {
+          "en": "be knocked down",
+          "fa": "به زمین انداخته شدن",
+          "tile": 15
+        },
+        {
+          "en": "motorcyclist",
+          "fa": "موتورسوار",
+          "tile": 16
+        },
+        {
+          "en": "run away / escape",
+          "fa": "فرار کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دلگرمی و پاسخ",
+      "subtitle": "عبارت‌های طبیعی برای آرام‌کردن و تشکر.",
+      "cards": [
+        {
+          "en": "nothing wrong with me",
+          "fa": "چیزی‌ام نیست",
+          "tile": 18
+        },
+        {
+          "en": "Everything will be all right.",
+          "fa": "همه‌چیز درست می‌شود.",
+          "tile": 2
+        },
+        {
+          "en": "in a few minutes",
+          "fa": "تا چند دقیقهٔ دیگر",
+          "tile": 19
+        },
+        {
+          "en": "Don’t mention it.",
+          "fa": "حرفش را هم نزن.",
+          "tile": 20
+        },
+        {
+          "en": "as fit as a fiddle",
+          "fa": "سرحال و قبراق",
+          "tile": 21
+        },
+        {
+          "en": "bite off more than you can chew",
+          "fa": "بیش از توانت تقبل کردن",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهاد فوری",
+      "subtitle": "یک پیشنهاد مشخص یا کمک کلی مطرح کن.",
+      "cards": [
+        {
+          "en": "Can I do anything to help?",
+          "fa": "کاری از دستم برمی‌آید؟",
+          "tile": 0
+        },
+        {
+          "en": "Shall I call an ambulance?",
+          "fa": "آمبولانس خبر کنم؟",
+          "tile": 7
+        },
+        {
+          "en": "Shall I call the police?",
+          "fa": "به پلیس زنگ بزنم؟",
+          "tile": 8
+        },
+        {
+          "en": "Shall I call your wife?",
+          "fa": "به همسرت زنگ بزنم؟",
+          "tile": 23
+        },
+        {
+          "en": "What would you like me to do?",
+          "fa": "می‌خواهی چه‌کار کنم؟",
+          "tile": 24
+        },
+        {
+          "en": "Let me help you up.",
+          "fa": "بگذار کمکت کنم بلند شوی.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کمک، آرامش و تشکر",
+      "subtitle": "حرکت، دلگرمی یا پاسخ مؤدبانه را انتخاب کن.",
+      "cards": [
+        {
+          "en": "help you lie down",
+          "fa": "کمک کنم دراز بکشی",
+          "tile": 26
+        },
+        {
+          "en": "Let me help you in.",
+          "fa": "بگذار کمکت کنم بروی داخل.",
+          "tile": 27
+        },
+        {
+          "en": "You’ll be all right.",
+          "fa": "حالت خوب می‌شود.",
+          "tile": 2
+        },
+        {
+          "en": "It’s kind of you to help.",
+          "fa": "لطف می‌کنی کمک می‌کنی.",
+          "tile": 28
+        },
+        {
+          "en": "Don’t mention it.",
+          "fa": "حرفش را هم نزن.",
+          "tile": 20
+        },
+        {
+          "en": "I’m as fit as a fiddle.",
+          "fa": "سرحال و قبراقم.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پیشنهاد کمک یا اطمینان؟",
+      "subtitle": "نوع جمله را با پاسخ مناسب هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد انجام کار",
+          "left": {
+            "en": "Shall I call an ambulance?",
+            "fa": "آمبولانس خبر کنم؟",
+            "tile": 7
+          },
+          "right": {
+            "en": "Can I do anything to help?",
+            "fa": "کاری از دستم برمی‌آید؟",
+            "tile": 0
+          },
+          "rule": "Shall I + کار مشخص؛ Can I…? پیشنهاد کلی."
+        },
+        {
+          "title": "آرام‌کردن",
+          "left": {
+            "en": "Everything will be all right.",
+            "fa": "همه‌چیز درست می‌شود.",
+            "tile": 2
+          },
+          "right": {
+            "en": "There is nothing wrong with me.",
+            "fa": "چیزی‌ام نیست.",
+            "tile": 18
+          },
+          "rule": "اولی دربارهٔ آینده؛ دومی دربارهٔ وضعیت اکنون."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "فعل یا اسم مربوط به بخیه؟",
+      "subtitle": "stitch را در جای درست جمله قرار بده.",
+      "comparisons": [
+        {
+          "title": "فعل",
+          "left": {
+            "en": "I need to stitch your arm.",
+            "fa": "باید دستت را بخیه کنم.",
+            "tile": 13
+          },
+          "right": {
+            "en": "The doctor stitched the cut.",
+            "fa": "دکتر بریدگی را بخیه زد.",
+            "tile": 13
+          },
+          "rule": "stitch = عمل بخیه‌زدن."
+        },
+        {
+          "title": "اسم جمع",
+          "left": {
+            "en": "Your face needs stitches.",
+            "fa": "صورتت بخیه لازم دارد.",
+            "tile": 14
+          },
+          "right": {
+            "en": "She has three stitches.",
+            "fa": "سه بخیه دارد.",
+            "tile": 14
+          },
+          "rule": "stitches = بخیه‌ها."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیشنهاد کمک پس از افتادن",
+      "subtitle": "فرد آسیب‌دیده زخم دارد و کمک می‌خواهد.",
+      "cards": [
+        {
+          "en": "Are you all right? There’s a cut on your face.",
+          "fa": "حالت خوب است؟ صورتت زخم شده.",
+          "tile": 12
+        },
+        {
+          "en": "I think it needs stitches.",
+          "fa": "فکر کنم بخیه لازم دارد.",
+          "tile": 14
+        },
+        {
+          "en": "Shall I call an ambulance?",
+          "fa": "آمبولانس خبر کنم؟",
+          "tile": 7
+        },
+        {
+          "en": "No, I’ll be all right in a few minutes. Please help me up.",
+          "fa": "نه، تا چند دقیقه دیگر خوب می‌شوم. کمکم کن بلند شوم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "موتورسوار فرار کرد",
+      "subtitle": "همسایه‌ها خبر شده‌اند و یک پیشنهاد کمک می‌دهند.",
+      "cards": [
+        {
+          "en": "A motorcyclist knocked me down and rode away.",
+          "fa": "یک موتورسوار مرا به زمین انداخت و فرار کرد.",
+          "tile": 16
+        },
+        {
+          "en": "Shall I call the police and the neighbors?",
+          "fa": "به پلیس زنگ بزنم و همسایه‌ها را خبر کنم؟",
+          "tile": 8
+        },
+        {
+          "en": "Yes, please. You’re really kind to help.",
+          "fa": "بله لطفاً. خیلی لطف می‌کنی کمکم می‌کنی.",
+          "tile": 28
+        },
+        {
+          "en": "Don’t mention it. Let me help you inside.",
+          "fa": "حرفش را نزن. بگذار کمکت کنم بروی داخل.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پیشنهاد و اطمینان",
+      "formulas": [
+        [
+          {
+            "text": "Shall I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[call the police]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Let me help you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[lie down]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Everything ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[will be all right]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "first aid",
+        "ambulance",
+        "stitches",
+        "run away",
+        "as fit as a fiddle",
+        "Don’t mention it"
+      ],
+      "exercises": [
+        {
+          "prompt": "Shall I ___ the neighbors?",
+          "answer": "call",
+          "fa": "همسایه‌ها را خبر کنم؟"
+        },
+        {
+          "prompt": "Let me help you ___ down.",
+          "answer": "lie",
+          "fa": "بگذار کمکت کنم دراز بکشی."
+        },
+        {
+          "prompt": "Everything will ___ all right.",
+          "answer": "be",
+          "fa": "همه‌چیز درست می‌شود."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاری از دستم برای کمک برمی‌آید؟",
+          "answer": "Can I do anything to help?"
+        },
+        {
+          "fa": "آمبولانس خبر کنم؟",
+          "answer": "Shall I call an ambulance?"
+        },
+        {
+          "fa": "بگذار کمکت کنم بلند شوی.",
+          "answer": "Let me help you up."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "همه‌چیز درست می‌شود.",
+          "answer": "Everything will be all right."
+        },
+        {
+          "fa": "صورتت بخیه لازم دارد.",
+          "answer": "Your face needs stitches."
+        },
+        {
+          "fa": "خیلی لطف می‌کنی که کمکم می‌کنی.",
+          "answer": "It is really kind of you to help me."
+        }
+      ]
+    }
+  ]
+}
