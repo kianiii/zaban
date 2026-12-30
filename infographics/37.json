@@ -1,0 +1,686 @@
+{
+  "lessonId": 37,
+  "title": "آینده · قصد و برنامه",
+  "atlas": {
+    "path": "/infographics/37-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای برنامهٔ آینده going to بساز",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are going to [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... قصد دارد ...",
+      "use": "going to + فعل ساده برای قصد و برنامه؛ am/is/are با فاعل هماهنگ شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am going to sell my house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم خانه‌ام را بفروشم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is going to visit her mother tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او قصد دارد امشب به مادرش سر بزند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They are going to open a shop.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها قصد دارند مغازه‌ای باز کنند."
+        }
+      ],
+      "swap": "بعد از going to فعل ساده بیاید.",
+      "mistake": {
+        "wrong": "I am going to selling my house.",
+        "right": "I am going to sell my house.",
+        "note": "پس از going to، فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قصد را منفی کن یا درباره‌اش سؤال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am not / isn’t / aren’t going to [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد ندارم ...",
+      "use": "منفی را با not بعد از be بساز؛ سؤال را با آوردن be به ابتدای جمله تشکیل بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m not going to resign.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد ندارم استعفا بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you going to stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد داری اینجا بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your brother going to cancel the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت قصد دارد جلسه را لغو کند؟"
+        }
+      ],
+      "swap": "Am/Is/Are + فاعل + going to + فعل؟",
+      "mistake": {
+        "wrong": "You are going to stay here?",
+        "right": "Are you going to stay here?",
+        "note": "be در سؤال به ابتدای جمله می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ زمان یا دلیل قصد بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "When / Why ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] going to [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کی / چرا قصد دارد ...؟",
+      "use": "واژهٔ پرسشی اول؛ سپس be، فاعل، going to و فعل ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When are you going to visit your mother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌خواهی به مادرت سر بزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why are you going to resign?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا قصد داری استعفا بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When is your father going to retire?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت کی قصد دارد بازنشسته شود؟"
+        }
+      ],
+      "swap": "When زمان؛ Why دلیل را می‌پرسد.",
+      "mistake": {
+        "wrong": "Why you are going to resign?",
+        "right": "Why are you going to resign?",
+        "note": "be پیش از فاعل قرار می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برنامهٔ قطعی را با حال استمراری بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are [verb-ing] [future time].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... در زمان آینده ...",
+      "use": "حال استمراری برای برنامهٔ قطعی آینده، همراه با زمان روشن مانند tonight یا this year.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am visiting my mother tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب به مادرم سر می‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father is retiring this year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم امسال بازنشسته می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "We are opening a shop this year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امسال مغازه‌ای باز می‌کنیم."
+        }
+      ],
+      "swap": "زمان مشخص آینده را ذکر کن.",
+      "mistake": {
+        "wrong": "I visiting my mother tonight.",
+        "right": "I am visiting my mother tonight.",
+        "note": "حال استمراری به am/is/are نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قصد را با برنامهٔ قطعی مقایسه کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[going to + verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [be + verb-ing].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد دارم ... / برنامه‌ام ... است.",
+      "use": "هر دو می‌توانند آینده باشند؛ going to قصد را برجسته می‌کند، حال استمراری برنامهٔ قطعی را.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m going to visit my mother tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم امشب به مادرم سر بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m visiting my mother tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب به مادرم سر می‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "When are you retiring?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی بازنشسته می‌شوی؟"
+        }
+      ],
+      "swap": "برای آیندهٔ نزدیک هر دو ممکن‌اند؛ بافت، قصد یا برنامه را روشن می‌کند.",
+      "mistake": {
+        "wrong": "I am going to visiting her.",
+        "right": "I am going to visit her.",
+        "note": "پس از going to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای پیش‌بینی از going to استفاده کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It is going to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[happen]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار است ... رخ دهد.",
+      "use": "برای پیش‌بینی بر پایهٔ نشانه‌های فعلی، be going to به‌کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It is going to rain.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است باران ببارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is going to cancel the class.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او قصد دارد کلاس را لغو کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is going to be late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او احتمالاً دیر می‌کند."
+        }
+      ],
+      "swap": "gonna شکل محاوره‌ای going to است.",
+      "mistake": {
+        "wrong": "It going to rain.",
+        "right": "It is going to rain.",
+        "note": "فاعل it به فعل is نیاز دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و تغییرهای بزرگ",
+      "subtitle": "فعل‌های رایج را در قالب قصد آینده به کار ببر.",
+      "cards": [
+        {
+          "en": "sell a house",
+          "fa": "خانه فروختن",
+          "tile": 6
+        },
+        {
+          "en": "retire",
+          "fa": "بازنشسته شدن",
+          "tile": 7
+        },
+        {
+          "en": "resign",
+          "fa": "استعفا دادن",
+          "tile": 8
+        },
+        {
+          "en": "open a shop",
+          "fa": "مغازه باز کردن",
+          "tile": 9
+        },
+        {
+          "en": "apply for immigration",
+          "fa": "درخواست مهاجرت دادن",
+          "tile": 10
+        },
+        {
+          "en": "cancel a meeting",
+          "fa": "جلسه را لغو کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قرارها و تصمیم‌ها",
+      "subtitle": "عبارت‌های برنامه‌ریزی و تغییر تصمیم.",
+      "cards": [
+        {
+          "en": "visit my mother",
+          "fa": "به مادرم سر زدن",
+          "tile": 12
+        },
+        {
+          "en": "invite someone",
+          "fa": "کسی را دعوت کردن",
+          "tile": 13
+        },
+        {
+          "en": "postpone a meeting",
+          "fa": "جلسه را عقب انداختن",
+          "tile": 14
+        },
+        {
+          "en": "break up with someone",
+          "fa": "رابطه را تمام کردن",
+          "tile": 15
+        },
+        {
+          "en": "order a steak",
+          "fa": "استیک سفارش دادن",
+          "tile": 16
+        },
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قصدهای آینده",
+      "subtitle": "قصد را با going to و فعل پایه بیان کن.",
+      "cards": [
+        {
+          "en": "call tonight",
+          "fa": "قصد زنگ زدن به مادرم امشب",
+          "tile": 18
+        },
+        {
+          "en": "going to visit her tonight",
+          "fa": "قصد سر زدن امشب",
+          "tile": 12
+        },
+        {
+          "en": "going to retire this year",
+          "fa": "قصد بازنشستگی امسال",
+          "tile": 7
+        },
+        {
+          "en": "going to cancel the meeting",
+          "fa": "قصد لغو جلسه",
+          "tile": 11
+        },
+        {
+          "en": "going to invite your friends",
+          "fa": "قصد دعوت دوستان",
+          "tile": 13
+        },
+        {
+          "en": "apply this year",
+          "fa": "قصد درخواست دادن امسال",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قصد",
+      "subtitle": "زمان فعل را با نوع برنامه هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "قصد",
+          "left": {
+            "en": "I’m going to visit my mother tonight.",
+            "fa": "قصد دارم امشب به مادرم سر بزنم.",
+            "tile": 12
+          },
+          "right": {
+            "en": "I’m going to sell my house.",
+            "fa": "قصد دارم خانه‌ام را بفروشم.",
+            "tile": 6
+          },
+          "rule": "going to + فعل ساده برای قصد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · برنامه",
+      "subtitle": "زمان فعل را با نوع برنامه هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "برنامهٔ قطعی",
+          "left": {
+            "en": "I’m visiting my mother tonight.",
+            "fa": "امشب به مادرم سر می‌زنم.",
+            "tile": 12
+          },
+          "right": {
+            "en": "My father is retiring this year.",
+            "fa": "پدرم امسال بازنشسته می‌شود.",
+            "tile": 7
+          },
+          "rule": "حال استمراری با زمان آینده برای برنامهٔ قطعی."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پیش‌بینی",
+      "subtitle": "زمان فعل را با نوع برنامه هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "پیش‌بینی",
+          "left": {
+            "en": "It is going to rain.",
+            "fa": "قرار است باران ببارد.",
+            "tile": 19
+          },
+          "right": {
+            "en": "He is going to cancel the class.",
+            "fa": "او قصد دارد کلاس را لغو کند.",
+            "tile": 11
+          },
+          "rule": "going to برای پیش‌بینی یا قصد."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامهٔ خانواده",
+      "subtitle": "از سر زدن و تصمیم‌های کاری حرف بزن.",
+      "cards": [
+        {
+          "en": "I am going to visit my mother tonight.",
+          "fa": "امشب قصد دارم به مادرم سر بزنم.",
+          "tile": 12
+        },
+        {
+          "en": "Are you going to visit her too?",
+          "fa": "تو هم قصد داری به او سر بزنی؟",
+          "tile": 12
+        },
+        {
+          "en": "My father is retiring this year.",
+          "fa": "پدرم امسال بازنشسته می‌شود.",
+          "tile": 7
+        },
+        {
+          "en": "My colleague is going to resign this year.",
+          "fa": "همکارم قصد دارد امسال استعفا بدهد.",
+          "tile": 8
+        },
+        {
+          "en": "Why are you going to resign?",
+          "fa": "چرا قصد داری استعفا بدهی؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جلسه و دعوت",
+      "subtitle": "برای جلسه و مهمانی برنامه بچین یا تغییرش بده.",
+      "cards": [
+        {
+          "en": "My mother is going to invite you next week.",
+          "fa": "مادرم قصد دارد هفتهٔ آینده دعوتت کند.",
+          "tile": 13
+        },
+        {
+          "en": "Who are you going to invite?",
+          "fa": "قصد داری چه کسی را دعوت کنی؟",
+          "tile": 13
+        },
+        {
+          "en": "My brother is going to cancel the meeting today.",
+          "fa": "برادرم قصد دارد جلسهٔ امروز را لغو کند.",
+          "tile": 11
+        },
+        {
+          "en": "Are you going to stay here?",
+          "fa": "قصد داری اینجا بمانی؟",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · آینده با going to",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are going to [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Am / Is / Are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " going to [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "When / Why ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] going to [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are [verb-ing] [future time].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "going to sell",
+        "going to visit",
+        "retire",
+        "resign",
+        "cancel",
+        "this year"
+      ],
+      "exercises": [
+        {
+          "prompt": "It ___ going to rain.",
+          "answer": "is",
+          "fa": "قرار است باران ببارد."
+        },
+        {
+          "prompt": "Are you going to ___ here?",
+          "answer": "stay",
+          "fa": "قصد داری اینجا بمانی؟"
+        },
+        {
+          "prompt": "When ___ your father retiring?",
+          "answer": "is",
+          "fa": "پدرت کی بازنشسته می‌شود؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قصد دارم خانه‌ام را بفروشم.",
+          "answer": "I am going to sell my house."
+        },
+        {
+          "fa": "کی می‌خواهی به مادرت سر بزنی؟",
+          "answer": "When are you going to visit your mother?"
+        },
+        {
+          "fa": "پدرم امسال بازنشسته می‌شود.",
+          "answer": "My father is retiring this year."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چرا قصد داری استعفا بدهی؟",
+          "answer": "Why are you going to resign?"
+        },
+        {
+          "fa": "قرار است باران ببارد.",
+          "answer": "It is going to rain."
+        },
+        {
+          "fa": "همکارم قصد دارد امسال استعفا بدهد.",
+          "answer": "My colleague is going to resign this year."
+        }
+      ]
+    }
+  ]
+}
