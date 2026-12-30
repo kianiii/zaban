@@ -1,0 +1,623 @@
+{
+  "lessonId": 51,
+  "title": "پذیرایی · تعارف و خوشامد",
+  "atlas": {
+    "path": "/infographics/51-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "چیزی را به کسی تعارف کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[some tea / coffee / fruit]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چای / قهوه / میوه میل کنید.",
+      "use": "Have + خوراکی یا نوشیدنی برای تعارف؛ some پیش از اسم جمع یا غیرقابل‌شمارش.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have your tea.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چایتان را میل کنید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have some fruit.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "میوه میل کنید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have some salad.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سالاد میل کنید."
+        }
+      ],
+      "swap": "Have some + اسم.",
+      "mistake": {
+        "wrong": "Have to your coffee.",
+        "right": "Have your coffee.",
+        "note": "برای تعارف، have مستقیم اسم می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چیزی را تحویل بده یا نشان بده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Here ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you are]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / Here [is your passport].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بفرمایید. / این گذرنامهٔ شماست.",
+      "use": "Here you are هنگام تحویل دادن؛ Here is + چیز برای نشان دادن یا دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Here you are.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here is your passport.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید، گذرنامه‌تان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Here you are.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید."
+        }
+      ],
+      "swap": "Here you are یک عبارت ثابت است.",
+      "mistake": {
+        "wrong": "Here are your passport.",
+        "right": "Here is your passport.",
+        "note": "passport مفرد است و is می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به مهمان خوشامد بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Come in]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / [Make yourself at home].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بفرمایید داخل. / راحت باشید.",
+      "use": "Come in دعوت به ورود؛ make yourself at home یعنی مثل خانهٔ خودت راحت باش.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Come in.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید داخل."
+        },
+        {
+          "parts": [
+            {
+              "text": "Make yourself at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راحت باشید، خانهٔ خودتان است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Help yourself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از خودتان پذیرایی کنید."
+        }
+      ],
+      "swap": "Come in برای ورود؛ get in معمولاً سوار شدن/داخل وسیله شدن.",
+      "mistake": {
+        "wrong": "Make you at home.",
+        "right": "Make yourself at home.",
+        "note": "عبارت ثابت با yourself است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به دیگری حق تقدم بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[After you]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / [Take a seat].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اول شما. / بفرمایید بنشینید.",
+      "use": "After you برای تعارف تقدم؛ take a seat برای دعوت به نشستن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "After you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اول شما."
+        },
+        {
+          "parts": [
+            {
+              "text": "Take a seat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بفرمایید بنشینید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Help yourself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از خودتان پذیرایی کنید."
+        }
+      ],
+      "swap": "a seat؛ نه a sit.",
+      "mistake": {
+        "wrong": "Take a sit.",
+        "right": "Take a seat.",
+        "note": "ترکیب درست take a seat است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تغییر تدریجی را توصیف کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " is / are getting [adjective].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد کم‌کم ... می‌شود.",
+      "use": "be getting + صفت برای تغییر تدریجی وضعیت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The coffee is getting cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قهوه دارد سرد می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "The weather is getting cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هوا دارد سرد می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "You are getting fat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری چاق می‌شوی."
+        }
+      ],
+      "swap": "be با فاعل هماهنگ؛ getting + صفت.",
+      "mistake": {
+        "wrong": "The weather getting cold.",
+        "right": "The weather is getting cold.",
+        "note": "حال استمراری به be نیاز دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پذیرایی",
+      "subtitle": "خوراکی‌های رایج برای تعارف کردن.",
+      "cards": [
+        {
+          "en": "tea",
+          "fa": "چای",
+          "tile": 5
+        },
+        {
+          "en": "coffee",
+          "fa": "قهوه",
+          "tile": 6
+        },
+        {
+          "en": "fruit",
+          "fa": "میوه",
+          "tile": 7
+        },
+        {
+          "en": "salad",
+          "fa": "سالاد",
+          "tile": 8
+        },
+        {
+          "en": "rice",
+          "fa": "برنج",
+          "tile": 9
+        },
+        {
+          "en": "cigarette",
+          "fa": "سیگار",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ورود و نشستن",
+      "subtitle": "عبارت‌های خوشامدگویی و احترام.",
+      "cards": [
+        {
+          "en": "Come in.",
+          "fa": "بفرمایید داخل.",
+          "tile": 11
+        },
+        {
+          "en": "get in",
+          "fa": "داخل شوید / سوار شوید",
+          "tile": 12
+        },
+        {
+          "en": "make yourself at home",
+          "fa": "راحت باشید",
+          "tile": 13
+        },
+        {
+          "en": "after you",
+          "fa": "اول شما",
+          "tile": 14
+        },
+        {
+          "en": "take a seat",
+          "fa": "بفرمایید بنشینید",
+          "tile": 15
+        },
+        {
+          "en": "help yourself",
+          "fa": "از خودتان پذیرایی کنید",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چیزی میل کنید",
+      "subtitle": "تعارف را با نوشیدنی یا غذا کامل کن.",
+      "cards": [
+        {
+          "en": "Have your coffee.",
+          "fa": "قهوه‌تان را میل کنید.",
+          "tile": 6
+        },
+        {
+          "en": "Have some fruit.",
+          "fa": "میوه میل کنید.",
+          "tile": 7
+        },
+        {
+          "en": "Have some salad.",
+          "fa": "سالاد میل کنید.",
+          "tile": 8
+        },
+        {
+          "en": "Have some rice.",
+          "fa": "برنج میل کنید.",
+          "tile": 9
+        },
+        {
+          "en": "Here you are.",
+          "fa": "بفرمایید.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · ورود",
+      "subtitle": "عبارت متناسب با موقعیت را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "ورود",
+          "left": {
+            "en": "Come in.",
+            "fa": "بفرمایید داخل.",
+            "tile": 11
+          },
+          "right": {
+            "en": "Get in.",
+            "fa": "بفرمایید داخل / سوار شوید.",
+            "tile": 12
+          },
+          "rule": "Come in برای ورود به اتاق؛ get in برای وسیله یا جا شدن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پذیرایی",
+      "subtitle": "عبارت متناسب با موقعیت را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "پذیرایی",
+          "left": {
+            "en": "Have some fruit.",
+            "fa": "میوه میل کنید.",
+            "tile": 7
+          },
+          "right": {
+            "en": "Help yourself.",
+            "fa": "از خودتان پذیرایی کنید.",
+            "tile": 16
+          },
+          "rule": "have برای تعارف مشخص؛ help yourself برای برداشتن آزادانه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · نشستن",
+      "subtitle": "عبارت متناسب با موقعیت را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "نشستن",
+          "left": {
+            "en": "After you.",
+            "fa": "اول شما.",
+            "tile": 14
+          },
+          "right": {
+            "en": "Take a seat.",
+            "fa": "بفرمایید بنشینید.",
+            "tile": 15
+          },
+          "rule": "After you حق تقدم؛ take a seat دعوت به نشستن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمان وارد می‌شود",
+      "subtitle": "با عبارت‌های ساده خوشامد بگو و جایش بده.",
+      "cards": [
+        {
+          "en": "Come in.",
+          "fa": "بفرمایید داخل.",
+          "tile": 11
+        },
+        {
+          "en": "Make yourself at home.",
+          "fa": "راحت باشید، خانهٔ خودتان است.",
+          "tile": 13
+        },
+        {
+          "en": "After you.",
+          "fa": "اول شما.",
+          "tile": 14
+        },
+        {
+          "en": "Take a seat.",
+          "fa": "بفرمایید بنشینید.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چای و پذیرایی",
+      "subtitle": "غذا تعارف کن و از وضعیت آن بگو.",
+      "cards": [
+        {
+          "en": "Have your tea.",
+          "fa": "چایتان را میل کنید.",
+          "tile": 5
+        },
+        {
+          "en": "Have your coffee; it’s getting cold.",
+          "fa": "قهوه‌تان را میل کنید؛ دارد سرد می‌شود.",
+          "tile": 6
+        },
+        {
+          "en": "Have some rice and salad.",
+          "fa": "برنج و سالاد میل کنید.",
+          "tile": 9
+        },
+        {
+          "en": "Help yourself.",
+          "fa": "از خودتان پذیرایی کنید.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پذیرایی و تعارف",
+      "formulas": [
+        [
+          {
+            "text": "Have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[some food / drink]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Here ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you are]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Come in]",
+            "tone": "variable"
+          },
+          {
+            "text": " / [Make yourself at home].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " is / are getting [adjective].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "Here you are",
+        "help yourself",
+        "after you",
+        "take a seat",
+        "getting cold"
+      ],
+      "exercises": [
+        {
+          "prompt": "Take a ___.",
+          "answer": "seat",
+          "fa": "بفرمایید بنشینید."
+        },
+        {
+          "prompt": "The coffee is ___ cold.",
+          "answer": "getting",
+          "fa": "قهوه دارد سرد می‌شود."
+        },
+        {
+          "prompt": "___ yourself at home.",
+          "answer": "Make",
+          "fa": "راحت باشید، خانهٔ خودتان است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بفرمایید داخل.",
+          "answer": "Come in."
+        },
+        {
+          "fa": "چایتان را میل کنید.",
+          "answer": "Have your tea."
+        },
+        {
+          "fa": "اول شما.",
+          "answer": "After you."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "راحت باشید، خانهٔ خودتان است.",
+          "answer": "Make yourself at home."
+        },
+        {
+          "fa": "قهوه دارد سرد می‌شود.",
+          "answer": "The coffee is getting cold."
+        },
+        {
+          "fa": "بفرمایید بنشینید.",
+          "answer": "Take a seat."
+        }
+      ]
+    }
+  ]
+}
