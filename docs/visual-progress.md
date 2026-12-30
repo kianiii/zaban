@@ -108,3 +108,4 @@
 | ۱۰۲ | تکرار و برنامه · be always doing | [پیش‌نمایش](previews/overview-102.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-102.png) |
 | ۱۰۳ | دلخوری و عادت · annoyed with و always doing | [پیش‌نمایش](previews/overview-103.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-103.png) |
 | ۱۰۴ | راه‌حل و همدردی · bring it up و heart idioms | [پیش‌نمایش](previews/overview-104.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-104.png) |
+| ۱۰۵ | دلخوری و رفتار · annoyed with و idioms | [پیش‌نمایش](previews/overview-105.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-105.png) |
