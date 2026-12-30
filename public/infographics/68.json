@@ -1,0 +1,740 @@
+{
+  "lessonId": 68,
+  "title": "معرفی · کار، خانه و رشته",
+  "atlas": {
+    "path": "/infographics/68-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "آشنایی را با جمله‌ای مؤدبانه شروع کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I don’t think ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[we have met]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر نمی‌کنم قبلاً همدیگر را دیده باشیم.",
+      "use": "از حال کامل برای تجربهٔ نامشخص تا حالا استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t think we have met.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم قبلاً همدیگر را دیده باشیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t think we have met. Which department do you work in?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم همدیگر را دیده باشیم. در کدام بخش کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Haven’t I seen you before?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مگر قبلاً تو را ندیده‌ام؟"
+        }
+      ],
+      "swap": "پرسش کوتاه دربارهٔ بخش، طبقه یا رشته ادامهٔ گفتگو می‌دهد.",
+      "mistake": {
+        "wrong": "I don’t think we met ever.",
+        "right": "I don’t think we have met.",
+        "note": "حال کامل بدون زمان مشخص برای تجربهٔ تا حالا است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دیدار دیشب را در گذشته بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[We met]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[last night]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب همدیگر را دیدیم.",
+      "use": "زمان مشخص گذشته مثل last night با گذشتهٔ ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We met last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب همدیگر را دیدیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I saw you last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب تو را دیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have seen you before.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبلاً تو را دیده‌ام."
+        }
+      ],
+      "swap": "زمان مشخص گذشته: met/saw؛ زمان نامشخص: have met/seen.",
+      "mistake": {
+        "wrong": "We have met last night.",
+        "right": "We met last night.",
+        "note": "با last night از گذشتهٔ ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از طرف مقابل هم بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[I work in sales]",
+          "tone": "variable"
+        },
+        {
+          "text": ". What about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "من در فروش کار می‌کنم. تو چطور؟",
+      "use": "برای ادامهٔ مکالمه پاسخ خودت را بده و what about you بپرس.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I work in the sales department. What about you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در بخش فروش کار می‌کنم. تو چطور؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I live on the second floor. What about you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "طبقهٔ دوم زندگی می‌کنم. تو چطور؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I play the guitar. What about you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گیتار می‌زنم. تو چطور؟"
+        }
+      ],
+      "swap": "What about you? = تو چطور؟",
+      "mistake": {
+        "wrong": "What about your?",
+        "right": "What about you?",
+        "note": "پس از about از ضمیر you استفاده می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "محل زندگی و کار را بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I work in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[department]",
+          "tone": "variable"
+        },
+        {
+          "text": ". I live on ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[floor]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در بخش ... کار می‌کنم. در طبقهٔ ... زندگی می‌کنم.",
+      "use": "in + بخش یا واحد؛ on + شمارهٔ طبقه؛ in + شمارهٔ آپارتمان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I work in the accounting department.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در بخش حسابداری کار می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I live on the tenth floor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "طبقهٔ دهم زندگی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I live in flat four.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آپارتمان شمارهٔ چهار زندگی می‌کنم."
+        }
+      ],
+      "swap": "department: in؛ floor: on؛ flat/apartment: in.",
+      "mistake": {
+        "wrong": "I live in the second floor.",
+        "right": "I live on the second floor.",
+        "note": "برای طبقه از on استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "رشته و سازت را معرفی کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "My major is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[math]",
+          "tone": "variable"
+        },
+        {
+          "text": ". I play the ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[guitar]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "رشته‌ام ... است. ... می‌زنم.",
+      "use": "برای سازها play the + نام ساز؛ برای رشته my major is.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My major is physics.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رشته‌ام فیزیک است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My major is psychology.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رشته‌ام روان‌شناسی است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I play the piano.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیانو می‌زنم."
+        }
+      ],
+      "swap": "major = رشتهٔ تحصیلی؛ play the guitar/piano.",
+      "mistake": {
+        "wrong": "I play guitar.",
+        "right": "I play the guitar.",
+        "note": "نام ساز معمولاً با the می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چه احساسی داری یا چه مشکلی داری",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I have got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a cold / a sore throat]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سرماخورده‌ام / گلودرد دارم.",
+      "use": "have got در گفت‌وگو برای وضعیت یا بیماری به کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got a sore throat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گلودرد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a stomachache.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دل‌درد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرماخورده‌ام."
+        }
+      ],
+      "swap": "a cold / a sore throat / a stomachache.",
+      "mistake": {
+        "wrong": "I have got cold.",
+        "right": "I have got a cold.",
+        "note": "نام بیماری‌های قابل‌شمارش معمولاً a می‌گیرند."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "بخش‌های محل کار",
+      "subtitle": "اسم بخش‌ها را در معرفی کوتاه به کار ببر.",
+      "cards": [
+        {
+          "en": "sales department",
+          "fa": "بخش فروش",
+          "tile": 5
+        },
+        {
+          "en": "staff department",
+          "fa": "بخش کارکنان",
+          "tile": 20
+        },
+        {
+          "en": "maintenance department",
+          "fa": "بخش تعمیر و نگهداری",
+          "tile": 6
+        },
+        {
+          "en": "administrative department",
+          "fa": "بخش اداری",
+          "tile": 7
+        },
+        {
+          "en": "accounting department",
+          "fa": "بخش حسابداری",
+          "tile": 30
+        },
+        {
+          "en": "which department?",
+          "fa": "کدام بخش؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رشته و ساز",
+      "subtitle": "رشتهٔ تحصیلی یا سازی که می‌نوازی.",
+      "cards": [
+        {
+          "en": "math",
+          "fa": "ریاضی",
+          "tile": 13
+        },
+        {
+          "en": "physics",
+          "fa": "فیزیک",
+          "tile": 14
+        },
+        {
+          "en": "psychology",
+          "fa": "روان‌شناسی",
+          "tile": 15
+        },
+        {
+          "en": "guitar",
+          "fa": "گیتار",
+          "tile": 10
+        },
+        {
+          "en": "piano",
+          "fa": "پیانو",
+          "tile": 11
+        },
+        {
+          "en": "keyboard",
+          "fa": "کیبورد",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "محل زندگی",
+      "subtitle": "طبقه و شمارهٔ آپارتمان را دقیق بگو.",
+      "cards": [
+        {
+          "en": "on the second floor",
+          "fa": "در طبقهٔ دوم",
+          "tile": 8
+        },
+        {
+          "en": "on the fourth floor",
+          "fa": "در طبقهٔ چهارم",
+          "tile": 8
+        },
+        {
+          "en": "on the tenth floor",
+          "fa": "در طبقهٔ دهم",
+          "tile": 9
+        },
+        {
+          "en": "in flat four",
+          "fa": "در آپارتمان چهار",
+          "tile": 8
+        },
+        {
+          "en": "which floor?",
+          "fa": "کدام طبقه؟",
+          "tile": 23
+        },
+        {
+          "en": "which flat?",
+          "fa": "کدام آپارتمان؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های شروع گفتگو",
+      "subtitle": "از این عبارت‌ها برای گرم‌کردن مکالمه استفاده کن.",
+      "cards": [
+        {
+          "en": "We’ve met?",
+          "fa": "قبلاً همدیگر را دیده‌ایم؟",
+          "tile": 0
+        },
+        {
+          "en": "What about you?",
+          "fa": "تو چطور؟",
+          "tile": 2
+        },
+        {
+          "en": "show you the ropes",
+          "fa": "کار را به تو یاد دادن",
+          "tile": 6
+        },
+        {
+          "en": "have we met before?",
+          "fa": "قبلاً همدیگر را دیده‌ایم؟",
+          "tile": 0
+        },
+        {
+          "en": "I work in sales.",
+          "fa": "در فروش کار می‌کنم.",
+          "tile": 5
+        },
+        {
+          "en": "I play the piano.",
+          "fa": "پیانو می‌زنم.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پرسش آشنایی از سه زاویه",
+      "subtitle": "پرسش دوم را به پاسخ خودت وصل کن.",
+      "comparisons": [
+        {
+          "title": "کار",
+          "left": {
+            "en": "Which department do you work in?",
+            "fa": "در کدام بخش کار می‌کنی؟",
+            "tile": 5
+          },
+          "right": {
+            "en": "I work in accounting. What about you?",
+            "fa": "در حسابداری کار می‌کنم. تو چطور؟",
+            "tile": 7
+          },
+          "rule": "department + in"
+        },
+        {
+          "title": "زندگی",
+          "left": {
+            "en": "Which floor do you live on?",
+            "fa": "در کدام طبقه زندگی می‌کنی؟",
+            "tile": 23
+          },
+          "right": {
+            "en": "I live on the tenth floor.",
+            "fa": "طبقهٔ دهم زندگی می‌کنم.",
+            "tile": 9
+          },
+          "rule": "floor + on"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آشنایی در ساختمان",
+      "subtitle": "محل کار و زندگی را برای ادامهٔ گفت‌وگو بپرس.",
+      "cards": [
+        {
+          "en": "I don’t think we have met.",
+          "fa": "فکر نمی‌کنم قبلاً همدیگر را دیده باشیم.",
+          "tile": 0
+        },
+        {
+          "en": "Which department do you work in?",
+          "fa": "در کدام بخش کار می‌کنی؟",
+          "tile": 5
+        },
+        {
+          "en": "I work in the sales department.",
+          "fa": "در بخش فروش کار می‌کنم.",
+          "tile": 5
+        },
+        {
+          "en": "Which floor do you live on?",
+          "fa": "در کدام طبقه زندگی می‌کنی؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بعد از معرفی",
+      "subtitle": "رشته و علایقت را بگو و پرسش را برگردان.",
+      "cards": [
+        {
+          "en": "What is your major?",
+          "fa": "رشته‌ات چیست؟",
+          "tile": 18
+        },
+        {
+          "en": "My major is physics.",
+          "fa": "رشته‌ام فیزیک است.",
+          "tile": 14
+        },
+        {
+          "en": "I play the guitar.",
+          "fa": "گیتار می‌زنم.",
+          "tile": 10
+        },
+        {
+          "en": "What about you?",
+          "fa": "تو چطور؟",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · معرفی خود",
+      "formulas": [
+        [
+          {
+            "text": "I don’t think ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[we have met]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I work in ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[department]",
+            "tone": "variable"
+          },
+          {
+            "text": ". I live on ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[floor]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "My major is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": ". I play the ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[instrument]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "sales",
+        "maintenance",
+        "accounting",
+        "second floor",
+        "guitar",
+        "sore throat"
+      ],
+      "exercises": [
+        {
+          "prompt": "I work ___ the sales department.",
+          "answer": "in",
+          "fa": "در بخش فروش کار می‌کنم."
+        },
+        {
+          "prompt": "I live ___ the second floor.",
+          "answer": "on",
+          "fa": "در طبقهٔ دوم زندگی می‌کنم."
+        },
+        {
+          "prompt": "I play ___ piano.",
+          "answer": "the",
+          "fa": "پیانو می‌زنم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "فکر نمی‌کنم قبلاً همدیگر را دیده باشیم.",
+          "answer": "I don’t think we have met."
+        },
+        {
+          "fa": "در بخش حسابداری کار می‌کنم. تو چطور؟",
+          "answer": "I work in the accounting department. What about you?"
+        },
+        {
+          "fa": "طبقهٔ دهم زندگی می‌کنم.",
+          "answer": "I live on the tenth floor."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "رشته‌ام روان‌شناسی است.",
+          "answer": "My major is psychology."
+        },
+        {
+          "fa": "من گیتار می‌زنم.",
+          "answer": "I play the guitar."
+        },
+        {
+          "fa": "گلودرد دارم.",
+          "answer": "I have got a sore throat."
+        }
+      ]
+    }
+  ]
+}
