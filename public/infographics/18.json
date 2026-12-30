@@ -1,0 +1,924 @@
+{
+  "lessonId": 18,
+  "title": "درخواست مؤدبانه · Could you…?",
+  "atlas": {
+    "path": "/infographics/18-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست مودبانه با Could you",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Could you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " [object / place]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... را ... کنی؟",
+      "use": "Could you + فعل پایه درخواست مودبانه است. Could گذشتهٔ فعل can در این ساختار نیست؛ شکل مؤدبانهٔ درخواست است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است اینجا بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you follow me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است دنبالم بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you set the table?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است میز را بچینی؟"
+        }
+      ],
+      "swap": "پس از Could you شکل سادهٔ فعل بیاید.",
+      "mistake": {
+        "wrong": "Could you to stay here?",
+        "right": "Could you stay here?",
+        "note": "پس از فعل کمکی could، to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست را منفی و مؤدبانه کن",
+      "tile": 20,
+      "formula": [
+        {
+          "text": "Could you not ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... نکنی؟",
+      "use": "Could you not…? درخواست منفی است. در مکالمهٔ روزانه، Please don’t… هم طبیعی است؛ Would you mind not + -ing مودبانه‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you not park here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است اینجا پارک نکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you not lock the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است در را قفل نکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you not turn up the radio?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است صدای رادیو را زیاد نکنی؟"
+        }
+      ],
+      "swap": "برای لحن نرم‌تر بگو Would you mind not parking here?",
+      "mistake": {
+        "wrong": "Could you not to park here?",
+        "right": "Could you not park here?",
+        "note": "بعد از could you not، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "Can، Could یا would you?",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Can / Could you [help]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌شود ...؟ / ممکن است ...؟",
+      "use": "Can you درخواست مستقیم است؛ Could you معمولاً نرم‌تر است. Would you mind + -ing هم مودبانه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی اینجا بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you stay here, please?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است اینجا بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind staying here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است اینجا بمانی؟"
+        }
+      ],
+      "swap": "برای درخواست نرم‌تر از Could یا Would you mind استفاده کن.",
+      "mistake": {
+        "wrong": "Would you mind stay here?",
+        "right": "Would you mind staying here?",
+        "note": "پس از would you mind، فعل -ing می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از کسی بخواه کاری انجام دهد",
+      "tile": 12,
+      "formula": [
+        {
+          "text": "Could you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " [person / thing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... را ... کنی؟",
+      "use": "فعل را با مفعول طبیعی‌اش جفت کن: hold the ladder، change your clothes، fold my clothes.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you hold the ladder?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است نردبان را نگه داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you change your clothes?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لباس‌هایت را عوض کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you fold my clothes?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لباس‌هایم را تا کنی؟"
+        }
+      ],
+      "swap": "پس از hold و fold مفعول بیاید.",
+      "mistake": {
+        "wrong": "Hold the ladder? (incomplete polite request)",
+        "right": "Could you hold the ladder?",
+        "note": "با could you درخواست کامل و مودبانه می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وسایل را روشن و خاموش کن",
+      "tile": 7,
+      "formula": [
+        {
+          "text": "Could you turn ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[on / off]",
+          "tone": "variable"
+        },
+        {
+          "text": " [device]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... را روشن / خاموش کنی؟",
+      "use": "turn on روشن و turn off خاموش کردن است. با ضمیر، آن را بین فعل و particle بگذار: turn it off.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you turn off the lights?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است چراغ‌ها را خاموش کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you turn on the lamp?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است آباژور را روشن کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you turn off the TV?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است تلویزیون را خاموش کنی؟"
+        }
+      ],
+      "swap": "on/off را مطابق کار موردنظر انتخاب کن.",
+      "mistake": {
+        "wrong": "Could you turn off them?",
+        "right": "Could you turn them off?",
+        "note": "ضمیر مفعولی بین turn و off می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سطح صدا را تنظیم کن",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "Could you turn ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[up / down]",
+          "tone": "variable"
+        },
+        {
+          "text": " [the radio]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است صدا را زیاد / کم کنی؟",
+      "use": "turn up بلندی صدا را زیاد و turn down آن را کم می‌کند. turn off یعنی خاموش کردن، نه کم کردن صدا.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you turn up the radio?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است صدای رادیو را زیاد کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you turn down the TV?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است صدای تلویزیون را کم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you not turn up the radio?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است صدای رادیو را زیاد نکنی؟"
+        }
+      ],
+      "swap": "با نام دستگاه، particle پیش یا پس از اسم می‌آید.",
+      "mistake": {
+        "wrong": "Could you turn down it?",
+        "right": "Could you turn it down?",
+        "note": "با ضمیر، it بین turn و down می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست با برنامهٔ بعدی",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "Could you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[request]",
+          "tone": "variable"
+        },
+        {
+          "text": "? [I’m / I’d like…]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ...؟ می‌خواهم ...",
+      "use": "درخواست را با دلیل یا وضعیت بعدی کامل کن؛ دو جمله را با نقطه یا ویرگول درست جدا کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you serve dinner? I’d like to set the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است شام را سرو کنی؟ می‌خواهم میز را بچینم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you not serve dinner? I’m not hungry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است شام را سرو نکنی؟ گرسنه نیستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take a taxi for me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است برایم تاکسی بگیری؟"
+        }
+      ],
+      "swap": "درخواست مثبت یا منفی را با اطلاعات تکمیلی پیوند بده.",
+      "mistake": {
+        "wrong": "Could you serve the dinner I would like to set the table.",
+        "right": "Could you serve dinner? I’d like to set the table.",
+        "note": "دو درخواست یا جملهٔ مستقل را از هم جدا کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پنجره را بالا یا پایین ببر",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "Could you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[roll / wind]",
+          "tone": "variable"
+        },
+        {
+          "text": " the window [up / down]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است شیشه را بالا / پایین ببری؟",
+      "use": "در خودرو، roll the window up/down رایج است؛ wind the window up/down هم کاربرد بریتانیایی دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you roll the window down?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است شیشه را پایین ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you roll the window up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است شیشه را بالا ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you wind the window down?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است شیشه را پایین ببری؟"
+        }
+      ],
+      "swap": "up بالا و down پایین.",
+      "mistake": {
+        "wrong": "Could you wind down the window? (not used)",
+        "right": "Could you roll the window down?",
+        "note": "هر دو ترتیب در انگلیسی به کار می‌رود؛ roll در گفتار امروز معمول‌تر است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درخواست‌های خانه",
+      "subtitle": "فعل را با در، چراغ یا نردبان همراه کن.",
+      "cards": [
+        {
+          "en": "door",
+          "fa": "در",
+          "tile": 1
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 33
+        },
+        {
+          "en": "lights",
+          "fa": "چراغ‌ها",
+          "tile": 7
+        },
+        {
+          "en": "lamp",
+          "fa": "آباژور",
+          "tile": 24
+        },
+        {
+          "en": "ladder",
+          "fa": "نردبان",
+          "tile": 12
+        },
+        {
+          "en": "window",
+          "fa": "پنجره",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "میز، لباس و رفت‌وآمد",
+      "subtitle": "عبارت‌های دستور را با Could you به درخواست تبدیل کن.",
+      "cards": [
+        {
+          "en": "serve dinner",
+          "fa": "شام را سرو کردن",
+          "tile": 3
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 28
+        },
+        {
+          "en": "change your clothes",
+          "fa": "لباس عوض کردن",
+          "tile": 10
+        },
+        {
+          "en": "fold my clothes",
+          "fa": "لباس‌هایم را تا کردن",
+          "tile": 11
+        },
+        {
+          "en": "take a taxi",
+          "fa": "تاکسی گرفتن",
+          "tile": 6
+        },
+        {
+          "en": "park here",
+          "fa": "اینجا پارک کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "رسانه و صدا",
+      "subtitle": "turn on/off برای وضعیت؛ turn up/down برای بلندی صدا.",
+      "cards": [
+        {
+          "en": "radio",
+          "fa": "رادیو",
+          "tile": 13
+        },
+        {
+          "en": "TV",
+          "fa": "تلویزیون",
+          "tile": 11
+        },
+        {
+          "en": "recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 13
+        },
+        {
+          "en": "turn off",
+          "fa": "خاموش کردن",
+          "tile": 7
+        },
+        {
+          "en": "turn on",
+          "fa": "روشن کردن",
+          "tile": 7
+        },
+        {
+          "en": "turn down",
+          "fa": "کم کردن صدا",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · keep و hold",
+      "subtitle": "نگه داشتن چیزی با مراقبت از آن یکسان نیست.",
+      "comparisons": [
+        {
+          "title": "hold",
+          "left": {
+            "en": "hold the ladder",
+            "fa": "نردبان را نگه دار",
+            "tile": 12
+          },
+          "right": {
+            "en": "hold the door",
+            "fa": "در را نگه دار",
+            "tile": 1
+          },
+          "rule": "hold یعنی چیزی را با دست نگه داشتن."
+        },
+        {
+          "title": "keep",
+          "left": {
+            "en": "keep the room clean",
+            "fa": "اتاق را تمیز نگه دار",
+            "tile": 2
+          },
+          "right": {
+            "en": "keep the change",
+            "fa": "باقی پول را نگه دار",
+            "tile": 4
+          },
+          "rule": "keep یعنی حفظ کردن یا نگه داشتن در اختیار."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · کمک در خانه",
+      "subtitle": "درخواست را کامل بگو و پاسخ مودبانه بده.",
+      "cards": [
+        {
+          "en": "A: Could you lock the door?",
+          "fa": "الف: ممکن است در را قفل کنی؟",
+          "tile": 2
+        },
+        {
+          "en": "B: Yes, of course.",
+          "fa": "ب: بله، حتماً.",
+          "tile": 35
+        },
+        {
+          "en": "A: Could you set the table?",
+          "fa": "الف: ممکن است میز را بچینی؟",
+          "tile": 4
+        },
+        {
+          "en": "B: Sure.",
+          "fa": "ب: حتماً.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · آماده‌کردن شام",
+      "subtitle": "درخواست و دلیل را در دو جملهٔ جدا بگو.",
+      "cards": [
+        {
+          "en": "A: Could you serve dinner?",
+          "fa": "الف: ممکن است شام را سرو کنی؟",
+          "tile": 3
+        },
+        {
+          "en": "B: I’d like to set the table.",
+          "fa": "ب: می‌خواهم میز را بچینم.",
+          "tile": 4
+        },
+        {
+          "en": "A: Could you order a steak for me?",
+          "fa": "الف: ممکن است برایم استیک سفارش بدهی؟",
+          "tile": 17
+        },
+        {
+          "en": "B: Certainly.",
+          "fa": "ب: حتماً.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · آرامش و چراغ‌ها",
+      "subtitle": "از خستگی بگو و درخواست روشنایی یا سکوت کن.",
+      "cards": [
+        {
+          "en": "Could you not make noise?",
+          "fa": "ممکن است سروصدا نکنی؟",
+          "tile": 18
+        },
+        {
+          "en": "Could you turn off the lights?",
+          "fa": "ممکن است چراغ‌ها را خاموش کنی؟",
+          "tile": 7
+        },
+        {
+          "en": "Could you turn on the lamp?",
+          "fa": "ممکن است آباژور را روشن کنی؟",
+          "tile": 24
+        },
+        {
+          "en": "Could you not stay here?",
+          "fa": "ممکن است اینجا نمانی؟",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · همراهی و تاکسی",
+      "subtitle": "درخواست‌های روزمره را با Can یا Could بگو.",
+      "cards": [
+        {
+          "en": "Could you follow me?",
+          "fa": "ممکن است دنبالم بیایی؟",
+          "tile": 2
+        },
+        {
+          "en": "Could you wait for me?",
+          "fa": "ممکن است منتظرم بمانی؟",
+          "tile": 5
+        },
+        {
+          "en": "Could you take a taxi for me?",
+          "fa": "ممکن است برایم تاکسی بگیری؟",
+          "tile": 6
+        },
+        {
+          "en": "Could you park here?",
+          "fa": "ممکن است اینجا پارک کنی؟",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست منفی",
+      "subtitle": "Could you not…? را با فعل پایه کامل کن.",
+      "cards": [
+        {
+          "en": "Could you not follow me?",
+          "fa": "ممکن است دنبالم نیایی؟",
+          "tile": 2
+        },
+        {
+          "en": "Could you not lock the door?",
+          "fa": "ممکن است در را قفل نکنی؟",
+          "tile": 33
+        },
+        {
+          "en": "Could you not park here?",
+          "fa": "ممکن است اینجا پارک نکنی؟",
+          "tile": 9
+        },
+        {
+          "en": "Could you not order a steak?",
+          "fa": "ممکن است استیک سفارش ندهی؟",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن از کاری نامشخص",
+      "subtitle": "do it وقتی کار از قبل معلوم است، مفعول عمومی می‌شود.",
+      "cards": [
+        {
+          "en": "Could you do it?",
+          "fa": "ممکن است انجامش بدهی؟",
+          "tile": 19
+        },
+        {
+          "en": "Could you not do it?",
+          "fa": "ممکن است انجامش ندهی؟",
+          "tile": 20
+        },
+        {
+          "en": "Could you change your seat?",
+          "fa": "ممکن است جایت را عوض کنی؟",
+          "tile": 4
+        },
+        {
+          "en": "Could you fold my clothes?",
+          "fa": "ممکن است لباس‌هایم را تا کنی؟",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست مؤدبانه",
+      "formulas": [
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " [object]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you not ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Can you…? / Could you…? / Would you mind…?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you turn ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[on / off]",
+            "tone": "variable"
+          },
+          {
+            "text": " [device]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you turn ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[up / down]",
+            "tone": "variable"
+          },
+          {
+            "text": " [volume]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "stay here",
+        "follow me",
+        "hold the ladder",
+        "set the table",
+        "turn on/off",
+        "turn up/down",
+        "roll the window up/down",
+        "make noise"
+      ],
+      "exercises": [
+        {
+          "prompt": "Could you ___ the ladder?",
+          "answer": "hold",
+          "fa": "ممکن است نردبان را نگه داری؟"
+        },
+        {
+          "prompt": "Could you ___ the lights? (خاموش)",
+          "answer": "turn off",
+          "fa": "ممکن است چراغ‌ها را خاموش کنی؟"
+        },
+        {
+          "prompt": "Could you not ___ here?",
+          "answer": "park",
+          "fa": "ممکن است اینجا پارک نکنی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است اینجا بمانی؟",
+          "answer": "Could you stay here?"
+        },
+        {
+          "fa": "ممکن است نردبان را نگه داری؟",
+          "answer": "Could you hold the ladder?"
+        },
+        {
+          "fa": "ممکن است چراغ‌ها را روشن کنی؟",
+          "answer": "Could you turn on the lights?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است صدای رادیو را زیاد نکنی؟",
+          "answer": "Could you not turn up the radio?"
+        },
+        {
+          "fa": "ممکن است شیشه را پایین ببری؟",
+          "answer": "Could you roll the window down?"
+        },
+        {
+          "fa": "ممکن است سروصدا نکنی؟",
+          "answer": "Could you not make noise?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفارش مرغ و عبارت‌های منفی",
+      "subtitle": "some chicken یعنی مقداری مرغ؛ a chicken می‌تواند یک مرغ کامل باشد.",
+      "cards": [
+        {
+          "en": "Could you order some chicken?",
+          "fa": "ممکن است مقداری مرغ سفارش بدهی؟",
+          "tile": 16
+        },
+        {
+          "en": "Could you not order a chicken?",
+          "fa": "ممکن است یک مرغ سفارش ندهی؟",
+          "tile": 16
+        },
+        {
+          "en": "Could you not turn off the lights?",
+          "fa": "ممکن است چراغ‌ها را خاموش نکنی؟",
+          "tile": 7
+        },
+        {
+          "en": "Could you not do it?",
+          "fa": "ممکن است انجامش ندهی؟",
+          "tile": 19
+        }
+      ]
+    }
+  ]
+}

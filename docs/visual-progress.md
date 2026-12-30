@@ -21,3 +21,4 @@
 | ۱۵ | would like · درخواست و انتخاب | [پیش‌نمایش](previews/overview-15.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-15.png) |
 | ۱۶ | خدمت، پیشنهاد و درخواست مودبانه | [پیش‌نمایش](previews/overview-16.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-16.png) |
 | ۱۷ | دستورها · مثبت، منفی و افعال عبارتی | [پیش‌نمایش](previews/overview-17.png) | [۲۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-17.png) |
+| ۱۸ | درخواست مؤدبانه · Could you…? | [پیش‌نمایش](previews/overview-18.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-18.png) |
