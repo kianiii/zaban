@@ -1,0 +1,728 @@
+{
+  "lessonId": 78,
+  "title": "باید بروم · تلفن، خداحافظی و توصیه",
+  "atlas": {
+    "path": "/infographics/78-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای خداحافظی بگو وقت رفتن است",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I think I should be ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going]",
+          "tone": "variable"
+        },
+        {
+          "text": " now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر کنم دیگر باید بروم.",
+      "use": "should be going برای اعلام مؤدبانهٔ قصد رفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I think I should be going now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کنم دیگر باید بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I really have to go now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً باید حالا بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I gotta go.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید بروم."
+        }
+      ],
+      "swap": "should be going رسمی‌تر؛ gotta go خودمانی.",
+      "mistake": {
+        "wrong": "I should going now.",
+        "right": "I should be going now.",
+        "note": "بعد از should be فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو تماس یا کار دیگری منتظرت است",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I have to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[get back to work]",
+          "tone": "variable"
+        },
+        {
+          "text": " by ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ten]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید تا ساعت ده به کار برگردم.",
+      "use": "have to برای ضرورت؛ by برای آخرین مهلت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have to get back to my office by ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید تا ساعت ده به اداره برگردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to pick up my son.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید دنبال پسرم بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The phone is ringing. I have to answer it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تلفن زنگ می‌زند. باید جواب بدهم."
+        }
+      ],
+      "swap": "have to + فعل پایه؛ by + deadline.",
+      "mistake": {
+        "wrong": "I have to getting back.",
+        "right": "I have to get back.",
+        "note": "بعد از have to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تلفن زنگ می‌زند؟ بگو جواب بده",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "The phone is ringing. Why don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[answer it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تلفن زنگ می‌زند. چرا جوابش را نمی‌دهی؟",
+      "use": "why don’t you برای پیشنهاد یا دعوت به انجام کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The phone is ringing. Answer it, please.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تلفن زنگ می‌زند. لطفاً جواب بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you answer the phone?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا تلفن را جواب نمی‌دهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll call you later.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعداً بهت زنگ می‌زنم."
+        }
+      ],
+      "swap": "answer the phone / answer it.",
+      "mistake": {
+        "wrong": "answer to the phone",
+        "right": "answer the phone",
+        "note": "answer در این معنی مفعول مستقیم می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با insist on اصرار کردن را بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Don’t insist on]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my staying]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اصرار نکن که بمانم.",
+      "use": "insist on + اسم یا فعل ing؛ insist me درست نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Don’t insist on my staying.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصرار نکن که بمانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She insisted on calling me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اصرار کرد با من تماس بگیرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He insisted on paying.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اصرار کرد پول را بدهد."
+        }
+      ],
+      "swap": "insist on + noun / verb-ing.",
+      "mistake": {
+        "wrong": "Don’t insist me to stay.",
+        "right": "Don’t insist on my staying.",
+        "note": "پس از insist برای این معنی on می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حدس منفی را با must not have بساز",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[He]",
+          "tone": "variable"
+        },
+        {
+          "text": " must not have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[invited you]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً تو را دعوت نکرده است.",
+      "use": "must not have + قسمت سوم برای حدس منفی دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He must not have invited you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً تو را دعوت نکرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She must have forgotten her tablet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً تبلتش را فراموش کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He must have gotten the message late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً پیام را دیر گرفته است."
+        }
+      ],
+      "swap": "must not have + past participle.",
+      "mistake": {
+        "wrong": "He must not invited you.",
+        "right": "He must not have invited you.",
+        "note": "پس از must not از have + قسمت سوم استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو بهتر بود چیزی را انجام می‌دادی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[You]",
+          "tone": "variable"
+        },
+        {
+          "text": " should have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[brought your tablet]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید تبلتت را می‌آوردی.",
+      "use": "should have + قسمت سوم برای توصیه یا کاری که بهتر بود در گذشته انجام می‌شد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You should have brought your tablet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید تبلتت را می‌آوردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should have spoken with me first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید اول با من صحبت می‌کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should have called before coming.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید قبل از آمدن زنگ می‌زدی."
+        }
+      ],
+      "swap": "should have + past participle.",
+      "mistake": {
+        "wrong": "You should have bring it.",
+        "right": "You should have brought it.",
+        "note": "bring در قسمت سوم به brought تبدیل می‌شود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای هنگام رفتن",
+      "subtitle": "کارهایی که باید پیش از رفتن انجام شوند.",
+      "cards": [
+        {
+          "en": "get back to the office",
+          "fa": "به اداره برگشتن",
+          "tile": 3
+        },
+        {
+          "en": "pick up my son",
+          "fa": "دنبال پسرم رفتن",
+          "tile": 11
+        },
+        {
+          "en": "answer the phone",
+          "fa": "تلفن را جواب دادن",
+          "tile": 2
+        },
+        {
+          "en": "buy something on the way",
+          "fa": "در راه چیزی خریدن",
+          "tile": 23
+        },
+        {
+          "en": "get a tablet",
+          "fa": "تبلت برداشتن",
+          "tile": 14
+        },
+        {
+          "en": "go home",
+          "fa": "به خانه رفتن",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تماس و مهمانی",
+      "subtitle": "واژه‌ها و عبارت‌های گفت‌وگوی تلفنی.",
+      "cards": [
+        {
+          "en": "the phone is ringing",
+          "fa": "تلفن زنگ می‌زند",
+          "tile": 9
+        },
+        {
+          "en": "invite a guest",
+          "fa": "مهمان دعوت کردن",
+          "tile": 6
+        },
+        {
+          "en": "have a chat",
+          "fa": "گپ زدن",
+          "tile": 7
+        },
+        {
+          "en": "have a drink",
+          "fa": "نوشیدنی خوردن",
+          "tile": 5
+        },
+        {
+          "en": "get someone’s number",
+          "fa": "شمارهٔ کسی را گرفتن",
+          "tile": 12
+        },
+        {
+          "en": "get back to work",
+          "fa": "سر کار برگشتن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "وقت رفتن",
+      "subtitle": "با عبارت مناسب، مودبانه گفتگو را تمام کن.",
+      "cards": [
+        {
+          "en": "I should be going.",
+          "fa": "باید کم‌کم بروم.",
+          "tile": 0
+        },
+        {
+          "en": "I gotta go.",
+          "fa": "باید بروم.",
+          "tile": 25
+        },
+        {
+          "en": "It’s been nice seeing you.",
+          "fa": "از دیدنت خوشحال شدم.",
+          "tile": 1
+        },
+        {
+          "en": "Take care.",
+          "fa": "مراقب خودت باش.",
+          "tile": 32
+        },
+        {
+          "en": "Let’s keep in touch.",
+          "fa": "در تماس بمانیم.",
+          "tile": 8
+        },
+        {
+          "en": "So long.",
+          "fa": "فعلاً خداحافظ.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "توصیه دربارهٔ گذشته",
+      "subtitle": "should have برای کاری که بهتر بود قبلاً انجام می‌شد.",
+      "cards": [
+        {
+          "en": "should have brought your tablet",
+          "fa": "باید تبلتت را می‌آوردی",
+          "tile": 14
+        },
+        {
+          "en": "should have spoken first",
+          "fa": "باید اول حرف می‌زدی",
+          "tile": 7
+        },
+        {
+          "en": "should have called",
+          "fa": "باید زنگ می‌زدی",
+          "tile": 10
+        },
+        {
+          "en": "must have forgotten",
+          "fa": "حتماً فراموش کرده",
+          "tile": 20
+        },
+        {
+          "en": "must not have invited",
+          "fa": "حتماً دعوت نکرده",
+          "tile": 6
+        },
+        {
+          "en": "must have left",
+          "fa": "حتماً جا گذاشته",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "حدس یا توصیه دربارهٔ گذشته؟",
+      "subtitle": "must have برداشت از واقعیت؛ should have توصیهٔ گذشته است.",
+      "comparisons": [
+        {
+          "title": "حدس منفی",
+          "left": {
+            "en": "He must not have invited you.",
+            "fa": "حتماً تو را دعوت نکرده.",
+            "tile": 6
+          },
+          "right": {
+            "en": "She must have forgotten her tablet.",
+            "fa": "حتماً تبلتش را جا گذاشته.",
+            "tile": 14
+          },
+          "rule": "must (not) have + p.p."
+        },
+        {
+          "title": "توصیه",
+          "left": {
+            "en": "You should have brought it.",
+            "fa": "باید آن را می‌آوردی.",
+            "tile": 14
+          },
+          "right": {
+            "en": "You should have called me.",
+            "fa": "باید به من زنگ می‌زدی.",
+            "tile": 10
+          },
+          "rule": "should have + p.p."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تلفن زنگ می‌زند",
+      "subtitle": "دلیل رفتن را بگو و یک خداحافظی گرم داشته باش.",
+      "cards": [
+        {
+          "en": "The phone is ringing.",
+          "fa": "تلفن زنگ می‌زند.",
+          "tile": 9
+        },
+        {
+          "en": "I have to get back to my office by ten.",
+          "fa": "باید تا ساعت ده به اداره برگردم.",
+          "tile": 3
+        },
+        {
+          "en": "It’s been really nice seeing you.",
+          "fa": "از دیدنت واقعاً خوشحال شدم.",
+          "tile": 1
+        },
+        {
+          "en": "Let’s keep in touch.",
+          "fa": "در تماس بمانیم.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چیزی را جا گذاشتم",
+      "subtitle": "حدس و توصیه را کنار هم مرور کن.",
+      "cards": [
+        {
+          "en": "She must have forgotten her tablet.",
+          "fa": "حتماً تبلتش را جا گذاشته.",
+          "tile": 14
+        },
+        {
+          "en": "You should have taken your tablet.",
+          "fa": "باید تبلتت را برداشته بودی.",
+          "tile": 14
+        },
+        {
+          "en": "I have to go back for it.",
+          "fa": "باید برگردم دنبالش.",
+          "tile": 25
+        },
+        {
+          "en": "I’ll call you later.",
+          "fa": "بعداً بهت زنگ می‌زنم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · خداحافظی و must have",
+      "formulas": [
+        [
+          {
+            "text": "I should be ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[going]",
+            "tone": "variable"
+          },
+          {
+            "text": " now.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " must (not) have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " should have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "gotta go",
+        "answer the phone",
+        "insist on",
+        "must not have",
+        "should have brought",
+        "keep in touch"
+      ],
+      "exercises": [
+        {
+          "prompt": "He must not ___ invited you.",
+          "answer": "have",
+          "fa": "حتماً تو را دعوت نکرده است."
+        },
+        {
+          "prompt": "You should have ___ your tablet.",
+          "answer": "brought",
+          "fa": "باید تبلتت را می‌آوردی."
+        },
+        {
+          "prompt": "The phone is ringing. ___ it.",
+          "answer": "Answer",
+          "fa": "تلفن زنگ می‌زند. جواب بده."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "فکر کنم دیگر باید بروم.",
+          "answer": "I think I should be going now."
+        },
+        {
+          "fa": "باید تا ساعت ده به اداره برگردم.",
+          "answer": "I have to get back to my office by ten."
+        },
+        {
+          "fa": "تلفن زنگ می‌زند، چرا جوابش را نمی‌دهی؟",
+          "answer": "The phone is ringing. Why don’t you answer it?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حتماً تبلتش را فراموش کرده است.",
+          "answer": "She must have forgotten her tablet."
+        },
+        {
+          "fa": "باید تبلتت را می‌آوردی.",
+          "answer": "You should have brought your tablet."
+        },
+        {
+          "fa": "در تماس بمانیم.",
+          "answer": "Let’s keep in touch."
+        }
+      ]
+    }
+  ]
+}
