@@ -1,0 +1,768 @@
+{
+  "lessonId": 66,
+  "title": "سفر · چند روز و چند کشور؟",
+  "atlas": {
+    "path": "/infographics/66-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در سفر یا مأموریت بودن را بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " be on ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a trip / tour / mission]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در سفر / تور / مأموریت بودن.",
+      "use": "on + نام فعالیت یا سفر؛ عبارت‌های رایج با be.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father is on a mission.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم در مأموریت است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother is on a two-day tour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم در یک تور دو روزه است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was on a trip last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هفتهٔ پیش در سفر بودم."
+        }
+      ],
+      "swap": "on leave / on a diet / on a fast / on a tour",
+      "mistake": {
+        "wrong": "My father is in a mission.",
+        "right": "My father is on a mission.",
+        "note": "برای این عبارت‌ها on به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت تور را بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "How many days is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " on ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a tour]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تور ... چندروزه است؟",
+      "use": "How many days برای تعداد روز؛ days جمع می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many days is Elmer on tour?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تور المر چند روزه است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many days is your brother on a tour of Dubai?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تور برادرت در دبی چند روزه است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many days have you reserved?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند روز رزرو کرده‌ای؟"
+        }
+      ],
+      "swap": "How many days + be + subject + on tour.",
+      "mistake": {
+        "wrong": "How many day is he on a tour?",
+        "right": "How many days is he on a tour?",
+        "note": "پس از عدد نامشخص many، اسم جمع است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روزِ تور را مشخص کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Which day of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the tour]",
+          "tone": "variable"
+        },
+        {
+          "text": " is it?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "روز چندمِ ... است؟",
+      "use": "which برای انتخاب یک مورد مشخص از میان گزینه‌ها.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Which day of the tour is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روز چندم تور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It is the eighth day of the tour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روز هشتم تور است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Which day of the month is today?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امروز چندم ماه است؟"
+        }
+      ],
+      "swap": "the first / second / eighth / tenth day.",
+      "mistake": {
+        "wrong": "Which day it is of the tour?",
+        "right": "Which day of the tour is it?",
+        "note": "در سؤال جای فعل be و فاعل را عوض کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تا اینجا چه تعداد تجربه داری؟",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "How many ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[countries]",
+          "tone": "variable"
+        },
+        {
+          "text": " have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " seen so far?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا حالا چند کشور دیده‌ای؟",
+      "use": "so far یعنی تا این لحظه؛ با حال کامل برای جمع تجربه‌ها.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many countries have you seen so far?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا چند کشور دیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many people have you invited so far?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا چند نفر را دعوت کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many times have you traveled so far?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا چند بار سفر کرده‌ای؟"
+        }
+      ],
+      "swap": "How many + جمع + have/has + past participle + so far.",
+      "mistake": {
+        "wrong": "How many countries did you seen so far?",
+        "right": "How many countries have you seen so far?",
+        "note": "so far معمولاً با حال کامل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ مقدار یا تعداد پول بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "How much ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[money]",
+          "tone": "variable"
+        },
+        {
+          "text": " have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " saved / spent?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر پول پس‌انداز / خرج کرده‌ای؟",
+      "use": "How much برای مقدار غیرقابل‌شمارش؛ how many برای موارد شمارش‌پذیر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How much money have you saved?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر پول پس‌انداز کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How much money have you spent?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر پول خرج کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many lawyers has your father hired?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت چند وکیل استخدام کرده است؟"
+        }
+      ],
+      "swap": "How much + uncountable; how many + plural noun.",
+      "mistake": {
+        "wrong": "How many money have you saved?",
+        "right": "How much money have you saved?",
+        "note": "money غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تعداد دفعات را با already بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has already ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ed]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[number]",
+          "tone": "variable"
+        },
+        {
+          "text": " times.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا حالا ... بار انجام داده‌ام.",
+      "use": "already برای کاری که پیش‌تر انجام شده؛ تعداد دفعات را پس از فعل بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have already taken a photo twice.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا دو بار عکس گرفته‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother has already applied three times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم تا حالا سه بار درخواست داده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The police have arrested him three times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پلیس سه بار او را بازداشت کرده است."
+        }
+      ],
+      "swap": "have/has + already + past participle + number of times.",
+      "mistake": {
+        "wrong": "I have took a photo twice.",
+        "right": "I have already taken a photo twice.",
+        "note": "take در قسمت سوم به taken تبدیل می‌شود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و سفر",
+      "subtitle": "نام فعالیت‌ها و شکل‌های گوناگون سفر.",
+      "cards": [
+        {
+          "en": "on leave",
+          "fa": "در مرخصی",
+          "tile": 0
+        },
+        {
+          "en": "on a mission",
+          "fa": "در مأموریت",
+          "tile": 1
+        },
+        {
+          "en": "on a diet",
+          "fa": "رژیم داشتن",
+          "tile": 2
+        },
+        {
+          "en": "on a fast",
+          "fa": "روزه بودن",
+          "tile": 3
+        },
+        {
+          "en": "on a trip",
+          "fa": "در سفر",
+          "tile": 4
+        },
+        {
+          "en": "on a tour",
+          "fa": "در تور",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کشورها و مقصدها",
+      "subtitle": "مقصدهایی از داستان تور اروپا و شهرها.",
+      "cards": [
+        {
+          "en": "London",
+          "fa": "لندن",
+          "tile": 11
+        },
+        {
+          "en": "Prague",
+          "fa": "پراگ",
+          "tile": 12
+        },
+        {
+          "en": "Manchester",
+          "fa": "منچستر",
+          "tile": 13
+        },
+        {
+          "en": "Kish",
+          "fa": "کیش",
+          "tile": 25
+        },
+        {
+          "en": "Dubai",
+          "fa": "دبی",
+          "tile": 13
+        },
+        {
+          "en": "Europe",
+          "fa": "اروپا",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "روزهای تور",
+      "subtitle": "عدد ترتیبی، روز را در مسیر مشخص می‌کند.",
+      "cards": [
+        {
+          "en": "the first day",
+          "fa": "روز اول",
+          "tile": 9
+        },
+        {
+          "en": "the second day",
+          "fa": "روز دوم",
+          "tile": 9
+        },
+        {
+          "en": "the eighth day",
+          "fa": "روز هشتم",
+          "tile": 9
+        },
+        {
+          "en": "the tenth day",
+          "fa": "روز دهم",
+          "tile": 10
+        },
+        {
+          "en": "a two-day tour",
+          "fa": "تور دو روزه",
+          "tile": 15
+        },
+        {
+          "en": "a fourteen-day tour",
+          "fa": "تور چهارده روزه",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تعداد و مقدار تا اینجا",
+      "subtitle": "سؤال‌های پرتکرار با how many و how much.",
+      "cards": [
+        {
+          "en": "how many countries",
+          "fa": "چند کشور",
+          "tile": 6
+        },
+        {
+          "en": "how many times",
+          "fa": "چند بار",
+          "tile": 24
+        },
+        {
+          "en": "how many people",
+          "fa": "چند نفر",
+          "tile": 19
+        },
+        {
+          "en": "how much money",
+          "fa": "چقدر پول",
+          "tile": 17
+        },
+        {
+          "en": "so far",
+          "fa": "تا حالا",
+          "tile": 29
+        },
+        {
+          "en": "already",
+          "fa": "از قبل / تا حالا",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "چند مورد یا چه مقدار؟",
+      "subtitle": "اسم پس از پرسش به انتخاب عبارت کمک می‌کند.",
+      "comparisons": [
+        {
+          "title": "قابل‌شمارش",
+          "left": {
+            "en": "How many countries?",
+            "fa": "چند کشور؟",
+            "tile": 6
+          },
+          "right": {
+            "en": "How many times?",
+            "fa": "چند بار؟",
+            "tile": 24
+          },
+          "rule": "how many + اسم جمع"
+        },
+        {
+          "title": "غیرقابل‌شمارش",
+          "left": {
+            "en": "How much money?",
+            "fa": "چقدر پول؟",
+            "tile": 17
+          },
+          "right": {
+            "en": "How much time?",
+            "fa": "چقدر زمان؟",
+            "tile": 9
+          },
+          "rule": "how much + اسم غیرقابل‌شمارش"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تور اروپا",
+      "subtitle": "مقصد و روز تور را در گزارش سفر مشخص کن.",
+      "cards": [
+        {
+          "en": "The tour started in London.",
+          "fa": "تور از لندن شروع شد.",
+          "tile": 11
+        },
+        {
+          "en": "At the moment, he is in Prague.",
+          "fa": "فعلاً او در پراگ است.",
+          "tile": 12
+        },
+        {
+          "en": "It is the eighth day of the tour.",
+          "fa": "روز هشتم تور است.",
+          "tile": 9
+        },
+        {
+          "en": "He has seen eight countries.",
+          "fa": "او هشت کشور دیده است.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پس‌انداز و تجربه",
+      "subtitle": "تعداد کارها و مقدار پول را با حال کامل بپرس.",
+      "cards": [
+        {
+          "en": "How many people have you invited so far?",
+          "fa": "تا حالا چند نفر را دعوت کرده‌ای؟",
+          "tile": 19
+        },
+        {
+          "en": "How much money have you saved?",
+          "fa": "چقدر پول پس‌انداز کرده‌ای؟",
+          "tile": 17
+        },
+        {
+          "en": "I have already hired two lawyers.",
+          "fa": "تا حالا دو وکیل استخدام کرده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "I have already taken photos twice.",
+          "fa": "تا حالا دو بار عکس گرفته‌ام.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · سفر و تعداد",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " be on ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a trip / tour / mission]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How many ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": " so far?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How much ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[money]",
+            "tone": "variable"
+          },
+          {
+            "text": " have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you]",
+            "tone": "variable"
+          },
+          {
+            "text": " saved / spent?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "on a tour",
+        "the eighth day",
+        "countries",
+        "so far",
+        "already",
+        "money"
+      ],
+      "exercises": [
+        {
+          "prompt": "How ___ countries have you seen so far?",
+          "answer": "many",
+          "fa": "تا حالا چند کشور دیده‌ای؟"
+        },
+        {
+          "prompt": "How ___ money have you saved?",
+          "answer": "much",
+          "fa": "چقدر پول پس‌انداز کرده‌ای؟"
+        },
+        {
+          "prompt": "It is the ___ day of the tour.",
+          "answer": "eighth",
+          "fa": "روز هشتم تور است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرم در مأموریت است.",
+          "answer": "My father is on a mission."
+        },
+        {
+          "fa": "روز چندم تور است؟",
+          "answer": "Which day of the tour is it?"
+        },
+        {
+          "fa": "تا حالا چند کشور دیده‌ای؟",
+          "answer": "How many countries have you seen so far?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چقدر پول پس‌انداز کرده‌ای؟",
+          "answer": "How much money have you saved?"
+        },
+        {
+          "fa": "برادرم تا حالا سه بار درخواست داده است.",
+          "answer": "My brother has already applied three times."
+        },
+        {
+          "fa": "تور از لندن شروع شد.",
+          "answer": "The tour started in London."
+        }
+      ]
+    }
+  ]
+}
