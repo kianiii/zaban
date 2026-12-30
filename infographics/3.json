@@ -1,0 +1,892 @@
+{
+  "lessonId": 3,
+  "title": "Where are you from? · اهل کجا هستی؟",
+  "atlas": {
+    "path": "/infographics/3-atlas.webp",
+    "columns": 5,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از کشور یا شهر کسی بپرس",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "Are you from ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "اهل ... هستی؟",
+      "use": "برای سؤال درباره زادگاه یا محل زندگی از be + from استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Iran?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اهل ایران هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Shiraz?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اهل شیراز هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Manchester?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اهل منچستر هستی؟"
+        }
+      ],
+      "swap": "جا را از میان کشور یا شهر عوض کن؛ با you فعل are می‌آید.",
+      "mistake": {
+        "wrong": "Are you from Iran?",
+        "right": "Are you from Iran?",
+        "note": "Are درست است؛ سؤال با be به do نیاز ندارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درباره شخص سوم سؤال کن",
+      "tile": 24,
+      "formula": [
+        {
+          "text": "Is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person] from ",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... اهل ... است؟",
+      "use": "برای he/she و اسم مفرد از is استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is your brother from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Iran?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "برادرت اهل ایران است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your fiancée from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Afghanistan?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نامزدت اهل افغانستان است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your colleague from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Tabriz?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "همکارت اهل تبریز است؟"
+        }
+      ],
+      "swap": "اسم شخص و مکان را عوض کن؛ is برای یک نفر ثابت می‌ماند.",
+      "mistake": {
+        "wrong": "Are your brother from Iran?",
+        "right": "Is your brother from Iran?",
+        "note": "brother مفرد است؛ پس is می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اهل کجا را بپرس",
+      "tile": 25,
+      "formula": [
+        {
+          "text": "Where are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you / they] from?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "اهل کجا ...؟",
+      "use": "Where ابتدای سؤال می‌آید؛ فعل be با فاعل هماهنگ می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where are ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you from?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اهل کجا هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where are ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your colleagues from?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "همکارانت اهل کجا هستند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where are ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your children from?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بچه‌هایت اهل کجا هستند؟"
+        }
+      ],
+      "swap": "برای he/she بگو Where is؛ برای you و جمع Where are.",
+      "mistake": {
+        "wrong": "Where are your colleagues from?",
+        "right": "Where are you from?",
+        "note": "در سؤال مستقیم، are پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پاسخ دربارهٔ خاستگاه",
+      "tile": 26,
+      "formula": [
+        {
+          "text": "I am from ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من اهل ... هستم.",
+      "use": "برای پاسخ خودت از I am یا شکل کوتاه I’m استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Iran.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من اهل ایرانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Turkey.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من اهل ترکیه‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "London.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من اهل لندنم."
+        }
+      ],
+      "swap": "جای مکان را عوض کن؛ برای یک شخص دیگر بگو She is from Tabriz.",
+      "mistake": {
+        "wrong": "I am from Iran.",
+        "right": "I am from Iran.",
+        "note": "در انگلیسی جمله به فعل be نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ملیت را بیان کن",
+      "tile": 27,
+      "formula": [
+        {
+          "text": "I am ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nationality].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من ... هستم.",
+      "use": "from + مکان در برابر صفت ملیت بدون from؛ ملیت‌ها با حرف بزرگ نوشته می‌شوند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Turkish.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من ترک هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Spanish.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من اسپانیایی هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Japanese.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من ژاپنی هستم."
+        }
+      ],
+      "swap": "صفت ملیت را جایگزین کن و am را با فاعل هماهنگ نگه دار.",
+      "mistake": {
+        "wrong": "I am finish.",
+        "right": "I am Finnish.",
+        "note": "Finnish یعنی فنلاندی؛ finish یعنی تمام‌کردن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ملیت را با سؤال بپرس",
+      "tile": 29,
+      "formula": [
+        {
+          "text": "Are you / Is [person] ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nationality]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا تو / او ... هستی؟",
+      "use": "برای تأیید ملیت، فعل be را با فاعل هماهنگ کن؛ ملیت با حرف بزرگ نوشته می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Dutch?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "هلندی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your son ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Japanese?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "پسرت ژاپنی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are your colleagues ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Canadian?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "همکارانت کانادایی هستند؟"
+        }
+      ],
+      "swap": "برای you و جمع از are و برای he/she یا اسم مفرد از is استفاده کن.",
+      "mistake": {
+        "wrong": "Are your son Japanese?",
+        "right": "Is your son Japanese?",
+        "note": "your son مفرد است؛ سؤال با is ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کشورها · آسیا و اروپا",
+      "subtitle": "کشور = اسم مکان؛ ملیت = صفت یا نام مردم. شکل‌ها را با پرچم به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "Iran",
+          "fa": "ایران",
+          "tile": 0
+        },
+        {
+          "en": "Turkey",
+          "fa": "ترکیه",
+          "tile": 1
+        },
+        {
+          "en": "Spain",
+          "fa": "اسپانیا",
+          "tile": 2
+        },
+        {
+          "en": "England",
+          "fa": "انگلستان",
+          "tile": 3
+        },
+        {
+          "en": "Denmark",
+          "fa": "دانمارک",
+          "tile": 4
+        },
+        {
+          "en": "Finland",
+          "fa": "فنلاند",
+          "tile": 5
+        },
+        {
+          "en": "Japan",
+          "fa": "ژاپن",
+          "tile": 6
+        },
+        {
+          "en": "China",
+          "fa": "چین",
+          "tile": 7
+        },
+        {
+          "en": "Kuwait",
+          "fa": "کویت",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کشورها · ۲",
+      "subtitle": "کشور = اسم مکان؛ ملیت = صفت یا نام مردم. شکل‌ها را با پرچم به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "Pakistan",
+          "fa": "پاکستان",
+          "tile": 9
+        },
+        {
+          "en": "Iraq",
+          "fa": "عراق",
+          "tile": 10
+        },
+        {
+          "en": "Canada",
+          "fa": "کانادا",
+          "tile": 11
+        },
+        {
+          "en": "Italy",
+          "fa": "ایتالیا",
+          "tile": 12
+        },
+        {
+          "en": "France",
+          "fa": "فرانسه",
+          "tile": 13
+        },
+        {
+          "en": "Thailand",
+          "fa": "تایلند",
+          "tile": 14
+        },
+        {
+          "en": "Netherlands",
+          "fa": "هلند",
+          "tile": 15
+        },
+        {
+          "en": "Poland",
+          "fa": "لهستان",
+          "tile": 16
+        },
+        {
+          "en": "Afghanistan",
+          "fa": "افغانستان",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ملیت‌ها · ۱",
+      "subtitle": "ملیت‌ها با حرف بزرگ نوشته می‌شوند؛ نام کشور و ملیت را از هم جدا کن.",
+      "cards": [
+        {
+          "en": "Iranian",
+          "fa": "ایرانی",
+          "tile": 0
+        },
+        {
+          "en": "Turkish",
+          "fa": "ترکی",
+          "tile": 1
+        },
+        {
+          "en": "Spanish",
+          "fa": "اسپانیایی",
+          "tile": 2
+        },
+        {
+          "en": "English",
+          "fa": "انگلیسی",
+          "tile": 3
+        },
+        {
+          "en": "Danish",
+          "fa": "دانمارکی",
+          "tile": 4
+        },
+        {
+          "en": "Finnish",
+          "fa": "فنلاندی",
+          "tile": 5
+        },
+        {
+          "en": "Japanese",
+          "fa": "ژاپنی",
+          "tile": 6
+        },
+        {
+          "en": "Chinese",
+          "fa": "چینی",
+          "tile": 7
+        },
+        {
+          "en": "Kuwaiti",
+          "fa": "کویتی",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ملیت‌ها · ۲",
+      "subtitle": "ملیت‌ها با حرف بزرگ نوشته می‌شوند؛ نام کشور و ملیت را از هم جدا کن.",
+      "cards": [
+        {
+          "en": "Pakistani",
+          "fa": "پاکستانی",
+          "tile": 9
+        },
+        {
+          "en": "Iraqi",
+          "fa": "عراقی",
+          "tile": 10
+        },
+        {
+          "en": "Canadian",
+          "fa": "کانادایی",
+          "tile": 11
+        },
+        {
+          "en": "Italian",
+          "fa": "ایتالیایی",
+          "tile": 12
+        },
+        {
+          "en": "French",
+          "fa": "فرانسوی",
+          "tile": 13
+        },
+        {
+          "en": "Thai",
+          "fa": "تایلندی",
+          "tile": 14
+        },
+        {
+          "en": "Dutch",
+          "fa": "هلندی",
+          "tile": 15
+        },
+        {
+          "en": "Polish",
+          "fa": "لهستانی",
+          "tile": 16
+        },
+        {
+          "en": "Afghan",
+          "fa": "افغان",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شهرها و رابطه‌ها",
+      "subtitle": "شهرها و اشخاص را از روی تصویر تشخیص بده.",
+      "cards": [
+        {
+          "en": "London",
+          "fa": "لندن",
+          "tile": 18
+        },
+        {
+          "en": "Manchester",
+          "fa": "منچستر",
+          "tile": 19
+        },
+        {
+          "en": "Shiraz",
+          "fa": "شیراز",
+          "tile": 20
+        },
+        {
+          "en": "Tabriz",
+          "fa": "تبریز",
+          "tile": 21
+        },
+        {
+          "en": "Mashhad",
+          "fa": "مشهد",
+          "tile": 22
+        },
+        {
+          "en": "brother",
+          "fa": "برادر",
+          "tile": 24
+        },
+        {
+          "en": "fiancée",
+          "fa": "نامزد زن",
+          "tile": 25
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 26
+        },
+        {
+          "en": "partner",
+          "fa": "شریک",
+          "tile": 27
+        },
+        {
+          "en": "children",
+          "fa": "فرزندان",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های آمادهٔ گفت‌وگو",
+      "subtitle": "قطعهٔ کامل را تمرین کن و فقط مکان یا شخص را جایگزین کن.",
+      "cards": [
+        {
+          "en": "be from Iran",
+          "fa": "اهل ایران بودن",
+          "tile": 0
+        },
+        {
+          "en": "Where are you from?",
+          "fa": "اهل کجا هستی؟",
+          "tile": 29
+        },
+        {
+          "en": "from Shiraz",
+          "fa": "اهل شیراز",
+          "tile": 20
+        },
+        {
+          "en": "your colleague",
+          "fa": "همکارت",
+          "tile": 26
+        },
+        {
+          "en": "be Turkish",
+          "fa": "ترک بودن",
+          "tile": 1
+        },
+        {
+          "en": "Where is she from?",
+          "fa": "او اهل کجاست؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کشور در برابر ملیت",
+      "subtitle": "تفاوت این دو واژه یا ساختار را با تصویر به خاطر بسپار.",
+      "comparisons": [
+        {
+          "title": "کشور در برابر ملیت",
+          "left": {
+            "en": "from Japan",
+            "fa": "اهل ژاپن",
+            "tile": 6
+          },
+          "right": {
+            "en": "Japanese",
+            "fa": "ژاپنی",
+            "tile": 6
+          },
+          "rule": "Where are you from? — I’m from Japan. / What nationality are you? — I’m Japanese."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کشور در برابر ملیت",
+      "subtitle": "تفاوت این دو واژه یا ساختار را با تصویر به خاطر بسپار.",
+      "comparisons": [
+        {
+          "title": "کشور در برابر ملیت",
+          "left": {
+            "en": "from Finland",
+            "fa": "اهل فنلاند",
+            "tile": 5
+          },
+          "right": {
+            "en": "Finnish",
+            "fa": "فنلاندی",
+            "tile": 5
+          },
+          "rule": "Finnish صفت ملیت است؛ finish با یک n فعل «تمام‌کردن» است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "یک نفر و چند نفر",
+      "subtitle": "تفاوت این دو واژه یا ساختار را با تصویر به خاطر بسپار.",
+      "comparisons": [
+        {
+          "title": "یک نفر و چند نفر",
+          "left": {
+            "en": "your brother → is",
+            "fa": "یک برادر",
+            "tile": 24
+          },
+          "right": {
+            "en": "your children → are",
+            "fa": "چند فرزند",
+            "tile": 28
+          },
+          "rule": "Is your brother from Iran? / Are your children from Iran?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "داستان تصویری · آشنایی",
+      "subtitle": "گفت‌وگو را اجرا کن و نام مکان و ملیت را با اطلاعات خودت عوض کن.",
+      "cards": [
+        {
+          "en": "A: Are you from Iran?",
+          "fa": "اهل ایران هستی؟",
+          "tile": 0
+        },
+        {
+          "en": "B: Yes, I am. I’m from Shiraz.",
+          "fa": "بله؛ اهل شیرازم.",
+          "tile": 22
+        },
+        {
+          "en": "A: Is your colleague from Tabriz?",
+          "fa": "همکارت اهل تبریز است؟",
+          "tile": 26
+        },
+        {
+          "en": "B: No, she is from Mashhad.",
+          "fa": "نه، او اهل مشهد است.",
+          "tile": 22
+        },
+        {
+          "en": "A: What nationality are you?",
+          "fa": "ملیتت چیست؟",
+          "tile": 29
+        },
+        {
+          "en": "B: I’m Iranian. And you?",
+          "fa": "ایرانی‌ام؛ تو چطور؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور · be، from و ملیت",
+      "formulas": [
+        [
+          {
+            "text": "Are you from [place]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is [person] from [place]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where are [you / they] from?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I am from [place].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I am [nationality].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Are you / Is [person] [nationality]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "country",
+        "city",
+        "from",
+        "Iranian",
+        "Turkish",
+        "Finnish",
+        "Dutch",
+        "colleague"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ you from Spain?",
+          "answer": "Are",
+          "fa": "اهل اسپانیا هستی؟"
+        },
+        {
+          "prompt": "Where ___ your brother from?",
+          "answer": "is",
+          "fa": "برادرت اهل کجاست؟"
+        },
+        {
+          "prompt": "I am from Finland. I am ___.",
+          "answer": "Finnish",
+          "fa": "اهل فنلاندم؛ فنلاندی هستم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور · فارسی به انگلیسی",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اهل کجا هستی؟",
+          "answer": "Where are you from?"
+        },
+        {
+          "fa": "برادرت اهل ایران است؟",
+          "answer": "Is your brother from Iran?"
+        },
+        {
+          "fa": "من اهل ژاپنم؛ ژاپنی هستم.",
+          "answer": "I am from Japan. I am Japanese."
+        },
+        {
+          "fa": "همکارانت اهل کجا هستند؟",
+          "answer": "Where are your colleagues from?"
+        }
+      ]
+    }
+  ]
+}
