@@ -1,0 +1,619 @@
+{
+  "lessonId": 54,
+  "title": "گذشتهٔ ساده · تجربه و پاسخ",
+  "atlas": {
+    "path": "/infographics/54-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "یک رویداد گذشته را بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... کرد؟",
+      "use": "Did برای سؤال گذشته؛ پس از آن فعل پایه می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you speak with your father last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب با پدرت صحبت کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who did you invite last week?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هفتهٔ پیش چه کسی را دعوت کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you have an accident last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب تصادف کردی؟"
+        }
+      ],
+      "swap": "did + فعل پایه.",
+      "mistake": {
+        "wrong": "Did you spoke with him?",
+        "right": "Did you speak with him?",
+        "note": "پس از did، فعل پایهٔ speak می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مشکل گذشته را با had بیان کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " had / didn’t have [a problem].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... مشکل داشت / نداشت.",
+      "use": "had گذشتهٔ have؛ سؤال و منفی با did/didn’t + have.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I had some problems with my boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با رئیسم چند مشکل داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t have any serious problems.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ مشکل جدی نداشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What kind of problems did you have?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع مشکلی داشتی؟"
+        }
+      ],
+      "swap": "had خبری؛ did + have سؤال.",
+      "mistake": {
+        "wrong": "I didn’t had any problems.",
+        "right": "I didn’t have any problems.",
+        "note": "پس از didn’t از have استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ همراه گذشته سؤال کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Who was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " with [last night]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دیشب با چه کسی بود؟",
+      "use": "who + was/were + فاعل + with؛ یا who was with you.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who were you with last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب با چه کسی بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who was with you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی با تو بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you have a good time?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهت خوش گذشت؟"
+        }
+      ],
+      "swap": "was/were با فاعل هماهنگ.",
+      "mistake": {
+        "wrong": "Who you were with?",
+        "right": "Who were you with?",
+        "note": "was/were پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عبارت تکرار را با زمان گذشته بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb-ed] [number] times [last week].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... هفتهٔ پیش ... بار ... کرد.",
+      "use": "عدد + times شمار دفعات؛ گذشتهٔ باقاعده معمولاً ed می‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I spoke with him ten times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ده بار با او صحبت کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I listened to my CD ten times last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هفتهٔ پیش ده بار به سی‌دی‌ام گوش کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My teacher didn’t ask me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "معلمم از من نپرسید."
+        }
+      ],
+      "swap": "ten times؛ did not + فعل پایه.",
+      "mistake": {
+        "wrong": "I listened ten time.",
+        "right": "I listened ten times.",
+        "note": "برای بیش از یک بار times جمع است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو رویداد گذشته را پیوند بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Past event]",
+          "tone": "variable"
+        },
+        {
+          "text": "; [but / because] [another past event].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "...؛ اما / چون ...",
+      "use": "دو جملهٔ گذشته را با but برای تضاد یا because برای علت پیوند بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I didn’t have serious problems, but I had some with my boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مشکل جدی نداشتم، اما با رئیسم چند مشکل داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I called you, but you didn’t answer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به تو زنگ زدم، اما جواب ندادی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I had a whale of a time because I thought of you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی خوش گذشت چون به تو فکر کردم."
+        }
+      ],
+      "swap": "but تضاد؛ because علت.",
+      "mistake": {
+        "wrong": "I called you but you didn’t answered.",
+        "right": "I called you but you didn’t answer.",
+        "note": "پس از didn’t، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های گذشته",
+      "subtitle": "فعل‌های پرتکرار در روایت تجربه.",
+      "cards": [
+        {
+          "en": "speak → spoke",
+          "fa": "صحبت کردن",
+          "tile": 5
+        },
+        {
+          "en": "tell → told",
+          "fa": "گفتن",
+          "tile": 6
+        },
+        {
+          "en": "answer → answered",
+          "fa": "پاسخ دادن",
+          "tile": 7
+        },
+        {
+          "en": "listen → listened",
+          "fa": "گوش کردن",
+          "tile": 8
+        },
+        {
+          "en": "invite → invited",
+          "fa": "دعوت کردن",
+          "tile": 9
+        },
+        {
+          "en": "have → had",
+          "fa": "داشتن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و تجربه",
+      "subtitle": "عبارت‌های رویداد و احساس گذشته.",
+      "cards": [
+        {
+          "en": "last night",
+          "fa": "دیشب",
+          "tile": 11
+        },
+        {
+          "en": "last week",
+          "fa": "هفتهٔ پیش",
+          "tile": 12
+        },
+        {
+          "en": "journey",
+          "fa": "سفر",
+          "tile": 13
+        },
+        {
+          "en": "accident",
+          "fa": "تصادف",
+          "tile": 14
+        },
+        {
+          "en": "have a whale of a time",
+          "fa": "خیلی خوش گذشتن",
+          "tile": 15
+        },
+        {
+          "en": "serious problem",
+          "fa": "مشکل جدی",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تماس و پاسخ",
+      "subtitle": "با چند بار و پاسخ ندادن جمله بساز.",
+      "cards": [
+        {
+          "en": "called you last night",
+          "fa": "دیشب به تو زنگ زدم",
+          "tile": 17
+        },
+        {
+          "en": "didn’t answer me",
+          "fa": "جوابم را نداد",
+          "tile": 18
+        },
+        {
+          "en": "spoke with him ten times",
+          "fa": "ده بار با او حرف زدم",
+          "tile": 5
+        },
+        {
+          "en": "told her everything",
+          "fa": "همه‌چیز را به او گفتم",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · حال",
+      "subtitle": "have got و have در گذشته را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "حال",
+          "left": {
+            "en": "I have got some problems.",
+            "fa": "مشکل دارم.",
+            "tile": 16
+          },
+          "right": {
+            "en": "Have you got any problems?",
+            "fa": "مشکلی داری؟",
+            "tile": 16
+          },
+          "rule": "have got در حال."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · گذشته",
+      "subtitle": "have got و have در گذشته را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "گذشته",
+          "left": {
+            "en": "I had some problems.",
+            "fa": "مشکل داشتم.",
+            "tile": 16
+          },
+          "right": {
+            "en": "Did you have any problems?",
+            "fa": "مشکلی داشتی؟",
+            "tile": 16
+          },
+          "rule": "had در خبری؛ did + have در سؤال."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پاسخ منفی",
+      "subtitle": "have got و have در گذشته را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "پاسخ منفی",
+          "left": {
+            "en": "I didn’t have any problems.",
+            "fa": "مشکلی نداشتم.",
+            "tile": 16
+          },
+          "right": {
+            "en": "He didn’t answer me.",
+            "fa": "او جوابم را نداد.",
+            "tile": 18
+          },
+          "rule": "didn’t + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمانی و تماس",
+      "subtitle": "بپرس به کسی خوش گذشته و چه کسی همراهش بوده.",
+      "cards": [
+        {
+          "en": "Did you have a good time last night?",
+          "fa": "دیشب بهت خوش گذشت؟",
+          "tile": 15
+        },
+        {
+          "en": "Who were you with?",
+          "fa": "با چه کسی بودی؟",
+          "tile": 2
+        },
+        {
+          "en": "I called you.",
+          "fa": "به تو زنگ زدم.",
+          "tile": 17
+        },
+        {
+          "en": "I spoke with my father.",
+          "fa": "با پدرم صحبت کردم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مشکل سفر و کار",
+      "subtitle": "مشکلات را با جزئیات و تضاد تعریف کن.",
+      "cards": [
+        {
+          "en": "What kind of problems did you have on your journey?",
+          "fa": "در سفر چه نوع مشکلی داشتی؟",
+          "tile": 13
+        },
+        {
+          "en": "I didn’t have serious problems.",
+          "fa": "مشکل جدی نداشتم.",
+          "tile": 16
+        },
+        {
+          "en": "I had some problems with my boss.",
+          "fa": "با رئیسم چند مشکل داشتم.",
+          "tile": 16
+        },
+        {
+          "en": "I had a whale of a time last night.",
+          "fa": "دیشب خیلی خوش گذشت.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · روایت گذشته",
+      "formulas": [
+        [
+          {
+            "text": "Did ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " had / didn’t have [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " with?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[number]",
+            "tone": "variable"
+          },
+          {
+            "text": " times [last week].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "did",
+        "had",
+        "spoke",
+        "told",
+        "answered",
+        "last night"
+      ],
+      "exercises": [
+        {
+          "prompt": "Did you ___ with your father?",
+          "answer": "speak",
+          "fa": "با پدرت صحبت کردی؟"
+        },
+        {
+          "prompt": "I ___ some problems.",
+          "answer": "had",
+          "fa": "چند مشکل داشتم."
+        },
+        {
+          "prompt": "He didn’t ___ me.",
+          "answer": "answer",
+          "fa": "او جوابم را نداد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دیشب با چه کسی بودی؟",
+          "answer": "Who were you with last night?"
+        },
+        {
+          "fa": "با رئیسم چند مشکل داشتم.",
+          "answer": "I had some problems with my boss."
+        },
+        {
+          "fa": "ده بار با او صحبت کردم.",
+          "answer": "I spoke with him ten times."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "معلمم از من نپرسید.",
+          "answer": "My teacher didn’t ask me."
+        },
+        {
+          "fa": "به تو زنگ زدم، اما جواب ندادی.",
+          "answer": "I called you, but you didn’t answer."
+        },
+        {
+          "fa": "دیشب خیلی خوش گذشت.",
+          "answer": "I had a whale of a time last night."
+        }
+      ]
+    }
+  ]
+}
