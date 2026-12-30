@@ -1,0 +1,655 @@
+{
+  "lessonId": 65,
+  "title": "حال کامل · همین الان و هشدار",
+  "atlas": {
+    "path": "/infographics/65-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای هشدار، کوتاه و مستقیم بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Watch out! / Mind ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the step]",
+          "tone": "variable"
+        },
+        {
+          "text": "!",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مواظب باش! / حواست به ... باشد!",
+      "use": "برای توجه فوری، فعل امری را بدون فاعل به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Watch out! There is a bus coming.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مواظب باش! اتوبوس دارد می‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Watch your head.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مواظب سرت باش."
+        },
+        {
+          "parts": [
+            {
+              "text": "Mind the step.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مواظب پله باش."
+        }
+      ],
+      "swap": "Watch out + جزئیات خطر؛ Mind + چیز خطرناک.",
+      "mistake": {
+        "wrong": "You watch out the bus!",
+        "right": "Watch out, there’s a bus coming!",
+        "note": "برای هشدار از شکل امری استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری که همین الان انجام شده بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has just ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همین الان ... کرده‌ام.",
+      "use": "just پیش از قسمت سوم است؛ اتفاق تازه و نزدیک به زمان حال.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have just painted the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان در را رنگ کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has just arrived.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همین الان رسیده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have just taken this photo.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان این عکس را گرفته‌ام."
+        }
+      ],
+      "swap": "have/has + just + قسمت سوم",
+      "mistake": {
+        "wrong": "I have painted just the door.",
+        "right": "I have just painted the door.",
+        "note": "just را پس از have/has قرار بده."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو هنوز کاری را انجام نداده‌ای",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " haven’t / hasn’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نکرده‌ام / هنوز ... نکرده است.",
+      "use": "منفی حال کامل: haven’t یا hasn’t + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t touched anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به چیزی دست نزده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father hasn’t come back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم برنگشته است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شام نخورده‌ام."
+        }
+      ],
+      "swap": "haven’t با I/you/we/they؛ hasn’t با he/she/it.",
+      "mistake": {
+        "wrong": "I haven’t touch anything.",
+        "right": "I haven’t touched anything.",
+        "note": "بعد از haven’t شکل سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با hasn’t / haven’t سؤال منفی بساز",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Haven’t / Hasn’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مگر ... نکرده‌ای؟ / ... برنگشته؟",
+      "use": "سؤال منفی حال کامل اغلب تعجب یا انتظار را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Haven’t you eaten dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مگر شام نخورده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Hasn’t your father come back?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت برنگشته؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Haven’t you touched my camera?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به دوربینم دست نزده‌ای؟"
+        }
+      ],
+      "swap": "Haven’t/hasn’t + subject + past participle.",
+      "mistake": {
+        "wrong": "Didn’t you have eaten?",
+        "right": "Haven’t you eaten?",
+        "note": "حال کامل از have/has استفاده می‌کند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان مشخص گذشته را با did بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[touch]",
+          "tone": "variable"
+        },
+        {
+          "text": " it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[last night]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب ... کردی؟",
+      "use": "وقتی زمان گذشته مشخص است، از did و شکل سادهٔ فعل استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you touch my money last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب به پولم دست زدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you paint the door yesterday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز در را رنگ کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did your father arrive last week?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت هفتهٔ پیش رسید؟"
+        }
+      ],
+      "swap": "did + فاعل + شکل سادهٔ فعل",
+      "mistake": {
+        "wrong": "Did you touched it last night?",
+        "right": "Did you touch it last night?",
+        "note": "پس از did فعل ساده بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "هشدارهای روزمره",
+      "subtitle": "عبارت‌های کوتاه برای توجه به خطر.",
+      "cards": [
+        {
+          "en": "watch out",
+          "fa": "مواظب باش",
+          "tile": 0
+        },
+        {
+          "en": "a bus is coming",
+          "fa": "اتوبوس دارد می‌آید",
+          "tile": 1
+        },
+        {
+          "en": "watch your finger",
+          "fa": "مواظب انگشتت باش",
+          "tile": 2
+        },
+        {
+          "en": "watch your leg",
+          "fa": "مواظب پایت باش",
+          "tile": 3
+        },
+        {
+          "en": "watch your head",
+          "fa": "مواظب سرت باش",
+          "tile": 4
+        },
+        {
+          "en": "mind the door",
+          "fa": "مواظب در باش",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهایی که تازه شده‌اند",
+      "subtitle": "کنش‌ها و تغییرهای همین اواخر.",
+      "cards": [
+        {
+          "en": "paint the wall",
+          "fa": "دیوار را رنگ کردن",
+          "tile": 7
+        },
+        {
+          "en": "take a photo",
+          "fa": "عکس گرفتن",
+          "tile": 13
+        },
+        {
+          "en": "apply for immigration",
+          "fa": "درخواست مهاجرت دادن",
+          "tile": 15
+        },
+        {
+          "en": "give up smoking",
+          "fa": "سیگار را ترک کردن",
+          "tile": 17
+        },
+        {
+          "en": "repair the car",
+          "fa": "ماشین را تعمیر کردن",
+          "tile": 20
+        },
+        {
+          "en": "have a baby",
+          "fa": "بچه‌دار شدن",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "همین الان انجام شده",
+      "subtitle": "just را پیش از قسمت سوم به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "has just arrived",
+          "fa": "همین الان رسیده",
+          "tile": 1
+        },
+        {
+          "en": "have just eaten",
+          "fa": "همین الان خورده‌ام",
+          "tile": 12
+        },
+        {
+          "en": "has just resigned",
+          "fa": "همین الان استعفا داده",
+          "tile": 19
+        },
+        {
+          "en": "have just repaired it",
+          "fa": "همین الان تعمیرش کرده‌ام",
+          "tile": 20
+        },
+        {
+          "en": "has just passed away",
+          "fa": "همین الان فوت کرده",
+          "tile": 16
+        },
+        {
+          "en": "have just married",
+          "fa": "همین الان ازدواج کرده‌ام",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "سه شکل برای کار و نتیجه",
+      "subtitle": "just برای خبر تازه؛ منفی و سؤال منفی برای واکنش.",
+      "comparisons": [
+        {
+          "title": "نتیجهٔ تازه",
+          "left": {
+            "en": "I have just painted the wall.",
+            "fa": "همین الان دیوار را رنگ کرده‌ام.",
+            "tile": 7
+          },
+          "right": {
+            "en": "He has just arrived.",
+            "fa": "او همین الان رسیده.",
+            "tile": 1
+          },
+          "rule": "have/has + just + past participle"
+        },
+        {
+          "title": "منفی یا پرسش منفی",
+          "left": {
+            "en": "I haven’t touched anything.",
+            "fa": "به چیزی دست نزده‌ام.",
+            "tile": 25
+          },
+          "right": {
+            "en": "Haven’t you eaten?",
+            "fa": "مگر چیزی نخورده‌ای؟",
+            "tile": 12
+          },
+          "rule": "haven’t/hasn’t + past participle"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در راه اتوبوس",
+      "subtitle": "هشدارها را با کارهای تازهٔ انجام‌شده همراه کن.",
+      "cards": [
+        {
+          "en": "Watch out, there is a bus coming.",
+          "fa": "مواظب باش، اتوبوس دارد می‌آید.",
+          "tile": 1
+        },
+        {
+          "en": "Watch your head.",
+          "fa": "مواظب سرت باش.",
+          "tile": 4
+        },
+        {
+          "en": "I have just taken this photo.",
+          "fa": "همین الان این عکس را گرفته‌ام.",
+          "tile": 13
+        },
+        {
+          "en": "I have just arrived.",
+          "fa": "همین الان رسیده‌ام.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ماشین را تعمیر کرده‌ای؟",
+      "subtitle": "پاسخ مثبت و منفی را با حال کامل بگو.",
+      "cards": [
+        {
+          "en": "Why is your car out of service?",
+          "fa": "چرا ماشینت خراب است؟",
+          "tile": 21
+        },
+        {
+          "en": "You have just repaired it.",
+          "fa": "همین الان تعمیرش کرده‌ای.",
+          "tile": 20
+        },
+        {
+          "en": "I haven’t touched anything.",
+          "fa": "به چیزی دست نزده‌ام.",
+          "tile": 25
+        },
+        {
+          "en": "Haven’t you touched my camera?",
+          "fa": "به دوربینم دست نزده‌ای؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · just و پرسش منفی",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has just ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " haven’t / hasn’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Haven’t / Hasn’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "just",
+        "painted",
+        "arrived",
+        "touched",
+        "eaten",
+        "repaired"
+      ],
+      "exercises": [
+        {
+          "prompt": "He has ___ arrived.",
+          "answer": "just",
+          "fa": "او همین الان رسیده است."
+        },
+        {
+          "prompt": "I haven’t ___ anything.",
+          "answer": "touched",
+          "fa": "به چیزی دست نزده‌ام."
+        },
+        {
+          "prompt": "___ you eaten dinner?",
+          "answer": "Haven’t",
+          "fa": "مگر شام نخورده‌ای؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مواظب باش، اتوبوس دارد می‌آید.",
+          "answer": "Watch out, there is a bus coming."
+        },
+        {
+          "fa": "همین الان شام خورده‌ام.",
+          "answer": "I have just eaten dinner."
+        },
+        {
+          "fa": "به چیزی دست نزده‌ام.",
+          "answer": "I haven’t touched anything."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مگر شام نخورده‌ای؟",
+          "answer": "Haven’t you eaten dinner?"
+        },
+        {
+          "fa": "دیشب به پولم دست زدی؟",
+          "answer": "Did you touch my money last night?"
+        },
+        {
+          "fa": "ماشینت را همین الان تعمیر کرده‌ای.",
+          "answer": "You have just repaired your car."
+        }
+      ]
+    }
+  ]
+}
