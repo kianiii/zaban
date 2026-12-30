@@ -1,0 +1,1001 @@
+{
+  "lessonId": 23,
+  "title": "مالکیت · خانواده، کار و ارتباط‌ها",
+  "atlas": {
+    "path": "/infographics/23-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "چیزها و برنامه‌ها را با have got بگو",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[I / you / we]",
+          "tone": "variable"
+        },
+        {
+          "text": " have got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارم / داریم.",
+      "use": "have got برای داشتن وسیله، برنامه یا چیزهای دیگر است. در انگلیسی بریتانیایی محاوره‌ای بسیار رایج است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got a car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماشین دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got a meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We have got a question.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سؤالی داریم."
+        }
+      ],
+      "swap": "با I/you/we/they از have got استفاده کن.",
+      "mistake": {
+        "wrong": "I has got a car.",
+        "right": "I have got a car.",
+        "note": "I با have می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با has got دربارهٔ he/she بگو",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "[He / She]",
+          "tone": "variable"
+        },
+        {
+          "text": " has got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد.",
+      "use": "برای سوم‌شخص مفرد، has got به کار ببر؛ اسم بعد از آن می‌تواند مفرد یا جمع باشد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My sister has got a husband.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواهرم شوهر دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother has got an email.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم ایمیل دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother has got two children.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم دو فرزند دارد."
+        }
+      ],
+      "swap": "با he/she/it و نام یک نفر از has got استفاده کن.",
+      "mistake": {
+        "wrong": "My sister have got a husband.",
+        "right": "My sister has got a husband.",
+        "note": "my sister سوم‌شخص مفرد است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از داشتن چیزی سؤال کن",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " got [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... دارد؟",
+      "use": "در پرسش، have/has پیش از فاعل می‌آید. پاسخ کوتاه: Yes, I have. / No, she hasn’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got a passport?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گذرنامه داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got any children?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فرزند داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your brother got a house?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت خانه دارد؟"
+        }
+      ],
+      "swap": "Have با I/you/we/they؛ Has با he/she/it.",
+      "mistake": {
+        "wrong": "Do you have got a passport?",
+        "right": "Have you got a passport? / Do you have a passport?",
+        "note": "دو الگو: have got یا do have؛ آن‌ها را ترکیب نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از نداشتن چیزی بگو",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[I / you]",
+          "tone": "variable"
+        },
+        {
+          "text": " haven’t got [something]. / [He / she] hasn’t got [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... ندارم / ندارد.",
+      "use": "منفی have got: haven’t got؛ has got: hasn’t got. با هر کدام، مفعول را مشخص کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got a visa.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ویزا ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother hasn’t got a car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم ماشین ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother hasn’t got any children.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم فرزندی ندارد."
+        }
+      ],
+      "swap": "برای جمع/you از haven’t؛ برای he/she از hasn’t.",
+      "mistake": {
+        "wrong": "My mother haven’t got a car.",
+        "right": "My mother hasn’t got a car.",
+        "note": "با فاعل سوم‌شخص مفرد از hasn’t استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از تعداد و نوع بپرس",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "How many / What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has / have]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] got?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چند تا / چه چیزی ... دارد؟",
+      "use": "How many با اسم جمع و What برای پرسیدن نوع یا چیز استفاده می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many children have you got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند فرزند داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many sisters has your colleague got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همکارت چند خواهر دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What has your sister got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواهرت چه چیزی دارد؟"
+        }
+      ],
+      "swap": "What/How many + have/has + فاعل + got.",
+      "mistake": {
+        "wrong": "How many children you have got?",
+        "right": "How many children have you got?",
+        "note": "در سؤال، have/has پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "any با اسم جمع در سؤال",
+      "tile": 25,
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " got any [plural noun]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ...‌هایی دارد؟",
+      "use": "any در سؤال با اسم جمع می‌آید. برای مفرد، a/an یا اسم مفرد بگذار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got any brothers?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادر داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your wife got any sisters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسرت خواهر دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got any friends in Iran?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در ایران دوستی داری؟"
+        }
+      ],
+      "swap": "با he/she از Has؛ با you/I از Have.",
+      "mistake": {
+        "wrong": "Has your brother got any child?",
+        "right": "Has your brother got any children?",
+        "note": "پس از any برای این معنی، اسم جمع children می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از قوم‌وخویش یا آشناها بپرس",
+      "tile": 27,
+      "formula": [
+        {
+          "text": "Have you got any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[relatives / contacts]",
+          "tone": "variable"
+        },
+        {
+          "text": " in [place]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در ... قوم‌وخویش / آشنا داری؟",
+      "use": "relative شمارش‌پذیر است؛ kin بیشتر به صورت جمع/گروهی یا غیرقابل‌شمارش می‌آید. professional contacts یعنی آشنایان کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got any relatives in Paris?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در پاریس فامیلی داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your father got any friends in Iran?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت در ایران دوستی دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got any contacts in your company?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در شرکت آشنای کاری داری؟"
+        }
+      ],
+      "swap": "برای فامیل، relatives روشن‌تر از kins است.",
+      "mistake": {
+        "wrong": "Have you got any kins in London?",
+        "right": "Have you got any relatives in London?",
+        "note": "kin معمولاً این‌طور جمع بسته نمی‌شود؛ relatives طبیعی‌تر است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چیزها را در مکالمه مطرح کن",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "[I’ve got]",
+          "tone": "variable"
+        },
+        {
+          "text": " [a question / a problem].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک سؤال / مسئله دارم.",
+      "use": "have got را برای مطرح کردن سؤال، مشکل یا برنامه هم می‌توان به کار برد. پس از آن اسم مناسب بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve got a question. Can I ask you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک سؤال دارم. می‌توانم بپرسم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got any questions?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سؤالی داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your father got any problems here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت اینجا مشکلی دارد؟"
+        }
+      ],
+      "swap": "I’ve got مخفف I have got است.",
+      "mistake": {
+        "wrong": "I have got a question, shall I ask you?",
+        "right": "I’ve got a question. Can I ask you?",
+        "note": "Can I ask you? برای اجازه خواستن طبیعی است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه، وسیله و برنامه",
+      "subtitle": "have got فقط برای مالکیت وسیله نیست؛ قرار و برنامه هم می‌آید.",
+      "cards": [
+        {
+          "en": "car",
+          "fa": "ماشین",
+          "tile": 0
+        },
+        {
+          "en": "house",
+          "fa": "خانه",
+          "tile": 1
+        },
+        {
+          "en": "villa",
+          "fa": "ویلا",
+          "tile": 2
+        },
+        {
+          "en": "meeting",
+          "fa": "جلسه",
+          "tile": 7
+        },
+        {
+          "en": "class",
+          "fa": "کلاس",
+          "tile": 8
+        },
+        {
+          "en": "job",
+          "fa": "شغل",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "خانواده و رابطهٔ سببی",
+      "subtitle": "در جمع in-law، بخش نخست جمع می‌شود: brothers-in-law, sisters-in-law.",
+      "cards": [
+        {
+          "en": "wife → wives",
+          "fa": "زن / همسر → همسران",
+          "tile": 6
+        },
+        {
+          "en": "husband",
+          "fa": "شوهر",
+          "tile": 5
+        },
+        {
+          "en": "brother-in-law",
+          "fa": "برادر همسر",
+          "tile": 9
+        },
+        {
+          "en": "sister-in-law",
+          "fa": "خواهر همسر",
+          "tile": 10
+        },
+        {
+          "en": "children",
+          "fa": "فرزندان",
+          "tile": 3
+        },
+        {
+          "en": "fiancée",
+          "fa": "نامزد زن",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مدرک، شماره و پیام",
+      "subtitle": "چیزهایی که ممکن است همراه داشته باشی یا به خاطر بسپاری.",
+      "cards": [
+        {
+          "en": "passport",
+          "fa": "گذرنامه",
+          "tile": 14
+        },
+        {
+          "en": "visa",
+          "fa": "ویزا",
+          "tile": 15
+        },
+        {
+          "en": "access card",
+          "fa": "کارت ورود",
+          "tile": 16
+        },
+        {
+          "en": "email",
+          "fa": "ایمیل",
+          "tile": 17
+        },
+        {
+          "en": "telephone number",
+          "fa": "شماره تلفن",
+          "tile": 18
+        },
+        {
+          "en": "your number",
+          "fa": "شمارهٔ تو",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دوستان، فامیل و ارتباط کاری",
+      "subtitle": "برای محل، از in و برای ارتباط کاری از contacts استفاده کن.",
+      "cards": [
+        {
+          "en": "friends in Paris",
+          "fa": "دوستان در پاریس",
+          "tile": 28
+        },
+        {
+          "en": "relatives in Iran",
+          "fa": "فامیل در ایران",
+          "tile": 27
+        },
+        {
+          "en": "contacts in your company",
+          "fa": "آشنایان کاری در شرکت",
+          "tile": 29
+        },
+        {
+          "en": "questions",
+          "fa": "سؤال‌ها",
+          "tile": 11
+        },
+        {
+          "en": "problems",
+          "fa": "مشکلات",
+          "tile": 12
+        },
+        {
+          "en": "film",
+          "fa": "فیلم",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اسم مفرد",
+      "subtitle": "a و any را با شمارش‌پذیری اسم هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "مفرد",
+          "left": {
+            "en": "a passport",
+            "fa": "یک گذرنامه",
+            "tile": 14
+          },
+          "right": {
+            "en": "a visa",
+            "fa": "یک ویزا",
+            "tile": 15
+          },
+          "rule": "اسم مفرد: a/an."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · جمع در سؤال",
+      "subtitle": "a و any را با شمارش‌پذیری اسم هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "جمع در سؤال",
+          "left": {
+            "en": "any children",
+            "fa": "هیچ / چند فرزند",
+            "tile": 3
+          },
+          "right": {
+            "en": "any sisters",
+            "fa": "هیچ / چند خواهر",
+            "tile": 10
+          },
+          "rule": "اسم جمع در پرسش: any + plural."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · شمارش‌پذیر و ناشمارش‌پذیر",
+      "subtitle": "a و any را با شمارش‌پذیری اسم هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "شمارش‌پذیری",
+          "left": {
+            "en": "an email",
+            "fa": "یک ایمیل",
+            "tile": 17
+          },
+          "right": {
+            "en": "some information",
+            "fa": "مقداری اطلاعات",
+            "tile": 11
+          },
+          "rule": "email قابل‌شمارش؛ information غیرقابل‌شمارش."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامه‌ها و خواسته‌ها",
+      "subtitle": "have got را با قرار و برنامهٔ روزانه تمرین کن.",
+      "cards": [
+        {
+          "en": "I have got a meeting.",
+          "fa": "جلسه دارم.",
+          "tile": 7
+        },
+        {
+          "en": "I have got a class.",
+          "fa": "کلاس دارم.",
+          "tile": 8
+        },
+        {
+          "en": "I have got a question.",
+          "fa": "یک سؤال دارم.",
+          "tile": 11
+        },
+        {
+          "en": "I have got some problems.",
+          "fa": "چند مشکل دارم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خانواده و خانه",
+      "subtitle": "فاعل را عوض کن و have یا has را درست انتخاب کن.",
+      "cards": [
+        {
+          "en": "My sister has got a husband.",
+          "fa": "خواهرم شوهر دارد.",
+          "tile": 10
+        },
+        {
+          "en": "My brother has got a wife.",
+          "fa": "برادرم همسر دارد.",
+          "tile": 9
+        },
+        {
+          "en": "My children have got a villa.",
+          "fa": "فرزندانم ویلا دارند.",
+          "tile": 2
+        },
+        {
+          "en": "My mother has got an email.",
+          "fa": "مادرم ایمیل دارد.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سؤال دربارهٔ پاسپورت و ویزا",
+      "subtitle": "با Have you got یا Has he got سؤال بساز.",
+      "cards": [
+        {
+          "en": "Have you got a passport?",
+          "fa": "گذرنامه داری؟",
+          "tile": 14
+        },
+        {
+          "en": "Have you got a visa?",
+          "fa": "ویزا داری؟",
+          "tile": 15
+        },
+        {
+          "en": "Has your brother got a visa?",
+          "fa": "برادرت ویزا دارد؟",
+          "tile": 15
+        },
+        {
+          "en": "Have you got my number?",
+          "fa": "شماره‌ام را داری؟",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دوست و فامیل در جاهای مختلف",
+      "subtitle": "با any و اسم جمع دربارهٔ ارتباط‌ها سؤال کن.",
+      "cards": [
+        {
+          "en": "Have you got any relatives in Paris?",
+          "fa": "در پاریس فامیلی داری؟",
+          "tile": 28
+        },
+        {
+          "en": "Has your father got any friends in Dubai?",
+          "fa": "پدرت در دبی دوستی دارد؟",
+          "tile": 27
+        },
+        {
+          "en": "Have you got any contacts in your company?",
+          "fa": "در شرکت آشنایی داری؟",
+          "tile": 29
+        },
+        {
+          "en": "Has your daughter got any friends in Dubai?",
+          "fa": "دخترت در دبی دوستی دارد؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سؤال یا مشکل؟",
+      "subtitle": "هر سؤال را با پاسخ متناسب و یک جملهٔ آرامش‌بخش ادامه بده.",
+      "cards": [
+        {
+          "en": "Have you got any questions?",
+          "fa": "سؤالی داری؟",
+          "tile": 11
+        },
+        {
+          "en": "Have you got any problems?",
+          "fa": "مشکلی داری؟",
+          "tile": 12
+        },
+        {
+          "en": "Don’t worry; I’ve got some contacts here.",
+          "fa": "نگران نباش؛ اینجا چند آشنا دارم.",
+          "tile": 29
+        },
+        {
+          "en": "I’ve got a question. Can I ask you?",
+          "fa": "یک سؤال دارم؛ می‌توانم بپرسم؟",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن تعداد اعضای خانواده",
+      "subtitle": "How many را با اسم جمع بیاور.",
+      "cards": [
+        {
+          "en": "How many children have you got?",
+          "fa": "چند فرزند داری؟",
+          "tile": 3
+        },
+        {
+          "en": "How many children has your brother got?",
+          "fa": "برادرت چند فرزند دارد؟",
+          "tile": 9
+        },
+        {
+          "en": "How many brothers have you got?",
+          "fa": "چند برادر داری؟",
+          "tile": 9
+        },
+        {
+          "en": "How many sisters has your fiancée got?",
+          "fa": "نامزدت چند خواهر دارد؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سؤال‌های What دربارهٔ مالکیت",
+      "subtitle": "What have/has … got? با وارونه شدن فعل ساخته می‌شود.",
+      "cards": [
+        {
+          "en": "What have you got?",
+          "fa": "چه چیزی داری؟",
+          "tile": 11
+        },
+        {
+          "en": "What has your sister got?",
+          "fa": "خواهرت چه چیزی دارد؟",
+          "tile": 10
+        },
+        {
+          "en": "What has your brother got?",
+          "fa": "برادرت چه چیزی دارد؟",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های ناقص را کامل کن",
+      "subtitle": "Where، why، when و how به متمم نیاز دارند؛ این شکل‌ها طبیعی‌اند.",
+      "cards": [
+        {
+          "en": "Where have you got it from?",
+          "fa": "آن را از کجا آورده‌ای؟",
+          "tile": 11
+        },
+        {
+          "en": "Why have you got a passport?",
+          "fa": "چرا گذرنامه گرفته‌ای؟",
+          "tile": 14
+        },
+        {
+          "en": "When have you got time?",
+          "fa": "کی وقت داری؟",
+          "tile": 7
+        },
+        {
+          "en": "How have you got here?",
+          "fa": "چطور به اینجا رسیده‌ای؟",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · have/has got",
+      "formulas": [
+        [
+          {
+            "text": "[I / you / we / they]",
+            "tone": "variable"
+          },
+          {
+            "text": " have got [thing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[He / she / it]",
+            "tone": "variable"
+          },
+          {
+            "text": " has got [thing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have / Has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " got [thing]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " haven’t / hasn’t got [thing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How many ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has [subject] got?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "wife → wives",
+        "brother-in-law",
+        "sister-in-law",
+        "passport",
+        "visa",
+        "access card",
+        "relative",
+        "contact",
+        "question",
+        "problem"
+      ],
+      "exercises": [
+        {
+          "prompt": "My sister ___ got two children.",
+          "answer": "has",
+          "fa": "خواهرم دو فرزند دارد."
+        },
+        {
+          "prompt": "Have you got ___ friends in Iran?",
+          "answer": "any",
+          "fa": "در ایران دوستی داری؟"
+        },
+        {
+          "prompt": "How many brothers ___ you got?",
+          "answer": "have",
+          "fa": "چند برادر داری؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ماشین دارم.",
+          "answer": "I have got a car."
+        },
+        {
+          "fa": "مادرم ایمیل دارد.",
+          "answer": "My mother has got an email."
+        },
+        {
+          "fa": "چند فرزند داری؟",
+          "answer": "How many children have you got?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در پاریس فامیلی داری؟",
+          "answer": "Have you got any relatives in Paris?"
+        },
+        {
+          "fa": "برادرم شماره‌ات را دارد.",
+          "answer": "My brother has got your number."
+        },
+        {
+          "fa": "یک سؤال دارم؛ می‌توانم بپرسم؟",
+          "answer": "I’ve got a question. Can I ask you?"
+        }
+      ]
+    }
+  ]
+}
