@@ -8,3 +8,4 @@
 | ۲ | خبر گرفتن | [پیش‌نمایش](previews/overview-2.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-2.png) |
 | ۳ | اهل کجا هستی؟ و ملیت | [پیش‌نمایش](previews/overview-3.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-3.png) |
 | ۴ | آشنایی، تعطیلات و مرخصی کاری | [پیش‌نمایش](previews/overview-4.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-4.png) |
+| ۵ | مشخصات فردی و تحصیلات | [پیش‌نمایش](previews/overview-5.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-5.png) |

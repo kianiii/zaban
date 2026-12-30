@@ -1,0 +1,1089 @@
+{
+  "lessonId": 5,
+  "title": "Identification · مشخصات فردی",
+  "atlas": {
+    "path": "/infographics/5-atlas.webp",
+    "columns": 6,
+    "rows": 7
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "صبح، بعدازظهر و شب سلام کن",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "Good ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[morning / afternoon / evening].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "صبح بخیر / بعدازظهر بخیر / عصر بخیر.",
+      "use": "Good morning تا پیش از ظهر، Good afternoon بعدازظهر و Good evening هنگام دیدار در عصر گفته می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Good ",
+              "tone": "fixed"
+            },
+            {
+              "text": "morning.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "صبح بخیر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Good ",
+              "tone": "fixed"
+            },
+            {
+              "text": "afternoon.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بعدازظهر بخیر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Good ",
+              "tone": "fixed"
+            },
+            {
+              "text": "evening.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "عصر بخیر."
+        }
+      ],
+      "swap": "بخش زمان را عوض کن؛ برای خداحافظی شبانه Good night رایج است.",
+      "mistake": {
+        "wrong": "Good night! (as a greeting)",
+        "right": "Good evening!",
+        "note": "برای سلام هنگام دیدار از Good evening استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اسم کامل یا نام خانوادگی را بپرس",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "What is your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[name]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "اسم ... شما چیست؟",
+      "use": "What is your...? برای پرسیدن مشخصات به کار می‌رود. What’s شکل کوتاه و رایج گفتاری است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "name?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اسمت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "forename?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اسم کوچکت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "surname?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نام خانوادگی‌ات چیست؟"
+        }
+      ],
+      "swap": "name اسم کامل است؛ forename اسم شخصی و surname نام خانوادگی است.",
+      "mistake": {
+        "wrong": "What your surname is?",
+        "right": "What is your surname?",
+        "note": "در پرسش مستقیم، is پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شماره، نشانی یا شغل را بپرس",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "What is your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[telephone number / address / job]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "شماره / نشانی / شغل ... چیست؟",
+      "use": "جای اسم مشخصات را عوض کن؛ پاسخ می‌تواند با My ... is شروع شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "telephone number?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شماره تلفنت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "address?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نشانی‌ات چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "job?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شغلت چیست؟"
+        }
+      ],
+      "swap": "telephone number برای شماره تماس و address برای نشانی است.",
+      "mistake": {
+        "wrong": "What is you address?",
+        "right": "What is your address?",
+        "note": "your صفت ملکی پیش از اسم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حرفه، ملیت و مدرک را بپرس",
+      "tile": 10,
+      "formula": [
+        {
+          "text": "What is your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[profession / nationality / qualification]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "حرفه / ملیت / مدرک تحصیلی‌ات چیست؟",
+      "use": "qualification دربارهٔ مدرک یا تحصیلات است؛ profession نوع تخصص یا حرفه را می‌پرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "profession?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "حرفه‌ات چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "nationality?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "ملیتت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "qualification?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مدرک تحصیلی‌ات چیست؟"
+        }
+      ],
+      "swap": "یکی از سه اسم را انتخاب کن؛ پاسخ هرکدام ساختار متفاوتی دارد.",
+      "mistake": {
+        "wrong": "What is your qualify?",
+        "right": "What is your qualification?",
+        "note": "qualification اسم است؛ qualify فعل «واجد شرایط بودن» است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اطلاعات تماس را پاسخ بده",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "My [detail] is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[information].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "... من ... است.",
+      "use": "برای شماره یا نشانی، My به معنی مال من پیش از اسم مشخصات می‌آید. ترتیب نشانی در این نمونه از جزئیات کوچک‌تر به شهر و کشور می‌رود؛ اطلاعات کاملاً ساختگی‌اند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My telephone number is ",
+              "tone": "fixed"
+            },
+            {
+              "text": "555-0142.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شماره تلفنم ۵۵۵-۰۱۴۲ است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My address is ",
+              "tone": "fixed"
+            },
+            {
+              "text": "12 Cedar Street, Tehran, Iran.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نشانی من خیابان سیدر ۱۲، تهران، ایران است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My nickname is ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Sam.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اسم مستعارم سم است."
+        }
+      ],
+      "swap": "بعد از My نوع مشخصات و پس از is پاسخ آن را قرار بده. مثال شماره تمرینی است.",
+      "mistake": {
+        "wrong": "My address are ...",
+        "right": "My address is ...",
+        "note": "address مفرد است و is می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ملیتت را معرفی کن",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "I am ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nationality].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من ... هستم.",
+      "use": "برای معرفی ملیت از I am یا کوتاه‌شدهٔ I’m استفاده کن. نام ملیت با حرف بزرگ نوشته می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Iranian.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من ایرانی هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m ",
+              "tone": "fixed"
+            },
+            {
+              "text": "English.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من انگلیسی هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Dutch.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هلندی هستم."
+        }
+      ],
+      "swap": "صفت ملیت را پس از am بگذار؛ برای کشور بگو I am from Iran.",
+      "mistake": {
+        "wrong": "I am from Iranian.",
+        "right": "I am Iranian.",
+        "note": "Iranian ملیت است؛ Iran نام کشور است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدرک تحصیلی و رشته را بگو",
+      "tile": 12,
+      "formula": [
+        {
+          "text": "I have a ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[degree] in [subject].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "مدرک ... در رشتهٔ ... دارم.",
+      "use": "برای مدرک از have استفاده کن؛ degree نام مدرک و in پس از آن رشته را معرفی می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have a bachelor’s degree in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "art.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "لیسانس هنر دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have a master’s degree in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "physics.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "فوق‌لیسانس فیزیک دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have an associate degree in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "math.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مدرک کاردانی ریاضی دارم."
+        }
+      ],
+      "swap": "نوع مدرک و رشته را عوض کن؛ a/an با صدای آغازین واژه هماهنگ می‌شود.",
+      "mistake": {
+        "wrong": "I am bachelor’s in art.",
+        "right": "I have a bachelor’s degree in art.",
+        "note": "برای داشتن مدرک از have a degree استفاده می‌کنیم."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ تاریخ و مکان تولد بپرس",
+      "tile": 19,
+      "formula": [
+        {
+          "text": "What is your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[date / place] of birth?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "تاریخ / محل تولدت چیست؟",
+      "use": "Date of birth یعنی تاریخ تولد؛ در مکالمه برای محل تولد Where were you born? طبیعی‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "date of birth?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "تاریخ تولدت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "place of birth?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "محل تولدت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where were you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "born?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "کجا به دنیا آمدی؟"
+        }
+      ],
+      "swap": "date of birth را برای تاریخ و Where were you born را برای مکان به کار ببر.",
+      "mistake": {
+        "wrong": "Where are you born?",
+        "right": "Where were you born?",
+        "note": "برای رویداد تولد از گذشتهٔ were استفاده می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سال یا شهر تولد را بگو",
+      "tile": 20,
+      "formula": [
+        {
+          "text": "I was born in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[year / place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من در سال / شهر ... به دنیا آمدم.",
+      "use": "born شکل سوم فعل bear است؛ برای محل و سال تولد از was born in استفاده می‌کنیم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was born in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "1354 (Solar Hijri).",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من سال ۱۳۵۴ خورشیدی به دنیا آمدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was born in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Shiraz.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من در شیراز به دنیا آمدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was born in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Tehran.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من در تهران به دنیا آمدم."
+        }
+      ],
+      "swap": "پس از in سال یا نام شهر را قرار بده.",
+      "mistake": {
+        "wrong": "I am born in Shiraz.",
+        "right": "I was born in Shiraz.",
+        "note": "تولد اتفاقی در گذشته است؛ was born به کار می‌رود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نام و هویت",
+      "subtitle": "نام کامل، اسم شخصی و نام خانوادگی را از هم جدا کن.",
+      "cards": [
+        {
+          "en": "identification",
+          "fa": "مشخصات فردی",
+          "tile": 0
+        },
+        {
+          "en": "name",
+          "fa": "نام کامل",
+          "tile": 4
+        },
+        {
+          "en": "forename",
+          "fa": "اسم کوچک",
+          "tile": 5,
+          "note": "British; American: first name"
+        },
+        {
+          "en": "surname / last name",
+          "fa": "نام خانوادگی",
+          "tile": 6,
+          "note": "surname در انگلیسی بریتانیایی"
+        },
+        {
+          "en": "nickname",
+          "fa": "اسم مستعار",
+          "tile": 7
+        },
+        {
+          "en": "nationality",
+          "fa": "ملیت",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اطلاعات تماس",
+      "subtitle": "برای پاسخ به سؤال‌های What is your ...? از اسم مشخصات استفاده کن.",
+      "cards": [
+        {
+          "en": "telephone number",
+          "fa": "شماره تلفن",
+          "tile": 8
+        },
+        {
+          "en": "address",
+          "fa": "نشانی",
+          "tile": 9
+        },
+        {
+          "en": "date of birth",
+          "fa": "تاریخ تولد",
+          "tile": 19
+        },
+        {
+          "en": "place of birth",
+          "fa": "محل تولد",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شغل و حرفه",
+      "subtitle": "برای پاسخ به سؤال‌های What is your ...? از اسم مشخصات استفاده کن.",
+      "cards": [
+        {
+          "en": "job",
+          "fa": "شغل",
+          "tile": 10
+        },
+        {
+          "en": "profession",
+          "fa": "حرفه؛ تخصص",
+          "tile": 10
+        },
+        {
+          "en": "driver",
+          "fa": "راننده",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نشانی · واحد و ساختمان",
+      "subtitle": "جزئیات ریزتر نشانی را پیش از نام خیابان می‌آوریم.",
+      "cards": [
+        {
+          "en": "unit",
+          "fa": "واحد",
+          "tile": 36
+        },
+        {
+          "en": "floor",
+          "fa": "طبقه",
+          "tile": 37
+        },
+        {
+          "en": "building number",
+          "fa": "شمارهٔ پلاک",
+          "tile": 38
+        },
+        {
+          "en": "alley",
+          "fa": "کوچه",
+          "tile": 39
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نشانی · خیابان و شهر",
+      "subtitle": "از نام کوچه و خیابان به مکان‌های بزرگ‌تر برس.",
+      "cards": [
+        {
+          "en": "street",
+          "fa": "خیابان",
+          "tile": 26
+        },
+        {
+          "en": "square",
+          "fa": "میدان",
+          "tile": 40
+        },
+        {
+          "en": "avenue",
+          "fa": "بلوار؛ خیابان اصلی",
+          "tile": 41
+        },
+        {
+          "en": "city / country",
+          "fa": "شهر / کشور",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مدرک تحصیلی",
+      "subtitle": "degree نام مدرک است و in رشته را معرفی می‌کند.",
+      "cards": [
+        {
+          "en": "qualification",
+          "fa": "مدرک تحصیلی",
+          "tile": 12
+        },
+        {
+          "en": "bachelor’s degree",
+          "fa": "مدرک کارشناسی؛ لیسانس",
+          "tile": 13
+        },
+        {
+          "en": "master’s degree",
+          "fa": "مدرک کارشناسی ارشد",
+          "tile": 34
+        },
+        {
+          "en": "PhD",
+          "fa": "دکترا",
+          "tile": 34
+        },
+        {
+          "en": "associate degree",
+          "fa": "مدرک کاردانی",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رشته‌های تحصیلی",
+      "subtitle": "degree نام مدرک است و in رشته را معرفی می‌کند.",
+      "cards": [
+        {
+          "en": "art",
+          "fa": "هنر",
+          "tile": 14
+        },
+        {
+          "en": "physics",
+          "fa": "فیزیک",
+          "tile": 15
+        },
+        {
+          "en": "medicine",
+          "fa": "پزشکی؛ دارو",
+          "tile": 16
+        },
+        {
+          "en": "math",
+          "fa": "ریاضی",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "روز و زمان تولد",
+      "subtitle": "از فعل was born برای صحبت از تولدی که در گذشته اتفاق افتاده استفاده کن.",
+      "cards": [
+        {
+          "en": "morning",
+          "fa": "صبح",
+          "tile": 1
+        },
+        {
+          "en": "afternoon",
+          "fa": "بعدازظهر",
+          "tile": 2
+        },
+        {
+          "en": "evening",
+          "fa": "عصر",
+          "tile": 3
+        },
+        {
+          "en": "born",
+          "fa": "به دنیا آمده",
+          "tile": 20
+        },
+        {
+          "en": "calendar",
+          "fa": "تقویم",
+          "tile": 19
+        },
+        {
+          "en": "address",
+          "fa": "نشانی",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های مشخصات · ۱",
+      "subtitle": "قطعه‌های کامل را تمرین کن؛ ترتیب کلمات را حفظ کن.",
+      "cards": [
+        {
+          "en": "What is your name?",
+          "fa": "اسمت چیست؟",
+          "tile": 5
+        },
+        {
+          "en": "telephone number",
+          "fa": "شماره تلفن",
+          "tile": 8
+        },
+        {
+          "en": "date of birth",
+          "fa": "تاریخ تولد",
+          "tile": 19
+        },
+        {
+          "en": "place of birth",
+          "fa": "محل تولد",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های تحصیلی",
+      "subtitle": "قطعه‌های کامل را تمرین کن؛ ترتیب کلمات را حفظ کن.",
+      "cards": [
+        {
+          "en": "bachelor’s degree in art",
+          "fa": "لیسانس هنر",
+          "tile": 13
+        },
+        {
+          "en": "a PhD in medicine",
+          "fa": "دکترای پزشکی",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "First name و forename",
+      "subtitle": "نام‌های جایگزین را از دو سوی تصویر مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "First name و forename",
+          "left": {
+            "en": "first name",
+            "fa": "اسم کوچک (آمریکایی)",
+            "tile": 5
+          },
+          "right": {
+            "en": "forename",
+            "fa": "اسم کوچک (بریتانیایی)",
+            "tile": 5
+          },
+          "rule": "هر دو نام شخصی هستند؛ forename معمولاً در انگلیسی بریتانیایی شنیده می‌شود."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Last name و surname",
+      "subtitle": "نام‌های جایگزین را از دو سوی تصویر مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "Last name و surname",
+          "left": {
+            "en": "last name",
+            "fa": "نام خانوادگی (آمریکایی)",
+            "tile": 6
+          },
+          "right": {
+            "en": "surname",
+            "fa": "نام خانوادگی (بریتانیایی)",
+            "tile": 6
+          },
+          "rule": "هر دو به نام خانوادگی اشاره می‌کنند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شغل، حرفه و مدرک",
+      "subtitle": "این پرسش‌ها اطلاعات متفاوتی می‌خواهند.",
+      "comparisons": [
+        {
+          "title": "Job یا profession در برابر qualification",
+          "left": {
+            "en": "job / profession",
+            "fa": "کار یا تخصص",
+            "tile": 13
+          },
+          "right": {
+            "en": "qualification",
+            "fa": "مدرک تحصیلی",
+            "tile": 12
+          },
+          "rule": "job / profession می‌پرسد چه کاری می‌کنی؛ qualification می‌پرسد چه مدرکی داری."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · معرفی مشخصات",
+      "subtitle": "نمونهٔ مکالمه را بخوان؛ شماره و نشانی را با اطلاعات ساختگی یا خودت جایگزین کن.",
+      "cards": [
+        {
+          "en": "A: Good morning. What is your name?",
+          "fa": "صبح بخیر. اسمت چیست؟",
+          "tile": 1
+        },
+        {
+          "en": "B: My name is Sam. My nickname is Sam.",
+          "fa": "اسمم سم است؛ اسم مستعارم سم است.",
+          "tile": 7
+        },
+        {
+          "en": "A: What is your nationality?",
+          "fa": "ملیتت چیست؟",
+          "tile": 11
+        },
+        {
+          "en": "B: I am Iranian.",
+          "fa": "من ایرانی هستم.",
+          "tile": 14
+        },
+        {
+          "en": "A: What is your qualification?",
+          "fa": "مدرک تحصیلی‌ات چیست؟",
+          "tile": 16
+        },
+        {
+          "en": "B: I have a master’s degree in physics.",
+          "fa": "فوق‌لیسانس فیزیک دارم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · پشتکار",
+      "subtitle": "معنی تحت‌اللفظی و پیام کاربردی را کنار هم بخوان.",
+      "cards": [
+        {
+          "en": "No pain, no gain.",
+          "fa": "نابرده رنج، گنج میسر نمی‌شود.",
+          "tile": 35
+        },
+        {
+          "en": "No effort, no progress.",
+          "fa": "بدون تلاش، پیشرفتی نیست.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · الگو و واژه",
+      "formulas": [
+        [
+          {
+            "text": "What is your [detail]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "My [detail] is [information].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I am [nationality].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I have a [degree] in [subject].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I was born in [year / place].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "name",
+        "forename",
+        "surname",
+        "nickname",
+        "telephone number",
+        "address",
+        "qualification",
+        "profession",
+        "date of birth",
+        "born"
+      ],
+      "exercises": [
+        {
+          "prompt": "What is your ___ name?",
+          "answer": "family / surname",
+          "fa": "نام خانوادگی‌ات چیست؟"
+        },
+        {
+          "prompt": "I have a bachelor’s degree ___ art.",
+          "answer": "in",
+          "fa": "لیسانس هنر دارم."
+        },
+        {
+          "prompt": "I was born ___ Shiraz.",
+          "answer": "in",
+          "fa": "من در شیراز به دنیا آمدم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · از فارسی انگلیسی بساز",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اسم مستعارت چیست؟",
+          "answer": "What is your nickname?"
+        },
+        {
+          "fa": "شماره تلفنت چیست؟",
+          "answer": "What is your telephone number?"
+        },
+        {
+          "fa": "من دکترای پزشکی دارم.",
+          "answer": "I have a PhD in medicine."
+        },
+        {
+          "fa": "من سال ۱۳۵۴ خورشیدی به دنیا آمدم.",
+          "answer": "I was born in 1354 (Solar Hijri)."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نشانی · از جزئیات تا کشور",
+      "subtitle": "نمونهٔ ساختگی از واحد و طبقه تا شهر و کشور؛ ترتیب نشانی‌ها می‌تواند با کشور فرق کند.",
+      "cards": [
+        {
+          "en": "Unit 6, second floor, no. 12, Cedar Alley, Cedar Street, Central Square, North Avenue, Tehran, Iran.",
+          "fa": "واحد ۶، طبقهٔ دوم، پلاک ۱۲، کوچهٔ سیدر، خیابان گلزار، میدان مرکزی، بلوار شمالی، تهران، ایران.",
+          "tile": 36
+        }
+      ]
+    }
+  ]
+}
