@@ -160,3 +160,4 @@
 | ۱۵۴ | شرط دوم · If I were you / would | [پیش‌نمایش](previews/overview-154.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-154.png) |
 | ۱۵۵ | شرط و احتمال · keep doing / probably / chance | [پیش‌نمایش](previews/overview-155.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-155.png) |
 | ۱۵۶ | گذشتهٔ فرضی · past perfect / third conditional | [پیش‌نمایش](previews/overview-156.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-156.png) |
+| ۱۵۷ | شرط سوم و مختلط · third / mixed conditional | [پیش‌نمایش](previews/overview-157.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-157.png) |

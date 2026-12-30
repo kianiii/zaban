@@ -1,0 +1,756 @@
+{
+  "lessonId": 157,
+  "title": "شرط سوم و شرط مختلط · third and mixed conditionals",
+  "atlas": {
+    "path": "/infographics/157-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ خلاف واقع: شرط سوم",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "If you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had accepted]",
+          "tone": "variable"
+        },
+        {
+          "text": " my invitation, you would have had fun.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر دعوت مرا پذیرفته بودی، خوش می‌گذشت.",
+      "use": "شرط + نتیجه؛ ساختار هر بخش را دقیق به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you had called, I would have answered.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we had left earlier, we would have arrived on time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she had saved, she would have bought it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        }
+      ],
+      "swap": "If + …, then … .",
+      "mistake": {
+        "wrong": "If you would have accepted…",
+        "right": "If you had accepted…",
+        "note": "به زمان هر دو بند توجه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نتیجهٔ فعلی از گذشته: mixed conditional",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "If I had started earlier, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would know]",
+          "tone": "variable"
+        },
+        {
+          "text": " it now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر زودتر شروع کرده بودم، حالا می‌دانستم.",
+      "use": "شرط + نتیجه؛ ساختار هر بخش را دقیق به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I had studied, I would know it now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر درس خوانده بودم، حالا می‌دانستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we had left, we would be there now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر راه افتاده بودیم، حالا آنجا بودیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she had slept, she wouldn’t be tired.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر خوابیده بود، خسته نبود."
+        }
+      ],
+      "swap": "If + past perfect; would + verb.",
+      "mistake": {
+        "wrong": "If I would…",
+        "right": "If I had…",
+        "note": "شرط بدون would."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حالِ فرضی، پیامد گذشته",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "If she ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were careful]",
+          "tone": "variable"
+        },
+        {
+          "text": ", she wouldn’t have forgotten.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر دقیق بود، فراموش نمی‌کرد.",
+      "use": "حالِ فرضی + پیامد گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I were careful, I wouldn’t have erred.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر دقیق بودم، اشتباه نمی‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If he were organized, he wouldn’t have missed it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر منظم بود، از دست نمی‌داد."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she knew the way, she wouldn’t have gotten lost.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر راه را می‌دانست، گم نمی‌شد."
+        }
+      ],
+      "swap": "If + past; would have + pp.",
+      "mistake": {
+        "wrong": "If she would…",
+        "right": "If she were…",
+        "note": "شرط بدون would."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط دوم برای نتیجهٔ حال یا آینده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "If you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had a haircut]",
+          "tone": "variable"
+        },
+        {
+          "text": "، it would suit you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر موهایت را کوتاه می‌کردی، بهت می‌آمد.",
+      "use": "شرط + نتیجه؛ ساختار هر بخش را دقیق به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I had more time, I would learn Persian.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we left earlier, we would avoid traffic.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you had a haircut, it would suit you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        }
+      ],
+      "swap": "If + …, then … .",
+      "mistake": {
+        "wrong": "If you would have a haircut…",
+        "right": "If you had a haircut…",
+        "note": "به زمان هر دو بند توجه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط اول: احتمال واقعی آینده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "If you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[get a haircut]",
+          "tone": "variable"
+        },
+        {
+          "text": "، it will suit you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر موهایت را کوتاه کنی، بهت می‌آید.",
+      "use": "شرط + نتیجه؛ ساختار هر بخش را دقیق به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If we leave now, we will miss the traffic.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you call, I will help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she eats, she won’t be hungry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        }
+      ],
+      "swap": "If + …, then … .",
+      "mistake": {
+        "wrong": "If you will get a haircut…",
+        "right": "If you get a haircut…",
+        "note": "به زمان هر دو بند توجه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط صفر: واقعیت یا عادت",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "If you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[forget your tablet]",
+          "tone": "variable"
+        },
+        {
+          "text": "، you miss a dose.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر قرصت را فراموش کنی، یک نوبت را از دست می‌دهی.",
+      "use": "شرط + نتیجه؛ ساختار هر بخش را دقیق به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If water freezes, it expands.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I eat late, I sleep badly.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you forget your tablet, you miss a dose.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمونهٔ ساختار شرطی."
+        }
+      ],
+      "swap": "If + …, then … .",
+      "mistake": {
+        "wrong": "If water will freeze…",
+        "right": "If water freezes…",
+        "note": "به زمان هر دو بند توجه کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ترافیک و رسیدن",
+      "subtitle": "زمان حرکت و مسیر.",
+      "cards": [
+        {
+          "en": "get stuck in traffic",
+          "fa": "در ترافیک گیر کردن",
+          "tile": 6
+        },
+        {
+          "en": "leave earlier",
+          "fa": "زودتر راه افتادن",
+          "tile": 7
+        },
+        {
+          "en": "arrive on time",
+          "fa": "به‌موقع رسیدن",
+          "tile": 8
+        },
+        {
+          "en": "so long and on",
+          "fa": "خیلی دیر / طولانی",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "یادآوری و خطا",
+      "subtitle": "فراموشی و پذیرفتن اشتباه.",
+      "cards": [
+        {
+          "en": "forgetful",
+          "fa": "فراموشکار",
+          "tile": 10
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 11
+        },
+        {
+          "en": "realize a mistake",
+          "fa": "متوجه اشتباه شدن",
+          "tile": 12
+        },
+        {
+          "en": "accept that I was wrong",
+          "fa": "قبول کنم اشتباه کردم",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دعوت و ظاهر",
+      "subtitle": "پاسخ به دعوت و توصیف.",
+      "cards": [
+        {
+          "en": "turn down an invitation",
+          "fa": "دعوتی را رد کردن",
+          "tile": 14
+        },
+        {
+          "en": "have a good time",
+          "fa": "خوش گذراندن",
+          "tile": 15
+        },
+        {
+          "en": "get a haircut",
+          "fa": "مو کوتاه کردن",
+          "tile": 16
+        },
+        {
+          "en": "suit you",
+          "fa": "بهت آمدن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گذشته و نتیجه",
+      "subtitle": "داستان را با ترتیب زمانی بگو.",
+      "cards": [
+        {
+          "en": "If I’d started earlier…",
+          "fa": "فراموش کردم بنزین بزنم.",
+          "tile": 18
+        },
+        {
+          "en": "We ran out of petrol.",
+          "fa": "بنزینمان تمام شد.",
+          "tile": 19
+        },
+        {
+          "en": "If we’d left early…",
+          "fa": "اگر بنزین زده بودم…",
+          "tile": 0
+        },
+        {
+          "en": "…we wouldn’t have run out.",
+          "fa": "…بنزینمان تمام نمی‌شد.",
+          "tile": 20
+        },
+        {
+          "en": "I made a mistake.",
+          "fa": "اشتباه کردم.",
+          "tile": 11
+        },
+        {
+          "en": "I didn’t realize it.",
+          "fa": "متوجهش نشدم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "شرط مختلط",
+      "subtitle": "گذشته را به وضعیت فعلی وصل کن.",
+      "cards": [
+        {
+          "en": "If I’d started…",
+          "fa": "اگر زودتر شروع کرده بودم…",
+          "tile": 1
+        },
+        {
+          "en": "…I would know it now.",
+          "fa": "…حالا می‌دانستم.",
+          "tile": 21
+        },
+        {
+          "en": "If we had left early…",
+          "fa": "اگر زود راه افتاده بودیم…",
+          "tile": 1
+        },
+        {
+          "en": "…we would be there now.",
+          "fa": "…حالا آنجا بودیم.",
+          "tile": 22
+        },
+        {
+          "en": "If she were careful…",
+          "fa": "اگر او دقیق بود…",
+          "tile": 2
+        },
+        {
+          "en": "…she wouldn’t have forgotten.",
+          "fa": "…فراموش نمی‌کرد.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط سوم یا مختلط؟",
+      "subtitle": "نوع نتیجه را از زمانش تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "گذشته + گذشته",
+          "left": {
+            "en": "If we had left earlier, we would have arrived on time.",
+            "fa": "اگر زودتر رفته بودیم، به‌موقع می‌رسیدیم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "If you had called, I would have answered.",
+            "fa": "اگر زنگ زده بودی، جواب می‌دادم.",
+            "tile": 0
+          },
+          "rule": "if + had + pp; would have + pp."
+        },
+        {
+          "title": "گذشته + حال",
+          "left": {
+            "en": "If I had studied, I would know it now.",
+            "fa": "اگر درس خوانده بودم، حالا می‌دانستم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "If we had left early, we would be there now.",
+            "fa": "اگر زود رفته بودیم، حالا آنجا بودیم.",
+            "tile": 1
+          },
+          "rule": "if + had + pp; would + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط دوم یا اول؟",
+      "subtitle": "فرض غیرواقعی را از احتمال واقعی جدا کن.",
+      "comparisons": [
+        {
+          "title": "فرض حال / آینده",
+          "left": {
+            "en": "If you had a haircut, it would suit you.",
+            "fa": "اگر موهایت را کوتاه می‌کردی، بهت می‌آمد.",
+            "tile": 3
+          },
+          "right": {
+            "en": "If I had time, I would learn Persian.",
+            "fa": "اگر وقت داشتم، فارسی یاد می‌گرفتم.",
+            "tile": 3
+          },
+          "rule": "if + past; would + verb."
+        },
+        {
+          "title": "احتمال واقعی",
+          "left": {
+            "en": "If you get a haircut, it will suit you.",
+            "fa": "اگر موهایت را کوتاه کنی، بهت می‌آید.",
+            "tile": 4
+          },
+          "right": {
+            "en": "If you call, I will help.",
+            "fa": "اگر زنگ بزنی، کمک می‌کنم.",
+            "tile": 4
+          },
+          "rule": "if + present; will + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "فراموشی در سفر",
+      "subtitle": "یک فراموشی گذشته پیامد ناخواسته دارد.",
+      "cards": [
+        {
+          "en": "I forgot to fill up before we left.",
+          "fa": "پیش از رفتن یادم رفت بنزین بزنم.",
+          "tile": 18
+        },
+        {
+          "en": "We ran out of petrol.",
+          "fa": "بنزینمان تمام شد.",
+          "tile": 19
+        },
+        {
+          "en": "If I had filled up, we wouldn’t have run out.",
+          "fa": "اگر بنزین زده بودم، تمام نمی‌کردیم.",
+          "tile": 0
+        },
+        {
+          "en": "We were so lucky.",
+          "fa": "خیلی خوش‌شانس بودیم.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوتی که رد شد",
+      "subtitle": "یک انتخاب گذشته را با پیامد فرضی مرور کن.",
+      "cards": [
+        {
+          "en": "I turned down your invitation.",
+          "fa": "دعوتت را رد کردم.",
+          "tile": 14
+        },
+        {
+          "en": "You would have had a good time.",
+          "fa": "خوش می‌گذشت.",
+          "tile": 0
+        },
+        {
+          "en": "If I had accepted, I would have enjoyed it.",
+          "fa": "اگر پذیرفته بودم، لذت می‌بردم.",
+          "tile": 0
+        },
+        {
+          "en": "I could kick myself.",
+          "fa": "از خودم عصبانی‌ام.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · شرط‌ها",
+      "formulas": [
+        [
+          {
+            "text": "If we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[had left earlier]",
+            "tone": "variable"
+          },
+          {
+            "text": ", we would have arrived.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If I had studied, I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would know]",
+            "tone": "variable"
+          },
+          {
+            "text": " it now.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[get a haircut]",
+            "tone": "variable"
+          },
+          {
+            "text": ", it will suit you.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If she were careful, she ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wouldn’t forget]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "had + pp",
+        "would have",
+        "mixed conditional",
+        "traffic",
+        "invitation",
+        "forgetful"
+      ],
+      "exercises": [
+        {
+          "prompt": "If I had studied, I ___ know now.",
+          "answer": "would",
+          "fa": "اگر درس خوانده بودم، حالا می‌دانستم."
+        },
+        {
+          "prompt": "If we had left, we ___ have arrived.",
+          "answer": "would",
+          "fa": "اگر راه افتاده بودیم، رسیده بودیم."
+        },
+        {
+          "prompt": "If you ___ a haircut, it will suit you.",
+          "answer": "get",
+          "fa": "اگر مو کوتاه کنی، بهت می‌آید."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر دعوت مرا پذیرفته بودی، خوش می‌گذشت.",
+          "answer": "If you had accepted my invitation, you would have had a good time."
+        },
+        {
+          "fa": "اگر زودتر شروع کرده بودم، حالا این مشکل را نداشتم.",
+          "answer": "If I had started earlier, I wouldn’t have this problem now."
+        },
+        {
+          "fa": "اگر موهایت را کوتاه کنی، بهت می‌آید.",
+          "answer": "If you have a haircut, it will suit you."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر زودتر راه افتاده بودی، در ترافیک گیر نمی‌کردی.",
+          "answer": "If you had left earlier, you wouldn’t have gotten stuck in traffic."
+        },
+        {
+          "fa": "متوجه نشدم که اشتباه کرده بودم.",
+          "answer": "I didn’t realize I had made a mistake."
+        },
+        {
+          "fa": "او خیلی فراموشکار است.",
+          "answer": "She is very forgetful."
+        }
+      ]
+    }
+  ]
+}
