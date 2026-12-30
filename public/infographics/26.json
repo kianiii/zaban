@@ -1,0 +1,963 @@
+{
+  "lessonId": 26,
+  "title": "گمرک · گذرنامه و اظهار کالا",
+  "atlas": {
+    "path": "/infographics/26-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "اجازه بخواه چیزی را ببینی",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Can / May I see ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[document]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... را ببینم؟",
+      "use": "Can I درخواست معمولی؛ May I رسمی‌تر و مؤدبانه‌تر برای اجازه است. Could I نیز درخواست مودبانه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I see your passport?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم گذرنامه‌تان را ببینم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "May I see your documents?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است اسنادتان را ببینم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I see your driving licence?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است گواهی‌نامه‌تان را ببینم؟"
+        }
+      ],
+      "swap": "برای لحن رسمی‌تر May I یا Could I.",
+      "mistake": {
+        "wrong": "May I to see your passport?",
+        "right": "May I see your passport?",
+        "note": "پس از may/can/could، فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از داشتن چیزی برای اظهار بپرس",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "Have you got anything to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[declare]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چیزی برای ... اظهار / گفتن داری؟",
+      "use": "anything + to + verb برای پرسیدن از هر مورد ممکن. در گمرک، declare یعنی رسماً اظهار کردن کالا.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got anything to declare?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیزی برای اظهار کردن داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got anything to say?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیزی برای گفتن داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got anything to show?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیزی برای نشان دادن داری؟"
+        }
+      ],
+      "swap": "بعد از anything، to + فعل.",
+      "mistake": {
+        "wrong": "Have you got anything declare?",
+        "right": "Have you got anything to declare?",
+        "note": "anything to declare یک ترکیب رایج است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس داخل کیف چه چیزهایی دارد",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "What have you got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in your case / pocket]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در چمدان / جیبت چه داری؟",
+      "use": "What have you got? دربارهٔ چیزها می‌پرسد؛ in مکان نگهداری را مشخص می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What have you got in your case?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در چمدانت چه داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What have you got in your pocket?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در جیبت چه داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What have you got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی داری؟"
+        }
+      ],
+      "swap": "Have you got anything? سؤال بله/خیر؛ What have you got? سؤال باز.",
+      "mistake": {
+        "wrong": "What you have got in your case?",
+        "right": "What have you got in your case?",
+        "note": "در سؤال، have پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مقدار را با much، many و واحد بگو",
+      "tile": 25,
+      "formula": [
+        {
+          "text": "How many ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cigarettes]",
+          "tone": "variable"
+        },
+        {
+          "text": " / How much [whisky]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چند نخ سیگار / چقدر ویسکی؟",
+      "use": "cigarette قابل‌شمارش و جمع‌پذیر؛ whisky غیرقابل‌شمارش. برای حجم، مقدار + litre of whisky بگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many cigarettes have you got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند نخ سیگار داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How much whisky have you got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر ویسکی داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve got one litre of whisky.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک لیتر ویسکی دارم."
+        }
+      ],
+      "swap": "How many با جمع؛ How much با غیرقابل‌شمارش.",
+      "mistake": {
+        "wrong": "How much whiskies have you got?",
+        "right": "How much whisky have you got?",
+        "note": "whisky غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست باز کردن چمدان",
+      "tile": 31,
+      "formula": [
+        {
+          "text": "Open ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your case]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / Open [it] [now].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چمدانت را باز کن. / همین حالا بازش کن.",
+      "use": "Open + اسم یا ضمیر مفعولی. لطفاً را با please اضافه کن. برای پرسیدن جای مناسب، بگو Shall I open it here?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Open your case, please.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً چمدانت را باز کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Open it now, please.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً همین حالا بازش کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I open it here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا بازش کنم؟"
+        }
+      ],
+      "swap": "ضمیر it بعد از فعل می‌آید.",
+      "mistake": {
+        "wrong": "Open now it.",
+        "right": "Open it now.",
+        "note": "it مفعول مستقیم open است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تأیید، پاسخ و تعجب",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "Certainly. / Sure. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[That’s all right]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً. / اشکالی ندارد.",
+      "use": "Certainly و Sure پاسخ مثبت‌اند. That’s all right یا You’re welcome پاسخ به تشکر است؛ Good heavens! تعجب را می‌رساند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Certainly. Here you are.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً. بفرمایید."
+        },
+        {
+          "parts": [
+            {
+              "text": "That’s all right.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد / خواهش می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Good heavens! Look at this!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خدای من! این را ببین!"
+        }
+      ],
+      "swap": "Certainly/Sure = موافقت؛ That’s all right = پاسخ مودبانه یا اطمینان.",
+      "mistake": {
+        "wrong": "That’s all right (as yes to a request)",
+        "right": "Certainly. / Sure.",
+        "note": "در پاسخ روشن به درخواست، Certainly یا Sure طبیعی‌تر است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خبر بده چه مقدار همراه داری",
+      "tile": 25,
+      "formula": [
+        {
+          "text": "I have got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[some whisky / three bottles]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مقداری ویسکی / سه بطری دارم.",
+      "use": "some whisky برای مقدار نامشخص؛ bottles برای شمارش ظرف‌ها. عددی که می‌گویی باید با محتویات چمدان یکسان باشد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve got some whisky.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری ویسکی دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve got three bottles of whisky.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سه بطری ویسکی دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’ve got four hundred cigarettes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چهارصد نخ سیگار داری."
+        }
+      ],
+      "swap": "مادهٔ غیرقابل‌شمارش با some؛ ظرف یا واحد جمع‌شدنی است.",
+      "mistake": {
+        "wrong": "I’ve got three whiskies. (for liquid amount)",
+        "right": "I’ve got three bottles of whisky.",
+        "note": "برای مقدار، ظرف را بشمار: bottles of whisky."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مدرک و شناسایی",
+      "subtitle": "ممکن است کارمند گذرنامه یا سند دیگری بخواهد.",
+      "cards": [
+        {
+          "en": "passport",
+          "fa": "گذرنامه",
+          "tile": 0
+        },
+        {
+          "en": "documents",
+          "fa": "اسناد",
+          "tile": 2
+        },
+        {
+          "en": "driving licence",
+          "fa": "گواهی‌نامهٔ رانندگی (UK)",
+          "tile": 4
+        },
+        {
+          "en": "driving license",
+          "fa": "گواهی‌نامهٔ رانندگی (US)",
+          "tile": 4
+        },
+        {
+          "en": "certificate",
+          "fa": "گواهی‌نامه / گواهی",
+          "tile": 5
+        },
+        {
+          "en": "evidence",
+          "fa": "مدرک / شواهد",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گمرک و اظهار کالا",
+      "subtitle": "اظهار کردن و نگهداری کالا را از قاچاق جدا کن.",
+      "cards": [
+        {
+          "en": "customs",
+          "fa": "گمرک",
+          "tile": 1
+        },
+        {
+          "en": "custom",
+          "fa": "عرف / رسم",
+          "tile": 15
+        },
+        {
+          "en": "declaration form",
+          "fa": "فرم اظهارنامه",
+          "tile": 8
+        },
+        {
+          "en": "goods",
+          "fa": "کالاها",
+          "tile": 18
+        },
+        {
+          "en": "smuggle goods",
+          "fa": "قاچاق کردن کالا",
+          "tile": 18
+        },
+        {
+          "en": "smuggler",
+          "fa": "قاچاقچی",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چمدان و محتویات",
+      "subtitle": "از ظرف، مقدار و تعداد دقیق حرف بزن.",
+      "cards": [
+        {
+          "en": "case",
+          "fa": "چمدان",
+          "tile": 11
+        },
+        {
+          "en": "pocket",
+          "fa": "جیب",
+          "tile": 24
+        },
+        {
+          "en": "bottle of whisky",
+          "fa": "بطری ویسکی",
+          "tile": 32
+        },
+        {
+          "en": "cigarette",
+          "fa": "نخ سیگار",
+          "tile": 26
+        },
+        {
+          "en": "perfume",
+          "fa": "عطر",
+          "tile": 29
+        },
+        {
+          "en": "shisha",
+          "fa": "قلیان",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پاسخ‌های کوتاه و عبارت‌ها",
+      "subtitle": "برای موافقت و واکنش از عبارت طبیعی استفاده کن.",
+      "cards": [
+        {
+          "en": "Certainly.",
+          "fa": "حتماً.",
+          "tile": 9
+        },
+        {
+          "en": "Sure.",
+          "fa": "حتماً.",
+          "tile": 10
+        },
+        {
+          "en": "Here you are.",
+          "fa": "بفرمایید.",
+          "tile": 11
+        },
+        {
+          "en": "That’s all right.",
+          "fa": "خواهش می‌کنم / اشکالی ندارد.",
+          "tile": 13
+        },
+        {
+          "en": "Everything is OK.",
+          "fa": "همه‌چیز روبه‌راه است.",
+          "tile": 15
+        },
+        {
+          "en": "Good heavens!",
+          "fa": "خدای من!",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اجازه",
+      "subtitle": "واژهٔ پرسشی را بر اساس هدف انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "Can I یا May I",
+          "left": {
+            "en": "Can I see your passport?",
+            "fa": "می‌توانم گذرنامه را ببینم؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "May I see your passport?",
+            "fa": "ممکن است گذرنامه را ببینم؟",
+            "tile": 0
+          },
+          "rule": "May I معمولاً رسمی‌تر و مؤدبانه‌تر است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · much و many",
+      "subtitle": "واژهٔ پرسشی را بر اساس هدف انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "much یا many",
+          "left": {
+            "en": "How much whisky?",
+            "fa": "چقدر ویسکی؟",
+            "tile": 25
+          },
+          "right": {
+            "en": "How many cigarettes?",
+            "fa": "چند نخ سیگار؟",
+            "tile": 26
+          },
+          "rule": "غیرقابل‌شمارش: much؛ جمع‌شدنی: many."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مایع و ظرف",
+      "subtitle": "واژهٔ پرسشی را بر اساس هدف انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "whisky یا bottle",
+          "left": {
+            "en": "some whisky",
+            "fa": "مقداری ویسکی",
+            "tile": 25
+          },
+          "right": {
+            "en": "three bottles",
+            "fa": "سه بطری",
+            "tile": 32
+          },
+          "rule": "مایع را با ظرف قابل‌شمارش اندازه بگیر."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · کنترل گذرنامه",
+      "subtitle": "درخواست رسمی را با ارائهٔ گذرنامه پاسخ بده.",
+      "cards": [
+        {
+          "en": "A: Good morning. Can I see your passport?",
+          "fa": "الف: صبح بخیر. گذرنامه‌تان را ببینم؟",
+          "tile": 0
+        },
+        {
+          "en": "B: Certainly. Here it is.",
+          "fa": "ب: حتماً. بفرمایید.",
+          "tile": 12
+        },
+        {
+          "en": "A: That’s all right.",
+          "fa": "الف: بسیار خوب.",
+          "tile": 13
+        },
+        {
+          "en": "A: Have you got anything to declare?",
+          "fa": "الف: چیزی برای اظهار دارید؟",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · اظهار و محتویات",
+      "subtitle": "با What و How much/many مقدارها را بپرس.",
+      "cards": [
+        {
+          "en": "B: Yes, I have.",
+          "fa": "ب: بله، دارم.",
+          "tile": 9
+        },
+        {
+          "en": "A: What have you got?",
+          "fa": "الف: چه چیزی داری؟",
+          "tile": 23
+        },
+        {
+          "en": "B: I’ve got some whisky and cigarettes.",
+          "fa": "ب: مقداری ویسکی و سیگار دارم.",
+          "tile": 25
+        },
+        {
+          "en": "A: How much whisky have you got?",
+          "fa": "الف: چقدر ویسکی داری؟",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · مقدار و عطر",
+      "subtitle": "مقدار نامشخص و عددی را با هم مقایسه کن.",
+      "cards": [
+        {
+          "en": "B: One litre of whisky.",
+          "fa": "ب: یک لیتر ویسکی.",
+          "tile": 25
+        },
+        {
+          "en": "A: How many cigarettes have you got?",
+          "fa": "الف: چند نخ سیگار داری؟",
+          "tile": 26
+        },
+        {
+          "en": "B: Two hundred.",
+          "fa": "ب: دویست نخ.",
+          "tile": 26
+        },
+        {
+          "en": "A: What about perfume? Have you got any?",
+          "fa": "الف: عطر چطور؟ داری؟",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · باز کردن چمدان",
+      "subtitle": "درخواست با please و واکنش را تمرین کن.",
+      "cards": [
+        {
+          "en": "A: No, I haven’t.",
+          "fa": "الف: نه، ندارم.",
+          "tile": 29
+        },
+        {
+          "en": "A: Open your case, please.",
+          "fa": "الف: لطفاً چمدانت را باز کن.",
+          "tile": 11
+        },
+        {
+          "en": "B: Pardon?",
+          "fa": "ب: ببخشید؟",
+          "tile": 9
+        },
+        {
+          "en": "A: Open it now, please.",
+          "fa": "الف: لطفاً همین حالا بازش کن.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آنچه در چمدان پیدا شد",
+      "subtitle": "تعداد ظرف‌ها، سیگارها و عطر را دقیق بیان کن.",
+      "cards": [
+        {
+          "en": "Oh dear, look at this!",
+          "fa": "وای، این را ببین!",
+          "tile": 31
+        },
+        {
+          "en": "Good heavens!",
+          "fa": "خدای من!",
+          "tile": 17
+        },
+        {
+          "en": "You’ve got three bottles of whisky.",
+          "fa": "سه بطری ویسکی داری.",
+          "tile": 32
+        },
+        {
+          "en": "You’ve got four hundred cigarettes and a lot of perfume.",
+          "fa": "چهارصد نخ سیگار و عطر زیادی داری.",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن از اعتراف یا توضیح",
+      "subtitle": "این سؤال‌ها ممکن است رسمی یا جدی به گوش برسند.",
+      "cards": [
+        {
+          "en": "Have you got anything to confess?",
+          "fa": "چیزی برای اعتراف داری؟",
+          "tile": 22
+        },
+        {
+          "en": "What have you got to confess?",
+          "fa": "چه چیزی برای اعتراف داری؟",
+          "tile": 22
+        },
+        {
+          "en": "Have you got anything to defend?",
+          "fa": "چیزی برای دفاع داری؟",
+          "tile": 21
+        },
+        {
+          "en": "Have you got anything to eat?",
+          "fa": "چیزی برای خوردن داری؟",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اطمینان، کمک و انتظار",
+      "subtitle": "در پایان گفتگو، بگو چه کار می‌کنی یا از طرف مقابل چه می‌خواهی.",
+      "cards": [
+        {
+          "en": "Everything is OK. Shall we start?",
+          "fa": "همه‌چیز روبه‌راه است. شروع کنیم؟",
+          "tile": 15
+        },
+        {
+          "en": "Could you come with me?",
+          "fa": "ممکن است با من بیایی؟",
+          "tile": 19
+        },
+        {
+          "en": "Shall I wait for you here?",
+          "fa": "اینجا منتظرت بمانم؟",
+          "tile": 34
+        },
+        {
+          "en": "Mayday!",
+          "fa": "پیام اضطراری رادیویی / کمک فوری!",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و چمدان",
+      "formulas": [
+        [
+          {
+            "text": "Can / May I see ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[document]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have you got anything to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[declare]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What have you got ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[in your case]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "passport",
+        "documents",
+        "driving licence",
+        "certificate",
+        "evidence",
+        "customs"
+      ],
+      "exercises": [],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مقدار و اظهار",
+      "formulas": [
+        [
+          {
+            "text": "How much ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[whisky]",
+            "tone": "variable"
+          },
+          {
+            "text": " / How many [cigarettes]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[three bottles]",
+            "tone": "variable"
+          },
+          {
+            "text": " of [whisky].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "declaration form",
+        "goods",
+        "whisky",
+        "cigarettes",
+        "perfume",
+        "shisha"
+      ],
+      "exercises": [
+        {
+          "prompt": "How ___ whisky have you got?",
+          "answer": "much",
+          "fa": "چقدر ویسکی داری؟"
+        },
+        {
+          "prompt": "How ___ cigarettes have you got?",
+          "answer": "many",
+          "fa": "چند نخ سیگار داری؟"
+        },
+        {
+          "prompt": "I’ve got one ___ of whisky.",
+          "answer": "litre / liter",
+          "fa": "یک لیتر ویسکی دارم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است گذرنامه‌تان را ببینم؟",
+          "answer": "May I see your passport?"
+        },
+        {
+          "fa": "چیزی برای اظهار داری؟",
+          "answer": "Have you got anything to declare?"
+        },
+        {
+          "fa": "در چمدانت چه داری؟",
+          "answer": "What have you got in your case?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چند نخ سیگار داری؟",
+          "answer": "How many cigarettes have you got?"
+        },
+        {
+          "fa": "یک لیتر ویسکی دارم.",
+          "answer": "I’ve got one litre of whisky."
+        },
+        {
+          "fa": "لطفاً چمدانت را باز کن.",
+          "answer": "Open your case, please."
+        }
+      ]
+    }
+  ]
+}
