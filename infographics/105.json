@@ -1,0 +1,773 @@
+{
+  "lessonId": 105,
+  "title": "دلخوری و رفتار · annoyed with و idioms",
+  "atlas": {
+    "path": "/infographics/105-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس از دست چه کسی دلخور است",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Who are you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[annoyed with]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از دست چه کسی دلخوری؟",
+      "use": "برای شخصی که باعث دلخوری شده، annoyed with + person.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you annoyed with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دستم دلخوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who are you annoyed with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دست چه کسی دلخوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother is annoyed with my wife.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم از دست همسرم دلخور است."
+        }
+      ],
+      "swap": "annoyed with + شخص.",
+      "mistake": {
+        "wrong": "Who are annoyed with?",
+        "right": "Who are you annoyed with?",
+        "note": "در سؤال، فاعل را حذف نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از pick on برای گیر دادن بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "He is always ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[picking on]",
+          "tone": "variable"
+        },
+        {
+          "text": " me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همیشه به من گیر می‌دهد.",
+      "use": "pick on someone یعنی مرتباً اذیت‌کردن یا هدف‌گرفتن کسی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is always picking on me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه به من گیر می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Why do you pick on your brother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا به برادرت گیر می‌دهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "She is picking on the new employee.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به کارمند تازه‌وارد گیر می‌دهد."
+        }
+      ],
+      "swap": "pick on + person.",
+      "mistake": {
+        "wrong": "He picks me on.",
+        "right": "He picks on me.",
+        "note": "مفعول پس از on می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ تجربهٔ تذکردادن بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How many times have you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[mentioned it to him]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چند بار تا حالا به او تذکر داده‌ای؟",
+      "use": "حال کامل با how many times و so far برای تعداد تجربه تا اکنون.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many times have you mentioned it to him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند بار به او تذکر داده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have already mentioned it ten times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا ده بار تذکر داده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you spoken with him yet?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هنوز با او حرف زده‌ای؟"
+        }
+      ],
+      "swap": "have/has + past participle + so far.",
+      "mistake": {
+        "wrong": "How many times did you mentioned it?",
+        "right": "How many times have you mentioned it?",
+        "note": "پس از have از شکل سوم فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عادت تکراری آزاردهنده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "He is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[always getting]",
+          "tone": "variable"
+        },
+        {
+          "text": " on my nerves.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همیشه روی اعصابم است.",
+      "use": "be + always + verb-ing برای رفتار تکراری آزاردهنده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You are always getting on my nerves.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو همیشه روی اعصابمی."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is always double-crossing me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه به من خیانت می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is always talking too much.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه بیش از حد حرف می‌زند."
+        }
+      ],
+      "swap": "am/is/are + always + verb-ing.",
+      "mistake": {
+        "wrong": "You always are get on my nerves.",
+        "right": "You are always getting on my nerves.",
+        "note": "be + always + ing."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو دلت برای کسی می‌سوزد یا دلت نمی‌آید",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "My heart ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[goes out to]",
+          "tone": "variable"
+        },
+        {
+          "text": " him.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دلم برایش می‌سوزد.",
+      "use": "goes out to برای همدردی؛ can’t find it in my heart برای کاری که دلت نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My heart goes out to him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلم برایش می‌سوزد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t find it in my heart to fire him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلم نمی‌آید اخراجش کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you find it in your heart to forgive her?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلت می‌آید او را ببخشی؟"
+        }
+      ],
+      "swap": "goes out to = همدردی؛ can’t find it in my heart = دلم نمی‌آید.",
+      "mistake": {
+        "wrong": "My heart goes him.",
+        "right": "My heart goes out to him.",
+        "note": "عبارت ثابت goes out to است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ عادت با اصطلاح حرف بزن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "The leopard ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[can’t change its spots]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آدم عادتش را عوض نمی‌کند.",
+      "use": "این اصطلاح دربارهٔ کسی است که رفتار همیشگی‌اش را تغییر نمی‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The leopard can’t change its spots.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آدم عادتش را عوض نمی‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is always having me on.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه سر کارم می‌گذارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has double-crossed me again.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دوباره به من خیانت کرده است."
+        }
+      ],
+      "swap": "can’t change its spots = تغییرنکردن عادت.",
+      "mistake": {
+        "wrong": "The leopard can’t change its spot.",
+        "right": "The leopard can’t change its spots.",
+        "note": "در اصطلاح spots جمع است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دلخوری و رفتار",
+      "subtitle": "رفتاری که باعث دلخوری می‌شود را نام ببر.",
+      "cards": [
+        {
+          "en": "annoyed with me",
+          "fa": "از دستم دلخور",
+          "tile": 0
+        },
+        {
+          "en": "pick on somebody",
+          "fa": "به کسی گیر دادن",
+          "tile": 1
+        },
+        {
+          "en": "get on my nerves",
+          "fa": "رو اعصابم رفتن",
+          "tile": 18
+        },
+        {
+          "en": "have somebody on",
+          "fa": "سر کار گذاشتن",
+          "tile": 21
+        },
+        {
+          "en": "double-cross somebody",
+          "fa": "به کسی خیانت‌کردن",
+          "tile": 17
+        },
+        {
+          "en": "complaining",
+          "fa": "شکایت‌کردن",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و پول",
+      "subtitle": "تذکر، درخواست پول و پیگیری.",
+      "cards": [
+        {
+          "en": "mention it to him",
+          "fa": "به او تذکردادن",
+          "tile": 2
+        },
+        {
+          "en": "demand money",
+          "fa": "پول مطالبه‌کردن",
+          "tile": 25
+        },
+        {
+          "en": "fire an employee",
+          "fa": "کارمند را اخراج‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "new employee",
+          "fa": "کارمند تازه",
+          "tile": 14
+        },
+        {
+          "en": "speak with him",
+          "fa": "با او صحبت‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "divorce her",
+          "fa": "از او جداشدن",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اصطلاح‌های گفتاری",
+      "subtitle": "عبارت‌های ثابت برای رفتار و احساس.",
+      "cards": [
+        {
+          "en": "heart goes out to him",
+          "fa": "دلم برایش می‌سوزد",
+          "tile": 4
+        },
+        {
+          "en": "can’t find it in my heart",
+          "fa": "دلم نمی‌آید",
+          "tile": 4
+        },
+        {
+          "en": "leopard’s spots",
+          "fa": "آدم عادتش را عوض نمی‌کند",
+          "tile": 5
+        },
+        {
+          "en": "talk nineteen to the dozen",
+          "fa": "یک‌ریز حرف‌زدن",
+          "tile": 23
+        },
+        {
+          "en": "have the cheek",
+          "fa": "رو داشتن",
+          "tile": 5
+        },
+        {
+          "en": "pick on me",
+          "fa": "به من گیر دادن",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تذکر و پیگیری",
+      "subtitle": "با حال کامل تعداد تذکرها تا امروز را بپرس.",
+      "cards": [
+        {
+          "en": "How many times have you…?",
+          "fa": "چند بار تا حالا…؟",
+          "tile": 2
+        },
+        {
+          "en": "mentioned it to him",
+          "fa": "به او تذکر داده",
+          "tile": 2
+        },
+        {
+          "en": "I have already mentioned it.",
+          "fa": "قبلاً تذکر داده‌ام.",
+          "tile": 2
+        },
+        {
+          "en": "Have you spoken with him?",
+          "fa": "با او حرف زده‌ای؟",
+          "tile": 14
+        },
+        {
+          "en": "I haven’t spoken with him.",
+          "fa": "با او حرف نزده‌ام.",
+          "tile": 14
+        },
+        {
+          "en": "I suppose I should.",
+          "fa": "گمانم باید.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دردسرهای تکراری",
+      "subtitle": "همیشه‌کردن‌ها را با be + ing بگو.",
+      "cards": [
+        {
+          "en": "always picking on me",
+          "fa": "همیشه به من گیر می‌دهد",
+          "tile": 1
+        },
+        {
+          "en": "always having me on",
+          "fa": "همیشه سر کارم می‌گذارد",
+          "tile": 21
+        },
+        {
+          "en": "always double-crossing me",
+          "fa": "همیشه بهم خیانت می‌کند",
+          "tile": 17
+        },
+        {
+          "en": "always getting on my nerves",
+          "fa": "همیشه رو اعصابم می‌رود",
+          "tile": 18
+        },
+        {
+          "en": "always talking too much",
+          "fa": "همیشه زیاد حرف می‌زند",
+          "tile": 23
+        },
+        {
+          "en": "always complaining",
+          "fa": "همیشه شکایت می‌کند",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دربارهٔ کسی همدردی کن",
+      "subtitle": "همدلی را با عبارت کامل بیان کن.",
+      "cards": [
+        {
+          "en": "My heart goes out to him.",
+          "fa": "دلم برایش می‌سوزد.",
+          "tile": 4
+        },
+        {
+          "en": "I can’t find it in my heart.",
+          "fa": "دلم نمی‌آید.",
+          "tile": 4
+        },
+        {
+          "en": "the cheek to speak to me",
+          "fa": "رویش برای حرف‌زدن با من",
+          "tile": 5
+        },
+        {
+          "en": "fire him",
+          "fa": "اخراجش‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "forgive her",
+          "fa": "او را بخشیدن",
+          "tile": 2
+        },
+        {
+          "en": "he has just been hired",
+          "fa": "تازه استخدام شده",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "تجربه تا حالا یا اتفاق مشخص؟",
+      "subtitle": "so far و تعداد دفعات معمولاً حال کامل می‌خواهند.",
+      "comparisons": [
+        {
+          "title": "تا حالا",
+          "left": {
+            "en": "How many times have you told him?",
+            "fa": "چند بار به او گفته‌ای؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "I have already told him ten times.",
+            "fa": "ده بار گفته‌ام.",
+            "tile": 2
+          },
+          "rule": "حال کامل + تجربه تا اکنون"
+        },
+        {
+          "title": "گذشتهٔ مشخص",
+          "left": {
+            "en": "Did you tell him last night?",
+            "fa": "دیشب گفتی؟",
+            "tile": 25
+          },
+          "right": {
+            "en": "I told him yesterday.",
+            "fa": "دیروز گفتم.",
+            "tile": 25
+          },
+          "rule": "گذشتهٔ ساده + زمان تمام‌شده"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "از دست برادرم دلخورم",
+      "subtitle": "رفتار تکراری برادرت تو را کلافه کرده است.",
+      "cards": [
+        {
+          "en": "I’m annoyed with my brother.",
+          "fa": "از دست برادرم دلخورم.",
+          "tile": 0
+        },
+        {
+          "en": "He is always having me on.",
+          "fa": "او همیشه سر کارم می‌گذارد.",
+          "tile": 21
+        },
+        {
+          "en": "How many times have you mentioned it?",
+          "fa": "چند بار تا حالا تذکر داده‌ای؟",
+          "tile": 2
+        },
+        {
+          "en": "I have already mentioned it ten times.",
+          "fa": "ده بار تذکر داده‌ام.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دلت نمی‌آید اخراجش کنی",
+      "subtitle": "با وجود اشتباه‌هایش تازه‌استخدام‌شده است.",
+      "cards": [
+        {
+          "en": "He has just been employed here.",
+          "fa": "او تازه اینجا استخدام شده.",
+          "tile": 14
+        },
+        {
+          "en": "My heart goes out to him.",
+          "fa": "دلم برایش می‌سوزد.",
+          "tile": 4
+        },
+        {
+          "en": "I can’t find it in my heart to fire him.",
+          "fa": "دلم نمی‌آید اخراجش کنم.",
+          "tile": 14
+        },
+        {
+          "en": "The leopard can’t change its spots.",
+          "fa": "آدم عادتش را عوض نمی‌کند.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · دلخوری و تذکر",
+      "formulas": [
+        [
+          {
+            "text": "I’m ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[annoyed with]",
+            "tone": "variable"
+          },
+          {
+            "text": " my brother.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He is always ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[picking on]",
+            "tone": "variable"
+          },
+          {
+            "text": " me.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How many times have you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[mentioned it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "pick on",
+        "double-cross",
+        "get on my nerves",
+        "heart goes out",
+        "leopard"
+      ],
+      "exercises": [
+        {
+          "prompt": "Who are you annoyed ___?",
+          "answer": "with",
+          "fa": "از دست چه کسی دلخوری؟"
+        },
+        {
+          "prompt": "He is always ___ on me.",
+          "answer": "picking",
+          "fa": "او همیشه به من گیر می‌دهد."
+        },
+        {
+          "prompt": "How many times have you ___ it?",
+          "answer": "mentioned",
+          "fa": "چند بار به او تذکر داده‌ای؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از دست رئیس‌ام دلخورم.",
+          "answer": "I’m annoyed with my boss."
+        },
+        {
+          "fa": "او همیشه روی اعصاب من است.",
+          "answer": "He is always getting on my nerves."
+        },
+        {
+          "fa": "دلم نمی‌آید اخراجش کنم.",
+          "answer": "I can’t find it in my heart to fire him."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چند بار تا حالا به او تذکر داده‌ای؟",
+          "answer": "How many times have you mentioned it to him?"
+        },
+        {
+          "fa": "دلم برایش می‌سوزد.",
+          "answer": "My heart goes out to him."
+        },
+        {
+          "fa": "آدم عادتش را عوض نمی‌کند.",
+          "answer": "The leopard can’t change its spots."
+        }
+      ]
+    }
+  ]
+}
