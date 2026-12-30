@@ -63,3 +63,4 @@
 | ۵۷ | گذشته · فاعل، مفعول و مجهول | [پیش‌نمایش](previews/overview-57.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-57.png) |
 | ۵۸ | مجهول گذشته · چه چیزی انجام شد؟ | [پیش‌نمایش](previews/overview-58.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-58.png) |
 | ۵۹ | مجهول · چه کسی، کجا و چه زمانی؟ | [پیش‌نمایش](previews/overview-59.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-59.png) |
+| ۶۰ | گذشتهٔ استمراری · تا چه ساعتی؟ | [پیش‌نمایش](previews/overview-60.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-60.png) |

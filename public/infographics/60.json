@@ -1,0 +1,651 @@
+{
+  "lessonId": 60,
+  "title": "گذشتهٔ استمراری · تا چه ساعتی؟",
+  "atlas": {
+    "path": "/infographics/60-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ یک اتفاق چه چیزی یادت می‌آید؟",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "What do you remember about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the event]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دربارهٔ ... چه چیزی یادت می‌آید؟",
+      "use": "remember about + اسم یا رویداد؛ برای پرسیدن از حافظه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What do you remember about the attack?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ حمله چه چیزی یادت می‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What do you remember about the event?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ آن رویداد چه چیزی یادت می‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you remember anything about me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیزی دربارهٔ من یادت می‌آید؟"
+        }
+      ],
+      "swap": "the attack / this happening / the disaster",
+      "mistake": {
+        "wrong": "What you remember about the attack?",
+        "right": "What do you remember about the attack?",
+        "note": "در پرسش حال ساده از do استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری را که تا زمان مشخصی ادامه داشت بگو",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": " until ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[time]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا ... داشتم / داشت ... می‌کردم.",
+      "use": "گذشتهٔ استمراری برای فعالیتی که تا یک زمان ادامه داشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was working until 10 o’clock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا ساعت ۱۰ داشتم کار می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother was watching TV until 2.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم تا ساعت ۲ تلویزیون تماشا می‌کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was thinking about you until 4.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا ساعت ۴ به تو فکر می‌کردم."
+        }
+      ],
+      "swap": "was مفرد؛ were جمع.",
+      "mistake": {
+        "wrong": "I were working until 10.",
+        "right": "I was working until 10.",
+        "note": "بعد از was/were فعل ing می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ پایان یک فعالیت بپرس",
+      "tile": 2,
+      "formula": [
+        {
+          "text": "Until what time ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were]",
+          "tone": "variable"
+        },
+        {
+          "text": " you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا چه ساعتی ... می‌کردی؟",
+      "use": "در پرسش، were را پیش از فاعل بیاور؛ دربارهٔ مدت یا پایان فعالیت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Until what time were you working?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا چه ساعتی کار می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Until what time were you watching TV?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا چه ساعتی تلویزیون می‌دیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What time were you looking at your watch?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه ساعتی به ساعتت نگاه می‌کردی؟"
+        }
+      ],
+      "swap": "What time / until what time + were + subject + verb-ing.",
+      "mistake": {
+        "wrong": "Until what time you were working?",
+        "right": "Until what time were you working?",
+        "note": "در پرسش were پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ ساده را با استمراری مقایسه کن",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "[I worked]",
+          "tone": "variable"
+        },
+        {
+          "text": " late. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I was working]",
+          "tone": "variable"
+        },
+        {
+          "text": " late.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیر کار کردم / داشتم دیر وقت کار می‌کردم.",
+      "use": "گذشتهٔ ساده رویداد را می‌گوید؛ استمراری روند را در آن زمان نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I worked late yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز تا دیر وقت کار کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was working late yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز داشتم تا دیر وقت کار می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I looked at my watch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به ساعتم نگاه کردم."
+        }
+      ],
+      "swap": "ساده: اتفاق؛ استمراری: روند در زمان مشخص.",
+      "mistake": {
+        "wrong": "I was work late yesterday.",
+        "right": "I was working late yesterday.",
+        "note": "پس از was فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اتفاقی را که میان کاری افتاد بگو",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "[I was walking]",
+          "tone": "variable"
+        },
+        {
+          "text": " when ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone hit me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "داشتم ... می‌رفتم که ...",
+      "use": "فعالیت ادامه‌دار پس‌زمینه؛ اتفاق کوتاه در گذشتهٔ ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was walking to my car when someone hit me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم به ماشینم می‌رفتم که یک نفر مرا زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "They were putting me in the ambulance when they dropped me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتند مرا در آمبولانس می‌گذاشتند که انداختم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was looking at my watch when you called.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم به ساعتم نگاه می‌کردم که زنگ زدی."
+        }
+      ],
+      "swap": "was/were + ing + when + past simple.",
+      "mistake": {
+        "wrong": "I walked when someone was hit me.",
+        "right": "I was walking when someone hit me.",
+        "note": "رویداد کوتاه در گذشتهٔ ساده می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و زمان",
+      "subtitle": "زمان و فعالیت‌های گفت‌وگوی دیروز.",
+      "cards": [
+        {
+          "en": "work late",
+          "fa": "تا دیر وقت کار کردن",
+          "tile": 2
+        },
+        {
+          "en": "work overtime",
+          "fa": "اضافه‌کاری کردن",
+          "tile": 4
+        },
+        {
+          "en": "until 10 o’clock",
+          "fa": "تا ساعت ۱۰",
+          "tile": 1
+        },
+        {
+          "en": "look at my watch",
+          "fa": "به ساعتم نگاه کردن",
+          "tile": 6
+        },
+        {
+          "en": "leave the office",
+          "fa": "اداره را ترک کردن",
+          "tile": 7
+        },
+        {
+          "en": "after the meeting",
+          "fa": "بعد از جلسه",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "لباس و آسیب",
+      "subtitle": "آنچه شخص پوشیده بود و آسیب‌های بدنی.",
+      "cards": [
+        {
+          "en": "wear a tie",
+          "fa": "کراوات پوشیدن",
+          "tile": 25
+        },
+        {
+          "en": "wear a stocking",
+          "fa": "جوراب پوشیدن",
+          "tile": 26
+        },
+        {
+          "en": "wear a mask",
+          "fa": "ماسک زدن",
+          "tile": 17
+        },
+        {
+          "en": "break my leg",
+          "fa": "پایم را شکستن",
+          "tile": 12
+        },
+        {
+          "en": "sprain my ankle",
+          "fa": "مچ پا را پیچاندن",
+          "tile": 13
+        },
+        {
+          "en": "ambulance",
+          "fa": "آمبولانس",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های رویداد",
+      "subtitle": "جزئیات زمان، مکان و حرکت را کنار هم بیاور.",
+      "cards": [
+        {
+          "en": "until what time",
+          "fa": "تا چه ساعتی",
+          "tile": 22
+        },
+        {
+          "en": "at that moment",
+          "fa": "در آن لحظه",
+          "tile": 1
+        },
+        {
+          "en": "walk to my car",
+          "fa": "به طرف ماشینم رفتن",
+          "tile": 8
+        },
+        {
+          "en": "hit me on the head",
+          "fa": "به سرم زدن",
+          "tile": 9
+        },
+        {
+          "en": "put me in the ambulance",
+          "fa": "مرا در آمبولانس گذاشتن",
+          "tile": 14
+        },
+        {
+          "en": "drop the coffin",
+          "fa": "تابوت را انداختن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پس‌زمینه و اتفاق ناگهانی",
+      "subtitle": "یک عمل ادامه داشت؛ عمل دیگر آن را قطع کرد.",
+      "comparisons": [
+        {
+          "title": "فعالیت ادامه‌دار",
+          "left": {
+            "en": "I was walking to my car.",
+            "fa": "داشتم به ماشینم می‌رفتم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "They were putting me in the ambulance.",
+            "fa": "داشتند مرا در آمبولانس می‌گذاشتند.",
+            "tile": 14
+          },
+          "rule": "was/were + فعل ing"
+        },
+        {
+          "title": "رویداد کوتاه",
+          "left": {
+            "en": "Someone hit me.",
+            "fa": "یک نفر مرا زد.",
+            "tile": 9
+          },
+          "right": {
+            "en": "They dropped me.",
+            "fa": "مرا انداختند.",
+            "tile": 14
+          },
+          "rule": "فعل گذشتهٔ ساده"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آن شب تا دیر وقت",
+      "subtitle": "روایت را از فعالیت ادامه‌دار تا اتفاق ناگهانی دنبال کن.",
+      "cards": [
+        {
+          "en": "I was working late yesterday.",
+          "fa": "دیروز داشتم تا دیر وقت کار می‌کردم.",
+          "tile": 2
+        },
+        {
+          "en": "I looked at my watch.",
+          "fa": "به ساعتم نگاه کردم.",
+          "tile": 6
+        },
+        {
+          "en": "I was walking to my car.",
+          "fa": "داشتم به ماشینم می‌رفتم.",
+          "tile": 8
+        },
+        {
+          "en": "Someone hit me on the head.",
+          "fa": "یک نفر به سرم زد.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در راه آمبولانس",
+      "subtitle": "دو زمان را با when به هم وصل کن.",
+      "cards": [
+        {
+          "en": "They were putting me into the ambulance.",
+          "fa": "داشتند مرا داخل آمبولانس می‌گذاشتند.",
+          "tile": 14
+        },
+        {
+          "en": "They dropped me.",
+          "fa": "مرا انداختند.",
+          "tile": 14
+        },
+        {
+          "en": "I broke my leg.",
+          "fa": "پایم شکست.",
+          "tile": 12
+        },
+        {
+          "en": "I was wearing a stocking over my head.",
+          "fa": "جورابی روی سرم پوشیده بودم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشتهٔ استمراری",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": " until ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[time]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Until what time were you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[I was walking]",
+            "tone": "variable"
+          },
+          {
+            "text": " when ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[someone hit me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "working late",
+        "until",
+        "looked at my watch",
+        "ambulance",
+        "break my leg",
+        "wearing"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ working until 10.",
+          "answer": "was",
+          "fa": "تا ساعت ۱۰ داشتم کار می‌کردم."
+        },
+        {
+          "prompt": "What time were you ___ TV?",
+          "answer": "watching",
+          "fa": "چه ساعتی تلویزیون می‌دیدی؟"
+        },
+        {
+          "prompt": "I was walking when someone ___ me.",
+          "answer": "hit",
+          "fa": "داشتم می‌رفتم که کسی مرا زد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "تا چه ساعتی داشتی کار می‌کردی؟",
+          "answer": "Until what time were you working?"
+        },
+        {
+          "fa": "دیروز تا دیر وقت کار کردم.",
+          "answer": "I worked late yesterday."
+        },
+        {
+          "fa": "داشتم به ماشینم می‌رفتم که یک نفر مرا زد.",
+          "answer": "I was walking to my car when someone hit me."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برادرم تا ساعت ۲ تلویزیون تماشا می‌کرد.",
+          "answer": "My brother was watching TV until 2."
+        },
+        {
+          "fa": "چه چیزی دربارهٔ آن اتفاق یادت می‌آید؟",
+          "answer": "What do you remember about that event?"
+        },
+        {
+          "fa": "وقتی داشتند مرا در آمبولانس می‌گذاشتند، آن‌ها مرا انداختند.",
+          "answer": "When they were putting me in the ambulance, they dropped me."
+        }
+      ]
+    }
+  ]
+}
