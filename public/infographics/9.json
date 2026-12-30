@@ -1,0 +1,792 @@
+{
+  "lessonId": 9,
+  "title": "There are some apples · چند سیب هست",
+  "atlas": {
+    "path": "/infographics/9-atlas.webp",
+    "columns": 6,
+    "rows": 7
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "وجود چند اسم قابل شمارش را بگو",
+      "tile": 33,
+      "formula": [
+        {
+          "text": "There are some ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[plural noun] [place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "چند ... در / روی ... هست.",
+      "use": "There are برای اسم‌های قابل شمارش جمع است؛ در جملهٔ مثبت معمولاً some پیش از جمع می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There are some ",
+              "tone": "fixed"
+            },
+            {
+              "text": "apples in the fridge.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند سیب در یخچال هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some ",
+              "tone": "fixed"
+            },
+            {
+              "text": "spoons on the table.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند قاشق روی میز هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some ",
+              "tone": "fixed"
+            },
+            {
+              "text": "chairs in the classroom.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند صندلی در کلاس هست."
+        }
+      ],
+      "swap": "اسم را جمع کن؛ برای مکان از in یا on مناسب استفاده کن.",
+      "mistake": {
+        "wrong": "There is some apples in the fridge.",
+        "right": "There are some apples in the fridge.",
+        "note": "apples جمع است؛ پس There are می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود چند چیز را سؤال کن",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "Are there any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[plural noun] [place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... در / روی ... هست؟",
+      "use": "در پرسش دربارهٔ چند چیز از Are there any + اسم جمع استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are there any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "oranges in the fridge?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا پرتقالی در یخچال هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "seats by the aisle?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا صندلی‌ای کنار راهرو هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any ",
+              "tone": "fixed"
+            },
+            {
+              "text": "tickets for tonight?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا بلیطی برای امشب هست؟"
+        }
+      ],
+      "swap": "برای پرواز هم بگو: Are there any flights to Manchester?",
+      "mistake": {
+        "wrong": "Are there any orange in the fridge?",
+        "right": "Are there any oranges in the fridge?",
+        "note": "بعد از any در این پرسش، اسم قابل شمارش جمع می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وجود یک چیز را سؤال کن",
+      "tile": 13,
+      "formula": [
+        {
+          "text": "Is there a ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[singular noun] [place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا یک ... در ... هست؟",
+      "use": "برای یک اسم قابل شمارش مفرد از Is there a ...? استفاده کن؛ پیش از صدای واکه an می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "TV in your room?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا تلویزیونی در اتاقت هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "telephone in the kitchen?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا تلفنی در آشپزخانه هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there a ",
+              "tone": "fixed"
+            },
+            {
+              "text": "fridge in the kitchen?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا یخچالی در آشپزخانه هست؟"
+        }
+      ],
+      "swap": "اسم مفرد را پس از a بگذار؛ پاسخ مثبت: There is a ...",
+      "mistake": {
+        "wrong": "Are there a TV in your room?",
+        "right": "Is there a TV in your room?",
+        "note": "TV مفرد است؛ پس Is there به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "محل را با حرف اضافه مشخص کن",
+      "tile": 24,
+      "formula": [
+        {
+          "text": "There are some [things] ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in / on / by / in the middle of] [place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "چند ... در / روی / کنار / وسط ... هست.",
+      "use": "in داخل، on روی سطح و by کنار را نشان می‌دهد. برای وسط بگو in the middle of.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There are some glasses ",
+              "tone": "fixed"
+            },
+            {
+              "text": "on the table.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند لیوان روی میز هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any seats ",
+              "tone": "fixed"
+            },
+            {
+              "text": "by the window?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "آیا صندلی‌ای کنار پنجره هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "There are some seats ",
+              "tone": "fixed"
+            },
+            {
+              "text": "in the middle.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چند صندلی وسط هست."
+        }
+      ],
+      "swap": "حرف اضافه را با جای دقیق هماهنگ کن: in the fridge, on the table, by the window.",
+      "mistake": {
+        "wrong": "Are there seats at the aisle?",
+        "right": "Are there seats by the aisle?",
+        "note": "by the aisle یعنی کنار راهرو؛ in the middle یعنی وسط."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خوراکی‌ها و یخچال",
+      "subtitle": "اسم خوراکی‌ها را با شکل جمع و جای معمولشان مرور کن.",
+      "cards": [
+        {
+          "en": "apple / apples",
+          "fa": "سیب / سیب‌ها",
+          "tile": 0
+        },
+        {
+          "en": "egg / eggs",
+          "fa": "تخم‌مرغ / تخم‌مرغ‌ها",
+          "tile": 1
+        },
+        {
+          "en": "banana / bananas",
+          "fa": "موز / موزها",
+          "tile": 2
+        },
+        {
+          "en": "tomato / tomatoes",
+          "fa": "گوجه‌فرنگی / گوجه‌ها",
+          "tile": 3
+        },
+        {
+          "en": "orange / oranges",
+          "fa": "پرتقال / پرتقال‌ها",
+          "tile": 4
+        },
+        {
+          "en": "fridge",
+          "fa": "یخچال",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ظرف‌ها و آشپزخانه",
+      "subtitle": "برای سطح میز on و برای فضای داخل آشپزخانه in می‌آید.",
+      "cards": [
+        {
+          "en": "spoon / spoons",
+          "fa": "قاشق / قاشق‌ها",
+          "tile": 5
+        },
+        {
+          "en": "glass / glasses",
+          "fa": "لیوان / لیوان‌ها",
+          "tile": 6
+        },
+        {
+          "en": "plate / plates",
+          "fa": "بشقاب / بشقاب‌ها",
+          "tile": 7
+        },
+        {
+          "en": "table",
+          "fa": "میز",
+          "tile": 23
+        },
+        {
+          "en": "kitchen",
+          "fa": "آشپزخانه",
+          "tile": 19
+        },
+        {
+          "en": "cooker",
+          "fa": "اجاق گاز",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "جای نشستن و پنجره",
+      "subtitle": "مکان صندلی را دقیق‌تر بگو: کنار راهرو، پنجره یا وسط.",
+      "cards": [
+        {
+          "en": "chair / chairs",
+          "fa": "صندلی / صندلی‌ها",
+          "tile": 8
+        },
+        {
+          "en": "seat / seats",
+          "fa": "جای نشستن / صندلی‌ها",
+          "tile": 9
+        },
+        {
+          "en": "aisle",
+          "fa": "راهرو؛ راهروی هواپیما یا سینما",
+          "tile": 27
+        },
+        {
+          "en": "middle",
+          "fa": "وسط",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "راهرو و سالن",
+      "subtitle": "مکان صندلی را دقیق‌تر بگو: کنار راهرو، پنجره یا وسط.",
+      "cards": [
+        {
+          "en": "window",
+          "fa": "پنجره",
+          "tile": 24
+        },
+        {
+          "en": "classroom",
+          "fa": "کلاس درس",
+          "tile": 22
+        },
+        {
+          "en": "hall",
+          "fa": "سالن؛ تالار",
+          "tile": 18,
+          "note": "برای سالن عمومی، hall طبیعی‌تر از saloon است."
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "بلیط و زمان",
+      "subtitle": "برای زمان حرکت، for tonight یا for tomorrow به کار ببر.",
+      "cards": [
+        {
+          "en": "ticket / tickets",
+          "fa": "بلیط / بلیط‌ها",
+          "tile": 10
+        },
+        {
+          "en": "flight / flights",
+          "fa": "پرواز / پروازها",
+          "tile": 12
+        },
+        {
+          "en": "tonight",
+          "fa": "امشب",
+          "tile": 28
+        },
+        {
+          "en": "tomorrow",
+          "fa": "فردا",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پرواز و مقصد",
+      "subtitle": "برای زمان حرکت، for tonight یا for tomorrow به کار ببر.",
+      "cards": [
+        {
+          "en": "Manchester",
+          "fa": "منچستر",
+          "tile": 30
+        },
+        {
+          "en": "London",
+          "fa": "لندن",
+          "tile": 31
+        },
+        {
+          "en": "Shiraz",
+          "fa": "شیراز",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اتاق و وسایل",
+      "subtitle": "برای یک وسیلهٔ مفرد از Is there a...? استفاده کن.",
+      "cards": [
+        {
+          "en": "TV",
+          "fa": "تلویزیون",
+          "tile": 13
+        },
+        {
+          "en": "telephone",
+          "fa": "تلفن",
+          "tile": 14
+        },
+        {
+          "en": "bedroom",
+          "fa": "اتاق خواب",
+          "tile": 20
+        },
+        {
+          "en": "stereo",
+          "fa": "ضبط ماشین؛ دستگاه پخش",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل خانه",
+      "subtitle": "برای یک وسیلهٔ مفرد از Is there a...? استفاده کن.",
+      "cards": [
+        {
+          "en": "balcony",
+          "fa": "بالکن",
+          "tile": 18
+        },
+        {
+          "en": "house",
+          "fa": "خانه",
+          "tile": 21
+        },
+        {
+          "en": "building",
+          "fa": "ساختمان",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "واژه‌های کاربردی دیگر",
+      "subtitle": "واژه‌های countable و parking را در عبارت کامل به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "countable noun",
+          "fa": "اسم قابل‌شمارش",
+          "tile": 33
+        },
+        {
+          "en": "car park",
+          "fa": "پارکینگ",
+          "tile": 36
+        },
+        {
+          "en": "expect",
+          "fa": "انتظار داشتن؛ انتظار کشیدن",
+          "tile": 35
+        },
+        {
+          "en": "naughty boy",
+          "fa": "پسر شیطان؛ بچهٔ بازیگوش",
+          "tile": 34
+        },
+        {
+          "en": "some",
+          "fa": "مقداری؛ چند",
+          "tile": 38
+        },
+        {
+          "en": "any",
+          "fa": "هیچ / مقداری در سؤال",
+          "tile": 39
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های آماده · آشپزخانه",
+      "subtitle": "some را با اسم جمع و حرف اضافهٔ مکان همراه کن.",
+      "cards": [
+        {
+          "en": "some apples in the fridge",
+          "fa": "چند سیب در یخچال",
+          "tile": 0
+        },
+        {
+          "en": "some eggs in the fridge",
+          "fa": "چند تخم‌مرغ در یخچال",
+          "tile": 1
+        },
+        {
+          "en": "some bananas in the fridge",
+          "fa": "چند موز در یخچال",
+          "tile": 2
+        },
+        {
+          "en": "some tomatoes in the fridge",
+          "fa": "چند گوجه در یخچال",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های آماده · سفر و نشستن",
+      "subtitle": "پرسش any و پاسخ some را در موقعیت سفر تمرین کن.",
+      "cards": [
+        {
+          "en": "Are there any flights to Manchester?",
+          "fa": "پروازی به منچستر هست؟",
+          "tile": 12
+        },
+        {
+          "en": "There are some flights to London.",
+          "fa": "چند پرواز به لندن هست.",
+          "tile": 12
+        },
+        {
+          "en": "Are there any tickets for tonight?",
+          "fa": "بلیطی برای امشب هست؟",
+          "tile": 10
+        },
+        {
+          "en": "There are some tickets for tomorrow.",
+          "fa": "چند بلیط برای فردا هست.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جمله‌های روزمره · خانه و کلاس",
+      "subtitle": "اسم جمع، حرف اضافه و مکان را کنار هم به کار ببر.",
+      "cards": [
+        {
+          "en": "There are some plates in the kitchen.",
+          "fa": "چند بشقاب در آشپزخانه هست.",
+          "tile": 7
+        },
+        {
+          "en": "Is there a stereo in your car?",
+          "fa": "ضبطی در ماشینت هست؟",
+          "tile": 17
+        },
+        {
+          "en": "There are some seats in the middle.",
+          "fa": "چند صندلی وسط هست.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جمله‌های روزمره · خیابان و پرواز",
+      "subtitle": "برای جای پارک از parking space و برای مسیر پرواز از flight to استفاده کن.",
+      "cards": [
+        {
+          "en": "Are there any parking spaces on the street?",
+          "fa": "در خیابان جای پارکی هست؟",
+          "tile": 36
+        },
+        {
+          "en": "Are there any flights to Shiraz?",
+          "fa": "پروازی به شیراز هست؟",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Some و any",
+      "subtitle": "some در جملهٔ مثبت و any معمولاً در پرسش می‌آید.",
+      "comparisons": [
+        {
+          "title": "جملهٔ مثبت در برابر سؤال",
+          "left": {
+            "en": "There are some apples.",
+            "fa": "چند سیب هست.",
+            "tile": 0
+          },
+          "right": {
+            "en": "Are there any apples?",
+            "fa": "آیا سیبی هست؟",
+            "tile": 4
+          },
+          "rule": "مثبت: There are some ... / پرسش: Are there any ...?"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "اسم مفرد و جمع",
+      "subtitle": "فعل و شکل اسم را با تعداد هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "یک وسیله / چند وسیله",
+          "left": {
+            "en": "Is there a chair?",
+            "fa": "آیا یک صندلی هست؟",
+            "tile": 8
+          },
+          "right": {
+            "en": "Are there any chairs?",
+            "fa": "آیا صندلی‌هایی هست؟",
+            "tile": 9
+          },
+          "rule": "مفرد: Is there a + noun / جمع: Are there any + plural noun"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · در خانه",
+      "subtitle": "از یخچال و میز شروع کن، بعد دربارهٔ اتاق و پارکینگ بپرس.",
+      "cards": [
+        {
+          "en": "A: Are there any oranges in the fridge?",
+          "fa": "پرتقالی در یخچال هست؟",
+          "tile": 4
+        },
+        {
+          "en": "B: There are some oranges in the fridge.",
+          "fa": "چند پرتقال در یخچال هست.",
+          "tile": 4
+        },
+        {
+          "en": "A: Are there any glasses on the table?",
+          "fa": "لیوانی روی میز هست؟",
+          "tile": 6
+        },
+        {
+          "en": "B: There are some glasses on the table.",
+          "fa": "چند لیوان روی میز هست.",
+          "tile": 6
+        },
+        {
+          "en": "A: Is there a TV in your room?",
+          "fa": "تلویزیونی در اتاقت هست؟",
+          "tile": 13
+        },
+        {
+          "en": "B: Yes. Is there a balcony in your house?",
+          "fa": "بله. در خانه‌ات بالکن هست؟",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · There is / There are",
+      "formulas": [
+        [
+          {
+            "text": "There are some ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural noun] [place].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "Are there any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural noun] [place]?",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "Is there a ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[singular noun] [place]?",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "apple",
+        "egg",
+        "banana",
+        "tomato",
+        "orange",
+        "spoon",
+        "glass",
+        "plate",
+        "seat",
+        "ticket",
+        "flight",
+        "car park",
+        "balcony"
+      ],
+      "exercises": [
+        {
+          "prompt": "There ___ some chairs in the classroom.",
+          "answer": "are",
+          "fa": "چند صندلی در کلاس هست."
+        },
+        {
+          "prompt": "Are there ___ tickets for tonight?",
+          "answer": "any",
+          "fa": "بلیطی برای امشب هست؟"
+        },
+        {
+          "prompt": "___ there a cooker in the kitchen?",
+          "answer": "Is",
+          "fa": "اجاقی در آشپزخانه هست؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فارسی به انگلیسی",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چند قاشق روی میز هست.",
+          "answer": "There are some spoons on the table."
+        },
+        {
+          "fa": "آیا صندلی‌ای کنار پنجره هست؟",
+          "answer": "Are there any seats by the window?"
+        },
+        {
+          "fa": "آیا تلفنی در آشپزخانه هست؟",
+          "answer": "Is there a telephone in the kitchen?"
+        },
+        {
+          "fa": "چند جای پارک در ساختمان هست.",
+          "answer": "There are some parking spaces in the building."
+        }
+      ]
+    }
+  ]
+}
