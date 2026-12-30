@@ -1,0 +1,645 @@
+{
+  "lessonId": 46,
+  "title": "رفت‌وآمد · هزینه و مدت",
+  "atlas": {
+    "path": "/infographics/46-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "روش رفت‌وآمد را بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "How do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " come [to a place]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... چطور به ... می‌آید؟",
+      "use": "حال ساده برای مسیر معمول؛ by + وسیله، on foot برای پیاده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How do you come to school?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چطور به مدرسه می‌آیی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How does your wife come to the hospital?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسرت چطور به بیمارستان می‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "She comes here by car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او با ماشین اینجا می‌آید."
+        }
+      ],
+      "swap": "by car/taxi/metro؛ on foot.",
+      "mistake": {
+        "wrong": "She comes by a car.",
+        "right": "She comes by car.",
+        "note": "by + وسیله معمولاً a نمی‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "هزینه را بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "How much does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it]",
+          "tone": "variable"
+        },
+        {
+          "text": " cost?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر هزینه دارد؟",
+      "use": "How much برای قیمت؛ cost با it در سوم‌شخص مفرد s می‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How much does it cost?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر هزینه دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It costs 1000 dollars.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هزار دلار هزینه دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It costs only 20 pence.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فقط ۲۰ پنی هزینه دارد."
+        }
+      ],
+      "swap": "cost + مبلغ.",
+      "mistake": {
+        "wrong": "How much it costs?",
+        "right": "How much does it cost?",
+        "note": "سؤال با does ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت اقامت یا انجام کار را بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How long ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] staying?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه مدت ... می‌ماند؟",
+      "use": "حال استمراری برای اقامت موقت؛ for + مدت زمان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long are you staying here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت اینجا می‌مانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I am staying here for two weeks.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دو هفته اینجا می‌مانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I stay here for two weeks every summer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر تابستان دو هفته اینجا می‌مانم."
+        }
+      ],
+      "swap": "now/this time → استمراری؛ every summer → حال ساده.",
+      "mistake": {
+        "wrong": "I am stay here for two weeks.",
+        "right": "I am staying here for two weeks.",
+        "note": "حال استمراری به فعل ing نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس انجام کار چقدر طول می‌کشد",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "How long does it take ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " to [do something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر طول می‌کشد تا ...؟",
+      "use": "it takes + مدت؛ برای شخص: it takes someone + مدت + to do.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long does it take?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر طول می‌کشد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long does it take you to arrive home?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر طول می‌کشد تا به خانه برسی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long does it take your father to fix my car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر طول می‌کشد تا پدرت ماشینم را تعمیر کند؟"
+        }
+      ],
+      "swap": "it takes 20 minutes؛ take someone time to do.",
+      "mistake": {
+        "wrong": "How long takes it?",
+        "right": "How long does it take?",
+        "note": "در سؤال حال ساده از does استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روش، قیمت و زمان را با هم مقایسه کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[How do you travel?]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [How much does it cost?] / [How long does it take?]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چطور می‌روی؟ / چقدر هزینه دارد؟ / چقدر طول می‌کشد؟",
+      "use": "سه پرسش جدا: روش رفت‌وآمد، هزینه و مدت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How do you come here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چطور اینجا می‌آیی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How much does it cost?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر هزینه دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long does it take?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر طول می‌کشد؟"
+        }
+      ],
+      "swap": "How + do برای روش؛ How much برای قیمت؛ How long برای مدت.",
+      "mistake": {
+        "wrong": "How long does it costs?",
+        "right": "How much does it cost?",
+        "note": "هزینه با how much پرسیده می‌شود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "روش رفت‌وآمد",
+      "subtitle": "با by و on foot روش سفر را بگو.",
+      "cards": [
+        {
+          "en": "by car",
+          "fa": "با ماشین",
+          "tile": 5
+        },
+        {
+          "en": "by taxi",
+          "fa": "با تاکسی",
+          "tile": 6
+        },
+        {
+          "en": "by metro",
+          "fa": "با مترو",
+          "tile": 7
+        },
+        {
+          "en": "on foot",
+          "fa": "پیاده",
+          "tile": 8
+        },
+        {
+          "en": "heavy traffic",
+          "fa": "ترافیک سنگین",
+          "tile": 9
+        },
+        {
+          "en": "give someone a lift",
+          "fa": "کسی را رساندن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مدت و هزینه",
+      "subtitle": "عبارت‌های عددی برای هزینه و زمان.",
+      "cards": [
+        {
+          "en": "cost 1000 dollars",
+          "fa": "هزار دلار هزینه داشتن",
+          "tile": 11
+        },
+        {
+          "en": "take one hour",
+          "fa": "یک ساعت طول کشیدن",
+          "tile": 12
+        },
+        {
+          "en": "take two minutes",
+          "fa": "دو دقیقه طول کشیدن",
+          "tile": 13
+        },
+        {
+          "en": "for two weeks",
+          "fa": "به مدت دو هفته",
+          "tile": 14
+        },
+        {
+          "en": "night shift",
+          "fa": "شیفت شب",
+          "tile": 15
+        },
+        {
+          "en": "every summer",
+          "fa": "هر تابستان",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چقدر طول می‌کشد؟",
+      "subtitle": "take را با کارهای روزمره به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "take 20 minutes",
+          "fa": "۲۰ دقیقه طول کشیدن",
+          "tile": 13
+        },
+        {
+          "en": "serve dinner",
+          "fa": "شام سرو کردن",
+          "tile": 17
+        },
+        {
+          "en": "arrive home",
+          "fa": "به خانه رسیدن",
+          "tile": 18
+        },
+        {
+          "en": "fix a car",
+          "fa": "ماشین تعمیر کردن",
+          "tile": 19
+        },
+        {
+          "en": "memorize a conversation",
+          "fa": "مکالمه حفظ کردن",
+          "tile": 20
+        },
+        {
+          "en": "iron clothes",
+          "fa": "لباس اتو کردن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مسیر همیشگی",
+      "subtitle": "تکرار همیشگی را از اقامت این بار جدا کن.",
+      "comparisons": [
+        {
+          "title": "مسیر همیشگی",
+          "left": {
+            "en": "How do you come to school?",
+            "fa": "چطور به مدرسه می‌آیی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "I often come by metro.",
+            "fa": "اغلب با مترو می‌آیم.",
+            "tile": 7
+          },
+          "rule": "حال ساده برای روش معمول."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · این اقامت",
+      "subtitle": "تکرار همیشگی را از اقامت این بار جدا کن.",
+      "comparisons": [
+        {
+          "title": "این اقامت",
+          "left": {
+            "en": "How long are you staying here?",
+            "fa": "چه مدت اینجا می‌مانی؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "I am staying for two weeks.",
+            "fa": "دو هفته می‌مانم.",
+            "tile": 14
+          },
+          "rule": "حال استمراری برای اقامت موقت فعلی."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · زمان سفر",
+      "subtitle": "تکرار همیشگی را از اقامت این بار جدا کن.",
+      "comparisons": [
+        {
+          "title": "زمان سفر",
+          "left": {
+            "en": "It takes one hour.",
+            "fa": "یک ساعت طول می‌کشد.",
+            "tile": 12
+          },
+          "right": {
+            "en": "It doesn’t take so long.",
+            "fa": "خیلی طول نمی‌کشد.",
+            "tile": 13
+          },
+          "rule": "it takes + مدت؛ برای سؤال از does استفاده کن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "رفتن به محل کار",
+      "subtitle": "روش رفت‌وآمد و زمان رسیدن را بپرس.",
+      "cards": [
+        {
+          "en": "How do you come to school?",
+          "fa": "چطور به مدرسه می‌آیی؟",
+          "tile": 0
+        },
+        {
+          "en": "I often come by taxi.",
+          "fa": "اغلب با تاکسی می‌آیم.",
+          "tile": 6
+        },
+        {
+          "en": "There is heavy traffic here.",
+          "fa": "اینجا ترافیک سنگین است.",
+          "tile": 9
+        },
+        {
+          "en": "She comes here by car because I give her a lift.",
+          "fa": "او با ماشین می‌آید چون من می‌رسانمش.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مدت اقامت و سفر",
+      "subtitle": "مدت ماندن، هزینه و زمان را با پرسش‌های دقیق روشن کن.",
+      "cards": [
+        {
+          "en": "How long are you staying here?",
+          "fa": "چه مدت اینجا می‌مانی؟",
+          "tile": 2
+        },
+        {
+          "en": "I am staying here for two weeks.",
+          "fa": "دو هفته اینجا می‌مانم.",
+          "tile": 14
+        },
+        {
+          "en": "How much does it cost?",
+          "fa": "چقدر هزینه دارد؟",
+          "tile": 1
+        },
+        {
+          "en": "It takes 20 minutes.",
+          "fa": "۲۰ دقیقه طول می‌کشد.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · هزینه و مدت",
+      "formulas": [
+        [
+          {
+            "text": "How do / does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " come [to a place]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How much does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[it]",
+            "tone": "variable"
+          },
+          {
+            "text": " cost?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How long are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you]",
+            "tone": "variable"
+          },
+          {
+            "text": " staying?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How long does it take ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[someone]",
+            "tone": "variable"
+          },
+          {
+            "text": " to [verb]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "by taxi",
+        "by metro",
+        "on foot",
+        "cost",
+        "take 20 minutes",
+        "for two weeks"
+      ],
+      "exercises": [
+        {
+          "prompt": "How much does it ___?",
+          "answer": "cost",
+          "fa": "چقدر هزینه دارد؟"
+        },
+        {
+          "prompt": "It ___ 20 minutes.",
+          "answer": "takes",
+          "fa": "۲۰ دقیقه طول می‌کشد."
+        },
+        {
+          "prompt": "She comes here ___ car.",
+          "answer": "by",
+          "fa": "او با ماشین اینجا می‌آید."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چطور به مدرسه می‌آیی؟",
+          "answer": "How do you come to school?"
+        },
+        {
+          "fa": "چقدر هزینه دارد؟",
+          "answer": "How much does it cost?"
+        },
+        {
+          "fa": "چه مدت اینجا می‌مانی؟",
+          "answer": "How long are you staying here?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چقدر طول می‌کشد تا به خانه برسی؟",
+          "answer": "How long does it take you to arrive home?"
+        },
+        {
+          "fa": "اغلب با مترو می‌آیم چون ترافیک سنگین است.",
+          "answer": "I often come by metro because there is heavy traffic."
+        },
+        {
+          "fa": "دو هفته اینجا می‌مانم.",
+          "answer": "I am staying here for two weeks."
+        }
+      ]
+    }
+  ]
+}
