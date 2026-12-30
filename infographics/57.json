@@ -1,0 +1,624 @@
+{
+  "lessonId": 57,
+  "title": "گذشته · فاعل، مفعول و مجهول",
+  "atlas": {
+    "path": "/infographics/57-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "فاعل کار را با who بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[signed / called / recorded]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی ... کرد؟",
+      "use": "وقتی who فاعل است، did نمی‌آید و فعل گذشته مستقیم می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who signed the letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی نامه‌ها را امضا کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who recorded my class?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی کلاسم را ضبط کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who called me last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی دیشب به من زنگ زد؟"
+        }
+      ],
+      "swap": "who + فعل گذشته.",
+      "mistake": {
+        "wrong": "Who did sign the letters?",
+        "right": "Who signed the letters?",
+        "note": "در پرسش از فاعل، did نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مفعول را در سؤال گذشته بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Who did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... چه کسی را ... کرد؟",
+      "use": "وقتی who مفعول است، did + فاعل + فعل پایه می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who did you invite last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب چه کسی را دعوت کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who did you call?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به چه کسی زنگ زدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who did you see yesterday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز چه کسی را دیدی؟"
+        }
+      ],
+      "swap": "who did + فاعل + فعل پایه.",
+      "mistake": {
+        "wrong": "Who did you invited?",
+        "right": "Who did you invite?",
+        "note": "پس از did، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کار گذشته را با فعل مجهول بیان کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Object]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were [past participle].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... انجام شد / امضا شد.",
+      "use": "مجهول وقتی مهم است چه چیزی رخ داد؛ was/were + past participle.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The letters were signed last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نامه‌ها دیشب امضا شدند."
+        },
+        {
+          "parts": [
+            {
+              "text": "My class was recorded.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلاسم ضبط شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "A table was reserved for three.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "میزی برای سه نفر رزرو شد."
+        }
+      ],
+      "swap": "was مفرد؛ were جمع؛ سپس قسمت سوم فعل.",
+      "mistake": {
+        "wrong": "The letters were sign.",
+        "right": "The letters were signed.",
+        "note": "مجهول به قسمت سوم فعل نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قید زمان را در گذشته به کار ببر",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[last night / yesterday / how long ago]",
+          "tone": "variable"
+        },
+        {
+          "text": " [event]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب / دیروز / چند وقت پیش؟",
+      "use": "قید گذشته زمان رویداد را روشن می‌کند؛ how long ago با did + فعل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I called him ten times last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب ده بار به او زنگ زدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "How long ago did you reserve the table?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند وقت پیش میز را رزرو کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What time did you arrive here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه ساعتی اینجا رسیدی؟"
+        }
+      ],
+      "swap": "last night؛ yesterday؛ how long ago.",
+      "mistake": {
+        "wrong": "When did you arrived?",
+        "right": "When did you arrive?",
+        "note": "بعد از did از فعل پایه استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "رویداد ناگهانی را به کار در جریان وصل کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Past continuous]",
+          "tone": "variable"
+        },
+        {
+          "text": " when [simple past].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "داشتم ... که ... شد.",
+      "use": "کار در جریان با was/were + ing؛ اتفاق ناگهانی با فعل گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was walking when my father saw me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم راه می‌رفتم که پدرم مرا دید."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was sitting watching TV when I heard someone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نشسته بودم تلویزیون می‌دیدم که صدای کسی را شنیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Someone tapped me on the shoulder.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کسی به شانه‌ام زد."
+        }
+      ],
+      "swap": "when + رویداد کوتاه.",
+      "mistake": {
+        "wrong": "I was walk when he saw me.",
+        "right": "I was walking when he saw me.",
+        "note": "کار در جریان فعل ing می‌گیرد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های نامه و تماس",
+      "subtitle": "فعل‌های گذشته را با شکل پایه مرور کن.",
+      "cards": [
+        {
+          "en": "sign → signed",
+          "fa": "امضا کردن",
+          "tile": 5
+        },
+        {
+          "en": "record → recorded",
+          "fa": "ضبط کردن",
+          "tile": 6
+        },
+        {
+          "en": "invite → invited",
+          "fa": "دعوت کردن",
+          "tile": 7
+        },
+        {
+          "en": "call → called",
+          "fa": "زنگ زدن",
+          "tile": 8
+        },
+        {
+          "en": "arrive → arrived",
+          "fa": "رسیدن",
+          "tile": 9
+        },
+        {
+          "en": "reserve → reserved",
+          "fa": "رزرو کردن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و تجربه",
+      "subtitle": "عبارت‌های گذشته و موقعیت‌های روزمره.",
+      "cards": [
+        {
+          "en": "last night",
+          "fa": "دیشب",
+          "tile": 11
+        },
+        {
+          "en": "without permission",
+          "fa": "بدون اجازه",
+          "tile": 12
+        },
+        {
+          "en": "overtime",
+          "fa": "اضافه‌کاری",
+          "tile": 13
+        },
+        {
+          "en": "on behalf of",
+          "fa": "از طرف",
+          "tile": 14
+        },
+        {
+          "en": "for your sake",
+          "fa": "به خاطر تو",
+          "tile": 15
+        },
+        {
+          "en": "ten times",
+          "fa": "ده بار",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نامه‌ها و رزرو",
+      "subtitle": "کارهای اداری را در گذشته به ترتیب بگو.",
+      "cards": [
+        {
+          "en": "typed the letters",
+          "fa": "نامه‌ها را تایپ کرد",
+          "tile": 17
+        },
+        {
+          "en": "signed the letters",
+          "fa": "نامه‌ها را امضا کرد",
+          "tile": 5
+        },
+        {
+          "en": "finished the letters",
+          "fa": "نامه‌ها را تمام کرد",
+          "tile": 18
+        },
+        {
+          "en": "reserved a table for three",
+          "fa": "میز سه‌نفره رزرو کرد",
+          "tile": 10
+        },
+        {
+          "en": "didn’t have your name on my list",
+          "fa": "اسمت در فهرستم نبود",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · فاعل",
+      "subtitle": "جای who تعیین می‌کند did بیاید یا نه.",
+      "comparisons": [
+        {
+          "title": "فاعل",
+          "left": {
+            "en": "Who signed the letters?",
+            "fa": "چه کسی نامه‌ها را امضا کرد؟",
+            "tile": 5
+          },
+          "right": {
+            "en": "Who called me last night?",
+            "fa": "چه کسی دیشب زنگ زد؟",
+            "tile": 8
+          },
+          "rule": "who فاعل است؛ فعل گذشته مستقیم می‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مفعول",
+      "subtitle": "جای who تعیین می‌کند did بیاید یا نه.",
+      "comparisons": [
+        {
+          "title": "مفعول",
+          "left": {
+            "en": "Who did you invite?",
+            "fa": "چه کسی را دعوت کردی؟",
+            "tile": 7
+          },
+          "right": {
+            "en": "Who did you call?",
+            "fa": "به چه کسی زنگ زدی؟",
+            "tile": 8
+          },
+          "rule": "who مفعول است؛ did + فاعل + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مجهول",
+      "subtitle": "جای who تعیین می‌کند did بیاید یا نه.",
+      "comparisons": [
+        {
+          "title": "مجهول",
+          "left": {
+            "en": "The letters were signed.",
+            "fa": "نامه‌ها امضا شدند.",
+            "tile": 5
+          },
+          "right": {
+            "en": "My class was recorded.",
+            "fa": "کلاسم ضبط شد.",
+            "tile": 6
+          },
+          "rule": "was/were + قسمت سوم فعل."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نامه و تماس",
+      "subtitle": "بپرس چه کسی کار را انجام داد و چه چیزی انجام شد.",
+      "cards": [
+        {
+          "en": "Who signed the letters on behalf of the chairman?",
+          "fa": "چه کسی از طرف رئیس نامه‌ها را امضا کرد؟",
+          "tile": 5
+        },
+        {
+          "en": "I typed and signed them.",
+          "fa": "تایپ و امضایشان کردم.",
+          "tile": 17
+        },
+        {
+          "en": "The letters were signed last night.",
+          "fa": "نامه‌ها دیشب امضا شدند.",
+          "tile": 5
+        },
+        {
+          "en": "Who called me when I was out?",
+          "fa": "وقتی بیرون بودم چه کسی زنگ زد؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "رزرو و شب گذشته",
+      "subtitle": "زمان انجام کار و تعداد تماس‌ها را مرور کن.",
+      "cards": [
+        {
+          "en": "I reserved a table for three last night.",
+          "fa": "دیشب میز سه‌نفره رزرو کردم.",
+          "tile": 10
+        },
+        {
+          "en": "How long ago did you reserve the table?",
+          "fa": "چند وقت پیش میز را رزرو کردی؟",
+          "tile": 10
+        },
+        {
+          "en": "I called him ten times.",
+          "fa": "ده بار به او زنگ زدم.",
+          "tile": 16
+        },
+        {
+          "en": "He didn’t pick up the phone.",
+          "fa": "او تلفن را برنداشت.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشته و مجهول",
+      "formulas": [
+        [
+          {
+            "text": "Who ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ed]",
+            "tone": "variable"
+          },
+          {
+            "text": " [object]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who did ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Object]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were [past participle].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Past continuous]",
+            "tone": "variable"
+          },
+          {
+            "text": " when [simple past].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "signed",
+        "recorded",
+        "invited",
+        "called",
+        "reserved",
+        "last night"
+      ],
+      "exercises": [
+        {
+          "prompt": "Who ___ the letters?",
+          "answer": "signed",
+          "fa": "چه کسی نامه‌ها را امضا کرد؟"
+        },
+        {
+          "prompt": "Who did you ___?",
+          "answer": "invite",
+          "fa": "چه کسی را دعوت کردی؟"
+        },
+        {
+          "prompt": "The letters were ___.",
+          "answer": "signed",
+          "fa": "نامه‌ها امضا شدند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه کسی نامه‌ها را امضا کرد؟",
+          "answer": "Who signed the letters?"
+        },
+        {
+          "fa": "دیشب چه کسی را دعوت کردی؟",
+          "answer": "Who did you invite last night?"
+        },
+        {
+          "fa": "نامه‌ها دیشب امضا شدند.",
+          "answer": "The letters were signed last night."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چند وقت پیش میز را رزرو کردی؟",
+          "answer": "How long ago did you reserve the table?"
+        },
+        {
+          "fa": "ده بار به او زنگ زدم.",
+          "answer": "I called him ten times."
+        },
+        {
+          "fa": "داشتم راه می‌رفتم که پدرم مرا دید.",
+          "answer": "I was walking when my father saw me."
+        }
+      ]
+    }
+  ]
+}
