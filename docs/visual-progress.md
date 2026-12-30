@@ -85,3 +85,4 @@
 | ۷۹ | ساعت و تعداد دفعات · راستی… | [پیش‌نمایش](previews/overview-79.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-79.png) |
 | ۸۰ | نقل‌قول و توصیه · had better | [پیش‌نمایش](previews/overview-80.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-80.png) |
 | ۸۱ | حال کامل مجهول · نتیجهٔ کار | [پیش‌نمایش](previews/overview-81.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-81.png) |
+| ۸۲ | مجهول حال کامل · مقام و خبر | [پیش‌نمایش](previews/overview-82.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-82.png) |
