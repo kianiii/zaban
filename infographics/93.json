@@ -1,0 +1,781 @@
+{
+  "lessonId": 93,
+  "title": "خبر و سؤال · had better و سؤال درونی",
+  "atlas": {
+    "path": "/infographics/93-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در سؤال درونی، ترتیب جمله را نگه دار",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[what you did last night]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌دانی دیشب چه‌کار کردی؟",
+      "use": "در سؤال درونی، واژهٔ پرسشی می‌آید و بعد ترتیب خبری حفظ می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you know what you did?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی چه‌کار کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know what you have done?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی چه‌کار کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you tell me where he is?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌گویی او کجاست؟"
+        }
+      ],
+      "swap": "direct: what did you do? → embedded: what you did.",
+      "mistake": {
+        "wrong": "Do you know what did you do?",
+        "right": "Do you know what you did?",
+        "note": "در سؤال درونی، وارونگی سؤال مستقیم را حذف کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست مؤدبانه را با had better کامل کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had better not worry]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است نگران نباشی.",
+      "use": "had better برای توصیهٔ جدی یا هشدار؛ منفی: had better not + فعل ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You had better not worry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است نگران نباشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better call your colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است به همکارت زنگ بزنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "We had better start now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است همین حالا شروع کنیم."
+        }
+      ],
+      "swap": "had better + base verb; منفی با not.",
+      "mistake": {
+        "wrong": "You had better to not worry.",
+        "right": "You had better not worry.",
+        "note": "بعد از had better فعل ساده بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وقتی خبر خوش می‌شنوی پاسخ بده",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Congratulations! I’m happy to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[hear that]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تبریک! از شنیدن این خبر خوشحالم.",
+      "use": "برای خبر یا موفقیت، congratulations بگو و واکنش مثبت نشان بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you heard the news?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبر را شنیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been invited to the festival.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به جشنواره دعوت شده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Congratulations! I’m happy to hear that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تبریک! از شنیدن این خبر خوشحالم."
+        }
+      ],
+      "swap": "congratulations + واکنش کوتاه و طبیعی.",
+      "mistake": {
+        "wrong": "Congratulation, I happy hear it.",
+        "right": "Congratulations! I’m happy to hear that.",
+        "note": "Congratulations معمولاً با s پایانی می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست کن چیزی را برای همکارت ببر",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Could you take ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the screwdriver]",
+          "tone": "variable"
+        },
+        {
+          "text": " over to my colleague?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌شود پیچ‌گوشتی را برای همکارم ببری؟",
+      "use": "take + مفعول + over to + شخص یا مکان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Take the screwdriver to my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیچ‌گوشتی را برای همکارم ببر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Take these papers to the stock room.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این کاغذها را به انبار ببر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Take it to my office.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن را به دفترم ببر."
+        }
+      ],
+      "swap": "take it over: ضمیر پیش از over.",
+      "mistake": {
+        "wrong": "take over it",
+        "right": "take it over",
+        "note": "ضمیر را پیش از over بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فعل حسی: کامل یا در جریان",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I heard someone ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[knock] / [knocking]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شنیدم کسی در زد / داشت در می‌زد.",
+      "use": "فعل ساده: رخداد کامل؛ ing: عمل جاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I saw him take it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم برداشت."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard someone knock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنیدم در زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard someone knocking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنیدم در می‌زد."
+        }
+      ],
+      "swap": "knock = کامل؛ knocking = جاری.",
+      "mistake": {
+        "wrong": "I heard someone to knock.",
+        "right": "I heard someone knock.",
+        "note": "پس از hear، فعل بدون to."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حس و برداشت را با فعل مناسب بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[tastes]",
+          "tone": "variable"
+        },
+        {
+          "text": " salty. / The film ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sounds]",
+          "tone": "variable"
+        },
+        {
+          "text": " scary.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شور مزه می‌دهد. / فیلم ترسناک به نظر می‌رسد.",
+      "use": "taste برای مزه؛ sound برای صدا یا برداشت شنیداری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It tastes salty.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شور مزه می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The film sounds scary.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فیلم ترسناک به نظر می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "That sounds like good news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انگار خبر خوبی است."
+        }
+      ],
+      "swap": "taste + مزه؛ sound + برداشت شنیداری.",
+      "mistake": {
+        "wrong": "The film sounds horror.",
+        "right": "The film sounds scary.",
+        "note": "پس از sound از صفتی مثل scary استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر و واکنش",
+      "subtitle": "از شنیدن خبر تا تبریک‌گفتن.",
+      "cards": [
+        {
+          "en": "Have you heard the news?",
+          "fa": "خبر را شنیده‌ای؟",
+          "tile": 13
+        },
+        {
+          "en": "I have been invited",
+          "fa": "دعوت شده‌ام",
+          "tile": 9
+        },
+        {
+          "en": "attend the festival",
+          "fa": "در جشنواره شرکت‌کردن",
+          "tile": 9
+        },
+        {
+          "en": "congratulations",
+          "fa": "تبریک",
+          "tile": 35
+        },
+        {
+          "en": "happy to hear that",
+          "fa": "از شنیدنش خوشحالم",
+          "tile": 21
+        },
+        {
+          "en": "no doubt",
+          "fa": "بدون شک",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل و مکان",
+      "subtitle": "مکانی را مشخص کن و چیزی را به همکار برسان.",
+      "cards": [
+        {
+          "en": "a screwdriver",
+          "fa": "پیچ‌گوشتی",
+          "tile": 30
+        },
+        {
+          "en": "my colleague",
+          "fa": "همکارم",
+          "tile": 14
+        },
+        {
+          "en": "the stock room",
+          "fa": "انبار",
+          "tile": 7
+        },
+        {
+          "en": "the second floor",
+          "fa": "طبقهٔ دوم",
+          "tile": 12
+        },
+        {
+          "en": "the door",
+          "fa": "در",
+          "tile": 17
+        },
+        {
+          "en": "my money",
+          "fa": "پولم",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شروع جلسه",
+      "subtitle": "پیشنهاد شروع و پاسخ به پرسش.",
+      "cards": [
+        {
+          "en": "Shall we start?",
+          "fa": "شروع کنیم؟",
+          "tile": 35
+        },
+        {
+          "en": "Let’s start.",
+          "fa": "شروع کنیم.",
+          "tile": 23
+        },
+        {
+          "en": "Have you got a question?",
+          "fa": "سؤالی داری؟",
+          "tile": 26
+        },
+        {
+          "en": "I haven’t got any questions.",
+          "fa": "سؤالی ندارم.",
+          "tile": 35
+        },
+        {
+          "en": "had better not worry",
+          "fa": "بهتر است نگران نباشی",
+          "tile": 18
+        },
+        {
+          "en": "tell me what you did",
+          "fa": "بگو چه‌کار کردی",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سؤال درونی",
+      "subtitle": "واژهٔ پرسشی را به ترتیب خبری وصل کن.",
+      "cards": [
+        {
+          "en": "Do you know what you did?",
+          "fa": "می‌دانی چه‌کار کردی؟",
+          "tile": 0
+        },
+        {
+          "en": "Do you know what you have done?",
+          "fa": "می‌دانی چه کرده‌ای؟",
+          "tile": 0
+        },
+        {
+          "en": "Can you tell me where he is?",
+          "fa": "می‌گویی او کجاست؟",
+          "tile": 3
+        },
+        {
+          "en": "I wonder what happened.",
+          "fa": "نمی‌دانم چه شد.",
+          "tile": 1
+        },
+        {
+          "en": "Have you heard the news?",
+          "fa": "خبر را شنیده‌ای؟",
+          "tile": 13
+        },
+        {
+          "en": "who took it",
+          "fa": "می‌دانی چه کسی برداشت؟",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "خبر خوش و تبریک",
+      "subtitle": "خبر را بپرس، بعد واکنش مناسب نشان بده.",
+      "cards": [
+        {
+          "en": "Have you heard the news?",
+          "fa": "خبر را شنیدی؟",
+          "tile": 13
+        },
+        {
+          "en": "I’ve been invited.",
+          "fa": "دعوت شده‌ام.",
+          "tile": 9
+        },
+        {
+          "en": "to attend the festival",
+          "fa": "برای شرکت در جشنواره",
+          "tile": 9
+        },
+        {
+          "en": "Congratulations!",
+          "fa": "تبریک!",
+          "tile": 35
+        },
+        {
+          "en": "I’m happy to hear that.",
+          "fa": "از شنیدنش خوشحالم.",
+          "tile": 21
+        },
+        {
+          "en": "sounds exciting",
+          "fa": "هیجان‌انگیز به نظر می‌رسد.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دیدن و شنیدن رخداد",
+      "subtitle": "فعل ساده یا ing، زمان مشاهده را روشن می‌کند.",
+      "cards": [
+        {
+          "en": "saw him take money",
+          "fa": "دیدم کسی پولم را برداشت",
+          "tile": 16
+        },
+        {
+          "en": "heard someone knock",
+          "fa": "شنیدم کسی در زد",
+          "tile": 17
+        },
+        {
+          "en": "heard knocking",
+          "fa": "شنیدم کسی داشت در می‌زد",
+          "tile": 17
+        },
+        {
+          "en": "heard footsteps",
+          "fa": "صدای راه‌رفتن کسی را شنیدم",
+          "tile": 5
+        },
+        {
+          "en": "saw your mother go",
+          "fa": "دیدم مادرت رفت",
+          "tile": 2
+        },
+        {
+          "en": "saw you kiss her",
+          "fa": "دیدم بوسیدیش",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "سؤال مستقیم و درونی",
+      "subtitle": "در سؤال درونی، بعد از واژهٔ پرسشی جمله خبری می‌آید.",
+      "comparisons": [
+        {
+          "title": "سؤال مستقیم",
+          "left": {
+            "en": "What did you do?",
+            "fa": "چه‌کار کردی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Did you hear him?",
+            "fa": "صدایش را شنیدی؟",
+            "tile": 13
+          },
+          "rule": "فعل کمکی پیش از فاعل می‌آید."
+        },
+        {
+          "title": "سؤال درونی",
+          "left": {
+            "en": "Do you know what you did?",
+            "fa": "می‌دانی چه‌کار کردی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Do you know who took it?",
+            "fa": "می‌دانی چه کسی برداشت؟",
+            "tile": 16
+          },
+          "rule": "پس از کلمهٔ پرسشی، ترتیب خبری است."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر و شروع جشنواره",
+      "subtitle": "خبر دعوت را می‌شنوی و به دوستت تبریک می‌گویی.",
+      "cards": [
+        {
+          "en": "Have you heard the news?",
+          "fa": "خبر را شنیده‌ای؟",
+          "tile": 13
+        },
+        {
+          "en": "I have been invited to attend the festival.",
+          "fa": "دعوت شده‌ام در جشنواره شرکت کنم.",
+          "tile": 9
+        },
+        {
+          "en": "Congratulations! I’m happy to hear that.",
+          "fa": "تبریک! از شنیدنش خوشحالم.",
+          "tile": 35
+        },
+        {
+          "en": "That sounds like an exciting experience.",
+          "fa": "انگار تجربهٔ هیجان‌انگیزی است.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "صدای طبقهٔ بالا",
+      "subtitle": "در اتاقت هستی که صدای قدم‌ها را می‌شنوی.",
+      "cards": [
+        {
+          "en": "I was sitting in my room, watching TV.",
+          "fa": "در اتاقم نشسته بودم و تلویزیون می‌دیدم.",
+          "tile": 12
+        },
+        {
+          "en": "Suddenly, I heard someone walking upstairs.",
+          "fa": "ناگهان صدای راه‌رفتن کسی را طبقهٔ بالا شنیدم.",
+          "tile": 5
+        },
+        {
+          "en": "I heard somebody knock at the door.",
+          "fa": "شنیدم کسی در زد.",
+          "tile": 17
+        },
+        {
+          "en": "I saw him take money.",
+          "fa": "دیدم کسی پولم را برداشت.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · سؤال و شنیدن خبر",
+      "formulas": [
+        [
+          {
+            "text": "Do you know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[what you did]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You had better ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[not worry]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I heard someone ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[knock]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "congratulations",
+        "invited",
+        "attend",
+        "scary",
+        "stock room"
+      ],
+      "exercises": [
+        {
+          "prompt": "Do you know what you ___ last night?",
+          "answer": "did",
+          "fa": "می‌دانی دیشب چه‌کار کردی؟"
+        },
+        {
+          "prompt": "You had better ___ worry.",
+          "answer": "not",
+          "fa": "بهتر است نگران نباشی."
+        },
+        {
+          "prompt": "I heard someone ___. (کل رخداد)",
+          "answer": "knock",
+          "fa": "شنیدم کسی در زد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌دانی دیشب چه‌کار کردی؟",
+          "answer": "Do you know what you did last night?"
+        },
+        {
+          "fa": "بهتر است نگران نباشی.",
+          "answer": "You had better not worry."
+        },
+        {
+          "fa": "خبر را شنیده‌ای؟",
+          "answer": "Have you heard the news?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "به جشنواره دعوت شده‌ام.",
+          "answer": "I have been invited to the festival."
+        },
+        {
+          "fa": "تبریک، از شنیدن این خبر خوشحالم.",
+          "answer": "Congratulations! I’m happy to hear that."
+        },
+        {
+          "fa": "می‌شود پیچ‌گوشتی را برای همکارم ببری؟",
+          "answer": "Could you take the screwdriver over to my colleague?"
+        }
+      ]
+    }
+  ]
+}
