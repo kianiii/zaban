@@ -1,0 +1,1365 @@
+{
+  "lessonId": 6,
+  "title": "Review · مرور درس‌های آغازین",
+  "atlas": {
+    "path": "/infographics/6-atlas.webp",
+    "columns": 6,
+    "rows": 7
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از کسی خبر بگیر",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Any news ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[from person]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "از ... چه خبر؟",
+      "use": "برای پرسیدن خبر، Any news? کافی است؛ از from و نام شخص یا رابطه استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Any news ",
+              "tone": "fixed"
+            },
+            {
+              "text": "from your fiancée?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از نامزدت چه خبر؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Any news ",
+              "tone": "fixed"
+            },
+            {
+              "text": "from your neighbor?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از همسایه‌ات چه خبر؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Any news ",
+              "tone": "fixed"
+            },
+            {
+              "text": "from your colleague?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از همکارت چه خبر؟"
+        }
+      ],
+      "swap": "پس از from شخص یا نسبت را عوض کن؛ next-door یعنی خانهٔ مجاور.",
+      "mistake": {
+        "wrong": "Any news of your neighbor?",
+        "right": "Any news from your neighbor?",
+        "note": "برای پرسیدن خبر از کسی، from به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "جواب بده که خبری نیست",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "No ",
+          "tone": "fixed"
+        },
+        {
+          "text": "news.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "خبری نیست.",
+      "use": "news در این معنی اسم غیرقابل‌شمارش است؛ نگو a news.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "No ",
+              "tone": "fixed"
+            },
+            {
+              "text": "news.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "خبری نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "No ",
+              "tone": "fixed"
+            },
+            {
+              "text": "news from my friend.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از دوستم خبری نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "No ",
+              "tone": "fixed"
+            },
+            {
+              "text": "news from the teacher yet.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "هنوز از معلم خبری نیست."
+        }
+      ],
+      "swap": "برای نفی، No را پیش از news بگذار.",
+      "mistake": {
+        "wrong": "No a news.",
+        "right": "No news.",
+        "note": "news غیرقابل‌شمارش است و با a نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به کسی سلام برسان",
+      "tile": 2,
+      "formula": [
+        {
+          "text": "Say hello to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person / group].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "به ... سلام برسان.",
+      "use": "Say hello to را برای رساندن سلام از طرف خودت به کار ببر؛ to پیش از شخص می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Say hello to ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your friend.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "به دوستت سلام برسان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Say hello to ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your family.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "به خانواده‌ات سلام برسان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Say hello to ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your friends.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "به دوستانت سلام برسان."
+        }
+      ],
+      "swap": "پس از to یک شخص یا گروه بگذار؛ برای همه بگو everybody.",
+      "mistake": {
+        "wrong": "Say hello your family.",
+        "right": "Say hello to your family.",
+        "note": "بعد از hello در این عبارت، to لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قول بده سلام را برسانی",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "Okay, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "I will.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "باشه، حتماً انجام می‌دهم.",
+      "use": "I will پاسخ طبیعی به درخواست آینده است؛ شکل کوتاه I’ll هم رایج است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Okay, ",
+              "tone": "fixed"
+            },
+            {
+              "text": "I will.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "باشه، حتماً."
+        },
+        {
+          "parts": [
+            {
+              "text": "Okay, ",
+              "tone": "fixed"
+            },
+            {
+              "text": "I’ll say hello.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "باشه، سلام می‌رسانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Sure, ",
+              "tone": "fixed"
+            },
+            {
+              "text": "I will.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "حتماً، انجام می‌دهم."
+        }
+      ],
+      "swap": "بعد از Okay می‌توانی I will یا I’ll را بگویی.",
+      "mistake": {
+        "wrong": "Okay, I do.",
+        "right": "Okay, I will.",
+        "note": "در پاسخ به درخواست، will وعدهٔ انجام کار در آینده را می‌دهد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تعطیلات، مرخصی یا مأموریت",
+      "tile": 15,
+      "formula": [
+        {
+          "text": "Is [person] on ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[holiday / leave / a mission]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... در تعطیلات / مرخصی / مأموریت است؟",
+      "use": "holiday و leave با on می‌آیند؛ عبارت درست on a mission است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is your brother on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "holiday?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "برادرت تعطیلات است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your son on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "leave?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "پسرت مرخصی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your father on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a mission?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "پدرت مأموریت است؟"
+        }
+      ],
+      "swap": "شخص یا وضعیت را عوض کن؛ برای جمع بگو Are your children on leave?",
+      "mistake": {
+        "wrong": "Is your father on mission?",
+        "right": "Is your father on a mission?",
+        "note": "mission مفرد شمارش‌پذیر است و a می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وضعیت فعلی را بگو",
+      "tile": 19,
+      "formula": [
+        {
+          "text": "[He / She] is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[place / status] at the moment.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "او در حال حاضر ... است.",
+      "use": "at the moment یعنی در حال حاضر؛ می‌تواند بعد از مکان یا وضعیت قرار بگیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Manchester at the moment.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او در حال حاضر در منچستر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "holiday at the moment.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او در حال حاضر تعطیلات است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "leave at the moment.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او در حال حاضر مرخصی است."
+        }
+      ],
+      "swap": "مکان را با in و وضعیت را با on بیاور؛ at the moment زمان را مشخص می‌کند.",
+      "mistake": {
+        "wrong": "He on holiday at the moment.",
+        "right": "He is on holiday at the moment.",
+        "note": "برای جملهٔ خبری به فعل be نیاز داریم."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اسم، شغل یا تحصیلات را بپرس",
+      "tile": 31,
+      "formula": [
+        {
+          "text": "What is your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[detail]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "... تو چیست؟",
+      "use": "What’s شکل کوتاه گفتاری What is است؛ یک اسم مشخصات را جای detail بگذار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "nickname?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اسم مستعارت چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "profession?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "حرفه‌ات چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your ",
+              "tone": "fixed"
+            },
+            {
+              "text": "qualification?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مدرک تحصیلی‌ات چیست؟"
+        }
+      ],
+      "swap": "الگو برای surname، forename، job، nationality و date of birth هم به کار می‌رود.",
+      "mistake": {
+        "wrong": "What your profession is?",
+        "right": "What is your profession?",
+        "note": "در پرسش مستقیم، فعل is پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ملیت را با yes/no بپرس",
+      "tile": 22,
+      "formula": [
+        {
+          "text": "Is [person] ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nationality]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... [ملیت] است؟",
+      "use": "برای he/she و اسم مفرد از is؛ برای you و جمع از are استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is your colleague ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Turkish?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "همکارت ترک است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your brother ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Dutch?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "برادرت هلندی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Japanese?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "ژاپنی هستی؟"
+        }
+      ],
+      "swap": "ملیت با حرف بزرگ شروع می‌شود؛ فعل پرسش را با فاعل عوض کن.",
+      "mistake": {
+        "wrong": "Are your brother Dutch?",
+        "right": "Is your brother Dutch?",
+        "note": "your brother مفرد است و is می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از دیدار خوشحال شو و پاسخ بده",
+      "tile": 27,
+      "formula": [
+        {
+          "text": "[Nice / Glad / Delighted / Pleased] to meet ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person] [too].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "از ملاقات ... خوشوقتم / من هم همین‌طور.",
+      "use": "too در پاسخ متقابل به پایان می‌آید؛ How do you do? سلام رسمی هنگام آشنایی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Nice to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از ملاقاتت خوشوقتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Nice to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم از ملاقاتت خوشوقتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "do?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از آشنایی با شما خوشوقتم (رسمی)."
+        }
+      ],
+      "swap": "برای پاسخ متقابل too را در پایان بگذار؛ عبارت رسمی را می‌توان با همان عبارت پاسخ داد.",
+      "mistake": {
+        "wrong": "Nice to meet too you.",
+        "right": "Nice to meet you too.",
+        "note": "too در پایان پاسخ می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدرک را درست بیان کن",
+      "tile": 20,
+      "formula": [
+        {
+          "text": "I have a ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[degree] in [subject].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "مدرک ... در رشتهٔ ... دارم.",
+      "use": "برای مدرک از have a degree استفاده کن، نه I am bachelor’s. رشته بعد از in می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have a bachelor’s degree in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "physics.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "لیسانس فیزیک دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have a master’s degree in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "psychology.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "فوق‌لیسانس روان‌شناسی دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have a PhD in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "medicine.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دکترای پزشکی دارم."
+        }
+      ],
+      "swap": "degree و subject را عوض کن؛ جملهٔ سوم الگوی تولد و مکان را یادآوری می‌کند.",
+      "mistake": {
+        "wrong": "I am bachelor’s in physics.",
+        "right": "I have a bachelor’s degree in physics.",
+        "note": "برای مدرک از have a degree استفاده می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "محل تولد را بیان کن",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "I was born in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[place].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من در ... به دنیا آمدم.",
+      "use": "was born فعل گذشته برای تولد است؛ برای محل تولد پس از in نام مکان می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was born in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Iran.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من در ایران به دنیا آمدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was born in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Shiraz.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من در شیراز به دنیا آمدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was born in ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Tehran.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من در تهران به دنیا آمدم."
+        }
+      ],
+      "swap": "کشور یا شهر را جایگزین کن؛ ساختار I was born in ثابت می‌ماند.",
+      "mistake": {
+        "wrong": "I am born in Iran.",
+        "right": "I was born in Iran.",
+        "note": "برای رخداد تولد در گذشته از was born استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر و پیام‌رسانی",
+      "subtitle": "از پرسیدن خبر تا رساندن سلام را با عبارت کامل تمرین کن.",
+      "cards": [
+        {
+          "en": "news",
+          "fa": "خبر",
+          "tile": 0,
+          "note": "غیرقابل‌شمارش"
+        },
+        {
+          "en": "Any news?",
+          "fa": "خبری هست؟",
+          "tile": 0
+        },
+        {
+          "en": "No news",
+          "fa": "خبری نیست",
+          "tile": 0
+        },
+        {
+          "en": "say hello",
+          "fa": "سلام رساندن",
+          "tile": 2
+        },
+        {
+          "en": "say hello to",
+          "fa": "به ... سلام رساندن",
+          "tile": 1
+        },
+        {
+          "en": "I will",
+          "fa": "انجام خواهم داد",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانواده و آشنایان · ۱",
+      "subtitle": "از این اسم‌ها پس از from یا to استفاده کن.",
+      "cards": [
+        {
+          "en": "fiancée",
+          "fa": "نامزد زن",
+          "tile": 4
+        },
+        {
+          "en": "neighbor",
+          "fa": "همسایه",
+          "tile": 5
+        },
+        {
+          "en": "next-door neighbor",
+          "fa": "همسایهٔ دیواربه‌دیوار",
+          "tile": 29
+        },
+        {
+          "en": "brother",
+          "fa": "برادر",
+          "tile": 6
+        },
+        {
+          "en": "mother-in-law",
+          "fa": "مادر همسر",
+          "tile": 13
+        },
+        {
+          "en": "wife",
+          "fa": "همسر زن",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانواده و آشنایان · ۲",
+      "subtitle": "از این اسم‌ها پس از from یا to استفاده کن.",
+      "cards": [
+        {
+          "en": "mother",
+          "fa": "مادر",
+          "tile": 7
+        },
+        {
+          "en": "father",
+          "fa": "پدر",
+          "tile": 33
+        },
+        {
+          "en": "friend",
+          "fa": "دوست",
+          "tile": 3
+        },
+        {
+          "en": "son",
+          "fa": "پسر؛ فرزند",
+          "tile": 9
+        },
+        {
+          "en": "daughter",
+          "fa": "دختر؛ فرزند",
+          "tile": 10
+        },
+        {
+          "en": "children",
+          "fa": "فرزندان",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانواده و آشنایان · ۳",
+      "subtitle": "فرزندان، همکاران و آشنایان را مرور کن.",
+      "cards": [
+        {
+          "en": "friends",
+          "fa": "دوستان",
+          "tile": 28
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 11
+        },
+        {
+          "en": "teacher",
+          "fa": "معلم",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وضعیت، زمان و مکان",
+      "subtitle": "عبارت‌های مکان و وضعیت را همراه حرف اضافهٔ ثابت حفظ کن.",
+      "cards": [
+        {
+          "en": "on holiday",
+          "fa": "در تعطیلات",
+          "tile": 15
+        },
+        {
+          "en": "on leave",
+          "fa": "در مرخصی",
+          "tile": 16
+        },
+        {
+          "en": "on a mission",
+          "fa": "در مأموریت",
+          "tile": 14
+        },
+        {
+          "en": "at the moment",
+          "fa": "در حال حاضر",
+          "tile": 19
+        },
+        {
+          "en": "Manchester",
+          "fa": "منچستر",
+          "tile": 18
+        },
+        {
+          "en": "in Manchester",
+          "fa": "در منچستر",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مشخصات و تحصیلات · ۱",
+      "subtitle": "پرسش‌های هویتی و ملیت را در کنار هم مرور کن.",
+      "cards": [
+        {
+          "en": "qualification",
+          "fa": "مدرک تحصیلی",
+          "tile": 20
+        },
+        {
+          "en": "profession",
+          "fa": "حرفه",
+          "tile": 21
+        },
+        {
+          "en": "job",
+          "fa": "شغل",
+          "tile": 21
+        },
+        {
+          "en": "date of birth",
+          "fa": "تاریخ تولد",
+          "tile": 23
+        },
+        {
+          "en": "born in Iran",
+          "fa": "به دنیا آمده در ایران",
+          "tile": 22
+        },
+        {
+          "en": "nickname",
+          "fa": "اسم مستعار",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مشخصات و تحصیلات · ۲",
+      "subtitle": "پرسش‌های هویتی و ملیت را در کنار هم مرور کن.",
+      "cards": [
+        {
+          "en": "forename",
+          "fa": "اسم کوچک",
+          "tile": 24
+        },
+        {
+          "en": "surname",
+          "fa": "نام خانوادگی",
+          "tile": 25
+        },
+        {
+          "en": "nationality",
+          "fa": "ملیت",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ملیت‌ها و دیدار",
+      "subtitle": "ملیت‌ها با حرف بزرگ نوشته می‌شوند؛ عبارت‌های دیدار را در مکالمه به کار ببر.",
+      "cards": [
+        {
+          "en": "Turkish",
+          "fa": "ترک",
+          "tile": 34
+        },
+        {
+          "en": "Dutch",
+          "fa": "هلندی",
+          "tile": 35
+        },
+        {
+          "en": "Japanese",
+          "fa": "ژاپنی",
+          "tile": 36
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های ملاقات کوتاه",
+      "subtitle": "عبارت‌های مودبانه را در آغاز دیدار یا پاسخ به کار ببر.",
+      "cards": [
+        {
+          "en": "Nice to meet you.",
+          "fa": "از ملاقات شما خوشوقتم.",
+          "tile": 27
+        },
+        {
+          "en": "Nice to meet you too.",
+          "fa": "من هم از ملاقات شما خوشوقتم.",
+          "tile": 27
+        },
+        {
+          "en": "How do you do?",
+          "fa": "از آشنایی با شما خوشوقتم؛ پاسخ هم همین عبارت است.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سؤال‌های مشخصات",
+      "subtitle": "چند پرسش رایج از مرور قبلی را با What is your...? بساز.",
+      "cards": [
+        {
+          "en": "What is your nickname?",
+          "fa": "اسم مستعارت چیست؟",
+          "tile": 26
+        },
+        {
+          "en": "What is your forename?",
+          "fa": "اسم کوچکت چیست؟",
+          "tile": 24
+        },
+        {
+          "en": "What is your surname?",
+          "fa": "نام خانوادگی‌ات چیست؟",
+          "tile": 25
+        },
+        {
+          "en": "What is your date of birth?",
+          "fa": "تاریخ تولدت چیست؟",
+          "tile": 23
+        },
+        {
+          "en": "What is your job?",
+          "fa": "شغلت چیست؟",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های مرور · ۱",
+      "subtitle": "هر قطعه را با صدای بلند بگو؛ حرف اضافه را با آن حفظ کن.",
+      "cards": [
+        {
+          "en": "Any news from your neighbor?",
+          "fa": "از همسایه‌ات چه خبر؟",
+          "tile": 5
+        },
+        {
+          "en": "Say hello to your family",
+          "fa": "به خانواده‌ات سلام برسان",
+          "tile": 30
+        },
+        {
+          "en": "on a mission",
+          "fa": "در مأموریت",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های مرور · ۲",
+      "subtitle": "هر قطعه را با صدای بلند بگو؛ حرف اضافه را با آن حفظ کن.",
+      "cards": [
+        {
+          "en": "on holiday at the moment",
+          "fa": "در حال حاضر تعطیلات",
+          "tile": 15
+        },
+        {
+          "en": "in Manchester at the moment",
+          "fa": "در حال حاضر در منچستر",
+          "tile": 18
+        },
+        {
+          "en": "Nice to meet you",
+          "fa": "من هم از ملاقاتت خوشوقتم",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های ملاقات · رو به رو",
+      "subtitle": "چهار عبارت خوشامدگویی برای ملاقات نخست.",
+      "cards": [
+        {
+          "en": "Pleased to meet you",
+          "fa": "از آشنایی با تو خوشوقتم",
+          "tile": 27
+        },
+        {
+          "en": "Nice to meet you",
+          "fa": "از آشنایی با تو خوشحالم",
+          "tile": 27
+        },
+        {
+          "en": "Glad to meet you",
+          "fa": "از آشنایی با تو خوشحالم",
+          "tile": 27
+        },
+        {
+          "en": "Delighted to meet you",
+          "fa": "از آشنایی با تو بسیار خوشحالم",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های ملاقات · پاسخ متقابل",
+      "subtitle": "در پاسخ به طرف مقابل too را در پایان بگذار.",
+      "cards": [
+        {
+          "en": "Pleased to meet you too",
+          "fa": "من هم از آشنایی خوشوقتم",
+          "tile": 27
+        },
+        {
+          "en": "Nice to meet you too",
+          "fa": "من هم از آشنایی خوشحالم",
+          "tile": 27
+        },
+        {
+          "en": "Glad to meet you too",
+          "fa": "من هم از آشنایی خوشحالم",
+          "tile": 27
+        },
+        {
+          "en": "Delighted to meet you too",
+          "fa": "من هم از آشنایی خوشوقتم",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ترکیب‌های نهایی درس",
+      "subtitle": "جمله‌های مشخص را به شکل کامل مرور کن.",
+      "cards": [
+        {
+          "en": "Is your wife on a mission?",
+          "fa": "همسرت مأموریت است؟",
+          "tile": 8
+        },
+        {
+          "en": "How do you do?",
+          "fa": "از آشنایی خوشوقتم؛ پاسخ هم همین عبارت است.",
+          "tile": 27
+        },
+        {
+          "en": "Any news from your mother-in-law?",
+          "fa": "از مادر همسرت چه خبر؟",
+          "tile": 13
+        },
+        {
+          "en": "Say hello to everybody.",
+          "fa": "به همه سلام برسان.",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Holiday، leave و mission",
+      "subtitle": "هر وضعیت با ترکیب ثابت خودش می‌آید.",
+      "comparisons": [
+        {
+          "title": "وقت آزاد، مرخصی و مأموریت",
+          "left": {
+            "en": "on holiday",
+            "fa": "در تعطیلات",
+            "tile": 15
+          },
+          "right": {
+            "en": "on leave",
+            "fa": "در مرخصی",
+            "tile": 16
+          },
+          "rule": "برای مأموریت می‌گوییم on a mission؛ a را فراموش نکن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Forename و surname",
+      "subtitle": "دو نام به بخش‌های متفاوت نام کامل اشاره می‌کنند.",
+      "comparisons": [
+        {
+          "title": "اسم کوچک در برابر نام خانوادگی",
+          "left": {
+            "en": "forename",
+            "fa": "اسم کوچک",
+            "tile": 24
+          },
+          "right": {
+            "en": "surname",
+            "fa": "نام خانوادگی",
+            "tile": 25
+          },
+          "rule": "forename = first name؛ surname = family / last name."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · خبر و سلام",
+      "subtitle": "درخواست سلام را با پاسخ کوتاه اجرا کن.",
+      "cards": [
+        {
+          "en": "A: Any news from your neighbor?",
+          "fa": "از همسایه‌ات چه خبر؟",
+          "tile": 5
+        },
+        {
+          "en": "B: No news.",
+          "fa": "خبری نیست.",
+          "tile": 0
+        },
+        {
+          "en": "A: Say hello to your family.",
+          "fa": "به خانواده‌ات سلام برسان.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · تعطیلات و مکان",
+      "subtitle": "درخواست سلام را با پاسخ کوتاه اجرا کن.",
+      "cards": [
+        {
+          "en": "B: Okay, I will.",
+          "fa": "باشه، حتماً.",
+          "tile": 27
+        },
+        {
+          "en": "A: Is your brother on holiday?",
+          "fa": "برادرت تعطیلات است؟",
+          "tile": 6
+        },
+        {
+          "en": "B: He is in Manchester at the moment.",
+          "fa": "او در حال حاضر در منچستر است.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · آشنایی و مشخصات",
+      "subtitle": "یک سؤال ملیت و عبارت دیدار را در گفت‌وگو به کار ببر.",
+      "cards": [
+        {
+          "en": "A: What is your nationality?",
+          "fa": "ملیتت چیست؟",
+          "tile": 22
+        },
+        {
+          "en": "B: I’m Japanese.",
+          "fa": "ژاپنی هستم.",
+          "tile": 36
+        },
+        {
+          "en": "A: Nice to meet you.",
+          "fa": "از آشنایی خوشوقتم.",
+          "tile": 27
+        },
+        {
+          "en": "B: Nice to meet you too.",
+          "fa": "من هم از آشنایی خوشحالم.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · الگو و اشتباه رایج",
+      "formulas": [
+        [
+          {
+            "text": "Any news from [person]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Say hello to [person].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is [person] on holiday / on leave / on a mission?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "news",
+        "next-door neighbor",
+        "fiancée",
+        "on a mission",
+        "on leave",
+        "at the moment",
+        "Turkish",
+        "Dutch",
+        "Japanese",
+        "qualification"
+      ],
+      "exercises": [
+        {
+          "prompt": "Any ___ from your neighbor?",
+          "answer": "news",
+          "fa": "از همسایه‌ات چه خبر؟"
+        },
+        {
+          "prompt": "Is your father on ___ mission?",
+          "answer": "a",
+          "fa": "پدرت مأموریت است؟"
+        },
+        {
+          "prompt": "He is ___ Manchester at the moment.",
+          "answer": "in",
+          "fa": "او در حال حاضر در منچستر است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · ساختارهای گفت‌وگو",
+      "formulas": [
+        [
+          {
+            "text": "[Person] is [place / status] at the moment.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What is your [detail]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I have a [degree] in [subject].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [],
+      "exercises": [],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فارسی به انگلیسی",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "به همسایهٔ دیواربه‌دیوار سلام برسان.",
+          "answer": "Say hello to your next-door neighbor."
+        },
+        {
+          "fa": "از دخترت چه خبر؟",
+          "answer": "Any news from your daughter?"
+        },
+        {
+          "fa": "همکارت ترک است؟",
+          "answer": "Is your colleague Turkish?"
+        },
+        {
+          "fa": "من هم از ملاقاتت خوشوقتم.",
+          "answer": "Nice to meet you too."
+        }
+      ]
+    }
+  ]
+}
