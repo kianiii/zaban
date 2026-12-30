@@ -1,0 +1,1191 @@
+{
+  "lessonId": 20,
+  "title": "توانایی · can و can’t",
+  "atlas": {
+    "path": "/infographics/20-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "شخص را با be + صفت توصیف کن",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " is [adjective].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... [صفت] است.",
+      "use": "برای توصیف شخصیت یا ظاهر از be + adjective استفاده کن. قید very پیش از صفت شدت را بیشتر می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My husband is wonderful.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شوهرم فوق‌العاده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is very intelligent.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خیلی باهوش است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother is athletic.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم ورزشکار است."
+        }
+      ],
+      "swap": "صفت را پس از am/is/are بگذار.",
+      "mistake": {
+        "wrong": "He intelligent.",
+        "right": "He is intelligent.",
+        "note": "جملهٔ حال ساده با صفت به فعل be نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "توانایی را با can بگو",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " can [base verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... می‌تواند ... کند / ... بلد است.",
+      "use": "can برای توانایی یا مهارت است. پس از آن فعل ساده بدون to می‌آید؛ برای یک کار مشخص از فعل دقیق استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can speak three languages.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم سه زبان صحبت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He can swim and ski.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او می‌تواند شنا کند و اسکی کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother can work with a computer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم می‌تواند با رایانه کار کند."
+        }
+      ],
+      "swap": "فاعل را عوض کن؛ can و فعل پایه ثابت می‌مانند.",
+      "mistake": {
+        "wrong": "She can to cook.",
+        "right": "She can cook.",
+        "note": "پس از can، to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از توانایی بپرس",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "Can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [base verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... می‌تواند ...؟",
+      "use": "در سؤال، can پیش از فاعل می‌آید. پاسخ کوتاه: Yes, he can. / No, he can’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you swim?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنا بلدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can your mother cook?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت آشپزی بلد است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can your brother ski?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت اسکی بلد است؟"
+        }
+      ],
+      "swap": "Can + فاعل + فعل پایه.",
+      "mistake": {
+        "wrong": "Can your mother cooks?",
+        "right": "Can your mother cook?",
+        "note": "بعد از can، فعل بدون s می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "توانایی را منفی کن",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " can’t [base verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نمی‌تواند ... / ... بلد نیست.",
+      "use": "can’t (cannot) نبود توانایی را می‌گوید. بعد از آن فعل پایه می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t cook.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آشپزی بلد نیستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother can’t cook.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم آشپزی بلد نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother can’t play football.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم فوتبال بازی بلد نیست."
+        }
+      ],
+      "swap": "can’t را پیش از فعل ساده بگذار.",
+      "mistake": {
+        "wrong": "I don’t can cook.",
+        "right": "I can’t cook.",
+        "note": "منفی can با can’t ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تعداد یا نام مهارت را بپرس",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "How many / Which ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[languages]",
+          "tone": "variable"
+        },
+        {
+          "text": " can [subject] speak?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چند زبان / چه زبان‌هایی ... بلد است؟",
+      "use": "How many دربارهٔ تعداد؛ which دربارهٔ انتخاب از مجموعهٔ زبان‌ها می‌پرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many languages can you speak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند زبان بلدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Which languages can your mother speak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت چه زبان‌هایی بلده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Which languages can he speak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او چه زبان‌هایی بلده؟"
+        }
+      ],
+      "swap": "How many + اسم جمع؛ Which + گروه انتخابی.",
+      "mistake": {
+        "wrong": "How many languages you can speak?",
+        "right": "How many languages can you speak?",
+        "note": "در پرسش، can پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چه کاری از دست کسی برمی‌آید",
+      "tile": 26,
+      "formula": [
+        {
+          "text": "What can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [do / cook]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... چه کاری می‌تواند بکند / بپزد؟",
+      "use": "What can…? دربارهٔ مهارت یا کار ممکن می‌پرسد. پاسخ می‌تواند با مهارت، غذا یا کارهای کلی باشد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What can you cook?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی می‌توانی بپزی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What can your mother do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت چه کاری بلد است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What can your father do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت چه کاری بلد است؟"
+        }
+      ],
+      "swap": "پس از What can، فاعل و فعل پایه.",
+      "mistake": {
+        "wrong": "What does your mother can do?",
+        "right": "What can your mother do?",
+        "note": "با can، do کمکی دیگری لازم نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "همه‌چیز یا هیچ‌چیز",
+      "tile": 26,
+      "formula": [
+        {
+          "text": "can do ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[everything]",
+          "tone": "variable"
+        },
+        {
+          "text": " / can’t do [anything]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همه‌چیز را می‌تواند / هیچ کاری نمی‌تواند.",
+      "use": "everything در جملهٔ مثبت و anything پس از منفی can’t رایج است؛ به این ترکیب‌های طبیعی توجه کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can do everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همه‌کار بلدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t do anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ کاری بلد نیستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother can’t do anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم هیچ کاری بلد نیست."
+        }
+      ],
+      "swap": "منفی can’t را با anything همراه کن.",
+      "mistake": {
+        "wrong": "I can’t do nothing.",
+        "right": "I can’t do anything.",
+        "note": "در انگلیسی معیار، با can’t از anything استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مهارت‌ها را با play، do و افعال ویژه بگو",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[play / do / verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " [skill].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌تواند ... بازی / انجام دهد.",
+      "use": "play با بازی‌ها و بیشتر ورزش‌های توپی؛ swim/cycle/drive فعل‌های مستقل. cook، sew و iron هم فعل‌اند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you play chess?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شطرنج بلدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you cycle?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوچرخه‌سواری بلدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "He can sew and iron.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خیاطی و اتوکردن بلده."
+        }
+      ],
+      "swap": "play football/chess؛ swim/cycle/drive؛ sew/iron.",
+      "mistake": {
+        "wrong": "I can to play tennis.",
+        "right": "I can play tennis.",
+        "note": "can + فعل پایه؛ برای بیشتر ورزش‌ها از play استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "غذا و کار با رایانه",
+      "tile": 21,
+      "formula": [
+        {
+          "text": "can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cook / work with]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌تواند ... بپزد / با ... کار کند.",
+      "use": "برای رایانه در انگلیسی امروز بگو work with a computer یا use a computer. برای غذا: cook + اسم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you cook spaghetti?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بلدی اسپاگتی بپزی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I can cook Iranian food.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "غذای ایرانی می‌توانم بپزم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother can use a computer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم می‌تواند با رایانه کار کند."
+        }
+      ],
+      "swap": "کاربرد طبیعی computer را با a بیاور.",
+      "mistake": {
+        "wrong": "I can work with computer.",
+        "right": "I can work with a computer.",
+        "note": "computer اسم مفرد قابل‌شمارش است؛ a لازم دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "صفت‌های توانایی و شخصیت",
+      "subtitle": "be را پیش از صفت به کار ببر.",
+      "cards": [
+        {
+          "en": "wonderful",
+          "fa": "فوق‌العاده",
+          "tile": 0
+        },
+        {
+          "en": "extraordinary",
+          "fa": "استثنایی",
+          "tile": 0
+        },
+        {
+          "en": "strong",
+          "fa": "قوی",
+          "tile": 1
+        },
+        {
+          "en": "handsome",
+          "fa": "خوش‌تیپ (مرد)",
+          "tile": 1
+        },
+        {
+          "en": "intelligent / smart",
+          "fa": "باهوش",
+          "tile": 2
+        },
+        {
+          "en": "quick on the uptake",
+          "fa": "زودگیر / سریع‌فهم",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "زبان‌هایی که می‌تواند صحبت کند",
+      "subtitle": "پس از speak نام زبان را بیاور؛ نام زبان‌ها با حرف بزرگ شروع می‌شود.",
+      "cards": [
+        {
+          "en": "French",
+          "fa": "فرانسوی",
+          "tile": 5
+        },
+        {
+          "en": "Spanish",
+          "fa": "اسپانیایی",
+          "tile": 6
+        },
+        {
+          "en": "Italian",
+          "fa": "ایتالیایی",
+          "tile": 7
+        },
+        {
+          "en": "German",
+          "fa": "آلمانی",
+          "tile": 8
+        },
+        {
+          "en": "Arabic",
+          "fa": "عربی",
+          "tile": 9
+        },
+        {
+          "en": "Japanese",
+          "fa": "ژاپنی",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ورزش‌ها و بازی‌ها",
+      "subtitle": "play را با بازی و ورزش‌های مناسب به کار ببر.",
+      "cards": [
+        {
+          "en": "swim",
+          "fa": "شنا کردن",
+          "tile": 11
+        },
+        {
+          "en": "ski",
+          "fa": "اسکی کردن",
+          "tile": 12
+        },
+        {
+          "en": "play football",
+          "fa": "فوتبال بازی کردن",
+          "tile": 13
+        },
+        {
+          "en": "play cricket / rugby",
+          "fa": "کریکت / راگبی بازی کردن",
+          "tile": 14
+        },
+        {
+          "en": "play tennis",
+          "fa": "تنیس بازی کردن",
+          "tile": 18
+        },
+        {
+          "en": "play chess",
+          "fa": "شطرنج بازی کردن",
+          "tile": 19
+        },
+        {
+          "en": "play backgammon",
+          "fa": "تخته‌نرد بازی کردن",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کارهای خانه و آشپزی",
+      "subtitle": "افعال مختلف را برای مهارت‌های مختلف به کار ببر.",
+      "cards": [
+        {
+          "en": "cook spaghetti",
+          "fa": "اسپاگتی پختن",
+          "tile": 22
+        },
+        {
+          "en": "cook Iranian food",
+          "fa": "غذای ایرانی پختن",
+          "tile": 23
+        },
+        {
+          "en": "sew",
+          "fa": "خیاطی کردن",
+          "tile": 24
+        },
+        {
+          "en": "iron",
+          "fa": "اتو کردن",
+          "tile": 25
+        },
+        {
+          "en": "drive",
+          "fa": "رانندگی کردن",
+          "tile": 16
+        },
+        {
+          "en": "cycle",
+          "fa": "دوچرخه‌سواری کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کار، شغل و مهارت",
+      "subtitle": "فهرست واژه‌های تکمیلی متن را هم مرور کن.",
+      "cards": [
+        {
+          "en": "driver",
+          "fa": "راننده",
+          "tile": 16
+        },
+        {
+          "en": "athletic",
+          "fa": "ورزشکار",
+          "tile": 11
+        },
+        {
+          "en": "excellent",
+          "fa": "عالی / ماهر",
+          "tile": 0
+        },
+        {
+          "en": "show off",
+          "fa": "پز دادن",
+          "tile": 32
+        },
+        {
+          "en": "extra time",
+          "fa": "وقت اضافه",
+          "tile": 34
+        },
+        {
+          "en": "dress / decorate",
+          "fa": "لباس پوشاندن / آراستن",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "واژه‌های مکان و کار",
+      "subtitle": "این واژه‌ها هم در فهرست لغت آمده‌اند.",
+      "cards": [
+        {
+          "en": "laundry",
+          "fa": "خشکشویی",
+          "tile": 25
+        },
+        {
+          "en": "hairdresser’s",
+          "fa": "آرایشگاه",
+          "tile": 28
+        },
+        {
+          "en": "butcher’s",
+          "fa": "قصابی",
+          "tile": 23
+        },
+        {
+          "en": "baker",
+          "fa": "نانوا",
+          "tile": 29
+        },
+        {
+          "en": "baker’s",
+          "fa": "نانوایی",
+          "tile": 29
+        },
+        {
+          "en": "dress",
+          "fa": "لباس پوشاندن / آراستن",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · توانایی یا صفت",
+      "subtitle": "مهارت داشتن با توصیف کردن فرق دارد.",
+      "comparisons": [
+        {
+          "title": "can + فعل یا be + صفت",
+          "left": {
+            "en": "He can speak six languages.",
+            "fa": "شش زبان بلد است.",
+            "tile": 3
+          },
+          "right": {
+            "en": "He is intelligent.",
+            "fa": "باهوش است.",
+            "tile": 2
+          },
+          "rule": "توانایی: can + فعل؛ توصیف: be + صفت."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · تعداد یا انتخاب",
+      "subtitle": "مهارت داشتن با توصیف کردن فرق دارد.",
+      "comparisons": [
+        {
+          "title": "How many یا Which",
+          "left": {
+            "en": "How many languages?",
+            "fa": "چند زبان؟",
+            "tile": 4
+          },
+          "right": {
+            "en": "Which languages?",
+            "fa": "کدام زبان‌ها؟",
+            "tile": 5
+          },
+          "rule": "How many تعداد؛ Which انتخاب."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · همه یا هیچ",
+      "subtitle": "مهارت داشتن با توصیف کردن فرق دارد.",
+      "comparisons": [
+        {
+          "title": "همه‌چیز یا هیچ‌چیز",
+          "left": {
+            "en": "can do everything",
+            "fa": "همه‌کار بلد است",
+            "tile": 26
+          },
+          "right": {
+            "en": "can’t do anything",
+            "fa": "هیچ‌کاری بلد نیست",
+            "tile": 26
+          },
+          "rule": "everything مثبت؛ anything با منفی can’t."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · زبان‌ها و توانایی",
+      "subtitle": "دربارهٔ ویژگی، تعداد زبان‌ها و نام زبان‌ها بپرس.",
+      "cards": [
+        {
+          "en": "A: My husband is wonderful.",
+          "fa": "الف: شوهرم فوق‌العاده است.",
+          "tile": 0
+        },
+        {
+          "en": "B: Is he intelligent?",
+          "fa": "ب: باهوش است؟",
+          "tile": 2
+        },
+        {
+          "en": "A: Yes. He can speak six languages.",
+          "fa": "الف: بله. شش زبان می‌تواند حرف بزند.",
+          "tile": 3
+        },
+        {
+          "en": "B: Which languages can he speak?",
+          "fa": "ب: چه زبان‌هایی بلد است؟",
+          "tile": 4
+        },
+        {
+          "en": "A: French, Spanish, Italian, German, Arabic and Japanese.",
+          "fa": "الف: فرانسوی، اسپانیایی، ایتالیایی، آلمانی، عربی و ژاپنی.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · ورزش و آشپزی",
+      "subtitle": "از توانایی‌های ورزشی و آشپزی بپرس.",
+      "cards": [
+        {
+          "en": "Can you swim and ski?",
+          "fa": "شنا و اسکی بلدی؟",
+          "tile": 11
+        },
+        {
+          "en": "Can you play football or tennis?",
+          "fa": "فوتبال یا تنیس بازی بلدی؟",
+          "tile": 13
+        },
+        {
+          "en": "Can your mother cook?",
+          "fa": "مادرت آشپزی بلده؟",
+          "tile": 21
+        },
+        {
+          "en": "I can cook Iranian food.",
+          "fa": "غذای ایرانی می‌توانم بپزم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · کارهای خانه",
+      "subtitle": "چند مهارت را با فعل درست بیان کن.",
+      "cards": [
+        {
+          "en": "He can drive very well.",
+          "fa": "او خیلی خوب رانندگی می‌کند.",
+          "tile": 16
+        },
+        {
+          "en": "He can sew and iron.",
+          "fa": "او خیاطی و اتوکردن بلده.",
+          "tile": 24
+        },
+        {
+          "en": "Can you work with a computer?",
+          "fa": "با رایانه کار بلدی؟",
+          "tile": 26
+        },
+        {
+          "en": "My brother can use a computer.",
+          "fa": "برادرم کار با رایانه بلده.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "همه‌چیز یا هیچ‌چیز",
+      "subtitle": "برای پاسخ کلی، everything و anything را درست جفت کن.",
+      "cards": [
+        {
+          "en": "She can cook everything.",
+          "fa": "او همه‌چیز می‌تواند بپزد.",
+          "tile": 21
+        },
+        {
+          "en": "She can’t cook anything.",
+          "fa": "او هیچ‌چیز نمی‌تواند بپزد.",
+          "tile": 21
+        },
+        {
+          "en": "I can do everything.",
+          "fa": "همه‌کار بلدم.",
+          "tile": 26
+        },
+        {
+          "en": "I can’t do anything.",
+          "fa": "هیچ‌کاری بلد نیستم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مقایسهٔ توانایی ورزشکاران",
+      "subtitle": "پس از can فهرست مهارت‌ها را با ویرگول یا and وصل کن.",
+      "cards": [
+        {
+          "en": "He can swim and ski.",
+          "fa": "شنا و اسکی بلده.",
+          "tile": 11
+        },
+        {
+          "en": "He can play football, cricket and rugby.",
+          "fa": "فوتبال، کریکت و راگبی بازی می‌کند.",
+          "tile": 13
+        },
+        {
+          "en": "My brother can’t play football but he is an excellent driver.",
+          "fa": "برادرم فوتبال بلد نیست، ولی رانندهٔ ماهری است.",
+          "tile": 16
+        },
+        {
+          "en": "My husband is athletic.",
+          "fa": "شوهرم ورزشکار است.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن از کسی و زبانش",
+      "subtitle": "فاعل را عوض کن؛ جای can در سؤال ثابت می‌ماند.",
+      "cards": [
+        {
+          "en": "Can your father cook?",
+          "fa": "پدرت آشپزی بلده؟",
+          "tile": 21
+        },
+        {
+          "en": "How many languages can your friend speak?",
+          "fa": "دوستت چند زبان بلده؟",
+          "tile": 3
+        },
+        {
+          "en": "Which sports can you play?",
+          "fa": "چه ورزش‌هایی بلدی؟",
+          "tile": 13
+        },
+        {
+          "en": "Can your brother ski?",
+          "fa": "برادرت اسکی بلده؟",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ملیت و ویژگی",
+      "subtitle": "برای ملیت از صفت انگلیسی و حرف بزرگ استفاده کن.",
+      "cards": [
+        {
+          "en": "Is he English?",
+          "fa": "او انگلیسی است؟",
+          "tile": 2
+        },
+        {
+          "en": "He is English.",
+          "fa": "او انگلیسی است.",
+          "tile": 2
+        },
+        {
+          "en": "English begins with a capital letter.",
+          "fa": "English با حرف بزرگ شروع می‌شود.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · Let’s go Dutch",
+      "subtitle": "در موقعیت دوستانه، هرکس سهم خودش را می‌پردازد.",
+      "cards": [
+        {
+          "en": "Let’s go Dutch.",
+          "fa": "هرکس سهم خودش را بدهد.",
+          "tile": 35
+        },
+        {
+          "en": "We can split the bill.",
+          "fa": "می‌توانیم صورت‌حساب را تقسیم کنیم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · can و مهارت‌ها",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " can [base verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Can ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [base verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " can’t [base verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How many / Which ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " can [subject] [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What can ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " do / cook?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "speak languages",
+        "swim / ski",
+        "play football / cricket / rugby",
+        "drive / cycle",
+        "cook",
+        "sew / iron",
+        "work with a computer",
+        "everything / anything"
+      ],
+      "exercises": [
+        {
+          "prompt": "He can ___ French.",
+          "answer": "speak",
+          "fa": "او فرانسوی صحبت می‌تواند."
+        },
+        {
+          "prompt": "Can your mother ___?",
+          "answer": "cook",
+          "fa": "مادرت آشپزی بلد است؟"
+        },
+        {
+          "prompt": "I can’t do ___.",
+          "answer": "anything",
+          "fa": "هیچ کاری بلد نیستم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چند زبان بلدی؟",
+          "answer": "How many languages can you speak?"
+        },
+        {
+          "fa": "مادرت چه چیزی می‌تواند بپزد؟",
+          "answer": "What can your mother cook?"
+        },
+        {
+          "fa": "برادرم می‌تواند دو زبان صحبت کند.",
+          "answer": "My brother can speak two languages."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانی دوچرخه‌سواری کنی؟",
+          "answer": "Can you cycle?"
+        },
+        {
+          "fa": "او خیاطی و اتوکردن بلد است.",
+          "answer": "He can sew and iron."
+        },
+        {
+          "fa": "می‌توانیم صورت‌حساب را نصف کنیم.",
+          "answer": "We can split the bill. / Let’s go Dutch."
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ظاهر و ویژگی‌های دیگر",
+      "subtitle": "زبان و فرهنگ صفت را با دقت انتخاب کن.",
+      "cards": [
+        {
+          "en": "handsome",
+          "fa": "خوش‌تیپ؛ معمولاً برای مرد",
+          "tile": 1
+        },
+        {
+          "en": "pretty / beautiful",
+          "fa": "زیبا",
+          "tile": 0
+        },
+        {
+          "en": "a very good husband",
+          "fa": "شوهر بسیار خوبی",
+          "tile": 35
+        },
+        {
+          "en": "English",
+          "fa": "انگلیسی؛ با حرف بزرگ",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · آشپزی و ورزش",
+      "subtitle": "توانایی‌ها را دربارهٔ همسر و خانواده بپرس.",
+      "cards": [
+        {
+          "en": "Can your husband cook?",
+          "fa": "همسرت آشپزی بلده؟",
+          "tile": 21
+        },
+        {
+          "en": "My husband can’t play sports, but he is an excellent cook.",
+          "fa": "شوهرم ورزش بلد نیست، ولی آشپز ماهری است.",
+          "tile": 29
+        },
+        {
+          "en": "Can he cook?",
+          "fa": "او آشپزی بلده؟",
+          "tile": 21
+        },
+        {
+          "en": "Yes, and he can sew and iron. He is a very good husband.",
+          "fa": "بله، خیاطی و اتو هم بلده. شوهر خیلی خوبیه.",
+          "tile": 24
+        }
+      ]
+    }
+  ]
+}
