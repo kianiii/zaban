@@ -1,0 +1,786 @@
+{
+  "lessonId": 143,
+  "title": "خواهش، احتیاط و مخالفت · favor / object to / need",
+  "atlas": {
+    "path": "/infographics/143-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست لطف: Could you do me a favor?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Could you do me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a favor]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است لطفی در حقم بکنی؟",
+      "use": "Could you do me a favor? برای شروع درخواست مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you do me a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لطفی در حقم بکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I ask you a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم خواهشی ازت بکنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you possibly help me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است کمکم کنی؟"
+        }
+      ],
+      "swap": "do someone a favor / ask someone a favor.",
+      "mistake": {
+        "wrong": "Could you do me favor?",
+        "right": "Could you do me a favor?",
+        "note": "a را پیش از favor بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مخالفت با انجام‌دادن: object to",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’m sure he will object to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[giving you time off]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مطمئنم با مرخصی‌دادنت مخالفت می‌کند.",
+      "use": "object to + اسم یا فعل ing؛ to در اینجا حرف اضافه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He objects to giving me two days off.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او با دو روز مرخصی‌دادنم مخالف است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She will object to your traveling alone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او با تنها سفرکردنت مخالفت می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They object to investing here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با سرمایه‌گذاری اینجا مخالف‌اند."
+        }
+      ],
+      "swap": "object to + noun / verb-ing.",
+      "mistake": {
+        "wrong": "He will object to give you time off.",
+        "right": "He will object to giving you time off.",
+        "note": "بعد از حرف اضافهٔ to از فعل -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدنش ضرری ندارد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "It wouldn’t hurt to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ask]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پرسیدنش ضرری ندارد.",
+      "use": "It wouldn’t hurt to + فعل پایه برای پیشنهاد کم‌ریسک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It wouldn’t hurt to ask.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پرسیدنش ضرری ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It wouldn’t hurt to try.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امتحانش ضرری ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "There’s no harm in being cautious.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتیاط‌کردن ضرری ندارد."
+        }
+      ],
+      "swap": "It wouldn’t hurt to + base verb.",
+      "mistake": {
+        "wrong": "It wouldn’t hurt asking.",
+        "right": "It wouldn’t hurt to ask.",
+        "note": "در این عبارت، to + فعل پایه بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای احتیاط، با کسی هماهنگ کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You’d better check ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with your father]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است با پدرت چک کنی.",
+      "use": "had better + فعل پایه برای توصیه؛ check with برای پرسیدن از فرد مسئول.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You’d better check with your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است با پدرت چک کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Check with the ambassador about the visa.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ ویزا با سفیر چک کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d check with the manager first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اول با مدیر چک می‌کردم."
+        }
+      ],
+      "swap": "had better + verb; check with + person.",
+      "mistake": {
+        "wrong": "You’d better to check with him.",
+        "right": "You’d better check with him.",
+        "note": "بعد از had better فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بی‌نیازی را درست بیان کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I don’t think you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[need a visa]",
+          "tone": "variable"
+        },
+        {
+          "text": " for this country.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر نمی‌کنم برای این کشور به ویزا نیاز داشته باشی.",
+      "use": "برای نظر منفی بگو I don’t think you need…؛ needn’t خودش منفی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t think you need a visa.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم ویزا لازم داشته باشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You don’t need to go today.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست امروز بروی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You needn’t bring anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست چیزی بیاوری."
+        }
+      ],
+      "swap": "I don’t think + positive clause; needn’t + verb.",
+      "mistake": {
+        "wrong": "I don’t think you needn’t a visa.",
+        "right": "I don’t think you need a visa.",
+        "note": "از دو منفی ناخواسته در یک جمله پرهیز کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بیان حساسیت: allergic to",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’m allergic to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your perfume]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به عطرت حساسیت دارم.",
+      "use": "be allergic to + اسم یا فعل -ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m allergic to cats.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به گربه حساسیت دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She’s allergic to strong perfume.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به عطر تند حساسیت دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m allergic to the smell.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به بو حساسیت دارم."
+        }
+      ],
+      "swap": "be allergic to + noun / -ing.",
+      "mistake": {
+        "wrong": "I’m allergic with cats.",
+        "right": "I’m allergic to cats.",
+        "note": "حرف اضافهٔ درست to است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "لطف و درخواست",
+      "subtitle": "عبارت‌های شروع و پی‌گیری درخواست.",
+      "cards": [
+        {
+          "en": "do me a favor",
+          "fa": "لطفی در حقم کردن",
+          "tile": 0
+        },
+        {
+          "en": "ask a favor",
+          "fa": "خواهشی کردن",
+          "tile": 6
+        },
+        {
+          "en": "pay an advance",
+          "fa": "مساعده پرداخت کردن",
+          "tile": 7
+        },
+        {
+          "en": "two days off",
+          "fa": "دو روز مرخصی",
+          "tile": 8
+        },
+        {
+          "en": "warning",
+          "fa": "اخطار",
+          "tile": 9
+        },
+        {
+          "en": "let me off",
+          "fa": "این‌بار بگذری",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احتیاط و موافقت",
+      "subtitle": "واژه‌ها برای تصمیم محتاطانه.",
+      "cards": [
+        {
+          "en": "overcautious",
+          "fa": "بیش‌ازحد محتاط",
+          "tile": 11
+        },
+        {
+          "en": "no harm in",
+          "fa": "ضرری ندارد",
+          "tile": 2
+        },
+        {
+          "en": "object to",
+          "fa": "مخالفت کردن با",
+          "tile": 1
+        },
+        {
+          "en": "check with",
+          "fa": "با کسی چک کردن",
+          "tile": 3
+        },
+        {
+          "en": "strict",
+          "fa": "سخت‌گیر",
+          "tile": 12
+        },
+        {
+          "en": "ambassador",
+          "fa": "سفیر",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سفر و سلامت",
+      "subtitle": "واژگان مربوط به نیاز، حساسیت و رفت‌وآمد.",
+      "cards": [
+        {
+          "en": "visa",
+          "fa": "ویزا",
+          "tile": 14
+        },
+        {
+          "en": "invest",
+          "fa": "سرمایه‌گذاری کردن",
+          "tile": 15
+        },
+        {
+          "en": "allergic to",
+          "fa": "حساسیت داشتن به",
+          "tile": 5
+        },
+        {
+          "en": "crossing",
+          "fa": "چهارراه",
+          "tile": 16
+        },
+        {
+          "en": "drop someone off",
+          "fa": "کسی را پیاده کردن",
+          "tile": 17
+        },
+        {
+          "en": "staff only",
+          "fa": "فقط کارکنان",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قبل از تصمیم",
+      "subtitle": "یک درخواست و پیشنهاد محتاطانه بساز.",
+      "cards": [
+        {
+          "en": "Could I ask you a favor?",
+          "fa": "می‌توانم خواهشی بکنم؟",
+          "tile": 6
+        },
+        {
+          "en": "I need an advance.",
+          "fa": "مساعده لازم دارم.",
+          "tile": 7
+        },
+        {
+          "en": "It wouldn’t hurt to ask.",
+          "fa": "پرسیدنش ضرر ندارد.",
+          "tile": 2
+        },
+        {
+          "en": "You’d better check with him.",
+          "fa": "بهتر است با او چک کنی.",
+          "tile": 3
+        },
+        {
+          "en": "I’m sure he’ll object.",
+          "fa": "مطمئنم مخالفت می‌کند.",
+          "tile": 1
+        },
+        {
+          "en": "There’s no harm in asking.",
+          "fa": "پرسیدن ضرری ندارد.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "در شهر و سفر",
+      "subtitle": "اجازه و نیاز را در موقعیت بیان کن.",
+      "cards": [
+        {
+          "en": "Is it alright if I drop you off?",
+          "fa": "اشکالی دارد پیاده‌ات کنم؟",
+          "tile": 17
+        },
+        {
+          "en": "crowded here",
+          "fa": "اینجا شلوغ است",
+          "tile": 16
+        },
+        {
+          "en": "Do I need a visa?",
+          "fa": "به ویزا نیاز دارم؟",
+          "tile": 14
+        },
+        {
+          "en": "Check with the ambassador.",
+          "fa": "با سفیر چک کن.",
+          "tile": 13
+        },
+        {
+          "en": "You may not need one.",
+          "fa": "شاید لازم نباشد",
+          "tile": 4
+        },
+        {
+          "en": "staff only?",
+          "fa": "فقط کارکنان؟",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "object to یا oppose؟",
+      "subtitle": "object to معمولاً با اسم یا فعل -ing می‌آید؛ oppose مستقیماً مفعول می‌گیرد.",
+      "comparisons": [
+        {
+          "title": "object to",
+          "left": {
+            "en": "He objects to giving me time off.",
+            "fa": "با مرخصی‌دادنم مخالف است.",
+            "tile": 1
+          },
+          "right": {
+            "en": "She objects to my traveling alone.",
+            "fa": "با تنها سفرکردنم مخالف است.",
+            "tile": 1
+          },
+          "rule": "object to + noun / -ing."
+        },
+        {
+          "title": "oppose",
+          "left": {
+            "en": "He opposes the plan.",
+            "fa": "با برنامه مخالفت می‌کند.",
+            "tile": 19
+          },
+          "right": {
+            "en": "They oppose the change.",
+            "fa": "با تغییر مخالفت می‌کنند.",
+            "tile": 19
+          },
+          "rule": "oppose + noun; بدون to."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "needn’t یا don’t think…need؟",
+      "subtitle": "needn’t فعل کمکی منفی است؛ در I don’t think جملهٔ پس از آن مثبت می‌ماند.",
+      "comparisons": [
+        {
+          "title": "جملهٔ منفی با think",
+          "left": {
+            "en": "I don’t think you need a visa.",
+            "fa": "فکر نمی‌کنم ویزا لازم داشته باشی.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I don’t think he needs help.",
+            "fa": "فکر نمی‌کنم کمک لازم داشته باشد.",
+            "tile": 4
+          },
+          "rule": "I don’t think + جملهٔ مثبت."
+        },
+        {
+          "title": "needn’t",
+          "left": {
+            "en": "You needn’t bring anything.",
+            "fa": "لازم نیست چیزی بیاوری.",
+            "tile": 20
+          },
+          "right": {
+            "en": "We needn’t hurry.",
+            "fa": "لازم نیست عجله کنیم.",
+            "tile": 20
+          },
+          "rule": "needn’t + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست مساعده",
+      "subtitle": "کارمندی دربارهٔ مساعده و مرخصی از مدیر می‌پرسد.",
+      "cards": [
+        {
+          "en": "Could I ask you a favor?",
+          "fa": "می‌توانم خواهشی بکنم؟",
+          "tile": 0
+        },
+        {
+          "en": "I need an advance this month.",
+          "fa": "این ماه مساعده لازم دارم.",
+          "tile": 7
+        },
+        {
+          "en": "I’m sure the manager will object.",
+          "fa": "مطمئنم مدیر مخالفت می‌کند.",
+          "tile": 1
+        },
+        {
+          "en": "It wouldn’t hurt to ask.",
+          "fa": "پرسیدنش ضرری ندارد.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیش از سفر",
+      "subtitle": "دوستان ویزا و مجوز سفر را بررسی می‌کنند.",
+      "cards": [
+        {
+          "en": "Do you think I need a visa?",
+          "fa": "فکر می‌کنی ویزا لازم دارم؟",
+          "tile": 14
+        },
+        {
+          "en": "I don’t think you need one, but check with the ambassador.",
+          "fa": "فکر نمی‌کنم لازم داشته باشی، ولی با سفیر چک کن.",
+          "tile": 3
+        },
+        {
+          "en": "Good idea. There’s no harm in being cautious.",
+          "fa": "فکر خوبی است. محتاط‌بودن ضرری ندارد.",
+          "tile": 11
+        },
+        {
+          "en": "Exactly. Better safe than sorry.",
+          "fa": "دقیقاً. احتیاط بهتر از پشیمانی است.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و احتیاط",
+      "formulas": [
+        [
+          {
+            "text": "Could you do me ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a favor]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He will object to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[giving me time off]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It wouldn’t hurt to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[ask]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I don’t think you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[need a visa]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "favor",
+        "advance",
+        "object to",
+        "check with",
+        "needn’t",
+        "allergic to"
+      ],
+      "exercises": [
+        {
+          "prompt": "He objects to ___ me time off.",
+          "answer": "giving",
+          "fa": "او با مرخصی‌دادنم مخالف است."
+        },
+        {
+          "prompt": "It wouldn’t hurt ___ ask.",
+          "answer": "to",
+          "fa": "پرسیدنش ضرری ندارد."
+        },
+        {
+          "prompt": "I don’t think you ___ a visa.",
+          "answer": "need",
+          "fa": "فکر نمی‌کنم ویزا لازم داشته باشی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانم خواهشی ازت بکنم؟",
+          "answer": "Could I ask you a favor?"
+        },
+        {
+          "fa": "پرسیدنش ضرری ندارد.",
+          "answer": "It wouldn’t hurt to ask."
+        },
+        {
+          "fa": "بهتر است با سفیر چک کنی.",
+          "answer": "You’d better check with the ambassador."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "فکر نمی‌کنم برای این کشور ویزا لازم داشته باشی.",
+          "answer": "I don’t think you need a visa for this country."
+        },
+        {
+          "fa": "او با سرمایه‌گذاری اینجا مخالفت می‌کند.",
+          "answer": "He objects to investing here."
+        },
+        {
+          "fa": "به عطر حساسیت دارم.",
+          "answer": "I’m allergic to perfume."
+        }
+      ]
+    }
+  ]
+}
