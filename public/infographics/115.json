@@ -1,0 +1,768 @@
+{
+  "lessonId": 115,
+  "title": "پرسش غیرمستقیم و دانسته · by any chance",
+  "atlas": {
+    "path": "/infographics/115-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در سؤال غیرمستقیم، ترتیب جمله را نگه دار",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[what he bought]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "برادرت چه خرید؟",
+      "use": "Embedded questions use statement order.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you know what he bought?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی چه خرید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know where Dad lives?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی پدر کجا زندگی می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know why Sam resigned?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی سم چرا استعفا داد؟"
+        }
+      ],
+      "swap": "Do you know + wh-word + subject + verb.",
+      "mistake": {
+        "wrong": "Do you know where did he go?",
+        "right": "Do you know where he went?",
+        "note": "پس از واژهٔ پرسشی، فاعل بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با by any chance مؤدبانه‌تر بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[by any chance]",
+          "tone": "variable"
+        },
+        {
+          "text": " know?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اتفاقاً می‌دانی؟",
+      "use": "Add this phrase for a polite question.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you by any chance know?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاقاً می‌دانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you by any chance help?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاقاً کمک می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know the score?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نتیجه را می‌دانی؟"
+        }
+      ],
+      "swap": "Do you + by any chance + verb.",
+      "mistake": {
+        "wrong": "Do by any chance you know?",
+        "right": "Do you by any chance know?",
+        "note": "عبارت پس از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از as far as I know برای پاسخ محتاطانه بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[As far as I know]",
+          "tone": "variable"
+        },
+        {
+          "text": " the bank closes at two.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا آنجا که می‌دانم، بانک دو می‌بندد.",
+      "use": "This phrase softens your answer.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "As far as I know, he arrives at 2:30.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا آنجا که می‌دانم ۲:۳۰ می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "As far as I know, she will postpone it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کنم او عقب می‌اندازد."
+        },
+        {
+          "parts": [
+            {
+              "text": "As far as I know, it is nil-nil.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کنم صفر صفر است."
+        }
+      ],
+      "swap": "As far as I know, + statement.",
+      "mistake": {
+        "wrong": "As far as I know, does it close?",
+        "right": "As far as I know, it closes.",
+        "note": "پس از آن جملهٔ خبری بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای برنامهٔ آینده از be going to بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "My sister ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[is going to postpone]",
+          "tone": "variable"
+        },
+        {
+          "text": " the party.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خواهرم مهمانی را عقب می‌اندازد.",
+      "use": "Use be going to for future plans.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is going to invite Mum.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او مامان را دعوت می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They are going to vote.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها رأی می‌دهند."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is going to resign.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او استعفا می‌دهد."
+        }
+      ],
+      "swap": "Subject + be going to + verb.",
+      "mistake": {
+        "wrong": "She going to leave.",
+        "right": "She is going to leave.",
+        "note": "am، is یا are لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از whether برای سؤال بله یا خیر استفاده کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[whether]",
+          "tone": "variable"
+        },
+        {
+          "text": " class is canceled?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌دانی کلاس لغو شده یا نه؟",
+      "use": "Use whether for yes-or-no questions.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you know whether it is open?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی باز است یا نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know whether class is canceled?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی کلاس لغو است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know whether flight is late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی پرواز دیر کرده؟"
+        }
+      ],
+      "swap": "whether + subject + verb (+ or not).",
+      "mistake": {
+        "wrong": "Do you know whether is it open?",
+        "right": "Do you know whether it is open?",
+        "note": "بعد از whether ترتیب خبری است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نتیجهٔ بازی را دقیق بیان کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "The game is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[two-nil]",
+          "tone": "variable"
+        },
+        {
+          "text": " now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بازی دو بر صفر است.",
+      "use": "Say the winning score before nil.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The game is two-nil.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بازی دو بر صفر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The score is nil-nil.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نتیجه صفر صفر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The score is two-all.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نتیجه دو دو است."
+        }
+      ],
+      "swap": "The score is + score.",
+      "mistake": {
+        "wrong": "The score is drawing.",
+        "right": "The score is level.",
+        "note": "برای مساوی از level یا tied بگو."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پرسیدن از خانواده و کار",
+      "subtitle": "سؤال‌های غیرمستقیم دربارهٔ خرید، مرخصی و حقوق.",
+      "cards": [
+        {
+          "en": "buy a house",
+          "fa": "خانه خریدن",
+          "tile": 6
+        },
+        {
+          "en": "resign",
+          "fa": "استعفا دادن",
+          "tile": 7
+        },
+        {
+          "en": "take two days off",
+          "fa": "دو روز مرخصی گرفتن",
+          "tile": 8
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 9
+        },
+        {
+          "en": "invite someone",
+          "fa": "کسی را دعوت کردن",
+          "tile": 10
+        },
+        {
+          "en": "have a party",
+          "fa": "مهمانی گرفتن",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سیاست، بانک و رویدادها",
+      "subtitle": "از تصویب لایحه تا زمان باز و بسته‌شدن.",
+      "cards": [
+        {
+          "en": "bill",
+          "fa": "لایحه",
+          "tile": 12
+        },
+        {
+          "en": "approve a bill",
+          "fa": "لایحه را تصویب کردن",
+          "tile": 13
+        },
+        {
+          "en": "parliament",
+          "fa": "مجلس",
+          "tile": 14
+        },
+        {
+          "en": "class is canceled",
+          "fa": "کلاس لغو شده است",
+          "tile": 15
+        },
+        {
+          "en": "the bank opens",
+          "fa": "بانک باز می‌شود",
+          "tile": 16
+        },
+        {
+          "en": "approve of the bill",
+          "fa": "لایحه را تصویب کردن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سفر و نتیجهٔ بازی",
+      "subtitle": "واژه‌ها و عبارت‌های زمانی و عددی مکالمه.",
+      "cards": [
+        {
+          "en": "flight delay",
+          "fa": "تأخیر پرواز",
+          "tile": 18
+        },
+        {
+          "en": "arrive",
+          "fa": "رسیدن",
+          "tile": 19
+        },
+        {
+          "en": "game score",
+          "fa": "نتیجهٔ بازی",
+          "tile": 20
+        },
+        {
+          "en": "two-nil",
+          "fa": "دو بر صفر",
+          "tile": 21
+        },
+        {
+          "en": "nil-nil",
+          "fa": "صفر صفر",
+          "tile": 22
+        },
+        {
+          "en": "be delayed",
+          "fa": "تأخیر داشتن",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قالب‌های پرسش مؤدبانه",
+      "subtitle": "قطعه‌ها را با فاعل و فعل تازه جایگزین کن.",
+      "cards": [
+        {
+          "en": "Do you know when…?",
+          "fa": "می‌دانی چه زمانی…؟",
+          "tile": 0
+        },
+        {
+          "en": "Do you by any chance know…?",
+          "fa": "اتفاقاً می‌دانی…؟",
+          "tile": 1
+        },
+        {
+          "en": "what kind of car",
+          "fa": "چه مدل ماشینی",
+          "tile": 24
+        },
+        {
+          "en": "how much",
+          "fa": "چقدر",
+          "tile": 25
+        },
+        {
+          "en": "whether … or not",
+          "fa": "آیا … یا نه",
+          "tile": 4
+        },
+        {
+          "en": "who she invites",
+          "fa": "چه کسی را دعوت می‌کند",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گفتن زمان و اطمینان",
+      "subtitle": "زمان را بپرس و پاسخ را با دقت محدود کن.",
+      "cards": [
+        {
+          "en": "as far as I know",
+          "fa": "تا آنجا که می‌دانم",
+          "tile": 2
+        },
+        {
+          "en": "at 2:30",
+          "fa": "ساعت ۲:۳۰",
+          "tile": 26
+        },
+        {
+          "en": "in two days",
+          "fa": "تا دو روز دیگر",
+          "tile": 27
+        },
+        {
+          "en": "postpone the party",
+          "fa": "مهمانی را عقب انداختن",
+          "tile": 28
+        },
+        {
+          "en": "the class finishes",
+          "fa": "کلاس تمام می‌شود",
+          "tile": 29
+        },
+        {
+          "en": "who she invites",
+          "fa": "چه کسی را دعوت می‌کند",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پرسش مستقیم یا غیرمستقیم؟",
+      "subtitle": "در پرسش غیرمستقیم، ترتیب جملهٔ خبری حفظ می‌شود.",
+      "comparisons": [
+        {
+          "title": "جای فعل کمکی",
+          "left": {
+            "en": "When does the bank close?",
+            "fa": "بانک کی می‌بندد؟",
+            "tile": 17
+          },
+          "right": {
+            "en": "Do you know when the bank closes?",
+            "fa": "می‌دانی بانک کی می‌بندد؟",
+            "tile": 17
+          },
+          "rule": "پرسش مستقیم: does + فاعل؛ پرسش غیرمستقیم: فاعل + فعل."
+        },
+        {
+          "title": "سؤال بله/خیر",
+          "left": {
+            "en": "Has the class been canceled?",
+            "fa": "کلاس لغو شده؟",
+            "tile": 15
+          },
+          "right": {
+            "en": "Do you know whether the class has been canceled?",
+            "fa": "می‌دانی کلاس لغو شده یا نه؟",
+            "tile": 15
+          },
+          "rule": "whether بخش بله/خیر را به جملهٔ خبری تبدیل می‌کند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "درخواست خبر یا بیان دانسته؟",
+      "subtitle": "by any chance پرسش را نرم می‌کند؛ as far as I know پاسخ را محدود می‌کند.",
+      "comparisons": [
+        {
+          "title": "پرسش مؤدبانه",
+          "left": {
+            "en": "Do you know when he arrives?",
+            "fa": "می‌دانی کی می‌رسد؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Do you by any chance know when he arrives?",
+            "fa": "اتفاقاً می‌دانی کی می‌رسد؟",
+            "tile": 1
+          },
+          "rule": "by any chance را برای درخواست مؤدبانه اضافه کن."
+        },
+        {
+          "title": "پاسخ با احتیاط",
+          "left": {
+            "en": "The bank closes at two.",
+            "fa": "بانک ساعت دو می‌بندد.",
+            "tile": 17
+          },
+          "right": {
+            "en": "As far as I know, the bank closes at two.",
+            "fa": "تا آنجا که می‌دانم بانک ساعت دو می‌بندد.",
+            "tile": 2
+          },
+          "rule": "as far as I know نشان می‌دهد این تمام دانستهٔ گوینده است."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر رسیدن مهمان ویژه",
+      "subtitle": "دربارهٔ زمان ورود، لایحه و پاسخ مطمئن‌نبودن می‌پرسند.",
+      "cards": [
+        {
+          "en": "Do you by any chance know when the American president is going to arrive?",
+          "fa": "اتفاقاً می‌دانی رئیس‌جمهور آمریکا کی می‌رسد؟",
+          "tile": 19
+        },
+        {
+          "en": "As far as I know, he is going to arrive at 2:30.",
+          "fa": "تا آنجا که می‌دانم، ساعت ۲:۳۰ می‌رسد.",
+          "tile": 26
+        },
+        {
+          "en": "Do you know whether the parliament will approve the bill?",
+          "fa": "می‌دانی مجلس لایحه را تصویب می‌کند یا نه؟",
+          "tile": 13
+        },
+        {
+          "en": "I’m not completely sure, but the vote is today.",
+          "fa": "کاملاً مطمئن نیستم، اما رأی‌گیری امروز است.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامه‌ها و نتیجهٔ بازی",
+      "subtitle": "یک نفر برنامهٔ خانواده را می‌پرسد و نتیجه را حدس می‌زند.",
+      "cards": [
+        {
+          "en": "Do you know what kind of car your father is going to buy?",
+          "fa": "می‌دانی پدرت چه مدلی می‌خواهد بخرد؟",
+          "tile": 24
+        },
+        {
+          "en": "As far as I know, my sister is going to postpone the party.",
+          "fa": "تا آنجا که می‌دانم، خواهرم مهمانی را عقب می‌اندازد.",
+          "tile": 28
+        },
+        {
+          "en": "Do you know what the game score is?",
+          "fa": "می‌دانی نتیجهٔ بازی چند چند است؟",
+          "tile": 20
+        },
+        {
+          "en": "It’s two-nil now, but it was nil-nil earlier.",
+          "fa": "حالا دو بر صفر است، اما قبلاً صفر صفر بود.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · سؤال‌های غیرمستقیم",
+      "formulas": [
+        [
+          {
+            "text": "Do you know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[where the bank opens]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[by any chance]",
+            "tone": "variable"
+          },
+          {
+            "text": " know the score?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "As far as I know, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the flight is delayed]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "by any chance",
+        "as far as I know",
+        "whether",
+        "resign",
+        "postpone",
+        "flight delay"
+      ],
+      "exercises": [
+        {
+          "prompt": "Do you know where ___ bank opens?",
+          "answer": "the",
+          "fa": "می‌دانی بانک کجا باز می‌شود؟"
+        },
+        {
+          "prompt": "Do you know ___ the bill passed or not?",
+          "answer": "whether",
+          "fa": "می‌دانی لایحه تصویب شد یا نه؟"
+        },
+        {
+          "prompt": "As far as I ___, the bank closes at two.",
+          "answer": "know",
+          "fa": "تا آنجا که می‌دانم بانک ساعت دو می‌بندد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌دانی برادرت چه چیزی برایت خریده؟",
+          "answer": "Do you know what your brother has bought for you?"
+        },
+        {
+          "fa": "اتفاقاً می‌دانی بانک کی می‌بندد؟",
+          "answer": "Do you by any chance know when the bank closes?"
+        },
+        {
+          "fa": "تا آنجا که می‌دانم خواهرم مهمانی را عقب می‌اندازد.",
+          "answer": "As far as I know, my sister is going to postpone the party."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌دانی کلاس لغو شده است یا نه؟",
+          "answer": "Do you know whether the class has been canceled?"
+        },
+        {
+          "fa": "بازی دو بر صفر است.",
+          "answer": "The game is two-nil."
+        },
+        {
+          "fa": "می‌دانی رئیسم چقدر می‌خواهد حقوقم را زیاد کند؟",
+          "answer": "Do you know how much my boss is going to increase my salary?"
+        }
+      ]
+    }
+  ]
+}

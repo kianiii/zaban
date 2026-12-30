@@ -1,0 +1,11 @@
+Twemoji graphics used in lesson 115
+
+Artwork: Twemoji, by Twitter and other contributors.
+Source: @twemoji/svg npm package (SVG artwork bundled from Twemoji).
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: selected individual emoji graphics were resized, composited into a
+six-column illustrated atlas, and exported as a WebP image for lesson 115.
+
+The npm wrapper/package metadata has its own MIT license in the package.
