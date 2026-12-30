@@ -1,0 +1,781 @@
+{
+  "lessonId": 107,
+  "title": "وعده و اطمینان · promise و will",
+  "atlas": {
+    "path": "/infographics/108-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از be supposed to برای وظیفه یا انتظار بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "You are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[supposed to turn off]",
+          "tone": "variable"
+        },
+        {
+          "text": " the lights.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار است چراغ‌ها را خاموش کنی.",
+      "use": "be supposed to + فعل ساده برای وظیفه، برنامه یا انتظار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You are supposed to turn off the lights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است چراغ‌ها را خاموش کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m supposed to finish these letters today.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است امروز نامه‌ها را تمام کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re supposed to meet at six.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است ساعت شش همدیگر را ببینیم."
+        }
+      ],
+      "swap": "am/is/are + supposed to + base verb.",
+      "mistake": {
+        "wrong": "You are supposed turn off lights.",
+        "right": "You are supposed to turn off the lights.",
+        "note": "پس از supposed to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو بالاخره به کاری رسیدی",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I can’t get around to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cooking dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌رسم شام درست کنم.",
+      "use": "get around to + noun/verb-ing یعنی بالاخره فرصت انجام کاری را پیدا کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t get around to cooking dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌رسم شام درست کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I finally got around to calling him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بالاخره فرصت کردم به او زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll get around to the letters tomorrow.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فردا بالاخره به نامه‌ها می‌رسم."
+        }
+      ],
+      "swap": "get around to + noun/verb-ing.",
+      "mistake": {
+        "wrong": "get around to cook dinner",
+        "right": "get around to cooking dinner",
+        "note": "بعد از to در این اصطلاح، فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "روی کسی حساب کن که کار مشخصی انجام دهد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Can I count on you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to pick up my son]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم رویت حساب کنم پسربچه‌ام را برداری؟",
+      "use": "count on + person + to + فعل؛ شخص انجام‌دهنده است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to buy dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم شام بخری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to pick up my son?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم پسرم را برداری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to finish the letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم نامه‌ها را تمام کنی؟"
+        }
+      ],
+      "swap": "count on + object + to + base verb.",
+      "mistake": {
+        "wrong": "count on you pick up my son",
+        "right": "count on you to pick up my son",
+        "note": "to را پیش از فعل بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از must have + شکل سوم برای حدس گذشته استفاده کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[must have forgotten]",
+          "tone": "variable"
+        },
+        {
+          "text": " everything.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً همه‌چیز را فراموش کرده‌ای.",
+      "use": "must have + past participle برای نتیجه‌گیری قوی دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You must have forgotten everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً همه‌چیز را فراموش کرده‌ای."
+        },
+        {
+          "parts": [
+            {
+              "text": "He must have left already.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً قبلاً رفته است."
+        },
+        {
+          "parts": [
+            {
+              "text": "They must have finished the work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً کار را تمام کرده‌اند."
+        }
+      ],
+      "swap": "must have + past participle.",
+      "mistake": {
+        "wrong": "You must have forget everything.",
+        "right": "You must have forgotten everything.",
+        "note": "پس از have از شکل سوم فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بدهی بالا بیاور و پول را پس بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[run up debts]",
+          "tone": "variable"
+        },
+        {
+          "text": ". I’ll ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[pay you back]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بدهی بالا آورده‌ام. پولت را پس می‌دهم.",
+      "use": "run up debts یعنی بدهی جمع‌کردن؛ pay someone back یعنی پول کسی را پس‌دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve run up a lot of debts.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بدهی زیادی بالا آورده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise I’ll pay you back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم پولت را پس بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll pay you back by payday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا روز حقوق پولت را پس می‌دهم."
+        }
+      ],
+      "swap": "run up debts; pay + person + back.",
+      "mistake": {
+        "wrong": "I will pay back to you.",
+        "right": "I will pay you back.",
+        "note": "مفعول شخص میان pay و back می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ جبران قول بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I promise I’ll ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make it up to you]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قول می‌دهم جبرانش کنم.",
+      "use": "make it up to someone یعنی اشتباه یا لطفی را برای کسی جبران کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I promise I’ll make it up to you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم جبرانش کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll make it up to you next time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دفعهٔ بعد جبران می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I owe you one.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یکی بهت بدهکارم."
+        }
+      ],
+      "swap": "make it up to + person.",
+      "mistake": {
+        "wrong": "I will compensate it for you.",
+        "right": "I’ll make it up to you.",
+        "note": "این اصطلاح در مکالمه طبیعی‌تر از compensate است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و وظیفه",
+      "subtitle": "قرار است چه کاری انجام شود؟",
+      "cards": [
+        {
+          "en": "be supposed to",
+          "fa": "قرار بودن",
+          "tile": 0
+        },
+        {
+          "en": "finish the letters",
+          "fa": "نامه‌ها را تمام‌کردن",
+          "tile": 17
+        },
+        {
+          "en": "turn off the lights",
+          "fa": "چراغ‌ها را خاموش‌کردن",
+          "tile": 4
+        },
+        {
+          "en": "close the door",
+          "fa": "در را بستن",
+          "tile": 17
+        },
+        {
+          "en": "pick up my son",
+          "fa": "پسرم را برداشتن",
+          "tile": 14
+        },
+        {
+          "en": "on the way",
+          "fa": "در راه",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پول و جبران",
+      "subtitle": "از بدهی تا پس‌دادن پول.",
+      "cards": [
+        {
+          "en": "run up debts",
+          "fa": "بدهی بالا آوردن",
+          "tile": 25
+        },
+        {
+          "en": "payday",
+          "fa": "روز حقوق",
+          "tile": 25
+        },
+        {
+          "en": "lend me money",
+          "fa": "به من پول قرض‌دادن",
+          "tile": 25
+        },
+        {
+          "en": "pay you back",
+          "fa": "پولت را پس‌دادن",
+          "tile": 25
+        },
+        {
+          "en": "make it up to you",
+          "fa": "جبران‌کردن برایت",
+          "tile": 35
+        },
+        {
+          "en": "take revenge",
+          "fa": "انتقام‌گرفتن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قول و درخواست",
+      "subtitle": "درخواستت را روشن بگو و قول را پیگیری کن.",
+      "cards": [
+        {
+          "en": "count on you",
+          "fa": "روی تو حساب‌کردن",
+          "tile": 0
+        },
+        {
+          "en": "do me a favor",
+          "fa": "لطفی در حقم‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "take these letters over",
+          "fa": "این نامه‌ها را رساندن",
+          "tile": 17
+        },
+        {
+          "en": "finish it by tomorrow",
+          "fa": "تا فردا تمام‌کردن",
+          "tile": 25
+        },
+        {
+          "en": "pick me up",
+          "fa": "دنبالم آمدن",
+          "tile": 23
+        },
+        {
+          "en": "don’t forget",
+          "fa": "یادت نرود",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "get around to",
+      "subtitle": "بعد از این عبارت، اسم یا فعل ing بیاور.",
+      "cards": [
+        {
+          "en": "get around to cooking",
+          "fa": "بالاخره آشپزی‌کردن",
+          "tile": 6
+        },
+        {
+          "en": "get around to calling",
+          "fa": "بالاخره زنگ‌زدن",
+          "tile": 8
+        },
+        {
+          "en": "get around to the letters",
+          "fa": "بالاخره به نامه‌ها رسیدن",
+          "tile": 17
+        },
+        {
+          "en": "can’t get around to it",
+          "fa": "نمی‌رسم انجامش بدهم",
+          "tile": 33
+        },
+        {
+          "en": "got around to fixing it",
+          "fa": "بالاخره تعمیرش کردم",
+          "tile": 30
+        },
+        {
+          "en": "get around to doing it",
+          "fa": "بالاخره انجامش دادن",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کاری که قرار است انجام دهی",
+      "subtitle": "be supposed to را با نقش و زمان هماهنگ کن.",
+      "cards": [
+        {
+          "en": "I’m supposed to call.",
+          "fa": "قرار است زنگ بزنم.",
+          "tile": 8
+        },
+        {
+          "en": "You’re supposed to lock it.",
+          "fa": "قرار است قفلش کنی.",
+          "tile": 17
+        },
+        {
+          "en": "She’s supposed to help.",
+          "fa": "قرار است کمک کند.",
+          "tile": 14
+        },
+        {
+          "en": "supposed to meet",
+          "fa": "قرار است همدیگر را ببینیم.",
+          "tile": 35
+        },
+        {
+          "en": "It’s supposed to be ready.",
+          "fa": "قرار است آماده باشد.",
+          "tile": 25
+        },
+        {
+          "en": "They’re supposed to arrive.",
+          "fa": "قرار است برسند.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "بازپرداخت و جبران",
+      "subtitle": "قول بده پول یا لطف را برمی‌گردانی.",
+      "cards": [
+        {
+          "en": "I’ll pay you back.",
+          "fa": "پولت را پس می‌دهم.",
+          "tile": 25
+        },
+        {
+          "en": "by payday",
+          "fa": "تا روز حقوق",
+          "tile": 25
+        },
+        {
+          "en": "make it up to you",
+          "fa": "برای تو جبران‌کردن",
+          "tile": 35
+        },
+        {
+          "en": "I promise I’ll repay you.",
+          "fa": "قول می‌دهم پس بدهم.",
+          "tile": 0
+        },
+        {
+          "en": "I owe you one.",
+          "fa": "یکی بهت بدهکارم.",
+          "tile": 25
+        },
+        {
+          "en": "I won’t forget.",
+          "fa": "فراموش نمی‌کنم.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "get around to یا be supposed to؟",
+      "subtitle": "یکی یعنی فرصت پیدا کردن؛ دیگری یعنی وظیفه یا انتظار.",
+      "comparisons": [
+        {
+          "title": "فرصت پیدا کردن",
+          "left": {
+            "en": "I got around to calling him.",
+            "fa": "بالاخره به او زنگ زدم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "I can’t get around to cooking.",
+            "fa": "نمی‌رسم آشپزی کنم.",
+            "tile": 6
+          },
+          "rule": "get around to = فرصت انجام‌دادن"
+        },
+        {
+          "title": "وظیفه یا انتظار",
+          "left": {
+            "en": "I’m supposed to call him.",
+            "fa": "قرار است زنگ بزنم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "You’re supposed to lock it.",
+            "fa": "قرار است قفلش کنی.",
+            "tile": 17
+          },
+          "rule": "be supposed to = قرار/وظیفه"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام را می‌خرم",
+      "subtitle": "دوستت شام نمی‌پزد و از تو می‌خواهد در راه چیزی بخری.",
+      "cards": [
+        {
+          "en": "I can’t get around to cooking dinner.",
+          "fa": "نمی‌رسم شام درست کنم.",
+          "tile": 6
+        },
+        {
+          "en": "Can I count on you to buy something on the way?",
+          "fa": "می‌توانم رویت حساب کنم سر راه چیزی بخری؟",
+          "tile": 23
+        },
+        {
+          "en": "Yes, I promise I’ll do it.",
+          "fa": "بله، قول می‌دهم انجامش بدهم.",
+          "tile": 0
+        },
+        {
+          "en": "Don’t forget; I’m counting on you.",
+          "fa": "یادت نرود، رویت حساب می‌کنم.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پول را پس می‌دهم",
+      "subtitle": "از دوستت پول قرض می‌خواهی و زمان بازپرداخت را می‌گویی.",
+      "cards": [
+        {
+          "en": "I’ve run up a lot of debts.",
+          "fa": "بدهی زیادی بالا آورده‌ام.",
+          "tile": 25
+        },
+        {
+          "en": "Can I count on you to lend me some money?",
+          "fa": "می‌توانم رویت حساب کنم پولی قرض بدهی؟",
+          "tile": 25
+        },
+        {
+          "en": "I promise I’ll pay you back by payday.",
+          "fa": "قول می‌دهم تا روز حقوق پس بدهم.",
+          "tile": 0
+        },
+        {
+          "en": "I’ll make it up to you.",
+          "fa": "جبرانش می‌کنم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · انتظار و اعتماد",
+      "formulas": [
+        [
+          {
+            "text": "You are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[supposed to finish]",
+            "tone": "variable"
+          },
+          {
+            "text": " the letters.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Can I count on you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to pick him up]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[must have forgotten]",
+            "tone": "variable"
+          },
+          {
+            "text": " everything.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "get around to",
+        "run up debts",
+        "pay back",
+        "make it up to you",
+        "on the way"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’m supposed ___ finish the letters.",
+          "answer": "to",
+          "fa": "قرار است نامه‌ها را تمام کنم."
+        },
+        {
+          "prompt": "Can I count on you ___ pick him up?",
+          "answer": "to",
+          "fa": "می‌توانم رویت حساب کنم دنبالش بروی؟"
+        },
+        {
+          "prompt": "You must have ___. (forget)",
+          "answer": "forgotten",
+          "fa": "حتماً فراموش کرده‌ای."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قرار است چراغ‌ها را خاموش کنی.",
+          "answer": "You are supposed to turn off the lights."
+        },
+        {
+          "fa": "نمی‌رسم شام درست کنم.",
+          "answer": "I can’t get around to cooking dinner."
+        },
+        {
+          "fa": "قول می‌دهم پولت را پس بدهم.",
+          "answer": "I promise I’ll pay you back."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حتماً همه‌چیز را فراموش کرده‌ای.",
+          "answer": "You must have forgotten everything."
+        },
+        {
+          "fa": "می‌توانم رویت حساب کنم پسرم را برداری؟",
+          "answer": "Can I count on you to pick up my son?"
+        },
+        {
+          "fa": "قول می‌دهم جبرانش کنم.",
+          "answer": "I promise I’ll make it up to you."
+        }
+      ]
+    }
+  ]
+}
