@@ -1,0 +1,708 @@
+{
+  "lessonId": 159,
+  "title": "افسوس، آرزو و امید · it’s a shame / wish / hope",
+  "atlas": {
+    "path": "/infographics/159-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "افسوس: It’s a shame",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "It’s a shame the restaurant is so expensive.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حیف که رستوران این‌قدر گران است.",
+      "use": "برای ابراز تأسف دربارهٔ واقعیت: It’s a shame + جمله.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s a shame the weather is rainy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حیف که هوا بارانی است."
+        },
+        {
+          "parts": [
+            {
+              "text": "That’s a shame you can’t come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حیف که نمی‌توانی بیایی."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s a shame prices aren’t reasonable.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حیف که قیمت‌ها معقول نیستند."
+        }
+      ],
+      "swap": "It’s a shame + clause.",
+      "mistake": {
+        "wrong": "It’s a shame for prices are high.",
+        "right": "It’s a shame prices are high.",
+        "note": "بعد از shame جملهٔ کامل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "آرزوی حالِ خلاف واقع: wish + were",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I wish your brother were here.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش برادرت اینجا بود.",
+      "use": "برای آرزوی خلاف واقع در زمان حال: wish + فاعل + were / past simple.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish I were an English teacher.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش معلم انگلیسی بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish the dress were your size.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش لباس اندازه‌ات بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish I weren’t alone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش تنها نبودم."
+        }
+      ],
+      "swap": "I wish + subject + were…",
+      "mistake": {
+        "wrong": "I wish he is here.",
+        "right": "I wish he were here.",
+        "note": "بعد از wish برای وضعیت خیالی حال از گذشته استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "آرزو دربارهٔ تغییر: wish + would",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I wish the door wouldn’t be locked.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش در قفل نبود.",
+      "use": "wish + would برای امید به تغییر یا رفتار آینده؛ با be معمولاً were بهتر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish you would open the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش در را باز می‌کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish the traffic would clear.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش ترافیک باز می‌شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish he would call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش زنگ می‌زد."
+        }
+      ],
+      "swap": "I wish + subject + would + verb.",
+      "mistake": {
+        "wrong": "I wish you open it.",
+        "right": "I wish you would open it.",
+        "note": "would را پیش از فعل ساده بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "امیدِ حال یا آینده: hope",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I hope you like it.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم دوستش داشته باشی.",
+      "use": "hope دربارهٔ چیزی ممکن است؛ حال ساده برای اکنون، will برای آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you will like the dress.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم لباس را دوست داشته باشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope you open the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم در را باز کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope it will be your size.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم اندازه‌ات باشد."
+        }
+      ],
+      "swap": "I hope + present / will.",
+      "mistake": {
+        "wrong": "I hope you would like it.",
+        "right": "I hope you like it.",
+        "note": "برای امید واقعی از زمان مناسب استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "امید دربارهٔ گذشته: hope + have",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I hope you have enjoyed it.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم از آن لذت برده باشی.",
+      "use": "برای امید دربارهٔ تجربهٔ گذشته: hope + present perfect.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you have opened the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم در را باز کرده باشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope you have had a good time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم خوش گذشته باشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope you have liked the gift.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم هدیه را دوست داشته باشی."
+        }
+      ],
+      "swap": "I hope + have / has + past participle.",
+      "mistake": {
+        "wrong": "I hope you enjoyed it?",
+        "right": "I hope you have enjoyed it.",
+        "note": "have + قسمت سوم را به کار ببر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "موافقت: agree with",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I agree with you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با تو موافقم.",
+      "use": "برای موافقت: agree with + شخص؛ منفی: don’t agree with.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you agree with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با من موافقی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t agree with him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با او موافق نیستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I agree; I wish it were cheaper.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موافقم؛ کاش ارزان‌تر بود."
+        }
+      ],
+      "swap": "agree with + person.",
+      "mistake": {
+        "wrong": "I agree you.",
+        "right": "I agree with you.",
+        "note": "با شخص از with استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تأسف و برنامه",
+      "subtitle": "چیزهای ناخوشایند و برنامه‌های نیمه‌تمام.",
+      "cards": [
+        {
+          "en": "it’s a shame",
+          "fa": "حیف است",
+          "tile": 6
+        },
+        {
+          "en": "be supposed to",
+          "fa": "قرار بودن",
+          "tile": 7
+        },
+        {
+          "en": "put in a good word",
+          "fa": "سفارش کسی را کردن",
+          "tile": 8
+        },
+        {
+          "en": "be in the mood",
+          "fa": "حوصله داشتن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "لباس و مهمانی",
+      "subtitle": "آرزو دربارهٔ ظاهر و برنامه.",
+      "cards": [
+        {
+          "en": "dress",
+          "fa": "لباس",
+          "tile": 10
+        },
+        {
+          "en": "be your size",
+          "fa": "اندازه‌ات بودن",
+          "tile": 11
+        },
+        {
+          "en": "go out for dinner",
+          "fa": "برای شام بیرون رفتن",
+          "tile": 12
+        },
+        {
+          "en": "be alone",
+          "fa": "تنها بودن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "موافقت و امید",
+      "subtitle": "نظر دادن و آرزوی خیر.",
+      "cards": [
+        {
+          "en": "agree with you",
+          "fa": "با تو موافق بودن",
+          "tile": 14
+        },
+        {
+          "en": "I hope you like it",
+          "fa": "امیدوارم خوشت بیاید",
+          "tile": 15
+        },
+        {
+          "en": "I wish I were…",
+          "fa": "کاش … بودم",
+          "tile": 16
+        },
+        {
+          "en": "Me too",
+          "fa": "من هم همین‌طور",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تأسف و آرزو",
+      "subtitle": "یک واقعیت را با آرزوی حال پیوند بده.",
+      "cards": [
+        {
+          "en": "It’s a shame it’s expensive.",
+          "fa": "حیف که گران است.",
+          "tile": 6
+        },
+        {
+          "en": "I agree with you.",
+          "fa": "با تو موافقم.",
+          "tile": 14
+        },
+        {
+          "en": "I wish it were cheaper.",
+          "fa": "کاش ارزان‌تر بود.",
+          "tile": 1
+        },
+        {
+          "en": "I wish we were eating here.",
+          "fa": "کاش اینجا غذا می‌خوردیم.",
+          "tile": 1
+        },
+        {
+          "en": "That’s out of the question.",
+          "fa": "این دیگر ممکن نیست.",
+          "tile": 18
+        },
+        {
+          "en": "I’m afraid so.",
+          "fa": "متأسفانه همین‌طور است.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "امید و هدیه",
+      "subtitle": "امید را با زمان درست بیان کن.",
+      "cards": [
+        {
+          "en": "I bought this dress for you.",
+          "fa": "این لباس را برایت خریدم.",
+          "tile": 10
+        },
+        {
+          "en": "I hope you like it.",
+          "fa": "امیدوارم خوشت بیاید.",
+          "tile": 3
+        },
+        {
+          "en": "I hope you will…",
+          "fa": "امیدوارم بعداً خوشت بیاید.",
+          "tile": 3
+        },
+        {
+          "en": "I hope you have…",
+          "fa": "امیدوارم از آن لذت برده باشی.",
+          "tile": 4
+        },
+        {
+          "en": "I wish it were your size.",
+          "fa": "کاش اندازه‌ات بود.",
+          "tile": 1
+        },
+        {
+          "en": "Me too!",
+          "fa": "من هم همین‌طور!",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "wish یا hope؟",
+      "subtitle": "wish برای آرزو؛ hope برای نتیجه‌ای ممکن.",
+      "comparisons": [
+        {
+          "title": "واقعیت خلاف‌واقع",
+          "left": {
+            "en": "I wish I were there.",
+            "fa": "کاش آنجا بودم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I wish it were cheaper.",
+            "fa": "کاش ارزان‌تر بود.",
+            "tile": 1
+          },
+          "rule": "wish + past / were."
+        },
+        {
+          "title": "امید ممکن",
+          "left": {
+            "en": "I hope you like it.",
+            "fa": "امیدوارم خوشت بیاید.",
+            "tile": 3
+          },
+          "right": {
+            "en": "I hope you have enjoyed it.",
+            "fa": "امیدوارم لذت برده باشی.",
+            "tile": 4
+          },
+          "rule": "hope + present / present perfect."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "wish + were یا would؟",
+      "subtitle": "وضعیت را با رفتار یا تغییری که می‌خواهی جدا کن.",
+      "comparisons": [
+        {
+          "title": "وضعیت خیالی",
+          "left": {
+            "en": "I wish I were younger.",
+            "fa": "کاش جوان‌تر بودم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I wish he were here.",
+            "fa": "کاش اینجا بود.",
+            "tile": 1
+          },
+          "rule": "wish + past / were."
+        },
+        {
+          "title": "درخواست تغییر",
+          "left": {
+            "en": "I wish you would call.",
+            "fa": "کاش زنگ می‌زدی.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I wish you would open it.",
+            "fa": "کاش بازش می‌کردی.",
+            "tile": 2
+          },
+          "rule": "wish + would + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کاش ارزان‌تر بود",
+      "subtitle": "یک گفت‌وگوی کوتاه دربارهٔ قیمت و آرزو.",
+      "cards": [
+        {
+          "en": "It’s a shame this restaurant is expensive.",
+          "fa": "حیف که رستوران گران است.",
+          "tile": 6
+        },
+        {
+          "en": "I agree with you.",
+          "fa": "با تو موافقم.",
+          "tile": 14
+        },
+        {
+          "en": "I wish it were cheaper.",
+          "fa": "کاش ارزان‌تر بود.",
+          "tile": 1
+        },
+        {
+          "en": "So do I.",
+          "fa": "من هم همین‌طور.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "هدیه‌ای برای تو",
+      "subtitle": "امید و آرزو دربارهٔ لباس هدیه.",
+      "cards": [
+        {
+          "en": "I bought this dress for you.",
+          "fa": "این لباس را برایت خریدم.",
+          "tile": 10
+        },
+        {
+          "en": "I hope you like it.",
+          "fa": "امیدوارم خوشت بیاید.",
+          "tile": 3
+        },
+        {
+          "en": "I wish it were your size.",
+          "fa": "کاش اندازه‌ات بود.",
+          "tile": 1
+        },
+        {
+          "en": "I hope you have enjoyed it.",
+          "fa": "امیدوارم دوستش داشته باشی.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · wish و hope",
+      "formulas": [
+        [
+          {
+            "text": "I wish I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were]",
+            "tone": "variable"
+          },
+          {
+            "text": " there.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I wish you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would open]",
+            "tone": "variable"
+          },
+          {
+            "text": " the door.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I hope you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[like]",
+            "tone": "variable"
+          },
+          {
+            "text": " it.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I hope you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[have enjoyed]",
+            "tone": "variable"
+          },
+          {
+            "text": " it.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "it’s a shame",
+        "wish + were",
+        "wish + would",
+        "hope",
+        "agree with",
+        "Me too"
+      ],
+      "exercises": [
+        {
+          "prompt": "I wish I ___ an English teacher.",
+          "answer": "were",
+          "fa": "کاش معلم انگلیسی بودم."
+        },
+        {
+          "prompt": "I hope you ___ it.",
+          "answer": "like",
+          "fa": "امیدوارم خوشت بیاید."
+        },
+        {
+          "prompt": "I ___ with you.",
+          "answer": "agree",
+          "fa": "با تو موافقم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاش برادرت اینجا بود.",
+          "answer": "I wish your brother were here."
+        },
+        {
+          "fa": "حیف که رستوران این‌قدر گران است.",
+          "answer": "It’s a shame this restaurant is so expensive."
+        },
+        {
+          "fa": "امیدوارم از آن لذت برده باشی.",
+          "answer": "I hope you have enjoyed it."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاش در را باز می‌کردی.",
+          "answer": "I wish you would open the door."
+        },
+        {
+          "fa": "با تو موافق نیستم.",
+          "answer": "I don’t agree with you."
+        },
+        {
+          "fa": "کاش لباس اندازه‌ات بود.",
+          "answer": "I wish it were your size."
+        }
+      ]
+    }
+  ]
+}
