@@ -1,0 +1,755 @@
+{
+  "lessonId": 31,
+  "title": "حال استمراری · تماشا و اقامت",
+  "atlas": {
+    "path": "/infographics/31-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس چه چیزی تماشا می‌کند",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] watching?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد چه چیزی تماشا می‌کند؟",
+      "use": "What + am/is/are + فاعل + watching؛ be پیش از فاعل می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you watching?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری چه چیزی تماشا می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your brother watching?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت دارد چه چیزی تماشا می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are they watching together?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها با هم دارند چه چیزی تماشا می‌کنند؟"
+        }
+      ],
+      "swap": "What دربارهٔ چیز؛ Who دربارهٔ شخص.",
+      "mistake": {
+        "wrong": "What you are watching?",
+        "right": "What are you watching?",
+        "note": "در سؤال حال استمراری، be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ محل اقامت موقت بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are staying [with someone].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... موقتاً پیش ... می‌ماند.",
+      "use": "stay with + شخص برای اقامت موقت نزد کسی است؛ who را برای پرسش دربارهٔ میزبان به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is staying with an English family.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او پیش یک خانوادهٔ انگلیسی اقامت دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Who is your brother staying with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت پیش چه کسی اقامت دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My grandmother is staying with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادربزرگم پیش من مانده است."
+        }
+      ],
+      "swap": "stay with + فرد یا خانواده.",
+      "mistake": {
+        "wrong": "Who your brother is staying with?",
+        "right": "Who is your brother staying with?",
+        "note": "ترتیب سؤال: who + be + فاعل + فعل ing."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو مشغول کاری هستی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are doing [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد ... انجام می‌دهد.",
+      "use": "do homework را یکجا یاد بگیر؛ homework در این معنی غیرقابل‌شمارش است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am doing my homework.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم تکالیفم را انجام می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is doing his homework here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دارد اینجا تکالیفش را انجام می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "They are doing an exercise together.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها دارند با هم تمرین می‌کنند."
+        }
+      ],
+      "swap": "do homework؛ do an exercise.",
+      "mistake": {
+        "wrong": "I am making my homework.",
+        "right": "I am doing my homework.",
+        "note": "ترکیب درست انگلیسی do homework است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست کن مزاحمت نشوند",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Don’t]",
+          "tone": "variable"
+        },
+        {
+          "text": " disturb me; I’m [busy].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مزاحمم نشو؛ مشغولم.",
+      "use": "Don’t + فعل ساده برای دستور منفی؛ جملهٔ دوم می‌تواند فعالیت جاری را توضیح دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Don’t disturb me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مزاحمم نشو."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t disturb me; I’m doing my homework.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مزاحمم نشو؛ دارم تکالیفم را انجام می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Please don’t take my son’s time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً وقت پسرم را نگیر."
+        }
+      ],
+      "swap": "Don’t + شکل سادهٔ فعل.",
+      "mistake": {
+        "wrong": "Don’t disturbing me.",
+        "right": "Don’t disturb me.",
+        "note": "پس از don’t شکل سادهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس فیلم چه نوعی است",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "What kind of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[film]",
+          "tone": "variable"
+        },
+        {
+          "text": " [are you watching]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه نوع فیلمی ...؟",
+      "use": "kind of برای دسته‌بندی فیلم‌هاست؛ اسم فیلم را با واژهٔ نوع آن می‌آوریم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What kind of film are you watching?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع فیلمی تماشا می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you watching a police story?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری فیلم پلیسی تماشا می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is he watching a documentary?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دارد مستند تماشا می‌کند؟"
+        }
+      ],
+      "swap": "horror film وحشتناک؛ comedy/comic film کمدی؛ documentary مستند.",
+      "mistake": {
+        "wrong": "What kind film you are watching?",
+        "right": "What kind of film are you watching?",
+        "note": "ساخت درست what kind of است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال بله یا خیر و پاسخ کوتاه بساز",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Are / Is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [watching / staying / doing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... دارد ...؟",
+      "use": "در پرسش حال استمراری، be اول می‌آید؛ پاسخ کوتاه همان فعل کمکی را تکرار می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you watching a match?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری مسابقه تماشا می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Yes, I am.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بله."
+        },
+        {
+          "parts": [
+            {
+              "text": "No, he isn’t.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نه، او نیست."
+        }
+      ],
+      "swap": "Yes, I am. / No, he isn’t.",
+      "mistake": {
+        "wrong": "Yes, I do.",
+        "right": "Yes, I am.",
+        "note": "پاسخ کوتاه با be هماهنگ می‌شود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ژانرهای فیلم",
+      "subtitle": "نوع فیلم را با واژهٔ انگلیسی دقیق بگو.",
+      "cards": [
+        {
+          "en": "match",
+          "fa": "مسابقه",
+          "tile": 6
+        },
+        {
+          "en": "police story",
+          "fa": "داستان پلیسی",
+          "tile": 7
+        },
+        {
+          "en": "love story",
+          "fa": "داستان عاشقانه",
+          "tile": 8
+        },
+        {
+          "en": "horror film",
+          "fa": "فیلم وحشتناک",
+          "tile": 9
+        },
+        {
+          "en": "comic film",
+          "fa": "فیلم کمدی",
+          "tile": 10
+        },
+        {
+          "en": "documentary",
+          "fa": "فیلم مستند",
+          "tile": 11
+        },
+        {
+          "en": "science fiction",
+          "fa": "علمی‌تخیلی",
+          "tile": 12
+        },
+        {
+          "en": "tear-jerker",
+          "fa": "اثر بسیار غم‌انگیز",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "یادگیری و تمرین",
+      "subtitle": "کارهای درسی و ورزشی را با فعل رایج همراه کن.",
+      "cards": [
+        {
+          "en": "do homework",
+          "fa": "تکلیف انجام دادن",
+          "tile": 2
+        },
+        {
+          "en": "practice",
+          "fa": "تمرین کردن",
+          "tile": 14
+        },
+        {
+          "en": "exercise",
+          "fa": "ورزش کردن",
+          "tile": 15
+        },
+        {
+          "en": "work out",
+          "fa": "تمرین بدنی کردن",
+          "tile": 16
+        },
+        {
+          "en": "train",
+          "fa": "آموزش دادن / تمرین دادن",
+          "tile": 17
+        },
+        {
+          "en": "adjust",
+          "fa": "تنظیم کردن",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تماشای فیلم و مسابقه",
+      "subtitle": "فیلم، مسابقه یا برنامه را با فعل watch بیان کن.",
+      "cards": [
+        {
+          "en": "watching a match",
+          "fa": "مسابقه تماشا کردن",
+          "tile": 6
+        },
+        {
+          "en": "watching a police story",
+          "fa": "فیلم پلیسی تماشا کردن",
+          "tile": 7
+        },
+        {
+          "en": "watching a love story",
+          "fa": "فیلم عاشقانه تماشا کردن",
+          "tile": 8
+        },
+        {
+          "en": "horror film",
+          "fa": "فیلم وحشتناک تماشا کردن",
+          "tile": 9
+        },
+        {
+          "en": "watching a documentary",
+          "fa": "مستند تماشا کردن",
+          "tile": 11
+        },
+        {
+          "en": "watching science fiction",
+          "fa": "علمی‌تخیلی تماشا کردن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اقامت موقت",
+      "subtitle": "زمان و معنی فعل را از بافت جمله بفهم.",
+      "comparisons": [
+        {
+          "title": "اقامت موقت",
+          "left": {
+            "en": "He is staying with the Taylors.",
+            "fa": "او موقتاً پیش خانوادهٔ تیلور مانده.",
+            "tile": 1
+          },
+          "right": {
+            "en": "My brother is staying with the Hamidis in Shiraz.",
+            "fa": "برادرم در شیراز پیش خانوادهٔ حمیدی مانده.",
+            "tile": 1
+          },
+          "rule": "stay with برای اقامت موقت؛ نام خانواده معمولاً the + نام خانوادگی + s."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پرسش دربارهٔ فیلم",
+      "subtitle": "زمان و معنی فعل را از بافت جمله بفهم.",
+      "comparisons": [
+        {
+          "title": "تماشا کردن",
+          "left": {
+            "en": "What are you watching?",
+            "fa": "چه چیزی تماشا می‌کنی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "What kind of film are you watching?",
+            "fa": "چه نوع فیلمی تماشا می‌کنی؟",
+            "tile": 4
+          },
+          "rule": "What دربارهٔ چیز؛ What kind of دربارهٔ دسته."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · درک کردن",
+      "subtitle": "زمان و معنی فعل را از بافت جمله بفهم.",
+      "comparisons": [
+        {
+          "title": "درک و فهمیدن",
+          "left": {
+            "en": "I can’t understand this word.",
+            "fa": "این واژه را نمی‌فهمم.",
+            "tile": 19
+          },
+          "right": {
+            "en": "Can you understand this word?",
+            "fa": "این واژه را می‌فهمی؟",
+            "tile": 19
+          },
+          "rule": "understand معمولاً در زمان ساده می‌آید، نه حال استمراری."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اقامت · خانوادهٔ میزبان",
+      "subtitle": "دربارهٔ اقامت موقت و میزبان سؤال کن.",
+      "cards": [
+        {
+          "en": "Tomas is a student.",
+          "fa": "توماس دانش‌آموز است.",
+          "tile": 20
+        },
+        {
+          "en": "He is staying with the Taylors, an English family.",
+          "fa": "او پیش خانوادهٔ تیلور، یک خانوادهٔ انگلیسی، اقامت دارد.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اقامت · پرسش از میزبان",
+      "subtitle": "دربارهٔ اقامت موقت و میزبان سؤال کن.",
+      "cards": [
+        {
+          "en": "Who is Tomas staying with?",
+          "fa": "توماس پیش چه کسی اقامت دارد؟",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اقامت · آشنایی با میزبان",
+      "subtitle": "دربارهٔ اقامت موقت و میزبان سؤال کن.",
+      "cards": [
+        {
+          "en": "My brother is staying with the Hamidis in Shiraz.",
+          "fa": "برادرم در شیراز پیش خانوادهٔ حمیدی مانده است.",
+          "tile": 1
+        },
+        {
+          "en": "Is your father staying with the Bryans?",
+          "fa": "پدرت پیش خانوادهٔ برایان اقامت دارد؟",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تکلیف و تمرکز",
+      "subtitle": "وقتی کسی مشغول درس است، مؤدبانه مزاحمش نشو.",
+      "cards": [
+        {
+          "en": "I am doing my homework.",
+          "fa": "دارم تکالیفم را انجام می‌دهم.",
+          "tile": 2
+        },
+        {
+          "en": "Why are you doing your homework here?",
+          "fa": "چرا اینجا داری تکالیفت را انجام می‌دهی؟",
+          "tile": 2
+        },
+        {
+          "en": "Don’t disturb me; I’m doing my homework.",
+          "fa": "مزاحمم نشو؛ دارم تکالیفم را انجام می‌دهم.",
+          "tile": 3
+        },
+        {
+          "en": "I can’t understand this word.",
+          "fa": "این واژه را نمی‌فهمم.",
+          "tile": 19
+        },
+        {
+          "en": "Can you help me?",
+          "fa": "می‌توانی کمکم کنی؟",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شب فیلم",
+      "subtitle": "نوع فیلم مورد علاقه را بپرس و جواب بده.",
+      "cards": [
+        {
+          "en": "What are you watching?",
+          "fa": "داری چه چیزی تماشا می‌کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "I’m watching a police story.",
+          "fa": "دارم فیلم پلیسی تماشا می‌کنم.",
+          "tile": 7
+        },
+        {
+          "en": "Are you watching a love story?",
+          "fa": "داری فیلم عاشقانه تماشا می‌کنی؟",
+          "tile": 8
+        },
+        {
+          "en": "No, we’re watching a documentary together.",
+          "fa": "نه، داریم با هم مستند تماشا می‌کنیم.",
+          "tile": 11
+        },
+        {
+          "en": "What kind of film is it?",
+          "fa": "چه نوع فیلمی است؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فعالیت و اقامت",
+      "formulas": [
+        [
+          {
+            "text": "What ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] [doing]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are [verb-ing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] staying with?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Don’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "; I’m [verb-ing].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "stay with",
+        "do homework",
+        "disturb",
+        "watch a match",
+        "documentary",
+        "understand"
+      ],
+      "exercises": [
+        {
+          "prompt": "Who ___ your brother staying with?",
+          "answer": "is",
+          "fa": "برادرت پیش چه کسی مانده؟"
+        },
+        {
+          "prompt": "I am ___ my homework.",
+          "answer": "doing",
+          "fa": "دارم تکالیفم را انجام می‌دهم."
+        },
+        {
+          "prompt": "Don’t ___ me.",
+          "answer": "disturb",
+          "fa": "مزاحمم نشو."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برادرم در شیراز پیش خانوادهٔ حمیدی مانده است.",
+          "answer": "My brother is staying with the Hamidis in Shiraz."
+        },
+        {
+          "fa": "پسرت پیش چه کسی اقامت دارد؟",
+          "answer": "Who is your son staying with?"
+        },
+        {
+          "fa": "مزاحمم نشو؛ دارم تکالیفم را انجام می‌دهم.",
+          "answer": "Don’t disturb me; I am doing my homework."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه نوع فیلمی تماشا می‌کنی؟",
+          "answer": "What kind of film are you watching?"
+        },
+        {
+          "fa": "این کلمه را نمی‌فهمم.",
+          "answer": "I can’t understand this word."
+        },
+        {
+          "fa": "آن‌ها دارند با هم فیلم علمی‌تخیلی تماشا می‌کنند.",
+          "answer": "They are watching science fiction together."
+        }
+      ]
+    }
+  ]
+}
