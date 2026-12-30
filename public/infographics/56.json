@@ -1,0 +1,615 @@
+{
+  "lessonId": 56,
+  "title": "گذشتهٔ استمراری · وقتی اتفاق افتاد",
+  "atlas": {
+    "path": "/infographics/56-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کاری را که در زمان مشخص در جریان بود بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were [verb-ing] [at a time].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... در ساعت ... داشتم ... می‌کردم.",
+      "use": "was با فاعل مفرد؛ were با جمع و you؛ فعل ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was watching TV at ten last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب ساعت ده داشتم تلویزیون می‌دیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They were eating dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها داشتند شام می‌خوردند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was listening to music.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم به موسیقی گوش می‌کردم."
+        }
+      ],
+      "swap": "was/were + فعل ing.",
+      "mistake": {
+        "wrong": "I was watch TV.",
+        "right": "I was watching TV.",
+        "note": "بعد از was فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ کار در جریان سؤال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Was / Were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb-ing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... داشت ... می‌کرد؟",
+      "use": "was/were را پیش از فاعل بیاور؛ پاسخ کوتاه با was/were.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Were you crying?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتی گریه می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Was your mother cheating?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت داشت تقلب می‌کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Were your children eating dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایت داشتند شام می‌خوردند؟"
+        }
+      ],
+      "swap": "Was مفرد؛ were جمع و you.",
+      "mistake": {
+        "wrong": "Did you were crying?",
+        "right": "Were you crying?",
+        "note": "was/were برای سؤال کافی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی در گذشته چه می‌کرد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " doing?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... داشت چه کار می‌کرد؟",
+      "use": "What + was/were + فاعل + doing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What were you doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتی چه کار می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What was your mother doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت داشت چه کار می‌کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What was your brother doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت داشت چه کار می‌کرد؟"
+        }
+      ],
+      "swap": "what was/were + فاعل + doing.",
+      "mistake": {
+        "wrong": "What you were doing?",
+        "right": "What were you doing?",
+        "note": "فعل be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو رویداد را با when پیوند بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Past continuous]",
+          "tone": "variable"
+        },
+        {
+          "text": " when [simple past].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "داشتم ... می‌کردم که ... شد.",
+      "use": "کار در جریان با past continuous؛ رویداد کوتاه آن را قطع می‌کند و simple past می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was watching TV when your mother arrived.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم تلویزیون می‌دیدم که مادرت رسید."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was walking when I saw my friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم راه می‌رفتم که دوستم را دیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was standing at the door when my father called me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دم در ایستاده بودم که پدرم صدایم کرد."
+        }
+      ],
+      "swap": "was/were + ing؛ when + فعل گذشته.",
+      "mistake": {
+        "wrong": "I was watch TV when she arrived.",
+        "right": "I was watching TV when she arrived.",
+        "note": "کار در جریان فعل ing می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چند کار هم‌زمان را توصیف کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " was [verb-ing], [verb-ing] when [event].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "داشتم ... و ... می‌کردم که ...",
+      "use": "دو کار هم‌زمان با ing می‌آیند؛ then when + رویداد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was watching TV, smoking, when the door opened.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تلویزیون می‌دیدم و سیگار می‌کشیدم که در باز شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was walking, looking at shop windows, when I saw my friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راه می‌رفتم و ویترین‌ها را نگاه می‌کردم که دوستم را دیدم."
+        }
+      ],
+      "swap": "was + ing و فهرست فعل‌های ing.",
+      "mistake": {
+        "wrong": "I was watching and smoke.",
+        "right": "I was watching and smoking.",
+        "note": "دو فعالیت هم‌زمان با ing می‌آیند."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های در جریان",
+      "subtitle": "فعل‌هایی برای توصیف موقعیت در گذشته.",
+      "cards": [
+        {
+          "en": "watching TV",
+          "fa": "تلویزیون دیدن",
+          "tile": 5
+        },
+        {
+          "en": "listening to music",
+          "fa": "به موسیقی گوش دادن",
+          "tile": 6
+        },
+        {
+          "en": "dancing",
+          "fa": "رقصیدن",
+          "tile": 7
+        },
+        {
+          "en": "clapping",
+          "fa": "دست زدن",
+          "tile": 8
+        },
+        {
+          "en": "crying",
+          "fa": "گریه کردن",
+          "tile": 9
+        },
+        {
+          "en": "walking",
+          "fa": "راه رفتن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رویدادهای ناگهانی",
+      "subtitle": "فعل گذشته برای اتفاقی که کار را قطع کرد.",
+      "cards": [
+        {
+          "en": "arrived",
+          "fa": "رسید",
+          "tile": 11
+        },
+        {
+          "en": "called me",
+          "fa": "به من زنگ زد",
+          "tile": 12
+        },
+        {
+          "en": "opened the door",
+          "fa": "در را باز کرد",
+          "tile": 13
+        },
+        {
+          "en": "saw my friend",
+          "fa": "دوستم را دیدم",
+          "tile": 14
+        },
+        {
+          "en": "tapped my shoulder",
+          "fa": "به شانه‌ام زد",
+          "tile": 15
+        },
+        {
+          "en": "heard an accident",
+          "fa": "صدای تصادف را شنیدم",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "در حال انجام چه بودی؟",
+      "subtitle": "فعالیت را با زمان و رویداد بعدی پیوند بده.",
+      "cards": [
+        {
+          "en": "watching TV at ten",
+          "fa": "ساعت ده تلویزیون دیدن",
+          "tile": 5
+        },
+        {
+          "en": "listening at four",
+          "fa": "ساعت چهار موسیقی گوش دادن",
+          "tile": 6
+        },
+        {
+          "en": "getting a boarding pass",
+          "fa": "کارت پرواز گرفتن",
+          "tile": 17
+        },
+        {
+          "en": "dreaming a nightmare",
+          "fa": "کابوس دیدن",
+          "tile": 18
+        },
+        {
+          "en": "changing my clothes",
+          "fa": "لباس عوض کردن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · کار در جریان",
+      "subtitle": "کار طولانی را از اتفاق کوتاه تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "کار در جریان",
+          "left": {
+            "en": "I was watching TV.",
+            "fa": "داشتم تلویزیون می‌دیدم.",
+            "tile": 5
+          },
+          "right": {
+            "en": "I was walking along the street.",
+            "fa": "داشتم در خیابان راه می‌رفتم.",
+            "tile": 10
+          },
+          "rule": "was/were + فعل ing."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · رویداد کوتاه",
+      "subtitle": "کار طولانی را از اتفاق کوتاه تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "رویداد کوتاه",
+          "left": {
+            "en": "My mother arrived.",
+            "fa": "مادرم رسید.",
+            "tile": 11
+          },
+          "right": {
+            "en": "My father called me.",
+            "fa": "پدرم صدایم کرد.",
+            "tile": 12
+          },
+          "rule": "رویداد تمام‌شده با past simple."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · ترکیب",
+      "subtitle": "کار طولانی را از اتفاق کوتاه تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "ترکیب",
+          "left": {
+            "en": "I was watching when she arrived.",
+            "fa": "تلویزیون می‌دیدم که رسید.",
+            "tile": 5
+          },
+          "right": {
+            "en": "I was walking when I saw my friend.",
+            "fa": "راه می‌رفتم که دوستم را دیدم.",
+            "tile": 10
+          },
+          "rule": "past continuous + when + past simple."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شب گذشته",
+      "subtitle": "کارهای هم‌زمان را با اتفاقی که بعد رخ داد روایت کن.",
+      "cards": [
+        {
+          "en": "I was watching TV at ten last night.",
+          "fa": "دیشب ساعت ده داشتم تلویزیون می‌دیدم.",
+          "tile": 5
+        },
+        {
+          "en": "I was watching TV when your mother arrived.",
+          "fa": "تلویزیون می‌دیدم که مادرت رسید.",
+          "tile": 5
+        },
+        {
+          "en": "I was standing at the door when my father called me.",
+          "fa": "دم در ایستاده بودم که پدرم صدایم کرد.",
+          "tile": 12
+        },
+        {
+          "en": "I was sitting in class when the teacher tapped my shoulder.",
+          "fa": "در کلاس نشسته بودم که معلم به شانه‌ام زد.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در خیابان",
+      "subtitle": "مکان و فعالیت‌های جاری را با رویداد ناگهانی همراه کن.",
+      "cards": [
+        {
+          "en": "I was walking along the street.",
+          "fa": "داشتم در خیابان راه می‌رفتم.",
+          "tile": 10
+        },
+        {
+          "en": "I was looking at shop windows.",
+          "fa": "داشتم به ویترین‌ها نگاه می‌کردم.",
+          "tile": 20
+        },
+        {
+          "en": "I suddenly saw my friend.",
+          "fa": "ناگهان دوستم را دیدم.",
+          "tile": 14
+        },
+        {
+          "en": "I heard an accident.",
+          "fa": "صدای تصادفی شنیدم.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشتهٔ استمراری",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were [verb-ing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Was / Were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb-ing]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " doing?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Past continuous]",
+            "tone": "variable"
+          },
+          {
+            "text": " when [simple past].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "watching",
+        "listening",
+        "walking",
+        "arrived",
+        "called",
+        "opened"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ watching TV.",
+          "answer": "was",
+          "fa": "داشتم تلویزیون می‌دیدم."
+        },
+        {
+          "prompt": "What ___ you doing?",
+          "answer": "were",
+          "fa": "داشتی چه کار می‌کردی؟"
+        },
+        {
+          "prompt": "I was walking when I ___ my friend.",
+          "answer": "saw",
+          "fa": "راه می‌رفتم که دوستم را دیدم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "داشتم به موسیقی گوش می‌کردم.",
+          "answer": "I was listening to music."
+        },
+        {
+          "fa": "داشتی چه کار می‌کردی؟",
+          "answer": "What were you doing?"
+        },
+        {
+          "fa": "داشتم تلویزیون می‌دیدم که مادرت رسید.",
+          "answer": "I was watching TV when your mother arrived."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بچه‌هایت داشتند شام می‌خوردند؟",
+          "answer": "Were your children eating dinner?"
+        },
+        {
+          "fa": "در کلاس نشسته بودم که معلم به شانه‌ام زد.",
+          "answer": "I was sitting in class when the teacher tapped my shoulder."
+        },
+        {
+          "fa": "دم در ایستاده بودم که پدرم صدایم کرد.",
+          "answer": "I was standing at the door when my father called me."
+        }
+      ]
+    }
+  ]
+}
