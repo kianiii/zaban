@@ -1,0 +1,700 @@
+{
+  "lessonId": 62,
+  "title": "حال کامل · تجربه و نتیجه",
+  "atlas": {
+    "path": "/infographics/62-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "تجربه یا نتیجه را با حال کامل بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کرده‌ام / ... شده است.",
+      "use": "حال کامل برای تجربه یا نتیجه‌ای که به اکنون مربوط است؛ زمان دقیق را نگوییم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have opened the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را باز کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother has locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم در را قفل کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father has seen me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم مرا دیده است."
+        }
+      ],
+      "swap": "have با I/you/we/they؛ has با he/she/it.",
+      "mistake": {
+        "wrong": "She have locked the door.",
+        "right": "She has locked the door.",
+        "note": "برای سوم‌شخص مفرد has به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حال کامل را با پرسش بساز",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... کرده است؟",
+      "use": "have/has را پیش از فاعل بیاور و قسمت سوم را نگه دار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Has your father invited you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت دعوتت کرده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you eaten dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شام خورده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your brother recorded the class?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت کلاس را ضبط کرده است؟"
+        }
+      ],
+      "swap": "Has برای مفرد؛ have برای I/you/we/they.",
+      "mistake": {
+        "wrong": "Did your father invited you?",
+        "right": "Has your father invited you?",
+        "note": "حال کامل با have/has ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ نتیجه با واژهٔ پرسشی بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Where / What / Why has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / چه چیزی / چرا ... کرده است؟",
+      "use": "واژهٔ پرسشی را اول بیاور، سپس has/have + فاعل + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where has your mother gone?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت کجا رفته است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What has your father ordered?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت چه سفارش داده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why has your boss fired me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیسم چرا مرا اخراج کرده است؟"
+        }
+      ],
+      "swap": "Wh + have/has + فاعل + قسمت سوم.",
+      "mistake": {
+        "wrong": "Where your mother has gone?",
+        "right": "Where has your mother gone?",
+        "note": "در پرسش، have/has پیش از فاعل است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ مشخص را با گذشتهٔ ساده بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[time in the past]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کرد / ... شد.",
+      "use": "گذشتهٔ ساده برای اتفاق تمام‌شده با زمان مشخص مثل yesterday یا last night.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My mother visited you yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم دیروز به دیدنت آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father locked the door last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم دیشب در را قفل کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "When did your mother arrive?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت چه زمانی رسید؟"
+        }
+      ],
+      "swap": "did + شکل سادهٔ فعل در سؤال.",
+      "mistake": {
+        "wrong": "Why did your mother stayed?",
+        "right": "Why did your mother stay?",
+        "note": "بعد از did از شکل سادهٔ فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حال کامل و گذشتهٔ ساده را مقایسه کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I saw]",
+          "tone": "variable"
+        },
+        {
+          "text": " him yesterday. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I have seen]",
+          "tone": "variable"
+        },
+        {
+          "text": " him.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیروز او را دیدم / او را دیده‌ام.",
+      "use": "گذشتهٔ ساده زمان مشخص دارد؛ حال کامل تجربه یا نتیجهٔ مرتبط با اکنون را می‌گوید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He bought a ring yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دیروز یک انگشتر خرید."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has bought a ring for me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او برایم انگشتری خریده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did your father take the key?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت کلید را برداشت؟"
+        }
+      ],
+      "swap": "زمان مشخص: گذشتهٔ ساده؛ تجربه/نتیجه: حال کامل.",
+      "mistake": {
+        "wrong": "I have seen him yesterday.",
+        "right": "I saw him yesterday.",
+        "note": "با yesterday از گذشتهٔ ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزمره",
+      "subtitle": "افعالی که در این درس با گذشته و حال کامل می‌آیند.",
+      "cards": [
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 1
+        },
+        {
+          "en": "open the door",
+          "fa": "در را باز کردن",
+          "tile": 0
+        },
+        {
+          "en": "invite someone",
+          "fa": "کسی را دعوت کردن",
+          "tile": 4
+        },
+        {
+          "en": "buy a gift",
+          "fa": "هدیه خریدن",
+          "tile": 5
+        },
+        {
+          "en": "order dinner",
+          "fa": "شام سفارش دادن",
+          "tile": 12
+        },
+        {
+          "en": "fix the car",
+          "fa": "ماشین را تعمیر کردن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار، پول و خانه",
+      "subtitle": "چیزها و فعالیت‌های دیگر در گفت‌وگو.",
+      "cards": [
+        {
+          "en": "take a taxi",
+          "fa": "تاکسی گرفتن",
+          "tile": 10
+        },
+        {
+          "en": "cash a check",
+          "fa": "چک را نقد کردن",
+          "tile": 11
+        },
+        {
+          "en": "send money",
+          "fa": "پول فرستادن",
+          "tile": 9
+        },
+        {
+          "en": "take the key",
+          "fa": "کلید را برداشتن",
+          "tile": 13
+        },
+        {
+          "en": "record the class",
+          "fa": "کلاس را ضبط کردن",
+          "tile": 14
+        },
+        {
+          "en": "wash the dishes",
+          "fa": "ظرف‌ها را شستن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قسمت سوم فعل‌های پرکاربرد",
+      "subtitle": "حال کامل را با شکل سوم فعل بساز.",
+      "cards": [
+        {
+          "en": "see → seen",
+          "fa": "دیدن",
+          "tile": 4
+        },
+        {
+          "en": "go → gone",
+          "fa": "رفتن",
+          "tile": 17
+        },
+        {
+          "en": "buy → bought",
+          "fa": "خریدن",
+          "tile": 5
+        },
+        {
+          "en": "take → taken",
+          "fa": "برداشتن",
+          "tile": 13
+        },
+        {
+          "en": "eat → eaten",
+          "fa": "خوردن",
+          "tile": 12
+        },
+        {
+          "en": "speak → spoken",
+          "fa": "صحبت کردن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های حال کامل",
+      "subtitle": "تجربه و نتیجه‌ای که تا حالا اهمیت دارد.",
+      "cards": [
+        {
+          "en": "has arrived home",
+          "fa": "به خانه رسیده است",
+          "tile": 17
+        },
+        {
+          "en": "has told me everything",
+          "fa": "همه‌چیز را به من گفته",
+          "tile": 15
+        },
+        {
+          "en": "has resigned",
+          "fa": "استعفا داده است",
+          "tile": 18
+        },
+        {
+          "en": "has brought a gift",
+          "fa": "هدیه آورده است",
+          "tile": 5
+        },
+        {
+          "en": "has broken the window",
+          "fa": "پنجره را شکسته است",
+          "tile": 24
+        },
+        {
+          "en": "has recorded the class",
+          "fa": "کلاس را ضبط کرده است",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "زمان مشخص یا نتیجهٔ اکنون؟",
+      "subtitle": "قید زمان به انتخاب زمان فعل کمک می‌کند.",
+      "comparisons": [
+        {
+          "title": "گذشتهٔ ساده · زمان مشخص",
+          "left": {
+            "en": "He bought a ring yesterday.",
+            "fa": "او دیروز انگشتر خرید.",
+            "tile": 6
+          },
+          "right": {
+            "en": "My mother arrived last night.",
+            "fa": "مادرم دیشب رسید.",
+            "tile": 17
+          },
+          "rule": "yesterday / last night → گذشتهٔ ساده"
+        },
+        {
+          "title": "حال کامل · نتیجه یا تجربه",
+          "left": {
+            "en": "He has bought a ring for me.",
+            "fa": "او برایم انگشتر خریده است.",
+            "tile": 6
+          },
+          "right": {
+            "en": "My mother has arrived home.",
+            "fa": "مادرم به خانه رسیده است.",
+            "tile": 17
+          },
+          "rule": "have/has + قسمت سوم فعل"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در را قفل کرده‌ای؟",
+      "subtitle": "پرسش‌ها و پاسخ‌ها را با نتیجهٔ اکنون مرور کن.",
+      "cards": [
+        {
+          "en": "I am going to lock the door.",
+          "fa": "می‌خواهم در را قفل کنم.",
+          "tile": 0
+        },
+        {
+          "en": "I am opening the door.",
+          "fa": "دارم در را باز می‌کنم.",
+          "tile": 0
+        },
+        {
+          "en": "I have opened the door.",
+          "fa": "در را باز کرده‌ام.",
+          "tile": 0
+        },
+        {
+          "en": "My father has taken the key.",
+          "fa": "پدرم کلید را برداشته است.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "هدیه و شام",
+      "subtitle": "کاری را که انجام شده با کاری که در زمان مشخص انجام شد مقایسه کن.",
+      "cards": [
+        {
+          "en": "He bought a ring for me.",
+          "fa": "او برایم انگشتر خرید.",
+          "tile": 6
+        },
+        {
+          "en": "He has bought a ring for me.",
+          "fa": "او برایم انگشتر خریده است.",
+          "tile": 6
+        },
+        {
+          "en": "What has your wife cooked for dinner?",
+          "fa": "همسرت برای شام چه پخته است؟",
+          "tile": 12
+        },
+        {
+          "en": "My mother told me everything.",
+          "fa": "مادرم همه‌چیز را به من گفت.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال کامل",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have / Has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where / What / Why has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "seen",
+        "gone",
+        "bought",
+        "taken",
+        "eaten",
+        "spoken"
+      ],
+      "exercises": [
+        {
+          "prompt": "My mother ___ locked the door.",
+          "answer": "has",
+          "fa": "مادرم در را قفل کرده است."
+        },
+        {
+          "prompt": "___ your father taken the key?",
+          "answer": "Has",
+          "fa": "پدرت کلید را برداشته است؟"
+        },
+        {
+          "prompt": "Where has your mother ___?",
+          "answer": "gone",
+          "fa": "مادرت کجا رفته است؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرم مرا دیده است.",
+          "answer": "My father has seen me."
+        },
+        {
+          "fa": "پدرت دیشب کلید را برداشت؟",
+          "answer": "Did your father take the key last night?"
+        },
+        {
+          "fa": "مادرت کجا رفته است؟",
+          "answer": "Where has your mother gone?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برادرت کلاس را ضبط کرده است؟",
+          "answer": "Has your brother recorded the class?"
+        },
+        {
+          "fa": "چرا مادرت در را قفل کرده است؟",
+          "answer": "Why has your mother locked the door?"
+        },
+        {
+          "fa": "او برایم انگشتری خریده است.",
+          "answer": "He has bought a ring for me."
+        }
+      ]
+    }
+  ]
+}
