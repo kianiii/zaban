@@ -1,0 +1,752 @@
+{
+  "lessonId": 81,
+  "title": "حال کامل مجهول · نتیجهٔ کار",
+  "atlas": {
+    "path": "/infographics/81-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کاری که روی چیزی انجام شده را بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Object]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... شده است / ... شده‌اند.",
+      "use": "حال کامل مجهول برای نتیجهٔ کاری که تا حالا انجام شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The project has been finished.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پروژه تمام شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The meeting has been postponed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه عقب افتاده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The doors have been locked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "درها قفل شده‌اند."
+        }
+      ],
+      "swap": "have/has + been + قسمت سوم.",
+      "mistake": {
+        "wrong": "The project has finished by someone.",
+        "right": "The project has been finished.",
+        "note": "در مجهول حال کامل، been لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نتیجهٔ کار را منفی کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Object]",
+          "tone": "variable"
+        },
+        {
+          "text": " hasn’t / haven’t been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نشده است.",
+      "use": "not بعد از has/have؛ سپس been + قسمت سوم فعل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The meeting hasn’t been canceled.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه لغو نشده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The door hasn’t been locked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در قفل نشده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The documents haven’t been signed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدارک امضا نشده‌اند."
+        }
+      ],
+      "swap": "hasn’t مفرد؛ haven’t جمع.",
+      "mistake": {
+        "wrong": "The meeting hasn’t canceled.",
+        "right": "The meeting hasn’t been canceled.",
+        "note": "مجهول به فعل be نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس نتیجهٔ کار انجام شده؟",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Has / Have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[object]",
+          "tone": "variable"
+        },
+        {
+          "text": " been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... شده است؟",
+      "use": "have/has را اول بیاور و been + قسمت سوم را نگه دار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Has the meeting been postponed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه به تعویق افتاده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have the doors been locked?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "درها قفل شده‌اند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has the project been finished?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پروژه تمام شده است؟"
+        }
+      ],
+      "swap": "Has مفرد؛ have جمع.",
+      "mistake": {
+        "wrong": "Has the meeting postponed?",
+        "right": "Has the meeting been postponed?",
+        "note": "در پرسش هم been باید بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "معلوم و مجهول را مقایسه کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Someone has canceled]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the meeting]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[The meeting has been canceled]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کسی جلسه را لغو کرده / جلسه لغو شده است.",
+      "use": "معلوم بر انجام‌دهنده تمرکز دارد؛ مجهول بر نتیجه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father has locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم در را قفل کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The door has been locked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در قفل شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "They have postponed the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها جلسه را عقب انداخته‌اند."
+        }
+      ],
+      "swap": "active: has + p.p.؛ passive: has been + p.p.",
+      "mistake": {
+        "wrong": "The door has locked.",
+        "right": "The door has been locked.",
+        "note": "برای مجهول been را اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کاری در حال انجام است از چه مدتی",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "How long have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[working on the project]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه مدت است روی پروژه کار می‌کنی؟",
+      "use": "حال کامل استمراری برای فعالیتی که از گذشته تا الان ادامه دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long have you been working on this project?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت است روی این پروژه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have been working here for ten years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ده سال است اینجا کار می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "How long has your team been working?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت است تیم تو کار می‌کند؟"
+        }
+      ],
+      "swap": "How long + have/has + subject + been + ing.",
+      "mistake": {
+        "wrong": "How long you have been working?",
+        "right": "How long have you been working?",
+        "note": "در سؤال have/has پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو متوجه چیزی نبودی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I didn’t realize ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it was Monday]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "متوجه نشده بودم دوشنبه است.",
+      "use": "پس از فعل گذشتهٔ realize، زمان جمله اغلب یک پله به گذشته برمی‌گردد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize it was so late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "متوجه نشده بودم این‌قدر دیر شده."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize you had called me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "متوجه نشده بودم با من تماس گرفته بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize the project was yours.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "متوجه نشده بودم پروژه مال توست."
+        }
+      ],
+      "swap": "realize + past simple / past perfect in reported thought.",
+      "mistake": {
+        "wrong": "I didn’t realize it is Monday.",
+        "right": "I didn’t realize it was Monday.",
+        "note": "پس از realize در گذشته زمان را هماهنگ کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای پروژه",
+      "subtitle": "نتیجه‌های پروژه و جلسه را بگو.",
+      "cards": [
+        {
+          "en": "finish a project",
+          "fa": "پروژه را تمام کردن",
+          "tile": 0
+        },
+        {
+          "en": "postpone a meeting",
+          "fa": "جلسه را عقب انداختن",
+          "tile": 5
+        },
+        {
+          "en": "cancel a meeting",
+          "fa": "جلسه را لغو کردن",
+          "tile": 13
+        },
+        {
+          "en": "lock a door",
+          "fa": "در را قفل کردن",
+          "tile": 8
+        },
+        {
+          "en": "sign documents",
+          "fa": "مدارک را امضا کردن",
+          "tile": 10
+        },
+        {
+          "en": "call the police",
+          "fa": "به پلیس زنگ زدن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دلیل نگرانی",
+      "subtitle": "عبارت‌هایی برای گفتگو دربارهٔ نگرانی و هشدار.",
+      "cards": [
+        {
+          "en": "calm down",
+          "fa": "آرام شدن",
+          "tile": 20
+        },
+        {
+          "en": "be dangerous",
+          "fa": "خطرناک بودن",
+          "tile": 15
+        },
+        {
+          "en": "be worried about",
+          "fa": "نگران بودن",
+          "tile": 17
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 18
+        },
+        {
+          "en": "get a divorce",
+          "fa": "طلاق گرفتن",
+          "tile": 23
+        },
+        {
+          "en": "call someone back",
+          "fa": "به کسی دوباره زنگ زدن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حال کامل مجهول",
+      "subtitle": "have/has + been + قسمت سوم فعل.",
+      "cards": [
+        {
+          "en": "has been postponed",
+          "fa": "به تعویق افتاده",
+          "tile": 5
+        },
+        {
+          "en": "has been canceled",
+          "fa": "لغو شده",
+          "tile": 13
+        },
+        {
+          "en": "has been finished",
+          "fa": "تمام شده",
+          "tile": 0
+        },
+        {
+          "en": "have been locked",
+          "fa": "قفل شده‌اند",
+          "tile": 8
+        },
+        {
+          "en": "haven’t been signed",
+          "fa": "امضا نشده‌اند",
+          "tile": 10
+        },
+        {
+          "en": "hasn’t been invited",
+          "fa": "دعوت نشده",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حدس، توصیه و هشدار",
+      "subtitle": "در جمله‌های کامل از modal perfect استفاده کن.",
+      "cards": [
+        {
+          "en": "must have forgotten",
+          "fa": "حتماً فراموش کرده",
+          "tile": 17
+        },
+        {
+          "en": "should have locked the door",
+          "fa": "باید در را قفل می‌کرد",
+          "tile": 8
+        },
+        {
+          "en": "had better calm down",
+          "fa": "بهتر است آرام شوی",
+          "tile": 20
+        },
+        {
+          "en": "had better not call",
+          "fa": "بهتر است زنگ نزنی",
+          "tile": 7
+        },
+        {
+          "en": "should have canceled",
+          "fa": "باید لغو می‌کرد",
+          "tile": 13
+        },
+        {
+          "en": "must not have invited",
+          "fa": "حتماً دعوت نکرده",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "انجام شده یا باید می‌شد؟",
+      "subtitle": "ساخت مجهول نتیجه را می‌گوید؛ should have یک توصیهٔ گذشته است.",
+      "comparisons": [
+        {
+          "title": "نتیجهٔ مجهول",
+          "left": {
+            "en": "The meeting has been canceled.",
+            "fa": "جلسه لغو شده است.",
+            "tile": 13
+          },
+          "right": {
+            "en": "The door has been locked.",
+            "fa": "در قفل شده است.",
+            "tile": 8
+          },
+          "rule": "has/have been + p.p."
+        },
+        {
+          "title": "توصیه دربارهٔ گذشته",
+          "left": {
+            "en": "You should have called me.",
+            "fa": "باید به من زنگ می‌زدی.",
+            "tile": 7
+          },
+          "right": {
+            "en": "You should have canceled it.",
+            "fa": "باید لغوش می‌کردی.",
+            "tile": 13
+          },
+          "rule": "should have + p.p."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جلسه به تعویق افتاد",
+      "subtitle": "نتیجهٔ جلسه را در مجهول گزارش کن و پاسخ بده.",
+      "cards": [
+        {
+          "en": "The meeting has been postponed.",
+          "fa": "جلسه به تعویق افتاده است.",
+          "tile": 5
+        },
+        {
+          "en": "I didn’t realize it was so late.",
+          "fa": "متوجه نشده بودم این‌قدر دیر شده.",
+          "tile": 5
+        },
+        {
+          "en": "You should have called me.",
+          "fa": "باید به من زنگ می‌زدی.",
+          "tile": 7
+        },
+        {
+          "en": "I have been working on this project.",
+          "fa": "روی این پروژه کار می‌کرده‌ام.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در را قفل کردی؟",
+      "subtitle": "پرسش مجهول را با توصیهٔ بعدی پیوند بده.",
+      "cards": [
+        {
+          "en": "Has the door been locked?",
+          "fa": "در قفل شده است؟",
+          "tile": 8
+        },
+        {
+          "en": "No, it hasn’t been locked.",
+          "fa": "نه، قفل نشده است.",
+          "tile": 8
+        },
+        {
+          "en": "You should have locked it.",
+          "fa": "باید قفلش می‌کردی.",
+          "tile": 8
+        },
+        {
+          "en": "I’ll take care of it.",
+          "fa": "رسیدگی می‌کنم.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال کامل مجهول",
+      "formulas": [
+        [
+          {
+            "text": "[Object]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Object]",
+            "tone": "variable"
+          },
+          {
+            "text": " hasn’t / haven’t been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Has / Have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[object]",
+            "tone": "variable"
+          },
+          {
+            "text": " been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "postponed",
+        "canceled",
+        "finished",
+        "locked",
+        "signed",
+        "invited"
+      ],
+      "exercises": [
+        {
+          "prompt": "The meeting has ___ postponed.",
+          "answer": "been",
+          "fa": "جلسه به تعویق افتاده است."
+        },
+        {
+          "prompt": "Has the door ___ locked?",
+          "answer": "been",
+          "fa": "در قفل شده است؟"
+        },
+        {
+          "prompt": "The documents haven’t been ___.",
+          "answer": "signed",
+          "fa": "مدارک امضا نشده‌اند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "جلسه به تعویق افتاده است.",
+          "answer": "The meeting has been postponed."
+        },
+        {
+          "fa": "در قفل نشده است.",
+          "answer": "The door hasn’t been locked."
+        },
+        {
+          "fa": "چه مدت است روی این پروژه کار می‌کنی؟",
+          "answer": "How long have you been working on this project?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "متوجه نشده بودم با من تماس گرفته بودی.",
+          "answer": "I didn’t realize you had called me."
+        },
+        {
+          "fa": "باید در را قفل می‌کردی.",
+          "answer": "You should have locked the door."
+        },
+        {
+          "fa": "جلسه لغو شده است؟",
+          "answer": "Has the meeting been canceled?"
+        }
+      ]
+    }
+  ]
+}

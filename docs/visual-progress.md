@@ -84,3 +84,4 @@
 | ۷۸ | باید بروم · تلفن، خداحافظی و توصیه | [پیش‌نمایش](previews/overview-78.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-78.png) |
 | ۷۹ | ساعت و تعداد دفعات · راستی… | [پیش‌نمایش](previews/overview-79.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-79.png) |
 | ۸۰ | نقل‌قول و توصیه · had better | [پیش‌نمایش](previews/overview-80.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-80.png) |
+| ۸۱ | حال کامل مجهول · نتیجهٔ کار | [پیش‌نمایش](previews/overview-81.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-81.png) |
