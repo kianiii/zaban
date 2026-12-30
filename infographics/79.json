@@ -1,0 +1,748 @@
+{
+  "lessonId": 79,
+  "title": "ساعت و تعداد دفعات · راستی…",
+  "atlas": {
+    "path": "/infographics/79-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "گفت‌وگو را با by the way عوض کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "By the way, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[what time is it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "راستی، ساعت چند است؟",
+      "use": "by the way برای افزودن موضوع تازه یا پرسیدن نکته‌ای فرعی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "By the way, what time is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستی ساعت چند است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "By the way, which department do you work in?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستی در کدام بخش کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "By the way, how old are you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستی چند سالته؟"
+        }
+      ],
+      "swap": "by the way در ابتدای جمله می‌آید.",
+      "mistake": {
+        "wrong": "By way, what time is it?",
+        "right": "By the way, what time is it?",
+        "note": "عبارت کامل by the way است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ساعت دقیق را بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ten o’clock]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[about 1:30]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ساعت ده است / حدود یک‌ونیم است.",
+      "use": "برای ساعت دقیق از it’s + time؛ برای تقریبی، about را اضافه کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s ten o’clock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ساعت ده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s about 1:30.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حدود یک‌ونیم است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s about 2:20.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حدود دو و بیست است."
+        }
+      ],
+      "swap": "about = حدوداً.",
+      "mistake": {
+        "wrong": "It is ten hours.",
+        "right": "It’s ten o’clock.",
+        "note": "برای گفتن ساعت از o’clock استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو ساعت نزدیک یک زمان است",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[coming up to ten]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[almost ten]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نزدیک ساعت ده است.",
+      "use": "coming up to و almost برای زمانی که کمی مانده به ساعت مشخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s coming up to ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک ساعت ده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s almost ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تقریباً ساعت ده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s about ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حدود ساعت ده است."
+        }
+      ],
+      "swap": "coming up to / almost + time.",
+      "mistake": {
+        "wrong": "It coming up to ten.",
+        "right": "It’s coming up to ten.",
+        "note": "فاعل it و فعل is لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تعداد دفعات را با حال کامل بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "How many times have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[called me]",
+          "tone": "variable"
+        },
+        {
+          "text": " so far?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا حالا چند بار به من زنگ زده‌ای؟",
+      "use": "how many times + present perfect + so far برای شمارش تا اکنون.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How many times have you called me so far?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا چند بار به من زنگ زده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have already called you three times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا سه بار به تو زنگ زده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you ever called me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا به من زنگ زده‌ای؟"
+        }
+      ],
+      "swap": "ever برای تجربه؛ how many times برای تعداد دفعات.",
+      "mistake": {
+        "wrong": "How many times did you called me?",
+        "right": "How many times have you called me?",
+        "note": "بعد از have قسمت سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری را که انجام نداده‌ای بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I]",
+          "tone": "variable"
+        },
+        {
+          "text": " haven’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[spoken with you]",
+          "tone": "variable"
+        },
+        {
+          "text": " yet.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هنوز با تو صحبت نکرده‌ام.",
+      "use": "haven’t/hasn’t + قسمت سوم برای کاری که تا حالا انجام نشده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را قفل نکرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شام نخورده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t arrived home yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هنوز به خانه نرسیده‌ام."
+        }
+      ],
+      "swap": "haven’t + p.p.; yet معمولاً آخر جمله.",
+      "mistake": {
+        "wrong": "I haven’t eat dinner.",
+        "right": "I haven’t eaten dinner.",
+        "note": "پس از haven’t شکل سوم بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ سن به‌ملایمت بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "By the way, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[how old are you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "راستی، چند سالته؟",
+      "use": "برای پرسیدن سن از how old؛ عبارت‌های دوستانه دربارهٔ سن را با احتیاط به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "By the way, how old are you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستی چند سالته؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m getting on in years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کم‌کم دارم پیر می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’ve carried your age well.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سن‌ات را خوب نگه داشته‌ای / جوان مانده‌ای."
+        }
+      ],
+      "swap": "get on in years = مسن‌تر شدن؛ carry your age well = جوان‌تر به‌نظر رسیدن.",
+      "mistake": {
+        "wrong": "How many years are you?",
+        "right": "How old are you?",
+        "note": "عبارت رایج پرسیدن سن how old است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "گفتن ساعت",
+      "subtitle": "زمان دقیق و زمان تقریبی.",
+      "cards": [
+        {
+          "en": "one thirty",
+          "fa": "یک‌ونیم",
+          "tile": 1
+        },
+        {
+          "en": "two twenty",
+          "fa": "دو و بیست",
+          "tile": 2
+        },
+        {
+          "en": "ten o’clock",
+          "fa": "ساعت ده",
+          "tile": 3
+        },
+        {
+          "en": "about ten",
+          "fa": "حدود ده",
+          "tile": 4
+        },
+        {
+          "en": "coming up to ten",
+          "fa": "نزدیک ده",
+          "tile": 4
+        },
+        {
+          "en": "almost ten",
+          "fa": "تقریباً ده",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکالمه و کارها",
+      "subtitle": "افعالی که با حال کامل در گفتگو آمده‌اند.",
+      "cards": [
+        {
+          "en": "call someone",
+          "fa": "به کسی زنگ زدن",
+          "tile": 5
+        },
+        {
+          "en": "invite people",
+          "fa": "مردم را دعوت کردن",
+          "tile": 6
+        },
+        {
+          "en": "hire a lawyer",
+          "fa": "وکیل استخدام کردن",
+          "tile": 8
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 9
+        },
+        {
+          "en": "eat dinner",
+          "fa": "شام خوردن",
+          "tile": 10
+        },
+        {
+          "en": "arrive home",
+          "fa": "به خانه رسیدن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تعداد دفعات",
+      "subtitle": "already، ever و so far را در پرسش و پاسخ ببین.",
+      "cards": [
+        {
+          "en": "already called three times",
+          "fa": "سه بار زنگ زده‌ام",
+          "tile": 5
+        },
+        {
+          "en": "have you ever called?",
+          "fa": "تا حالا زنگ زده‌ای؟",
+          "tile": 5
+        },
+        {
+          "en": "how many times so far?",
+          "fa": "تا حالا چند بار؟",
+          "tile": 18
+        },
+        {
+          "en": "invited ten people",
+          "fa": "ده نفر را دعوت کرده‌ام",
+          "tile": 6
+        },
+        {
+          "en": "hired three lawyers",
+          "fa": "سه وکیل استخدام کرده‌ام",
+          "tile": 8
+        },
+        {
+          "en": "saved the number",
+          "fa": "شماره را ذخیره کرده‌ام",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حالت و سن",
+      "subtitle": "عبارت‌های کوتاه برای سن و احساس.",
+      "cards": [
+        {
+          "en": "getting on in years",
+          "fa": "سنم بالا می‌رود",
+          "tile": 14
+        },
+        {
+          "en": "carried your age well",
+          "fa": "جوان‌تر به‌نظر می‌رسی",
+          "tile": 15
+        },
+        {
+          "en": "touch wood",
+          "fa": "چشم بد دور / امیدوارم",
+          "tile": 15
+        },
+        {
+          "en": "I didn’t realize.",
+          "fa": "متوجه نشدم.",
+          "tile": 19
+        },
+        {
+          "en": "I understood.",
+          "fa": "فهمیدم.",
+          "tile": 20
+        },
+        {
+          "en": "we bumped into each other",
+          "fa": "اتفاقی همدیگر را دیدیم",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ساعت حدودی یا نزدیک؟",
+      "subtitle": "about مقدار تقریبی؛ almost و coming up to نزدیک‌شدن را می‌گویند.",
+      "comparisons": [
+        {
+          "title": "زمان تقریبی",
+          "left": {
+            "en": "It’s about 1:30.",
+            "fa": "حدود یک‌ونیم است.",
+            "tile": 1
+          },
+          "right": {
+            "en": "It’s about ten.",
+            "fa": "حدود ده است.",
+            "tile": 3
+          },
+          "rule": "about = تقریباً"
+        },
+        {
+          "title": "نزدیک ساعت",
+          "left": {
+            "en": "It’s coming up to ten.",
+            "fa": "نزدیک ده است.",
+            "tile": 4
+          },
+          "right": {
+            "en": "It’s almost ten.",
+            "fa": "تقریباً ده است.",
+            "tile": 4
+          },
+          "rule": "almost / coming up to = نزدیک به"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "راستی ساعت چنده؟",
+      "subtitle": "از ساعت به تعداد تماس‌ها برس.",
+      "cards": [
+        {
+          "en": "By the way, what time is it?",
+          "fa": "راستی ساعت چند است؟",
+          "tile": 0
+        },
+        {
+          "en": "It’s coming up to ten.",
+          "fa": "نزدیک ساعت ده است.",
+          "tile": 4
+        },
+        {
+          "en": "I have already called you three times.",
+          "fa": "سه بار به تو زنگ زده‌ام.",
+          "tile": 5
+        },
+        {
+          "en": "How many times have you called me?",
+          "fa": "چند بار به من زنگ زده‌ای؟",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "یک روز شلوغ",
+      "subtitle": "کارهای انجام‌شده و کارهای انجام‌نشده را بگو.",
+      "cards": [
+        {
+          "en": "I have already invited ten people.",
+          "fa": "ده نفر را دعوت کرده‌ام.",
+          "tile": 6
+        },
+        {
+          "en": "I haven’t cooked anything.",
+          "fa": "هیچ‌چیزی نپخته‌ام.",
+          "tile": 10
+        },
+        {
+          "en": "I have to buy something.",
+          "fa": "باید چیزی بخرم.",
+          "tile": 7
+        },
+        {
+          "en": "I didn’t realize it was so late.",
+          "fa": "متوجه نشدم این‌قدر دیر شده.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · ساعت و تعداد دفعات",
+      "formulas": [
+        [
+          {
+            "text": "It’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[about ten]",
+            "tone": "variable"
+          },
+          {
+            "text": ". / It’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[almost ten]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How many times have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[called]",
+            "tone": "variable"
+          },
+          {
+            "text": " so far?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[I]",
+            "tone": "variable"
+          },
+          {
+            "text": " haven’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[eaten dinner]",
+            "tone": "variable"
+          },
+          {
+            "text": " yet.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "about",
+        "coming up to",
+        "almost",
+        "how many times",
+        "already",
+        "yet"
+      ],
+      "exercises": [
+        {
+          "prompt": "It’s ___ 2:20.",
+          "answer": "about",
+          "fa": "حدود دو و بیست است."
+        },
+        {
+          "prompt": "How many times ___ you called?",
+          "answer": "have",
+          "fa": "چند بار زنگ زده‌ای؟"
+        },
+        {
+          "prompt": "I haven’t ___ dinner yet.",
+          "answer": "eaten",
+          "fa": "هنوز شام نخورده‌ام."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "راستی ساعت چند است؟",
+          "answer": "By the way, what time is it?"
+        },
+        {
+          "fa": "نزدیک ساعت ده است.",
+          "answer": "It’s coming up to ten."
+        },
+        {
+          "fa": "تا حالا چند بار به من زنگ زده‌ای؟",
+          "answer": "How many times have you called me so far?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در را قفل نکرده‌ام.",
+          "answer": "I haven’t locked the door."
+        },
+        {
+          "fa": "کم‌کم دارم پیر می‌شوم.",
+          "answer": "I’m getting on in years."
+        },
+        {
+          "fa": "متوجه نشدم.",
+          "answer": "I didn’t realize."
+        }
+      ]
+    }
+  ]
+}
