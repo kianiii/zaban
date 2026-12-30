@@ -1,0 +1,772 @@
+{
+  "lessonId": 129,
+  "title": "مدت، قصد و برنامهٔ گذشته · have been meaning to",
+  "atlas": {
+    "path": "/infographics/129-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مدت‌زمان تا حالا: present perfect + for",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I haven’t seen you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for a long time]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدت زیادی است ندیدمت.",
+      "use": "for + مدت؛ ever/never/already هم با حال کامل می‌آیند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t called you for a long time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت زیادی است بهت زنگ نزده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you ever seen this film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا این فیلم را دیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have never seen it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ‌وقت ندیده‌ام."
+        }
+      ],
+      "swap": "have/has + past participle + for + time.",
+      "mistake": {
+        "wrong": "I didn’t see you for a long time (still ongoing).",
+        "right": "I haven’t seen you for a long time.",
+        "note": "برای بازه‌ای که تا حال ادامه دارد، حال کامل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای کارِ ادامه‌دار از حال کامل استمراری بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I have been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[thinking about it]",
+          "tone": "variable"
+        },
+        {
+          "text": " for a long time.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدت زیادی است دارم به آن فکر می‌کنم.",
+      "use": "have/has been + ing برای کاری که مدتی ادامه داشته و هنوز ادامه دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve been thinking about it for a long time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت زیادی است دارم به آن فکر می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been staying here for a while.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدتی است اینجا مانده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been telling him for weeks.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هفته‌هاست دارم به او می‌گویم."
+        }
+      ],
+      "swap": "have/has been + verb-ing + for + time.",
+      "mistake": {
+        "wrong": "I have thinking about it for years.",
+        "right": "I have been thinking about it for years.",
+        "note": "been را بین have و ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قصد دیرینه: have been meaning to",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I have been meaning ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to invite you for dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": " for a long time.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدت زیادی است می‌خواهم برای شام دعوتت کنم.",
+      "use": "have been meaning to + فعل یعنی مدتی است قصد انجامش را داری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to call you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت زیادی است می‌خواهم بهت زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to see a doctor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست می‌خواهم دکتر بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to mention it to him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست می‌خواهم به او بگویم."
+        }
+      ],
+      "swap": "have/has been meaning to + base verb.",
+      "mistake": {
+        "wrong": "I have been meaning inviting you.",
+        "right": "I have been meaning to invite you.",
+        "note": "پس از meaning از to + فعل ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برنامهٔ گذشته: was planning",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Last time I saw you, you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were planning to study law]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دفعهٔ قبل که دیدمت داشتی برای تحصیل حقوق برنامه می‌ریختی.",
+      "use": "برای برنامهٔ در جریان در گذشته: was/were planning to.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I saw you; you were planning to study law.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدمت؛ قصد داشتی حقوق بخوانی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You were planning to invest.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد داشتی سرمایه‌گذاری کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "What were you planning to do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد داشتی چه‌کار کنی؟"
+        }
+      ],
+      "swap": "was/were planning to + verb.",
+      "mistake": {
+        "wrong": "You planned to studying law.",
+        "right": "You were planning to study law.",
+        "note": "was/were + planning to + فعل ساده."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش تأییدی: tag question",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "You’ve eaten dinner, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[haven’t you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شام خورده‌ای، مگر نه؟",
+      "use": "عبارت تأییدی خلاف جملهٔ اصلی است: جملهٔ مثبت + tag منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You’ve eaten, haven’t you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "غذا خورده‌ای، مگر نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Your mother doesn’t like it, does she?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت دوستش ندارد، مگر نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You came last night, didn’t you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب آمدی، مگر نه؟"
+        }
+      ],
+      "swap": "positive statement + negative tag; negative + positive.",
+      "mistake": {
+        "wrong": "You came, did you?",
+        "right": "You came, didn’t you?",
+        "note": "جملهٔ مثبت، tag منفی می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از as it turned out برای نتیجهٔ تازه بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "As it turned out, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[changed my mind]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دست بر قضا، نظرم را عوض کردم.",
+      "use": "as it turned out برای بیان نتیجه‌ای است که بعداً روشن شد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "As it turned out, I changed my mind.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دست بر قضا، نظرم عوض شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It boiled down to a simple choice.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خلاصه به یک انتخاب ساده رسید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your father dissuaded me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت منصرفم کرد."
+        }
+      ],
+      "swap": "As it turned out, + past simple.",
+      "mistake": {
+        "wrong": "As turned out, I change my mind.",
+        "right": "As it turned out, I changed my mind.",
+        "note": "it بخشی از عبارت است و فعل را گذشته کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و رابطه",
+      "subtitle": "مدت دوری، دلتنگی و رابطهٔ سرد.",
+      "cards": [
+        {
+          "en": "for a long time",
+          "fa": "مدت زیادی",
+          "tile": 6
+        },
+        {
+          "en": "miss someone",
+          "fa": "دلتنگ کسی بودن",
+          "tile": 7
+        },
+        {
+          "en": "long to see",
+          "fa": "مشتاق دیدار بودن",
+          "tile": 8
+        },
+        {
+          "en": "on speaking terms",
+          "fa": "با هم حرف‌زدن",
+          "tile": 9
+        },
+        {
+          "en": "annoyed with",
+          "fa": "از کسی دلخور",
+          "tile": 10
+        },
+        {
+          "en": "be under the weather",
+          "fa": "کمی ناخوش",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قصد و برنامه",
+      "subtitle": "برنامه‌ای که داشته‌ای و بعد تغییر کرده.",
+      "cards": [
+        {
+          "en": "plan to study law",
+          "fa": "قصد تحصیل حقوق داشتن",
+          "tile": 12
+        },
+        {
+          "en": "change my mind",
+          "fa": "نظرم را عوض کردن",
+          "tile": 13
+        },
+        {
+          "en": "go on a diet",
+          "fa": "رژیم گرفتن",
+          "tile": 14
+        },
+        {
+          "en": "invest in a company",
+          "fa": "در شرکت سرمایه‌گذاری کردن",
+          "tile": 15
+        },
+        {
+          "en": "stay on at my job",
+          "fa": "در کارم ماندن",
+          "tile": 16
+        },
+        {
+          "en": "get everything off my chest",
+          "fa": "درد دل کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دورهمی و عبارت‌ها",
+      "subtitle": "دیدار دوستان و اصطلاح‌های حال و هوا.",
+      "cards": [
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 18
+        },
+        {
+          "en": "invite round",
+          "fa": "به خانه دعوت کردن",
+          "tile": 19
+        },
+        {
+          "en": "show me the ropes",
+          "fa": "قلق کار را یادم بده",
+          "tile": 20
+        },
+        {
+          "en": "paint the town red",
+          "fa": "بیرون‌رفتن و خوش‌گذرانی",
+          "tile": 21
+        },
+        {
+          "en": "a shoulder to cry on",
+          "fa": "محرم درد دل",
+          "tile": 22
+        },
+        {
+          "en": "talking rot",
+          "fa": "چرت‌وپرت گفتن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مدت‌زمان و دلتنگی",
+      "subtitle": "عبارت‌ها را با بازهٔ زمانی مناسب بساز.",
+      "cards": [
+        {
+          "en": "I haven’t seen you for ages.",
+          "fa": "خیلی وقت است ندیدمت.",
+          "tile": 0
+        },
+        {
+          "en": "I’ve missed you.",
+          "fa": "دلم برات تنگ شده.",
+          "tile": 7
+        },
+        {
+          "en": "I’ve longed to see you.",
+          "fa": "مشتاق دیدنت بوده‌ام.",
+          "tile": 8
+        },
+        {
+          "en": "How many times have you seen it?",
+          "fa": "چند بار دیدیش؟",
+          "tile": 24
+        },
+        {
+          "en": "When did we meet?",
+          "fa": "کی همدیگر را دیدیم؟",
+          "tile": 25
+        },
+        {
+          "en": "I’ve never seen this film.",
+          "fa": "این فیلم را ندیده‌ام.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قصد و درد دل",
+      "subtitle": "کاری که مدت‌هاست در نظر داری انجام بدهی.",
+      "cards": [
+        {
+          "en": "meaning to call",
+          "fa": "قصد زنگ‌زدن داشتن",
+          "tile": 2
+        },
+        {
+          "en": "invite you",
+          "fa": "دعوت‌کردنت",
+          "tile": 2
+        },
+        {
+          "en": "mention it to him",
+          "fa": "به او تذکر دادن",
+          "tile": 27
+        },
+        {
+          "en": "get it off my chest",
+          "fa": "درد دل کردن",
+          "tile": 17
+        },
+        {
+          "en": "show me the ropes",
+          "fa": "قلق کار را نشانم بده",
+          "tile": 20
+        },
+        {
+          "en": "find a shoulder to cry on",
+          "fa": "محرم درد دل پیدا کردن",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "for یا ago؟",
+      "subtitle": "زمانی که تا حال ادامه دارد یا نقطه‌ای در گذشته.",
+      "comparisons": [
+        {
+          "title": "for + مدت تا اکنون",
+          "left": {
+            "en": "I haven’t called for a long time.",
+            "fa": "مدت زیادی است زنگ نزده‌ام.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I’ve been waiting for two hours.",
+            "fa": "دو ساعت است منتظرم.",
+            "tile": 1
+          },
+          "rule": "for + مدت؛ زمان تا حال ادامه دارد."
+        },
+        {
+          "title": "ago + نقطهٔ گذشته",
+          "left": {
+            "en": "How long ago did we meet?",
+            "fa": "چند وقت پیش دیدار کردیم؟",
+            "tile": 25
+          },
+          "right": {
+            "en": "We ate together last month.",
+            "fa": "ماه پیش با هم غذا خوردیم.",
+            "tile": 18
+          },
+          "rule": "ago / last… معمولاً با گذشتهٔ ساده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "حال کامل یا حال کامل استمراری؟",
+      "subtitle": "نتیجهٔ تکمیل‌شده را از کاری که ادامه دارد جدا کن.",
+      "comparisons": [
+        {
+          "title": "نتیجه / تعداد",
+          "left": {
+            "en": "I’ve seen this film three times.",
+            "fa": "این فیلم را سه بار دیده‌ام.",
+            "tile": 26
+          },
+          "right": {
+            "en": "I’ve finished the project.",
+            "fa": "پروژه را تمام کرده‌ام.",
+            "tile": 28
+          },
+          "rule": "حال کامل برای تجربه، تعداد یا نتیجه."
+        },
+        {
+          "title": "تداوم کار",
+          "left": {
+            "en": "I’ve been thinking about it.",
+            "fa": "مدتی است دارم به آن فکر می‌کنم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I’ve been staying here.",
+            "fa": "مدتی است اینجا مانده‌ام.",
+            "tile": 16
+          },
+          "rule": "have been + ing برای روند ادامه‌دار."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دو دوست دوباره همدیگر را دیدند",
+      "subtitle": "آن‌ها از آخرین دیدار و برنامه‌ای که عوض شد حرف می‌زنند.",
+      "cards": [
+        {
+          "en": "If it isn’t David! I’ve been meaning to call you.",
+          "fa": "اگر این دیوید نیست! مدت‌هاست می‌خواهم زنگ بزنم.",
+          "tile": 29
+        },
+        {
+          "en": "Last time I saw you, you were planning to study law.",
+          "fa": "دفعهٔ قبل قصد داشتی حقوق بخوانی.",
+          "tile": 12
+        },
+        {
+          "en": "As it turned out, I changed my mind and chose medicine.",
+          "fa": "دست بر قضا، نظرم عوض شد و پزشکی انتخاب کردم.",
+          "tile": 13
+        },
+        {
+          "en": "We should stay in touch and have lunch soon.",
+          "fa": "باید در تماس بمانیم و زود ناهار بخوریم.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرار شام عقب افتاده",
+      "subtitle": "مدت‌هاست یک نفر قصد دعوت‌کردن دوستش را داشته.",
+      "cards": [
+        {
+          "en": "I haven’t eaten dinner with you for a long time.",
+          "fa": "مدت زیادی است با تو شام نخورده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "I’ve been meaning to invite you round.",
+          "fa": "مدت‌هاست می‌خواهم دعوتت کنم.",
+          "tile": 19
+        },
+        {
+          "en": "Do you mind if I ask you to change the film?",
+          "fa": "اشکالی دارد بخواهم فیلم را عوض کنی؟",
+          "tile": 31
+        },
+        {
+          "en": "No problem. What would you like to watch?",
+          "fa": "مشکلی نیست. دوست داری چه ببینی؟",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مدت و قصد",
+      "formulas": [
+        [
+          {
+            "text": "I haven’t seen you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[for a long time]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ve been meaning ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to invite you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Last time I saw you, you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were planning]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "for a long time",
+        "been meaning to",
+        "on speaking terms",
+        "as it turned out",
+        "change my mind",
+        "show me the ropes"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’ve been meaning ___ call you.",
+          "answer": "to",
+          "fa": "مدت‌هاست می‌خواهم زنگ بزنم."
+        },
+        {
+          "prompt": "Last time I saw you, you ___ planning a trip.",
+          "answer": "were",
+          "fa": "دفعهٔ قبل داشتی برای سفر برنامه می‌ریختی."
+        },
+        {
+          "prompt": "As it ___ out, I changed my mind.",
+          "answer": "turned",
+          "fa": "دست بر قضا، نظرم عوض شد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مدت زیادی است دلم برایت تنگ شده.",
+          "answer": "I’ve missed you for a long time."
+        },
+        {
+          "fa": "مدت‌هاست می‌خواهم برای شام دعوتت کنم.",
+          "answer": "I’ve been meaning to invite you for dinner."
+        },
+        {
+          "fa": "دفعهٔ قبل داشتی حقوق می‌خواندی.",
+          "answer": "Last time I saw you, you were planning to study law."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "تا حالا چند بار این فیلم را دیده‌ای؟",
+          "answer": "How many times have you seen this film so far?"
+        },
+        {
+          "fa": "دست بر قضا، نظرم عوض شد.",
+          "answer": "As it turned out, I changed my mind."
+        },
+        {
+          "fa": "با هم حرف نمی‌زنیم.",
+          "answer": "We are not on speaking terms."
+        }
+      ]
+    }
+  ]
+}
