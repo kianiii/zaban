@@ -147,3 +147,4 @@
 | ۱۴۱ | درخواست مؤدبانه · Could you possibly / object to | [پیش‌نمایش](previews/overview-141.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-141.png) |
 | ۱۴۲ | اجازه‌خواهی و ترجیح · Is it alright if / would rather | [پیش‌نمایش](previews/overview-142.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-142.png) |
 | ۱۴۳ | خواهش، احتیاط و مخالفت · favor / object to / need | [پیش‌نمایش](previews/overview-143.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-143.png) |
+| ۱۴۴ | درخواست و راهکار · ask someone to / the best thing to do | [پیش‌نمایش](previews/overview-144.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-144.png) |
