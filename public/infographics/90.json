@@ -1,0 +1,776 @@
+{
+  "lessonId": 90,
+  "title": "دیدن و شنیدن · عمل کامل یا در جریان",
+  "atlas": {
+    "path": "/infographics/90-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کل یک عمل را دیدی یا شنیدی؟",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I saw / heard ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[him leave]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیدم / شنیدم که او رفت.",
+      "use": "see/hear + مفعول + فعل ساده برای عمل کامل از ابتدا تا پایان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I saw him leave the office.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم که اداره را ترک کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard the phone ring.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صدای زنگ تلفن را شنیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We watched them cross the street.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تماشا کردیم که از خیابان رد شدند."
+        }
+      ],
+      "swap": "object + bare verb; بدون to.",
+      "mistake": {
+        "wrong": "I saw him to leave.",
+        "right": "I saw him leave.",
+        "note": "بعد از مفعول، فعل ساده بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عملی را در حال انجام دیدی یا شنیدی؟",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I saw / heard ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[him leaving]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیدم / شنیدم که او داشت می‌رفت.",
+      "use": "object + verb-ing برای مشاهدهٔ بخشی از یک عمل در جریان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I saw him leaving the office.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم داشت از اداره بیرون می‌رفت."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard someone talking in the next room.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنیدم کسی در اتاق کناری حرف می‌زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We watched them crossing the street.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تماشا کردیم که داشتند از خیابان رد می‌شدند."
+        }
+      ],
+      "swap": "base verb = کل عمل؛ verb-ing = عمل در جریان.",
+      "mistake": {
+        "wrong": "I heard the phone ringing once and stopped it.",
+        "right": "I heard the phone ring.",
+        "note": "برای شنیدن رویداد کامل، از فعل ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دیدن یک بار یا در جریان بودن را مقایسه کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[I saw him leave]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I saw him leaving]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیدم رفت / دیدم داشت می‌رفت.",
+      "use": "فعل ساده کل رخداد؛ ing بخشی از عمل را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I saw her cross the road.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم از خیابان رد شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I saw her crossing the road.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم داشت از خیابان رد می‌شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard the phone ring.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صدای زنگ تلفن را شنیدم."
+        }
+      ],
+      "swap": "see/hear + object + base or ing.",
+      "mistake": {
+        "wrong": "I heard him to speak.",
+        "right": "I heard him speak.",
+        "note": "بعد از see/hear فعل بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال مستقیم را داخل جمله ببر",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[where he works]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌دانی او کجا کار می‌کند؟",
+      "use": "در جملهٔ درونی ترتیب خبری می‌آید، نه ترتیب سؤال مستقیم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where does he work?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او کجا کار می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know where he works?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی او کجا کار می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you tell me what I bought?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌گویی چه خریدم؟"
+        }
+      ],
+      "swap": "direct: where does he work? → embedded: where he works.",
+      "mistake": {
+        "wrong": "Do you know where does he work?",
+        "right": "Do you know where he works?",
+        "note": "در سؤال غیرمستقیم وارونگی را حذف کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست کن چیزی را برای کسی ببرد",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Could you take ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[this file]",
+          "tone": "variable"
+        },
+        {
+          "text": " over to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the chairman]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانی این پرونده را برای رئیس ببری؟",
+      "use": "take + object + over to + destination/person.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you take these letters over to my colleague?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی این نامه‌ها را برای همکارم ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take the recorder over to my brother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی ضبط‌صوت را برای برادرم ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take this food over to my father?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی این غذا را برای پدرم ببری؟"
+        }
+      ],
+      "swap": "take it over to someone.",
+      "mistake": {
+        "wrong": "take over this file to the chairman",
+        "right": "take this file over to the chairman",
+        "note": "وقتی مفعول ضمیر است، آن را پیش از over بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو عجله داری یا اتفاقی پیش آمده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in a hurry]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Something ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has come up]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "عجله دارم. اتفاقی پیش آمده است.",
+      "use": "in a hurry = عجله‌داشتن؛ something came up = اتفاق ناگهانی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m in a hurry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "عجله دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Something important has come up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاق مهمی پیش آمده."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to cancel the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید جلسه را لغو کنم."
+        }
+      ],
+      "swap": "has come up برای خبر تازه؛ came up برای گذشته.",
+      "mistake": {
+        "wrong": "I am hurry.",
+        "right": "I am in a hurry.",
+        "note": "عبارت کامل in a hurry است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو طرف مقابل را حتماً می‌توانی پیدا کنی",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "You can’t miss ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[him]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "محال است او را نبینی / به‌راحتی پیدایش می‌کنی.",
+      "use": "you can’t miss him یعنی ظاهرش آن‌قدر مشخص است که پیداکردنش آسان است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You can’t miss him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "محال است او را نبینی."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has curly hair and a goatee.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موهای فرفری و ریش بزی دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is about your height.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تقریباً هم‌قد توست."
+        }
+      ],
+      "swap": "can’t miss someone = به‌سادگی قابل‌شناسایی.",
+      "mistake": {
+        "wrong": "You can’t miss to him.",
+        "right": "You can’t miss him.",
+        "note": "بعد از miss ضمیر مفعولی مستقیم می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دیدن و شنیدن",
+      "subtitle": "مشاهدهٔ کامل یا بخشی از یک عمل.",
+      "cards": [
+        {
+          "en": "see someone leave",
+          "fa": "دیدن رفتن کسی",
+          "tile": 0
+        },
+        {
+          "en": "hear the phone ring",
+          "fa": "شنیدن زنگ تلفن",
+          "tile": 4
+        },
+        {
+          "en": "see him leaving",
+          "fa": "دیدن در حال رفتن",
+          "tile": 1
+        },
+        {
+          "en": "hear someone talking",
+          "fa": "شنیدن حرف‌زدن کسی",
+          "tile": 3
+        },
+        {
+          "en": "watch them cross",
+          "fa": "تماشای ردشدنشان",
+          "tile": 5
+        },
+        {
+          "en": "watch them crossing",
+          "fa": "تماشا در حال عبور",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پرونده و وسایل",
+      "subtitle": "وسایلی که باید برای همکار یا مدیر ببری.",
+      "cards": [
+        {
+          "en": "letters",
+          "fa": "نامه‌ها",
+          "tile": 16
+        },
+        {
+          "en": "a file",
+          "fa": "پرونده",
+          "tile": 7
+        },
+        {
+          "en": "a recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 8
+        },
+        {
+          "en": "food",
+          "fa": "غذا",
+          "tile": 19
+        },
+        {
+          "en": "a screwdriver",
+          "fa": "پیچ‌گوشتی",
+          "tile": 30
+        },
+        {
+          "en": "the chairman",
+          "fa": "رئیس",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "الگوی see/hear",
+      "subtitle": "شیء یا شخص را میان فعل حسی و فعل بعدی بگذار.",
+      "cards": [
+        {
+          "en": "saw him leave",
+          "fa": "دیدم رفت",
+          "tile": 0
+        },
+        {
+          "en": "heard the bell ring",
+          "fa": "صدای زنگ را شنیدم",
+          "tile": 4
+        },
+        {
+          "en": "saw her leaving",
+          "fa": "دیدم داشت می‌رفت",
+          "tile": 1
+        },
+        {
+          "en": "heard someone talking",
+          "fa": "شنیدم کسی حرف می‌زد",
+          "tile": 3
+        },
+        {
+          "en": "watched them cross",
+          "fa": "دیدم رد شدند",
+          "tile": 5
+        },
+        {
+          "en": "watched them crossing",
+          "fa": "دیدم در حال عبور بودند",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های کمک",
+      "subtitle": "درخواست و پاسخ را کوتاه و مؤدبانه نگه دار.",
+      "cards": [
+        {
+          "en": "Could you do me a favor?",
+          "fa": "می‌توانی لطفی بکنی؟",
+          "tile": 14
+        },
+        {
+          "en": "I am at your service.",
+          "fa": "در خدمتم.",
+          "tile": 34
+        },
+        {
+          "en": "take it over to my colleague",
+          "fa": "برای همکارم ببر",
+          "tile": 4
+        },
+        {
+          "en": "I’m in a hurry.",
+          "fa": "عجله دارم.",
+          "tile": 15
+        },
+        {
+          "en": "Something has come up.",
+          "fa": "اتفاقی پیش آمده.",
+          "tile": 24
+        },
+        {
+          "en": "I have to cancel the meeting.",
+          "fa": "باید جلسه را لغو کنم.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "فعل ساده یا ing؟",
+      "subtitle": "ببین کل عمل را دیدی یا فقط بخشی از جریانش را.",
+      "comparisons": [
+        {
+          "title": "کل رخداد",
+          "left": {
+            "en": "I saw him leave.",
+            "fa": "دیدم رفت.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I heard the bell ring.",
+            "fa": "صدای زنگ را شنیدم.",
+            "tile": 4
+          },
+          "rule": "bare verb = رویداد کامل"
+        },
+        {
+          "title": "عمل در جریان",
+          "left": {
+            "en": "I saw him leaving.",
+            "fa": "دیدم داشت می‌رفت.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I heard someone talking.",
+            "fa": "شنیدم کسی حرف می‌زد.",
+            "tile": 3
+          },
+          "rule": "verb-ing = عمل در حال انجام"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست پرونده",
+      "subtitle": "همکارت را می‌بینی و از او می‌خواهی چیزی را ببرد.",
+      "cards": [
+        {
+          "en": "I’m in a hurry.",
+          "fa": "عجله دارم.",
+          "tile": 15
+        },
+        {
+          "en": "Could you take this file over to the chairman?",
+          "fa": "می‌توانی پرونده را برای رئیس ببری؟",
+          "tile": 4
+        },
+        {
+          "en": "I saw him leaving the office.",
+          "fa": "دیدم داشت از اداره بیرون می‌رفت.",
+          "tile": 1
+        },
+        {
+          "en": "I have to cancel the meeting.",
+          "fa": "باید جلسه را لغو کنم.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضبط‌صوت را پیدا کن",
+      "subtitle": "یک شیء را توصیف کن و بپرس کجا گذاشته شده.",
+      "cards": [
+        {
+          "en": "I have been looking for my recorder.",
+          "fa": "دنبال ضبط‌صوتم می‌گردم.",
+          "tile": 8
+        },
+        {
+          "en": "Do you know where my mother put it?",
+          "fa": "می‌دانی مادرم کجا گذاشتش؟",
+          "tile": 3
+        },
+        {
+          "en": "You can’t miss him.",
+          "fa": "محال است او را نبینی.",
+          "tile": 6
+        },
+        {
+          "en": "He has curly hair and a goatee.",
+          "fa": "موهای فرفری و ریش بزی دارد.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · see/hear و سؤال درونی",
+      "formulas": [
+        [
+          {
+            "text": "I saw / heard ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[him leave]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I saw / heard ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[him leaving]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do you know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[where he works]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "leave",
+        "leaving",
+        "ring",
+        "ringing",
+        "take it over",
+        "in a hurry"
+      ],
+      "exercises": [
+        {
+          "prompt": "I heard the phone ___. (کل زنگ)",
+          "answer": "ring",
+          "fa": "صدای زنگ تلفن را شنیدم."
+        },
+        {
+          "prompt": "I saw him ___. (در حال رفتن)",
+          "answer": "leaving",
+          "fa": "دیدم داشت می‌رفت."
+        },
+        {
+          "prompt": "Do you know where he ___?",
+          "answer": "works",
+          "fa": "می‌دانی او کجا کار می‌کند؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "صدای زنگ تلفن را شنیدم.",
+          "answer": "I heard the phone ring."
+        },
+        {
+          "fa": "دیدم داشت از اداره بیرون می‌رفت.",
+          "answer": "I saw him leaving the office."
+        },
+        {
+          "fa": "می‌دانی رئیس کجاست؟",
+          "answer": "Do you know where the chairman is?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانی پرونده را برای همکارم ببری؟",
+          "answer": "Could you take this file over to my colleague?"
+        },
+        {
+          "fa": "اتفاق مهمی پیش آمده است.",
+          "answer": "Something important has come up."
+        },
+        {
+          "fa": "محال است او را نبینی.",
+          "answer": "You can’t miss him."
+        }
+      ]
+    }
+  ]
+}

@@ -93,3 +93,4 @@
 | ۸۷ | سؤال در جمله · خبر و دزدی | [پیش‌نمایش](previews/overview-87.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-87.png) |
 | ۸۸ | درخواست کمک و سؤال درونی | [پیش‌نمایش](previews/overview-88.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-88.png) |
 | ۸۹ | توصیف ظاهر · شناختن و تمایز | [پیش‌نمایش](previews/overview-89.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-89.png) |
+| ۹۰ | دیدن و شنیدن · عمل کامل یا در جریان | [پیش‌نمایش](previews/overview-90.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-90.png) |
