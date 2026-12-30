@@ -162,3 +162,4 @@
 | ۱۵۶ | گذشتهٔ فرضی · past perfect / third conditional | [پیش‌نمایش](previews/overview-156.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-156.png) |
 | ۱۵۷ | شرط سوم و مختلط · third / mixed conditional | [پیش‌نمایش](previews/overview-157.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-157.png) |
 | ۱۵۸ | پشیمانی و احتمال · regrets / chances / third conditional | [پیش‌نمایش](previews/overview-158.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-158.png) |
+| ۱۵۹ | آرزو و امید · wish / hope / it’s a shame | [پیش‌نمایش](previews/overview-159.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-159.png) |
