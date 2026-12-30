@@ -1,0 +1,724 @@
+{
+  "lessonId": 75,
+  "title": "باید و بهتر است · درخواست و ضرورت",
+  "atlas": {
+    "path": "/infographics/75-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "الزام را با have to بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید ... .",
+      "use": "have to برای الزام یا ضرورت بیرونی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have to leave now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "الان باید بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has to work today.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او باید امروز کار کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "We have to cooperate.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید همکاری کنیم."
+        }
+      ],
+      "swap": "have to با I/you/we/they؛ has to با he/she/it.",
+      "mistake": {
+        "wrong": "She have to leave.",
+        "right": "She has to leave.",
+        "note": "برای سوم‌شخص مفرد از has to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای پیشنهاد و توصیه از should استفاده کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " should ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است ... / باید ... .",
+      "use": "should برای توصیه یا کاری که درست‌تر است؛ نه الزام سخت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You should call her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است به او زنگ بزنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should open the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است در را باز کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "We should have a chat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است کمی صحبت کنیم."
+        }
+      ],
+      "swap": "should + فعل ساده؛ بدون to.",
+      "mistake": {
+        "wrong": "You should to call her.",
+        "right": "You should call her.",
+        "note": "بعد از should فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نگو کاری اجباری نیست مگر منظورت همین باشد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[You don’t have to]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[open the door]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "لازم نیست در را باز کنی.",
+      "use": "don’t have to یعنی لازم نیست؛ mustn’t یعنی ممنوع است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You don’t have to open the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست در را باز کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You mustn’t leave the door unlocked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید در را باز بگذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t have to leave yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هنوز لازم نیست بروم."
+        }
+      ],
+      "swap": "not have to = نبود الزام؛ mustn’t = ممنوعیت.",
+      "mistake": {
+        "wrong": "You don’t must open it.",
+        "right": "You don’t have to open it.",
+        "note": "منفی have to با do/does ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست مؤدبانه کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Could you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do me a favor]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است لطفی در حقم بکنی؟",
+      "use": "Could you + فعل ساده برای درخواست مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you do me a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لطفی در حقم بکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you identify her?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است او را شناسایی کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you open the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است در را باز کنی؟"
+        }
+      ],
+      "swap": "Could you + base verb?",
+      "mistake": {
+        "wrong": "Could you to identify her?",
+        "right": "Could you identify her?",
+        "note": "بعد از could فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو اجازه بده خودت کاری کنی",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Let me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have my say / get my breath]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه بده حرفم را بزنم / نفسی تازه کنم.",
+      "use": "let me + شکل سادهٔ فعل برای پیشنهاد یا گرفتن نوبت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me have my say.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده حرفم را بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me get my breath.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده نفسی تازه کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me tell you something.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده چیزی به تو بگویم."
+        }
+      ],
+      "swap": "let me + فعل ساده، بدون to.",
+      "mistake": {
+        "wrong": "Let me to tell you.",
+        "right": "Let me tell you.",
+        "note": "بعد از let me از فعل ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یک کاری را در آستانهٔ انجام توصیف کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[I was about to]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make a mistake]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نزدیک بود اشتباه کنم.",
+      "use": "was/were about to برای کاری که در گذشته نزدیک بود رخ دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was about to make a mistake.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود اشتباه کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was about to turn over.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود برگردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was about to confuse you with someone else.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک بود تو را با شخص دیگری اشتباه بگیرم."
+        }
+      ],
+      "swap": "was/were about to + فعل ساده.",
+      "mistake": {
+        "wrong": "I was about making a mistake.",
+        "right": "I was about to make a mistake.",
+        "note": "پس از about to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای لازم",
+      "subtitle": "افعال کاربردی پس از have to یا should.",
+      "cards": [
+        {
+          "en": "leave now",
+          "fa": "الان رفتن",
+          "tile": 34
+        },
+        {
+          "en": "work today",
+          "fa": "امروز کار کردن",
+          "tile": 18
+        },
+        {
+          "en": "cooperate",
+          "fa": "همکاری کردن",
+          "tile": 26
+        },
+        {
+          "en": "call someone",
+          "fa": "به کسی زنگ زدن",
+          "tile": 6
+        },
+        {
+          "en": "open the door",
+          "fa": "در را باز کردن",
+          "tile": 4
+        },
+        {
+          "en": "have a chat",
+          "fa": "گفت‌وگو کردن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کمک و گفتگو",
+      "subtitle": "عبارت‌هایی برای درخواست و یادآوری.",
+      "cards": [
+        {
+          "en": "do me a favor",
+          "fa": "لطفی در حقم کردن",
+          "tile": 3
+        },
+        {
+          "en": "identify someone",
+          "fa": "کسی را شناسایی کردن",
+          "tile": 8
+        },
+        {
+          "en": "have my say",
+          "fa": "حرفم را زدن",
+          "tile": 7
+        },
+        {
+          "en": "get my breath",
+          "fa": "نفسی تازه کردن",
+          "tile": 13
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 15
+        },
+        {
+          "en": "confuse someone",
+          "fa": "کسی را اشتباه گرفتن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "have to یا should؟",
+      "subtitle": "الزام، توصیه و نبود الزام را مقایسه کن.",
+      "cards": [
+        {
+          "en": "have to leave",
+          "fa": "باید برود",
+          "tile": 34
+        },
+        {
+          "en": "has to work",
+          "fa": "باید کار کند",
+          "tile": 18
+        },
+        {
+          "en": "should call",
+          "fa": "بهتر است زنگ بزند",
+          "tile": 6
+        },
+        {
+          "en": "should open the door",
+          "fa": "بهتر است در را باز کند",
+          "tile": 4
+        },
+        {
+          "en": "don’t have to go",
+          "fa": "لازم نیست برود",
+          "tile": 34
+        },
+        {
+          "en": "mustn’t leave it open",
+          "fa": "نباید باز بگذارد",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست و اجازه",
+      "subtitle": "فعل ساده را بعد از modal verb بیاور.",
+      "cards": [
+        {
+          "en": "Could you do me a favor?",
+          "fa": "لطفاً کمکی می‌کنی؟",
+          "tile": 3
+        },
+        {
+          "en": "identify her",
+          "fa": "او را شناسایی کردن",
+          "tile": 8
+        },
+        {
+          "en": "Let me have my say.",
+          "fa": "اجازه بده حرفم را بزنم.",
+          "tile": 7
+        },
+        {
+          "en": "Let me get my breath.",
+          "fa": "اجازه بده نفسی تازه کنم.",
+          "tile": 13
+        },
+        {
+          "en": "Let me tell you something.",
+          "fa": "اجازه بده چیزی بگویم.",
+          "tile": 7
+        },
+        {
+          "en": "I was about to leave.",
+          "fa": "نزدیک بود بروم.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "الزام، توصیه یا ممنوعیت؟",
+      "subtitle": "هر عبارت درجهٔ متفاوتی از ضرورت را می‌رساند.",
+      "comparisons": [
+        {
+          "title": "الزام و پیشنهاد",
+          "left": {
+            "en": "I have to leave now.",
+            "fa": "الان باید بروم.",
+            "tile": 34
+          },
+          "right": {
+            "en": "You should call her.",
+            "fa": "بهتر است به او زنگ بزنی.",
+            "tile": 6
+          },
+          "rule": "have to = الزام؛ should = توصیه"
+        },
+        {
+          "title": "لازم نیست یا ممنوع است",
+          "left": {
+            "en": "You don’t have to open it.",
+            "fa": "لازم نیست بازش کنی.",
+            "tile": 4
+          },
+          "right": {
+            "en": "You mustn’t open it.",
+            "fa": "نباید بازش کنی.",
+            "tile": 4
+          },
+          "rule": "don’t have to ≠ mustn’t"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست کمک",
+      "subtitle": "درخواست مؤدبانه کن و سپس حرفت را کامل بزن.",
+      "cards": [
+        {
+          "en": "Could you do me a favor?",
+          "fa": "ممکن است لطفی در حقم بکنی؟",
+          "tile": 3
+        },
+        {
+          "en": "Could you identify her?",
+          "fa": "ممکن است او را شناسایی کنی؟",
+          "tile": 8
+        },
+        {
+          "en": "Let me tell you something.",
+          "fa": "اجازه بده چیزی به تو بگویم.",
+          "tile": 7
+        },
+        {
+          "en": "Let me have my say.",
+          "fa": "اجازه بده حرفم را بزنم.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نزدیک بود اشتباه کنم",
+      "subtitle": "حرف زدن را با حالتی که چیزی نزدیک بود رخ دهد پیوند بده.",
+      "cards": [
+        {
+          "en": "I was about to make a mistake.",
+          "fa": "نزدیک بود اشتباه کنم.",
+          "tile": 15
+        },
+        {
+          "en": "I almost had an accident.",
+          "fa": "نزدیک بود تصادف کنم.",
+          "tile": 14
+        },
+        {
+          "en": "I have just arrived here.",
+          "fa": "همین الان رسیده‌ام.",
+          "tile": 34
+        },
+        {
+          "en": "Let me get my breath.",
+          "fa": "اجازه بده نفسی تازه کنم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · should و have to",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " should ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do me a favor]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "have to",
+        "should",
+        "don’t have to",
+        "mustn’t",
+        "do me a favor",
+        "make a mistake"
+      ],
+      "exercises": [
+        {
+          "prompt": "She ___ to work today.",
+          "answer": "has",
+          "fa": "او باید امروز کار کند."
+        },
+        {
+          "prompt": "You should ___ her.",
+          "answer": "call",
+          "fa": "بهتر است به او زنگ بزنی."
+        },
+        {
+          "prompt": "You don’t ___ to leave yet.",
+          "answer": "have",
+          "fa": "هنوز لازم نیست بروی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است لطفی در حقم بکنی؟",
+          "answer": "Could you do me a favor?"
+        },
+        {
+          "fa": "باید همکاری کنیم.",
+          "answer": "We have to cooperate."
+        },
+        {
+          "fa": "بهتر است به او زنگ بزنی.",
+          "answer": "You should call her."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "لازم نیست در را باز کنی.",
+          "answer": "You don’t have to open the door."
+        },
+        {
+          "fa": "اجازه بده نفسی تازه کنم.",
+          "answer": "Let me get my breath."
+        },
+        {
+          "fa": "نزدیک بود اشتباه کنم.",
+          "answer": "I was about to make a mistake."
+        }
+      ]
+    }
+  ]
+}
