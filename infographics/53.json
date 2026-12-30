@@ -1,0 +1,684 @@
+{
+  "lessonId": 53,
+  "title": "گذشتهٔ ساده · تجربه و مشکل",
+  "atlas": {
+    "path": "/infographics/53-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ تجربهٔ گذشته سؤال کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... کرد؟",
+      "use": "Did برای سؤال گذشته؛ پس از did فعل پایه می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you see my father last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم را دیشب دیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did your mother eat dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت شام خورد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you change your class last year?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلاست را پارسال عوض کردی؟"
+        }
+      ],
+      "swap": "did + فعل پایه.",
+      "mistake": {
+        "wrong": "Did you saw him?",
+        "right": "Did you see him?",
+        "note": "پس از did، فعل پایهٔ see می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نداشتن یا داشتن مشکل را در گذشته بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " had / didn’t have [a problem].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... مشکل داشت / نداشت.",
+      "use": "had گذشتهٔ have؛ منفی و سؤال با did، سپس have پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I had some problems.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند مشکل داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t have any problems.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ مشکلی نداشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did your mother have any problems?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت مشکلی داشت؟"
+        }
+      ],
+      "swap": "did/didn’t + have؛ نه had.",
+      "mistake": {
+        "wrong": "Did she had a problem?",
+        "right": "Did she have a problem?",
+        "note": "پس از did، have پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از نتیجهٔ سفر یا تجربه بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have a good time [at/in/on]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... خوش گذشت؟",
+      "use": "have a good time برای تجربهٔ خوش؛ did برای سؤال گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you have a good time at the party?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمانی بهت خوش گذشت؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I had a very good time last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب خیلی خوش گذشت."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you have any problems with your flight?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با پرواز مشکلی داشتی؟"
+        }
+      ],
+      "swap": "had a ball / had a whale of a time محاوره‌ای.",
+      "mistake": {
+        "wrong": "Did you had a good time?",
+        "right": "Did you have a good time?",
+        "note": "did + have پایه."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ صحبت و موضوعش بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[talk]",
+          "tone": "variable"
+        },
+        {
+          "text": " to [someone] about [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با کسی دربارهٔ چیزی حرف زدن.",
+      "use": "talk to/with + شخص؛ talk about + موضوع.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who is he talking to?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با چه کسی حرف می‌زند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is he talking about?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ چه چیزی حرف می‌زند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "He spoke with you about the journey.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دربارهٔ سفر با تو صحبت کرد."
+        }
+      ],
+      "swap": "talk to a person؛ talk about a topic.",
+      "mistake": {
+        "wrong": "Who is he talking?",
+        "right": "Who is he talking to?",
+        "note": "حرف اضافهٔ to را حفظ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مشکل را دقیق‌تر توصیف کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "What kind of problems did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه نوع مشکلی داشت؟",
+      "use": "What kind of + اسم؛ did + فاعل + have پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What kind of problems did you have?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع مشکلی داشتی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you have any serious problems with your documents?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با مدارکت مشکل جدی داشتی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "We didn’t have any serious problems.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مشکل جدی نداشتیم."
+        }
+      ],
+      "swap": "any در سؤال و منفی.",
+      "mistake": {
+        "wrong": "What kind problems did you have?",
+        "right": "What kind of problems did you have?",
+        "note": "ساخت ثابت what kind of است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پاسخ کوتاه و اطمینان را بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Yes, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I did]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / No, [I didn’t].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بله / نه، ...",
+      "use": "پاسخ کوتاه با did؛ برای اطمینان یا امید از I hope so/God willing استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Yes, I did.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بله."
+        },
+        {
+          "parts": [
+            {
+              "text": "No, I didn’t.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope so.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم."
+        }
+      ],
+      "swap": "God willing = ان‌شاءالله.",
+      "mistake": {
+        "wrong": "Yes, I had.",
+        "right": "Yes, I did.",
+        "note": "به سؤال did با did پاسخ بده."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های گذشته",
+      "subtitle": "شکل پایه و گذشته را با جمله یاد بگیر.",
+      "cards": [
+        {
+          "en": "see → saw",
+          "fa": "دیدن",
+          "tile": 6
+        },
+        {
+          "en": "eat → ate",
+          "fa": "خوردن",
+          "tile": 7
+        },
+        {
+          "en": "speak → spoke",
+          "fa": "صحبت کردن",
+          "tile": 8
+        },
+        {
+          "en": "have → had",
+          "fa": "داشتن",
+          "tile": 9
+        },
+        {
+          "en": "come → came",
+          "fa": "آمدن",
+          "tile": 10
+        },
+        {
+          "en": "go → went",
+          "fa": "رفتن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سفر و تجربه",
+      "subtitle": "عبارت‌های مربوط به سفر و اوقات خوب.",
+      "cards": [
+        {
+          "en": "journey",
+          "fa": "سفر",
+          "tile": 12
+        },
+        {
+          "en": "flight",
+          "fa": "پرواز",
+          "tile": 13
+        },
+        {
+          "en": "have a good time",
+          "fa": "خوش گذشتن",
+          "tile": 14
+        },
+        {
+          "en": "have a ball",
+          "fa": "خیلی خوش گذشتن",
+          "tile": 15
+        },
+        {
+          "en": "serious problem",
+          "fa": "مشکل جدی",
+          "tile": 16
+        },
+        {
+          "en": "comfortable",
+          "fa": "راحت",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سؤال دربارهٔ مشکل",
+      "subtitle": "مکان و موضوع مشکل را عوض کن.",
+      "cards": [
+        {
+          "en": "problems on the journey",
+          "fa": "مشکلات سفر",
+          "tile": 12
+        },
+        {
+          "en": "problems with the flight",
+          "fa": "مشکلات پرواز",
+          "tile": 13
+        },
+        {
+          "en": "problems with food",
+          "fa": "مشکلات غذا",
+          "tile": 18
+        },
+        {
+          "en": "problems with documents",
+          "fa": "مشکلات مدارک",
+          "tile": 19
+        },
+        {
+          "en": "problems with employment",
+          "fa": "مشکلات استخدام",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · حال",
+      "subtitle": "حال و گذشته با شکل فعل متفاوت می‌آیند.",
+      "comparisons": [
+        {
+          "title": "حال",
+          "left": {
+            "en": "I have got some problems.",
+            "fa": "مشکل دارم.",
+            "tile": 16
+          },
+          "right": {
+            "en": "Has your mother got any problems?",
+            "fa": "مادرت مشکلی دارد؟",
+            "tile": 16
+          },
+          "rule": "have/has got برای حال."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · گذشته",
+      "subtitle": "حال و گذشته با شکل فعل متفاوت می‌آیند.",
+      "comparisons": [
+        {
+          "title": "گذشته",
+          "left": {
+            "en": "I had some problems.",
+            "fa": "مشکل داشتم.",
+            "tile": 16
+          },
+          "right": {
+            "en": "Did your mother have any problems?",
+            "fa": "مادرت مشکلی داشت؟",
+            "tile": 16
+          },
+          "rule": "had در خبری؛ did + have در سؤال."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · تجربه",
+      "subtitle": "حال و گذشته با شکل فعل متفاوت می‌آیند.",
+      "comparisons": [
+        {
+          "title": "تجربه",
+          "left": {
+            "en": "Did you have a good time?",
+            "fa": "خوش گذشت؟",
+            "tile": 14
+          },
+          "right": {
+            "en": "I had a ball.",
+            "fa": "خیلی خوش گذشت.",
+            "tile": 15
+          },
+          "rule": "have a good time؛ had در گذشته."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفر و مشکلات",
+      "subtitle": "تجربهٔ سفر را با پرسش و پاسخ مرور کن.",
+      "cards": [
+        {
+          "en": "Did you have any problems on the journey?",
+          "fa": "در سفر مشکلی داشتی؟",
+          "tile": 12
+        },
+        {
+          "en": "I didn’t have any serious problems.",
+          "fa": "مشکل جدی نداشتم.",
+          "tile": 16
+        },
+        {
+          "en": "Was your hotel comfortable?",
+          "fa": "هتلت راحت بود؟",
+          "tile": 17
+        },
+        {
+          "en": "Did you have a good time on the trip?",
+          "fa": "در سفر خوش گذشت؟",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو با گزارشگر",
+      "subtitle": "موضوع و مخاطب صحبت را با حرف اضافه مشخص کن.",
+      "cards": [
+        {
+          "en": "He is talking to a reporter.",
+          "fa": "با یک گزارشگر حرف می‌زند.",
+          "tile": 8
+        },
+        {
+          "en": "What is he talking about?",
+          "fa": "دربارهٔ چه حرف می‌زند؟",
+          "tile": 8
+        },
+        {
+          "en": "He is talking about his journey.",
+          "fa": "دربارهٔ سفرش حرف می‌زند.",
+          "tile": 12
+        },
+        {
+          "en": "Who is he talking to?",
+          "fa": "با چه کسی حرف می‌زند؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشتهٔ ساده",
+      "formulas": [
+        [
+          {
+            "text": "Did ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " had / didn’t have [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What kind of ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " did [subject] have?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[talk]",
+            "tone": "variable"
+          },
+          {
+            "text": " to [someone] about [something].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "did",
+        "had",
+        "saw",
+        "ate",
+        "spoke",
+        "good time"
+      ],
+      "exercises": [
+        {
+          "prompt": "Did you ___ my father?",
+          "answer": "see",
+          "fa": "پدرم را دیدی؟"
+        },
+        {
+          "prompt": "I ___ some problems.",
+          "answer": "had",
+          "fa": "چند مشکل داشتم."
+        },
+        {
+          "prompt": "Did she ___ dinner?",
+          "answer": "eat",
+          "fa": "او شام خورد؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "با پرواز مشکلی داشتی؟",
+          "answer": "Did you have any problems with your flight?"
+        },
+        {
+          "fa": "دیشب خیلی خوش گذشت.",
+          "answer": "I had a very good time last night."
+        },
+        {
+          "fa": "چه نوع مشکلی داشتی؟",
+          "answer": "What kind of problems did you have?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "او دربارهٔ سفرش با گزارشگر صحبت می‌کند.",
+          "answer": "He is talking to a reporter about his journey."
+        },
+        {
+          "fa": "پدرم را دیشب دیدی؟",
+          "answer": "Did you see my father last night?"
+        },
+        {
+          "fa": "مشکل جدی نداشتم.",
+          "answer": "I didn’t have any serious problems."
+        }
+      ]
+    }
+  ]
+}
