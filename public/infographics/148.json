@@ -1,0 +1,786 @@
+{
+  "lessonId": 148,
+  "title": "آینده و سپردن کار · will be -ing / get something done",
+  "atlas": {
+    "path": "/infographics/148-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کار در جریان آینده: will be + -ing",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I will be ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[watching the match]",
+          "tone": "variable"
+        },
+        {
+          "text": " at ten.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ساعت ده مشغول تماشای مسابقه خواهم بود.",
+      "use": "will be + فعل ing برای کاری که در زمان مشخص آینده در جریان است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll be watching the match at ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ساعت ده مشغول دیدن مسابقه خواهم بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll be teaching from two to four.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دو تا چهار مشغول درس‌دادن خواهم بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll be staying at the office tomorrow.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فردا در اداره خواهم ماند."
+        }
+      ],
+      "swap": "subject + will be + verb-ing.",
+      "mistake": {
+        "wrong": "I will watching TV at ten.",
+        "right": "I will be watching TV at ten.",
+        "note": "پس از will بیاید be + -ing."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خواهش مؤدبانه: Do you mind if…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you mind if I ask you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[not to call then]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد بخواهم آن موقع زنگ نزنی؟",
+      "use": "Do you mind if + حال ساده؛ برای درخواست منفی از ask someone not to استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask you not to call then?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد بخواهم آن موقع زنگ نزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I ask you not to call at ten?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم بخواهم ساعت ده زنگ نزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Please don’t call between ten and eleven.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً بین ده و یازده زنگ نزن."
+        }
+      ],
+      "swap": "ask + person + not to + verb.",
+      "mistake": {
+        "wrong": "I ask you to not call then?",
+        "right": "Could I ask you not to call then?",
+        "note": "درخواست مؤدبانه را با Could I ask… شروع کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "واداشتن یا ترتیب‌دادن: get someone to do",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Why don’t you get your sister to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا از خواهرت نمی‌خواهی انجامش بدهد؟",
+      "use": "get + شخص + to + فعل یعنی راضی‌کردن/واداشتن یا ترتیب‌دادن کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Get your sister to do it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از خواهرت بخواه انجامش بدهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll get him to fix the car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از او می‌خواهم ماشین را تعمیر کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "She got me to record the class.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او از من خواست کلاس را ضبط کنم."
+        }
+      ],
+      "swap": "get + person + to + base verb.",
+      "mistake": {
+        "wrong": "Get your sister do it.",
+        "right": "Get your sister to do it.",
+        "note": "بعد از شخص با get، to + فعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ترتیب‌دادن خدمت: get something done",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I’ll get the car ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[repaired]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ترتیب می‌دهم ماشین تعمیر شود.",
+      "use": "get + مفعول + قسمت سوم فعل برای کاری که دیگری انجام می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll get the car repaired.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ترتیب می‌دهم ماشین تعمیر شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "We got the pictures developed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "عکس‌ها را چاپ کردیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Get the lock changed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ترتیب بده قفل عوض شود."
+        }
+      ],
+      "swap": "get + thing + past participle.",
+      "mistake": {
+        "wrong": "I’ll get repair the car.",
+        "right": "I’ll get the car repaired.",
+        "note": "بعد از مفعول، قسمت سوم فعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "have someone do something",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’ll have the mechanic ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[fix the car]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از مکانیک می‌خواهم ماشین را تعمیر کند.",
+      "use": "have + شخص + فعل پایه برای سپردن کار؛ برخلاف get، بدون to.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll have the mechanic fix the car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از مکانیک می‌خواهم ماشین را تعمیر کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have someone take a picture.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از کسی بخواه عکس بگیرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She had me record the class.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از من خواست کلاس را ضبط کنم."
+        }
+      ],
+      "swap": "have + person + base verb.",
+      "mistake": {
+        "wrong": "I had him to fix it.",
+        "right": "I had him fix it.",
+        "note": "پس از have + شخص، فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "Give someone something",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Give ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the camera]",
+          "tone": "variable"
+        },
+        {
+          "text": " to my brother.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوربین را به برادرم بده.",
+      "use": "give + چیز + to + شخص؛ یا give + شخص + چیز.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Give the camera to my brother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوربین را به برادرم بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Give my brother the camera.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوربین را به برادرم بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Give it to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن را به من بده."
+        }
+      ],
+      "swap": "give + person + thing / give + thing + to + person.",
+      "mistake": {
+        "wrong": "Give to me it.",
+        "right": "Give it to me.",
+        "note": "اگر ضمیر باشد، give it to me ترتیب طبیعی است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "عکس و تعمیر",
+      "subtitle": "کارهایی که می‌توانی به دیگری بسپاری.",
+      "cards": [
+        {
+          "en": "get pictures developed",
+          "fa": "ترتیب چاپ عکس دادن",
+          "tile": 6
+        },
+        {
+          "en": "get the lock changed",
+          "fa": "ترتیب تعویض قفل دادن",
+          "tile": 7
+        },
+        {
+          "en": "get the car fixed",
+          "fa": "ترتیب تعمیر ماشین دادن",
+          "tile": 8
+        },
+        {
+          "en": "take a picture",
+          "fa": "عکس گرفتن",
+          "tile": 9
+        },
+        {
+          "en": "bird’s-eye view",
+          "fa": "منظرهٔ چشم‌نواز",
+          "tile": 10
+        },
+        {
+          "en": "record a class",
+          "fa": "کلاس را ضبط کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های سپردن کار",
+      "subtitle": "ساختار get و have را با این فعل‌ها تمرین کن.",
+      "cards": [
+        {
+          "en": "get someone to iron",
+          "fa": "از کسی بخواهی اتو کند",
+          "tile": 12
+        },
+        {
+          "en": "have someone fix it",
+          "fa": "از کسی بخواهی تعمیر کند",
+          "tile": 13
+        },
+        {
+          "en": "get someone to help",
+          "fa": "از کسی بخواهی کمک کند",
+          "tile": 14
+        },
+        {
+          "en": "have someone record",
+          "fa": "از کسی بخواهی ضبط کند",
+          "tile": 15
+        },
+        {
+          "en": "get something done",
+          "fa": "کاری را انجام‌شده تحویل بگیری",
+          "tile": 16
+        },
+        {
+          "en": "give someone a key",
+          "fa": "به کسی کلید دادن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان آینده",
+      "subtitle": "برنامه و زمان‌های دقیق را بیان کن.",
+      "cards": [
+        {
+          "en": "between ten and eleven",
+          "fa": "بین ده و یازده",
+          "tile": 18
+        },
+        {
+          "en": "from two to four",
+          "fa": "از دو تا چهار",
+          "tile": 19
+        },
+        {
+          "en": "tomorrow at seven",
+          "fa": "فردا ساعت هفت",
+          "tile": 20
+        },
+        {
+          "en": "at the party tonight",
+          "fa": "امشب در مهمانی",
+          "tile": 21
+        },
+        {
+          "en": "during class",
+          "fa": "در طول کلاس",
+          "tile": 22
+        },
+        {
+          "en": "some other time",
+          "fa": "یک وقت دیگر",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کی در دسترسی هستی؟",
+      "subtitle": "برنامه را بگو تا تماس را هماهنگ کنید.",
+      "cards": [
+        {
+          "en": "teaching 2–4",
+          "fa": "درس از ۲ تا ۴",
+          "tile": 0
+        },
+        {
+          "en": "Please don’t call then.",
+          "fa": "آن موقع زنگ نزن.",
+          "tile": 1
+        },
+        {
+          "en": "I’ll be at the office from seven.",
+          "fa": "از هفت اداره‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "I’ll see you at the party.",
+          "fa": "در مهمانی می‌بینمت.",
+          "tile": 21
+        },
+        {
+          "en": "I’m looking forward to it.",
+          "fa": "چشم‌انتظارشم.",
+          "tile": 24
+        },
+        {
+          "en": "Call me after class.",
+          "fa": "بعد از کلاس زنگ بزن.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کار را به کسی بسپار",
+      "subtitle": "سه ساختار را برای یک هدف مقایسه کن.",
+      "cards": [
+        {
+          "en": "get someone to",
+          "fa": "از کسی بخواه",
+          "tile": 2
+        },
+        {
+          "en": "have someone fix",
+          "fa": "از کسی بخواه تعمیر کند",
+          "tile": 4
+        },
+        {
+          "en": "Get it fixed.",
+          "fa": "ترتیب تعمیرش را بده.",
+          "tile": 3
+        },
+        {
+          "en": "Have it repaired.",
+          "fa": "ترتیب تعمیرش را بده.",
+          "tile": 26
+        },
+        {
+          "en": "Ask the mechanic.",
+          "fa": "از مکانیک بخواه.",
+          "tile": 27
+        },
+        {
+          "en": "Give him the key.",
+          "fa": "کلید را به او بده.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "get someone to یا have someone do؟",
+      "subtitle": "هر دو کار را به شخص می‌سپارند؛ get با to و have با فعل پایه می‌آید.",
+      "comparisons": [
+        {
+          "title": "get + person + to",
+          "left": {
+            "en": "Get your sister to do it.",
+            "fa": "از خواهرت بخواه انجامش بدهد.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I got him to fix it.",
+            "fa": "از او خواستم تعمیرش کند.",
+            "tile": 2
+          },
+          "rule": "get + person + to + verb."
+        },
+        {
+          "title": "have + person + verb",
+          "left": {
+            "en": "Have your sister do it.",
+            "fa": "از خواهرت بخواه انجامش بدهد.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I had him fix it.",
+            "fa": "از او خواستم تعمیرش کند.",
+            "tile": 4
+          },
+          "rule": "have + person + base verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "get something done یا do it yourself؟",
+      "subtitle": "get something done می‌گوید خدمت را از دیگری ترتیب می‌دهی.",
+      "comparisons": [
+        {
+          "title": "خدمت از دیگری",
+          "left": {
+            "en": "I got my hair cut.",
+            "fa": "موهایم را کوتاه کردم (به آرایشگر).",
+            "tile": 28
+          },
+          "right": {
+            "en": "We got the photos developed.",
+            "fa": "عکس‌ها را چاپ کردیم.",
+            "tile": 6
+          },
+          "rule": "get + thing + past participle."
+        },
+        {
+          "title": "خودت انجام می‌دهی",
+          "left": {
+            "en": "I cut my own hair.",
+            "fa": "خودم موهایم را کوتاه کردم.",
+            "tile": 29
+          },
+          "right": {
+            "en": "I developed the photos.",
+            "fa": "خودم عکس‌ها را چاپ کردم.",
+            "tile": 30
+          },
+          "rule": "فاعل + فعل معلوم."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تماس بعد از مسابقه",
+      "subtitle": "دوستان زمان تماس را با برنامهٔ تماشای فوتبال هماهنگ می‌کنند.",
+      "cards": [
+        {
+          "en": "There’s a match from ten to eleven.",
+          "fa": "از ده تا یازده مسابقه هست.",
+          "tile": 18
+        },
+        {
+          "en": "I’ll be watching TV then.",
+          "fa": "آن موقع تلویزیون می‌بینم.",
+          "tile": 0
+        },
+        {
+          "en": "Do you mind if I call after eleven?",
+          "fa": "اشکالی دارد بعد از یازده زنگ بزنم؟",
+          "tile": 1
+        },
+        {
+          "en": "That’s fine. I’ll be home.",
+          "fa": "اشکالی ندارد. خانه‌ام.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ماشین روشن نمی‌شود",
+      "subtitle": "دوستان دربارهٔ تعمیر و راه‌حل صحبت می‌کنند.",
+      "cards": [
+        {
+          "en": "The car won’t start.",
+          "fa": "ماشین روشن نمی‌شود.",
+          "tile": 32
+        },
+        {
+          "en": "I can get someone to help.",
+          "fa": "می‌توانم از کسی بخواهم کمک کند.",
+          "tile": 2
+        },
+        {
+          "en": "Could you have the mechanic fix it?",
+          "fa": "می‌توانی از مکانیک بخواهی تعمیرش کند؟",
+          "tile": 4
+        },
+        {
+          "en": "Sure. I’ll get the car repaired today.",
+          "fa": "حتماً. امروز ماشین را تعمیر می‌کنم.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · آینده و سپردن کار",
+      "formulas": [
+        [
+          {
+            "text": "I’ll be ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[watching the match]",
+            "tone": "variable"
+          },
+          {
+            "text": " at ten.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Get someone to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[fix it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ll have the mechanic ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[fix the car]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Get the pictures ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[developed]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "will be -ing",
+        "get someone to",
+        "have someone do",
+        "get something done",
+        "give it to me",
+        "between"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’ll be ___ from two to four.",
+          "answer": "teaching",
+          "fa": "از دو تا چهار درس می‌دهم."
+        },
+        {
+          "prompt": "Get someone ___ fix it.",
+          "answer": "to",
+          "fa": "از کسی بخواه تعمیرش کند."
+        },
+        {
+          "prompt": "Get the car ___.",
+          "answer": "repaired",
+          "fa": "ترتیب تعمیر ماشین را بده."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ساعت ده مشغول تماشای مسابقه خواهم بود.",
+          "answer": "I’ll be watching the match at ten."
+        },
+        {
+          "fa": "از خواهرت بخواه انجامش بدهد.",
+          "answer": "Get your sister to do it."
+        },
+        {
+          "fa": "ترتیب می‌دهم ماشین تعمیر شود.",
+          "answer": "I’ll get the car repaired."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانم از تو بخواهم آن موقع زنگ نزنی؟",
+          "answer": "Could I ask you not to call then?"
+        },
+        {
+          "fa": "از مکانیک می‌خواهم ماشین را تعمیر کند.",
+          "answer": "I’ll have the mechanic fix the car."
+        },
+        {
+          "fa": "دوربین را به برادرم بده.",
+          "answer": "Give the camera to my brother."
+        }
+      ]
+    }
+  ]
+}

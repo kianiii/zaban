@@ -151,3 +151,4 @@
 | ۱۴۵ | دعوت و تضاد · interested in / although / though | [پیش‌نمایش](previews/overview-145.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-145.png) |
 | ۱۴۶ | راهکار و محدودیت · the best thing to do / let alone | [پیش‌نمایش](previews/overview-146.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-146.png) |
 | ۱۴۷ | دعوت و قرار · look forward to / bring forward | [پیش‌نمایش](previews/overview-147.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-147.png) |
+| ۱۴۸ | آینده و سپردن کار · will be -ing / get something done | [پیش‌نمایش](previews/overview-148.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-148.png) |
