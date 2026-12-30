@@ -14,6 +14,7 @@ export function VisualStudy({ lessonId }: { lessonId: number }) {
   const section = useRef<HTMLElement>(null);
 
   useEffect(() => {
+    if (location.hash === "#visual-study-" + lessonId) section.current?.scrollIntoView();
     let active = true;
     const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
     fetch(`${base}/infographics/${lessonId}.json`)

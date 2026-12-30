@@ -6,6 +6,7 @@ import { TokenBox } from "@/components/TokenBox";
 import { isPages } from "@/lib/progress-store";
 import { monthlyScore, weeklyScore } from "@/lib/period";
 import { useProgress } from "@/lib/useProgress";
+import releases from "@/data/visual-study-releases.json";
 import Link from "next/link";
 
 function Ring({ value, label }: { value: number; label: string }) {
@@ -53,6 +54,19 @@ export default function DashboardPage() {
           {loading ? "در حال خواندن دیتابیس..." : "از گوشی یا کامپیوتر تیک بزن؛ پیشرفت ذخیره می‌شود."}
         </p>
       </header>
+
+      <section className="card p-4 my-4" aria-label="اینفوگرافیک‌ها">
+        <h2 className="font-black text-lg text-[var(--teal)]">مرور تصویری درس‌ها</h2>
+        <p className="subtitle">پوستر افقی و صفحات آموزشی موبایل</p>
+        <div className="flex flex-wrap gap-2 mt-3">
+          {releases.slice(-5).reverse().map(id => (
+            <Link key={id} href={`/lessons/${id}/#visual-study-${id}`} className="visual-study-button">
+              ویس {id.toLocaleString("fa-IR")}
+            </Link>
+          ))}
+          <Link className="visual-study-button" href="/lessons/">همهٔ درس‌ها</Link>
+        </div>
+      </section>
 
       {error ? <p role="alert" className="subtitle">{error} <button onClick={reload}>تلاش مجدد</button></p> : null}
       <div className="grid gap-3">
