@@ -1,0 +1,773 @@
+{
+  "lessonId": 104,
+  "title": "راه‌حل و همدردی · bring it up و heart idioms",
+  "atlas": {
+    "path": "/infographics/104-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای پیشنهاد از Why don’t you استفاده کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Why don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[talk to him about it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا درباره‌اش با او صحبت نمی‌کنی؟",
+      "use": "Why don’t you + فعل ساده برای پیشنهاد راه‌حل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why don’t you mention it to him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا به او تذکر نمی‌دهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you consult a lawyer?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا با وکیل مشورت نمی‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you bring it up at the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا در جلسه مطرحش نمی‌کنی؟"
+        }
+      ],
+      "swap": "Why don’t you + base verb?",
+      "mistake": {
+        "wrong": "Why don’t you to consult him?",
+        "right": "Why don’t you consult him?",
+        "note": "پس از don’t از فعل ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو قصد داری در اولین فرصت کاری بکنی",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going to do it]",
+          "tone": "variable"
+        },
+        {
+          "text": " at the first opportunity.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم در اولین فرصت انجامش بدهم.",
+      "use": "be going to برای قصد یا برنامهٔ آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m going to talk to her soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم به‌زودی با او صحبت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll do it at the first opportunity.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در اولین فرصت انجامش می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I suppose I should do it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گمان می‌کنم بهتر است انجامش بدهم."
+        }
+      ],
+      "swap": "be going to + base verb; at the first opportunity.",
+      "mistake": {
+        "wrong": "I am gonna to do it.",
+        "right": "I’m going to do it.",
+        "note": "پس از going to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از دخالت یا مطرح‌کردن موضوع حرف بزن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "She is always ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[interfering with]",
+          "tone": "variable"
+        },
+        {
+          "text": " my work.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همیشه در کارم دخالت می‌کند.",
+      "use": "interfere with یعنی دخالت‌کردن در؛ bring something up یعنی مطرح‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is interfering with my work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در کارم دخالت می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Bring it up at the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در جلسه مطرحش کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you spoken with her about it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "درباره‌اش با او حرف زده‌ای؟"
+        }
+      ],
+      "swap": "interfere with + noun; bring up + topic.",
+      "mistake": {
+        "wrong": "She is interfering my work.",
+        "right": "She is interfering with my work.",
+        "note": "پس از interfere حرف اضافهٔ with بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو از شکایت یا انتقاد خوشت نمی‌آید",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I don’t like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[complaining]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از شکایت‌کردن خوشم نمی‌آید.",
+      "use": "بعد از like در اینجا فعل ing برای فعالیت کلی می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t like complaining.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از شکایت‌کردن خوشم نمی‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t like criticizing people.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از انتقادکردن از مردم خوشم نمی‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t like nagging.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از نق‌زدن خوشم نمی‌آید."
+        }
+      ],
+      "swap": "don’t like + verb-ing.",
+      "mistake": {
+        "wrong": "I don’t like complain.",
+        "right": "I don’t like complaining.",
+        "note": "برای فعالیت کلی، فعل را ing کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "همدردی کن یا بگو دلت نمی‌آید",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "My heart ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[goes out to]",
+          "tone": "variable"
+        },
+        {
+          "text": " her.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دلم برایش می‌سوزد.",
+      "use": "my heart goes out to someone برای همدردی؛ can’t find it in my heart یعنی دلم نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My heart goes out to her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلم برایش می‌سوزد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t find it in my heart to fire her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلم نمی‌آید اخراجش کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you find it in your heart to forgive him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلت می‌آید او را ببخشی؟"
+        }
+      ],
+      "swap": "heart goes out to = همدردی؛ can’t find it in my heart = دلم نمی‌آید.",
+      "mistake": {
+        "wrong": "My heart goes to her.",
+        "right": "My heart goes out to her.",
+        "note": "عبارت ثابت goes out to است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای کاری که رو نمی‌شود cheek به کار ببر",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I haven’t got the ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cheek]",
+          "tone": "variable"
+        },
+        {
+          "text": " to call her.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "رویم نمی‌شود به او زنگ بزنم.",
+      "use": "have the cheek to یعنی جسارت یا پررویی انجام کاری را داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got the cheek to call her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رویم نمی‌شود به او زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got the cheek to ask him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رویت می‌شود از او بپرسی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "He had the cheek to complain.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رویش شد شکایت کند."
+        }
+      ],
+      "swap": "have the cheek to + base verb.",
+      "mistake": {
+        "wrong": "I haven’t got cheek calling her.",
+        "right": "I haven’t got the cheek to call her.",
+        "note": "the cheek to + فعل ساده."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "راه‌حل‌های کاری",
+      "subtitle": "موضوع را مستقیم و محترمانه پیگیری کن.",
+      "cards": [
+        {
+          "en": "mention it",
+          "fa": "به آن اشاره‌کردن",
+          "tile": 21
+        },
+        {
+          "en": "bring it up",
+          "fa": "مطرح‌کردنش",
+          "tile": 21
+        },
+        {
+          "en": "consult a lawyer",
+          "fa": "با وکیل مشورت‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "hire a lawyer",
+          "fa": "وکیل استخدام‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "fire an employee",
+          "fa": "کارمندی را اخراج‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "at the meeting",
+          "fa": "در جلسه",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دلخوری در محیط کار",
+      "subtitle": "رفتار مشکل‌ساز و واکنش خود را نام ببر.",
+      "cards": [
+        {
+          "en": "be annoyed with",
+          "fa": "از کسی دلخوربودن",
+          "tile": 3
+        },
+        {
+          "en": "interfere with work",
+          "fa": "در کار دخالت‌کردن",
+          "tile": 12
+        },
+        {
+          "en": "complain",
+          "fa": "شکایت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "criticize",
+          "fa": "انتقادکردن",
+          "tile": 26
+        },
+        {
+          "en": "nag",
+          "fa": "نق‌زدن",
+          "tile": 16
+        },
+        {
+          "en": "speak in private",
+          "fa": "در خفا حرف‌زدن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "همدلی و جسارت",
+      "subtitle": "اصطلاح‌ها را برای واکنش انسانی یاد بگیر.",
+      "cards": [
+        {
+          "en": "my heart goes out",
+          "fa": "دلم برایش می‌سوزد",
+          "tile": 4
+        },
+        {
+          "en": "can’t find it in my heart",
+          "fa": "دلم نمی‌آید",
+          "tile": 4
+        },
+        {
+          "en": "the cheek to call",
+          "fa": "رویش برای تماس",
+          "tile": 5
+        },
+        {
+          "en": "have the cheek to ask",
+          "fa": "رویش برای پرسیدن",
+          "tile": 5
+        },
+        {
+          "en": "suppose I should",
+          "fa": "گمانم بهتر است",
+          "tile": 33
+        },
+        {
+          "en": "at the first opportunity",
+          "fa": "در اولین فرصت",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهاد پیگیری",
+      "subtitle": "از پیشنهاد ساده تا مطرح‌کردن موضوع.",
+      "cards": [
+        {
+          "en": "Why don’t you mention it?",
+          "fa": "چرا به آن اشاره نمی‌کنی؟",
+          "tile": 21
+        },
+        {
+          "en": "Why don’t you consult him?",
+          "fa": "چرا با او مشورت نمی‌کنی؟",
+          "tile": 14
+        },
+        {
+          "en": "bring it up at the meeting",
+          "fa": "در جلسه مطرحش کن",
+          "tile": 9
+        },
+        {
+          "en": "speak with her about it",
+          "fa": "درباره‌اش حرف بزن",
+          "tile": 2
+        },
+        {
+          "en": "I suppose I should.",
+          "fa": "گمانم باید.",
+          "tile": 33
+        },
+        {
+          "en": "at the first opportunity",
+          "fa": "در اولین فرصت",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "complain، criticize، nag",
+      "subtitle": "هر فعل، نوعی رفتار ناخوشایند را توصیف می‌کند.",
+      "cards": [
+        {
+          "en": "I don’t like complaining.",
+          "fa": "از شکایت خوشم نمی‌آید.",
+          "tile": 26
+        },
+        {
+          "en": "criticizing people",
+          "fa": "از مردم انتقادکردن",
+          "tile": 26
+        },
+        {
+          "en": "nagging all day",
+          "fa": "تمام روز نق‌زدن",
+          "tile": 16
+        },
+        {
+          "en": "interfering with my work",
+          "fa": "در کارم دخالت‌کردن",
+          "tile": 12
+        },
+        {
+          "en": "make a complaint",
+          "fa": "شکایت ثبت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "talk in private",
+          "fa": "در خفا حرف‌زدن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از دل‌سوزی تا روآمدن",
+      "subtitle": "همدردی و جسارت را در عبارت کامل بیان کن.",
+      "cards": [
+        {
+          "en": "My heart goes out to her.",
+          "fa": "دلم برایش می‌سوزد.",
+          "tile": 4
+        },
+        {
+          "en": "I can’t find it in my heart.",
+          "fa": "دلم نمی‌آید.",
+          "tile": 4
+        },
+        {
+          "en": "the cheek to call her",
+          "fa": "رویم برای تماس با او",
+          "tile": 5
+        },
+        {
+          "en": "the cheek to ask him",
+          "fa": "رویم برای پرسیدن",
+          "tile": 5
+        },
+        {
+          "en": "fire her",
+          "fa": "اخراجش‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "forgive him",
+          "fa": "بخشیدنش",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کدام عبارت؟",
+      "subtitle": "حمایت، اکراه یا جسارت را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "همدردی و اکراه",
+          "left": {
+            "en": "My heart goes out to her.",
+            "fa": "دلم برایش می‌سوزد.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I can’t find it in my heart to fire her.",
+            "fa": "دلم نمی‌آید اخراجش کنم.",
+            "tile": 14
+          },
+          "rule": "goes out to = همدردی؛ can’t find it = اکراه"
+        },
+        {
+          "title": "جسارت",
+          "left": {
+            "en": "I haven’t got the cheek to call.",
+            "fa": "رویم نمی‌شود زنگ بزنم.",
+            "tile": 5
+          },
+          "right": {
+            "en": "He had the cheek to complain.",
+            "fa": "رویش شد شکایت کند.",
+            "tile": 26
+          },
+          "rule": "have the cheek to = جسارت داشتن"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "با همکار صحبت کن",
+      "subtitle": "از مشکل ناراحتی اما از شکایت‌کردن خوشت نمی‌آید.",
+      "cards": [
+        {
+          "en": "I’m annoyed with my secretary.",
+          "fa": "از دست منشی‌ام دلخورم.",
+          "tile": 3
+        },
+        {
+          "en": "She is always interfering with my work.",
+          "fa": "همیشه در کارم دخالت می‌کند.",
+          "tile": 12
+        },
+        {
+          "en": "Why don’t you bring it up with her?",
+          "fa": "چرا موضوع را با او مطرح نمی‌کنی؟",
+          "tile": 21
+        },
+        {
+          "en": "I suppose I should, but I don’t like complaining.",
+          "fa": "گمانم باید، اما از شکایت خوشم نمی‌آید.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دلت نمی‌آید اخراجش کنی",
+      "subtitle": "تازه‌استخدام‌شدهٔ کارمند را با همدردی می‌بینی.",
+      "cards": [
+        {
+          "en": "She has just been hired.",
+          "fa": "او تازه استخدام شده.",
+          "tile": 14
+        },
+        {
+          "en": "My heart goes out to her.",
+          "fa": "دلم برایش می‌سوزد.",
+          "tile": 4
+        },
+        {
+          "en": "I can’t find it in my heart to fire her.",
+          "fa": "دلم نمی‌آید اخراجش کنم.",
+          "tile": 14
+        },
+        {
+          "en": "I’ll talk to her in private.",
+          "fa": "در خفا با او حرف می‌زنم.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پیشنهاد و همدردی",
+      "formulas": [
+        [
+          {
+            "text": "Why don’t you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[bring it up]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "She is always ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[interfering with]",
+            "tone": "variable"
+          },
+          {
+            "text": " my work.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I can’t find it in my heart ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to fire her]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "complain",
+        "criticize",
+        "nag",
+        "the cheek",
+        "heart goes out"
+      ],
+      "exercises": [
+        {
+          "prompt": "Why don’t you ___ it up?",
+          "answer": "bring",
+          "fa": "چرا موضوع را مطرح نمی‌کنی؟"
+        },
+        {
+          "prompt": "She is interfering ___ my work.",
+          "answer": "with",
+          "fa": "او در کارم دخالت می‌کند."
+        },
+        {
+          "prompt": "I don’t like ___. (complain)",
+          "answer": "complaining",
+          "fa": "از شکایت‌کردن خوشم نمی‌آید."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چرا موضوع را در جلسه مطرح نمی‌کنی؟",
+          "answer": "Why don’t you bring it up at the meeting?"
+        },
+        {
+          "fa": "از انتقادکردن خوشم نمی‌آید.",
+          "answer": "I don’t like criticizing."
+        },
+        {
+          "fa": "دلم برایش می‌سوزد.",
+          "answer": "My heart goes out to her."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "او همیشه در کارم دخالت می‌کند.",
+          "answer": "She is always interfering with my work."
+        },
+        {
+          "fa": "دلم نمی‌آید او را اخراج کنم.",
+          "answer": "I can’t find it in my heart to fire her."
+        },
+        {
+          "fa": "رویم نمی‌شود به او زنگ بزنم.",
+          "answer": "I haven’t got the cheek to call her."
+        }
+      ]
+    }
+  ]
+}
