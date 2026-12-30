@@ -1,0 +1,746 @@
+{
+  "lessonId": 44,
+  "title": "حال ساده · کار و بسامد",
+  "atlas": {
+    "path": "/infographics/44-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ کار و شرکت سؤال کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Where / What company do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " work?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / برای چه شرکتی کار می‌کند؟",
+      "use": "حال ساده برای شغل ثابت؛ work for + شرکت، work in + بخش.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where do you work?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What company does your father work for?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت برای چه شرکتی کار می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Which department do you work in?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در کدام بخش کار می‌کنی؟"
+        }
+      ],
+      "swap": "work for company؛ work in department.",
+      "mistake": {
+        "wrong": "Where does he works?",
+        "right": "Where does he work?",
+        "note": "پس از does، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از ساعت و عادت روزانه بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "What time do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... معمولاً چه ساعتی ...؟",
+      "use": "حال ساده با every day/usually برای زمان معمول و عادت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What time do you usually arrive home from work?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "معمولاً چه ساعتی از کار به خانه می‌رسی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When does your husband have dinner every night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسرت هر شب کی شام می‌خورد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why do you arrive home so late every night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا هر شب این‌قدر دیر می‌رسی؟"
+        }
+      ],
+      "swap": "usually/every night برای عادت.",
+      "mistake": {
+        "wrong": "What time does you arrive?",
+        "right": "What time do you arrive?",
+        "note": "do با you می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش چند وقت یک‌بار بساز",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How often do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر چند وقت یک‌بار ...؟",
+      "use": "How often دربارهٔ بسامد؛ do/does را با فاعل هماهنگ کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How often do you go out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر چند وقت یک‌بار بیرون می‌روی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How often does your brother call you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت هر چند وقت یک‌بار به تو زنگ می‌زند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How often do you go on a trip?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر چند وقت یک‌بار سفر می‌روی؟"
+        }
+      ],
+      "swap": "پس از does فعل پایه بیاید.",
+      "mistake": {
+        "wrong": "How often does he goes out?",
+        "right": "How often does he go out?",
+        "note": "does خودش نشانهٔ سوم‌شخص است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قید بسامد را جای درست بگذار",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [always / usually / often / sometimes] [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همیشه / معمولاً / اغلب / گاهی ...",
+      "use": "قید بسامد معمولاً پیش از فعل اصلی و پس از be می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I sometimes go out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گاهی بیرون می‌روم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother often goes on a trip.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم اغلب سفر می‌رود."
+        },
+        {
+          "parts": [
+            {
+              "text": "We always visit each other.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ما همیشه به دیدار هم می‌رویم."
+        }
+      ],
+      "swap": "never منفی است؛ با آن don’t لازم نیست.",
+      "mistake": {
+        "wrong": "I go sometimes out.",
+        "right": "I sometimes go out.",
+        "note": "قید بسامد پیش از فعل اصلی قرار می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بسامد را با تعداد دفعات بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[once / twice / three times]",
+          "tone": "variable"
+        },
+        {
+          "text": " [a day / a week].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "روزی یک‌بار / هفته‌ای سه‌بار.",
+      "use": "تعداد دفعات: once یک‌بار، twice دوبار، سه‌بار به بالا عدد + times.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My brother calls me twice a day.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم روزی دو بار به من زنگ می‌زند."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother visits me once a week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم هفته‌ای یک‌بار به دیدنم می‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father has a shave three times a week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم هفته‌ای سه بار اصلاح می‌کند."
+        }
+      ],
+      "swap": "once a week؛ twice a day؛ three times a week.",
+      "mistake": {
+        "wrong": "two times a day (for common basic form)",
+        "right": "twice a day",
+        "note": "twice صورت رایج two times است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از تجربهٔ هرگز سؤال کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Do / Does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ever [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اصلاً ...؟",
+      "use": "ever در سؤال دربارهٔ تجربه یا وقوع در هر زمانی می‌آید؛ never در پاسخ منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you ever go abroad?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصلاً به خارج می‌روی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your mother ever eat out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت اصلاً بیرون غذا می‌خورد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I never smoke.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "من اصلاً سیگار نمی‌کشم."
+        }
+      ],
+      "swap": "ever در پرسش؛ never در جملهٔ خبری منفی.",
+      "mistake": {
+        "wrong": "I don’t never smoke.",
+        "right": "I never smoke.",
+        "note": "never خودش منفی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کم‌بودن بسامد را بیان کن",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " rarely / seldom [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به‌ندرت ...",
+      "use": "rarely و seldom یعنی به‌ندرت؛ occasionally یعنی هرازگاهی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I rarely go to the theater.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به‌ندرت به تئاتر می‌روم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother seldom smokes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم به‌ندرت سیگار می‌کشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I occasionally see a film.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هرازگاهی فیلم می‌بینم."
+        }
+      ],
+      "swap": "occasionally گاهی؛ rarely/seldom به‌ندرت.",
+      "mistake": {
+        "wrong": "I don’t rarely go.",
+        "right": "I rarely go.",
+        "note": "rarely خودش معنی کم‌اتفاق می‌دهد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "بسامد و زمان",
+      "subtitle": "از همیشه تا هرگز، شدت تکرار را بیان کن.",
+      "cards": [
+        {
+          "en": "always",
+          "fa": "همیشه",
+          "tile": 7
+        },
+        {
+          "en": "usually",
+          "fa": "معمولاً",
+          "tile": 8
+        },
+        {
+          "en": "often",
+          "fa": "اغلب",
+          "tile": 9
+        },
+        {
+          "en": "sometimes",
+          "fa": "گاهی",
+          "tile": 10
+        },
+        {
+          "en": "occasionally",
+          "fa": "هرازگاهی",
+          "tile": 11
+        },
+        {
+          "en": "rarely / seldom",
+          "fa": "به‌ندرت",
+          "tile": 12
+        },
+        {
+          "en": "never",
+          "fa": "هرگز",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و اوقات فراغت",
+      "subtitle": "عبارت‌های روزمرهٔ کار و بعد از شام.",
+      "cards": [
+        {
+          "en": "sales department",
+          "fa": "بخش فروش",
+          "tile": 14
+        },
+        {
+          "en": "accounting department",
+          "fa": "بخش حسابداری",
+          "tile": 15
+        },
+        {
+          "en": "arrive home",
+          "fa": "به خانه رسیدن",
+          "tile": 16
+        },
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 17
+        },
+        {
+          "en": "go on a trip",
+          "fa": "سفر رفتن",
+          "tile": 18
+        },
+        {
+          "en": "free time",
+          "fa": "اوقات فراغت",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "بعد از کار و شام",
+      "subtitle": "از کارهای معمول شبانه بگو.",
+      "cards": [
+        {
+          "en": "arrive home at six",
+          "fa": "ساعت شش به خانه رسیدن",
+          "tile": 16
+        },
+        {
+          "en": "have dinner at seven",
+          "fa": "ساعت هفت شام خوردن",
+          "tile": 20
+        },
+        {
+          "en": "go out sometimes",
+          "fa": "گاهی بیرون رفتن",
+          "tile": 21
+        },
+        {
+          "en": "walk in the park",
+          "fa": "در پارک قدم زدن",
+          "tile": 22
+        },
+        {
+          "en": "watch TV at home",
+          "fa": "خانه ماندن و تلویزیون دیدن",
+          "tile": 23
+        },
+        {
+          "en": "work with a computer",
+          "fa": "با کامپیوتر کار کردن",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قید",
+      "subtitle": "قیدها و تعداد دفعات هرکدام معنی متفاوتی دارند.",
+      "comparisons": [
+        {
+          "title": "قید",
+          "left": {
+            "en": "I always ask questions.",
+            "fa": "همیشه سؤال می‌پرسم.",
+            "tile": 25
+          },
+          "right": {
+            "en": "I sometimes go out.",
+            "fa": "گاهی بیرون می‌روم.",
+            "tile": 21
+          },
+          "rule": "always بیشتر از sometimes اتفاق می‌افتد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · کم‌اتفاق",
+      "subtitle": "قیدها و تعداد دفعات هرکدام معنی متفاوتی دارند.",
+      "comparisons": [
+        {
+          "title": "کم‌اتفاق",
+          "left": {
+            "en": "I occasionally see a film.",
+            "fa": "هرازگاهی فیلم می‌بینم.",
+            "tile": 26
+          },
+          "right": {
+            "en": "I rarely go to the theater.",
+            "fa": "به‌ندرت تئاتر می‌روم.",
+            "tile": 27
+          },
+          "rule": "rarely کمتر از occasionally است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · تعداد دفعات",
+      "subtitle": "قیدها و تعداد دفعات هرکدام معنی متفاوتی دارند.",
+      "comparisons": [
+        {
+          "title": "تعداد دفعات",
+          "left": {
+            "en": "twice a day",
+            "fa": "روزی دوبار",
+            "tile": 28
+          },
+          "right": {
+            "en": "once a week",
+            "fa": "هفته‌ای یک‌بار",
+            "tile": 29
+          },
+          "rule": "once یک‌بار؛ twice دوبار؛ عدد + times برای بیشتر."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "یک روز کاری",
+      "subtitle": "دربارهٔ کار، زمان رسیدن و شام حرف بزن.",
+      "cards": [
+        {
+          "en": "What company do you work for?",
+          "fa": "برای چه شرکتی کار می‌کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "I work in the sales department.",
+          "fa": "در بخش فروش کار می‌کنم.",
+          "tile": 14
+        },
+        {
+          "en": "I usually arrive home at six.",
+          "fa": "معمولاً ساعت شش به خانه می‌رسم.",
+          "tile": 16
+        },
+        {
+          "en": "I usually have dinner at seven.",
+          "fa": "معمولاً ساعت هفت شام می‌خورم.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بعد از شام",
+      "subtitle": "عادت‌های وقت آزاد را با قیدهای بسامد بگو.",
+      "cards": [
+        {
+          "en": "I sometimes go out.",
+          "fa": "گاهی بیرون می‌روم.",
+          "tile": 21
+        },
+        {
+          "en": "I usually stay at home and watch television.",
+          "fa": "معمولاً خانه می‌مانم و تلویزیون تماشا می‌کنم.",
+          "tile": 23
+        },
+        {
+          "en": "My brother often walks in the park.",
+          "fa": "برادرم اغلب در پارک قدم می‌زند.",
+          "tile": 22
+        },
+        {
+          "en": "We always visit each other.",
+          "fa": "ما همیشه به دیدار هم می‌رویم.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · چند وقت یک‌بار؟",
+      "formulas": [
+        [
+          {
+            "text": "How often do / does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [always / often / sometimes] [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[once / twice / three times]",
+            "tone": "variable"
+          },
+          {
+            "text": " [a week].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " ever [verb]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "always",
+        "usually",
+        "sometimes",
+        "rarely",
+        "never",
+        "twice a day"
+      ],
+      "exercises": [
+        {
+          "prompt": "How often ___ your brother call?",
+          "answer": "does",
+          "fa": "برادرت هر چند وقت یک‌بار زنگ می‌زند؟"
+        },
+        {
+          "prompt": "I ___ go out; about once a month.",
+          "answer": "rarely",
+          "fa": "به‌ندرت بیرون می‌روم؛ حدود ماهی یک بار."
+        },
+        {
+          "prompt": "My brother calls me ___ a day.",
+          "answer": "twice",
+          "fa": "برادرم روزی دو بار زنگ می‌زند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هر چند وقت یک‌بار بیرون می‌روی؟",
+          "answer": "How often do you go out?"
+        },
+        {
+          "fa": "برادرم روزی دو بار به من زنگ می‌زند.",
+          "answer": "My brother calls me twice a day."
+        },
+        {
+          "fa": "من به‌ندرت به تئاتر می‌روم.",
+          "answer": "I rarely go to the theater."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "معمولاً چه ساعتی به خانه می‌رسی؟",
+          "answer": "What time do you usually arrive home?"
+        },
+        {
+          "fa": "مادرم هفته‌ای یک‌بار به دیدنم می‌آید.",
+          "answer": "My mother visits me once a week."
+        },
+        {
+          "fa": "اصلاً سیگار می‌کشی؟",
+          "answer": "Do you ever smoke?"
+        }
+      ]
+    }
+  ]
+}
