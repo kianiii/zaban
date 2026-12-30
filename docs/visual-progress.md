@@ -22,3 +22,4 @@
 | ۱۶ | خدمت، پیشنهاد و درخواست مودبانه | [پیش‌نمایش](previews/overview-16.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-16.png) |
 | ۱۷ | دستورها · مثبت، منفی و افعال عبارتی | [پیش‌نمایش](previews/overview-17.png) | [۲۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-17.png) |
 | ۱۸ | درخواست مؤدبانه · Could you…? | [پیش‌نمایش](previews/overview-18.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-18.png) |
+| ۱۹ | پیشنهاد گروهی · Shall we…? Let’s… | [پیش‌نمایش](previews/overview-19.png) | [۲۱ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-19.png) |
