@@ -64,3 +64,4 @@
 | ۵۸ | مجهول گذشته · چه چیزی انجام شد؟ | [پیش‌نمایش](previews/overview-58.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-58.png) |
 | ۵۹ | مجهول · چه کسی، کجا و چه زمانی؟ | [پیش‌نمایش](previews/overview-59.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-59.png) |
 | ۶۰ | گذشتهٔ استمراری · تا چه ساعتی؟ | [پیش‌نمایش](previews/overview-60.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-60.png) |
+| ۶۱ | مجهول و گذشته · پرسش و پاسخ | [پیش‌نمایش](previews/overview-61.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-61.png) |

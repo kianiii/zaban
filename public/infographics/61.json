@@ -1,0 +1,664 @@
+{
+  "lessonId": 61,
+  "title": "مجهول و گذشته · پرسش و پاسخ",
+  "atlas": {
+    "path": "/infographics/61-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در مجهول بپرس چه کسی دعوت شد",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Who was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی ... شد؟",
+      "use": "در مجهول، دربارهٔ کسی که عمل روی او انجام شده سؤال کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who was invited?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی دعوت شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Was your brother invited?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت دعوت شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Were you called after the attack?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از حمله با تو تماس گرفتند؟"
+        }
+      ],
+      "swap": "who + was/were + قسمت سوم",
+      "mistake": {
+        "wrong": "Who did invited?",
+        "right": "Who was invited?",
+        "note": "برای سؤال مجهول از was/were استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ چگونگی عمل بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "How was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چطور ... شد؟",
+      "use": "How را اول بیاور و سپس was/were + فاعل + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How were you attacked?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چطور به تو حمله شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How was the door locked?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در چطور قفل شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How was your ankle sprained?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مچ پایت چطور پیچ خورد؟"
+        }
+      ],
+      "swap": "How + was/were + subject + past participle",
+      "mistake": {
+        "wrong": "How you were attacked?",
+        "right": "How were you attacked?",
+        "note": "در پرسش was/were پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در معلوم فاعل را با who بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[object]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی ... کرد؟",
+      "use": "وقتی who خودش فاعل است، در گذشتهٔ ساده did نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who interviewed you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی با تو مصاحبه کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who hit me on the head?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی به سرم زد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who called you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی با تو تماس گرفت؟"
+        }
+      ],
+      "swap": "Who + past verb + object",
+      "mistake": {
+        "wrong": "Who did interviewed you?",
+        "right": "Who interviewed you?",
+        "note": "پس از who فعل گذشته می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت کار را بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "How late were you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا چه ساعتی ... می‌کردی؟",
+      "use": "برای پرسیدن از ادامهٔ فعالیت، گذشتهٔ استمراری را به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How late were you working yesterday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز تا چه ساعتی کار می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Until what time were you working?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا چه ساعتی کار می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How late did you stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب تا چه ساعتی اینجا ماندی؟"
+        }
+      ],
+      "swap": "استمراری برای فعالیت در جریان؛ ساده برای زمان پایان",
+      "mistake": {
+        "wrong": "How late you were working?",
+        "right": "How late were you working?",
+        "note": "در سؤال استمراری فعل کمکی پیش از فاعل است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ استمراری را به اتفاق وصل کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I was walking]",
+          "tone": "variable"
+        },
+        {
+          "text": " when ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I fell down]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "داشتم ... که ... شدم.",
+      "use": "پس‌زمینه را با was/were + ing و اتفاق را با گذشتهٔ ساده بگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was walking when I fell down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم راه می‌رفتم که زمین خوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was sitting in the park when I was shot.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در پارک نشسته بودم که به من شلیک شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She was sitting in the corner, wearing a scarf.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در گوشه نشسته بود و روسری پوشیده بود."
+        }
+      ],
+      "swap": "ادامه‌دار + when + اتفاق کوتاه",
+      "mistake": {
+        "wrong": "I was walked when I fell.",
+        "right": "I was walking when I fell.",
+        "note": "فعل ادامه‌دار پس از was/were به صورت ing می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مهمانی و لباس",
+      "subtitle": "هدیه، دعوت و چیزهایی که پوشیده‌اند.",
+      "cards": [
+        {
+          "en": "a gift",
+          "fa": "هدیه",
+          "tile": 0
+        },
+        {
+          "en": "party",
+          "fa": "مهمانی",
+          "tile": 1
+        },
+        {
+          "en": "white scarf",
+          "fa": "روسری سفید",
+          "tile": 3
+        },
+        {
+          "en": "wear a tie",
+          "fa": "کراوات پوشیدن",
+          "tile": 2
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 21
+        },
+        {
+          "en": "invite",
+          "fa": "دعوت کردن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حادثه و مصاحبه",
+      "subtitle": "فعل‌های گفت‌وگو و پروندهٔ بیمه.",
+      "cards": [
+        {
+          "en": "attack",
+          "fa": "حمله کردن",
+          "tile": 5
+        },
+        {
+          "en": "fall down",
+          "fa": "زمین خوردن",
+          "tile": 9
+        },
+        {
+          "en": "sprain an ankle",
+          "fa": "مچ پا را پیچاندن",
+          "tile": 9
+        },
+        {
+          "en": "interview",
+          "fa": "مصاحبه کردن",
+          "tile": 4
+        },
+        {
+          "en": "insurance company",
+          "fa": "شرکت بیمه",
+          "tile": 35
+        },
+        {
+          "en": "ask a question",
+          "fa": "سؤال پرسیدن",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش‌های آماده · دعوت و حادثه",
+      "subtitle": "هر پرسش را با شکل درست فعل بساز.",
+      "cards": [
+        {
+          "en": "Was he invited?",
+          "fa": "او دعوت شد؟",
+          "tile": 0
+        },
+        {
+          "en": "How were you attacked?",
+          "fa": "چطور به تو حمله شد؟",
+          "tile": 5
+        },
+        {
+          "en": "Who called?",
+          "fa": "چه کسی تماس گرفت؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش‌های آماده · زمان و لباس",
+      "subtitle": "دربارهٔ مدت کار و لباس سؤال کن.",
+      "cards": [
+        {
+          "en": "Until what time did you work?",
+          "fa": "تا چه ساعتی کار کردی؟",
+          "tile": 18
+        },
+        {
+          "en": "How late were you working?",
+          "fa": "تا چه ساعتی کار می‌کردی؟",
+          "tile": 18
+        },
+        {
+          "en": "What was she wearing?",
+          "fa": "او چه پوشیده بود؟",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "معلوم یا مجهول؟",
+      "subtitle": "فاعل جمله تعیین می‌کند چه کسی کار را انجام داده.",
+      "comparisons": [
+        {
+          "title": "معلوم",
+          "left": {
+            "en": "Who interviewed you?",
+            "fa": "چه کسی با تو مصاحبه کرد؟",
+            "tile": 4
+          },
+          "right": {
+            "en": "Who hit me?",
+            "fa": "چه کسی مرا زد؟",
+            "tile": 5
+          },
+          "rule": "who فاعل است؛ فعل گذشته می‌آید."
+        },
+        {
+          "title": "مجهول",
+          "left": {
+            "en": "Who was invited?",
+            "fa": "چه کسی دعوت شد؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Was your brother invited?",
+            "fa": "برادرت دعوت شد؟",
+            "tile": 0
+          },
+          "rule": "was/were + قسمت سوم فعل."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در مهمانی",
+      "subtitle": "دعوت، لباس و پرسش دربارهٔ حادثه را مرور کن.",
+      "cards": [
+        {
+          "en": "Was your brother invited?",
+          "fa": "برادرت دعوت شد؟",
+          "tile": 0
+        },
+        {
+          "en": "What was your mother wearing?",
+          "fa": "مادرت چه پوشیده بود؟",
+          "tile": 3
+        },
+        {
+          "en": "She was wearing a white scarf.",
+          "fa": "روسری سفیدی پوشیده بود.",
+          "tile": 3
+        },
+        {
+          "en": "Who interviewed you?",
+          "fa": "چه کسی با تو مصاحبه کرد؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "زمین خوردن و مصاحبه",
+      "subtitle": "زمان و رخداد را با گذشتهٔ استمراری و ساده بگو.",
+      "cards": [
+        {
+          "en": "I was walking along the street.",
+          "fa": "داشتم در خیابان راه می‌رفتم.",
+          "tile": 8
+        },
+        {
+          "en": "Suddenly I fell down.",
+          "fa": "ناگهان زمین خوردم.",
+          "tile": 9
+        },
+        {
+          "en": "I broke my leg.",
+          "fa": "پایم شکست.",
+          "tile": 9
+        },
+        {
+          "en": "Someone from the insurance company interviewed me.",
+          "fa": "فردی از شرکت بیمه با من مصاحبه کرد.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پرسش در گذشته",
+      "formulas": [
+        [
+          {
+            "text": "Who was ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[person]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[object]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How late were you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "invited",
+        "attacked",
+        "interviewed",
+        "wearing",
+        "fell down",
+        "until what time"
+      ],
+      "exercises": [
+        {
+          "prompt": "Who ___ invited?",
+          "answer": "was",
+          "fa": "چه کسی دعوت شد؟"
+        },
+        {
+          "prompt": "How ___ you attacked?",
+          "answer": "were",
+          "fa": "چطور به تو حمله شد؟"
+        },
+        {
+          "prompt": "Who ___ you last night?",
+          "answer": "interviewed",
+          "fa": "چه کسی دیشب با تو مصاحبه کرد؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برادرت به این مهمانی دعوت شد؟",
+          "answer": "Was your brother invited to this party?"
+        },
+        {
+          "fa": "چطور به تو حمله شد؟",
+          "answer": "How were you attacked?"
+        },
+        {
+          "fa": "چه کسی دیشب با تو مصاحبه کرد؟",
+          "answer": "Who interviewed you last night?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "داشتم در پارک می‌نشستم که ناگهان به من شلیک شد.",
+          "answer": "I was sitting in the park when suddenly I was shot."
+        },
+        {
+          "fa": "او گوشه نشسته بود و روسری سفیدی پوشیده بود.",
+          "answer": "She was sitting in the corner, wearing a white scarf."
+        },
+        {
+          "fa": "تا چه ساعتی مشغول کار بودی؟",
+          "answer": "How late were you working?"
+        }
+      ]
+    }
+  ]
+}
