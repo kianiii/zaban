@@ -158,3 +158,4 @@
 | ۱۵۲ | شرط و دعوت · if you can / any chance | [پیش‌نمایش](previews/overview-152.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-152.png) |
 | ۱۵۳ | احتمال و شرط · chances / if / must have | [پیش‌نمایش](previews/overview-153.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-153.png) |
 | ۱۵۴ | شرط دوم · If I were you / would | [پیش‌نمایش](previews/overview-154.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-154.png) |
+| ۱۵۵ | شرط و احتمال · keep doing / probably / chance | [پیش‌نمایش](previews/overview-155.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-155.png) |

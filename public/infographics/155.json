@@ -1,0 +1,786 @@
+{
+  "lessonId": 155,
+  "title": "شرط و احتمال · keep doing / probably / chance",
+  "atlas": {
+    "path": "/infographics/155-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "شرط واقعی: If you keep…",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "If you keep ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[spending everything]",
+          "tone": "variable"
+        },
+        {
+          "text": "…",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر همین‌طور همه‌چیز را خرج کنی…",
+      "use": "keep + فعل -ing برای ادامه‌دادن؛ شرط اول برای پیامد واقعی آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you keep spending everything, you’ll get into trouble.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر همین‌طور همه‌چیز را خرج کنی، به دردسر می‌افتی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you repeat the mistake, I’ll be upset.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر اشتباه را تکرار کنی، ناراحت می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you save your money, you’ll afford a house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر پولت را پس‌انداز کنی، از پس خانه برمی‌آیی."
+        }
+      ],
+      "swap": "If + present, will + base verb.",
+      "mistake": {
+        "wrong": "If you will keep spending…",
+        "right": "If you keep spending…",
+        "note": "در بند if از حال ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تکرار فعل: keep + -ing",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "If you keep ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[making the same mistake]",
+          "tone": "variable"
+        },
+        {
+          "text": "…",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر به تکرار همان اشتباه ادامه بدهی…",
+      "use": "keep + فعل -ing یعنی ادامه‌دادن یا تکرارکردن عمل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you keep making the same mistake, I’ll leave.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر به تکرار همان اشتباه ادامه بدهی، می‌روم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Keep trying.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به تلاش ادامه بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "She kept asking questions.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به سؤال‌کردن ادامه داد."
+        }
+      ],
+      "swap": "keep + verb-ing.",
+      "mistake": {
+        "wrong": "Keep to try.",
+        "right": "Keep trying.",
+        "note": "بعد از keep از -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط خیالی: What would you do if…?",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What would you do if you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had this money]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر این پول را داشتی، چه‌کار می‌کردی؟",
+      "use": "شرط دوم: would در نتیجه و گذشتهٔ ساده در بند if.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you do if you had this money?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر این پول را داشتی چه‌کار می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "If I had the money, I’d hire a lawyer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر پول داشتم، وکیل می‌گرفتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we lived there, we’d save money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر آنجا زندگی می‌کردیم، پول پس‌انداز می‌کردیم."
+        }
+      ],
+      "swap": "What would + subject + do if + past?",
+      "mistake": {
+        "wrong": "What will you do if you had money?",
+        "right": "What would you do if you had money?",
+        "note": "برای فرض خیالی از would استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پس‌انداز در برابر هدر دادن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "If you saved your money instead of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[throwing it down the drain]",
+          "tone": "variable"
+        },
+        {
+          "text": "…",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر به‌جای هدر دادن، پولت را پس‌انداز می‌کردی…",
+      "use": "instead of + اسم یا فعل -ing؛ down the drain یعنی هدررفته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Save money instead of wasting it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به‌جای هدر دادنش پول پس‌انداز کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I saved more, I’d buy a house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بیشتر پس‌انداز می‌کردم، خانه می‌خریدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t throw your money down the drain.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پولت را هدر نده."
+        }
+      ],
+      "swap": "instead of + noun / verb-ing.",
+      "mistake": {
+        "wrong": "Instead of waste money…",
+        "right": "Instead of wasting money…",
+        "note": "پس از instead of از -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "احتمال کم را بیان کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "There isn’t much chance of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[that happening]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمال رخ‌دادن آن زیاد نیست.",
+      "use": "not much chance of + اسم یا فعل -ing برای احتمال پایین.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There isn’t much chance of that happening.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال رخ‌دادن آن زیاد نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There’s little chance of getting the job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال گرفتن این کار کم است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m not very certain.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی مطمئن نیستم."
+        }
+      ],
+      "swap": "not much / little chance of + noun / -ing.",
+      "mistake": {
+        "wrong": "There isn’t much chance that happening.",
+        "right": "There isn’t much chance of that happening.",
+        "note": "of را پیش از اسم یا فعل -ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "احتمالاً: probably",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’ll ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[probably stay at home]",
+          "tone": "variable"
+        },
+        {
+          "text": " tonight.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمالاً امشب خانه می‌مانم.",
+      "use": "probably معمولاً پیش از فعل اصلی یا پس از be می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll probably stay at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالاً خانه می‌مانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She’s probably at work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالاً سر کار است."
+        },
+        {
+          "parts": [
+            {
+              "text": "They probably won’t come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالاً نمی‌آیند."
+        }
+      ],
+      "swap": "will probably + verb; be + probably.",
+      "mistake": {
+        "wrong": "I probably will staying home.",
+        "right": "I’ll probably stay home.",
+        "note": "با will فعل پایه بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شرط و نتیجه",
+      "subtitle": "فعل‌های شرط‌های واقعی و خیالی.",
+      "cards": [
+        {
+          "en": "keep doing",
+          "fa": "به انجام ادامه دادن",
+          "tile": 1
+        },
+        {
+          "en": "repeat a mistake",
+          "fa": "اشتباه را تکرار کردن",
+          "tile": 6
+        },
+        {
+          "en": "get into trouble",
+          "fa": "به دردسر افتادن",
+          "tile": 7
+        },
+        {
+          "en": "save money",
+          "fa": "پول پس‌انداز کردن",
+          "tile": 8
+        },
+        {
+          "en": "throw down the drain",
+          "fa": "هدر دادن",
+          "tile": 3
+        },
+        {
+          "en": "hire a lawyer",
+          "fa": "وکیل گرفتن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احتمال و اطمینان",
+      "subtitle": "از احتمال کم تا حدس مطمئن.",
+      "cards": [
+        {
+          "en": "not much chance",
+          "fa": "احتمال چندانی نیست",
+          "tile": 4
+        },
+        {
+          "en": "possibility",
+          "fa": "امکان",
+          "tile": 10
+        },
+        {
+          "en": "probably",
+          "fa": "احتمالاً",
+          "tile": 5
+        },
+        {
+          "en": "absolutely sure",
+          "fa": "کاملاً مطمئن",
+          "tile": 11
+        },
+        {
+          "en": "diagnose a condition",
+          "fa": "بیماری را تشخیص دادن",
+          "tile": 12
+        },
+        {
+          "en": "repeat a habit",
+          "fa": "عادت را تکرار کردن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پول و برنامه",
+      "subtitle": "ترکیب‌های رایج دربارهٔ تصمیم مالی.",
+      "cards": [
+        {
+          "en": "apply for immigration",
+          "fa": "درخواست مهاجرت دادن",
+          "tile": 14
+        },
+        {
+          "en": "buy a house",
+          "fa": "خانه خریدن",
+          "tile": 15
+        },
+        {
+          "en": "spend carelessly",
+          "fa": "بی‌فکر خرج کردن",
+          "tile": 16
+        },
+        {
+          "en": "get a job",
+          "fa": "کار پیدا کردن",
+          "tile": 17
+        },
+        {
+          "en": "stay at home",
+          "fa": "خانه ماندن",
+          "tile": 18
+        },
+        {
+          "en": "watch TV",
+          "fa": "تلویزیون دیدن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "شرط دربارهٔ عادت",
+      "subtitle": "رفتار را با پیامد آینده وصل کن.",
+      "cards": [
+        {
+          "en": "keep spending…",
+          "fa": "به خرج‌کردن ادامه بده…",
+          "tile": 1
+        },
+        {
+          "en": "…you’ll get into trouble.",
+          "fa": "…به دردسر می‌افتی.",
+          "tile": 7
+        },
+        {
+          "en": "If you save your money…",
+          "fa": "اگر پولت را پس‌انداز کنی…",
+          "tile": 8
+        },
+        {
+          "en": "…you’ll afford a house.",
+          "fa": "…از پس خانه برمی‌آیی.",
+          "tile": 15
+        },
+        {
+          "en": "If you repeat that…",
+          "fa": "اگر آن را تکرار کنی…",
+          "tile": 6
+        },
+        {
+          "en": "…I’ll let you know.",
+          "fa": "…به تو خبر می‌دهم.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دربارهٔ احتمال نظر بده",
+      "subtitle": "نظر، اطمینان و نتیجه را باهم بسنج.",
+      "cards": [
+        {
+          "en": "Are you absolutely sure?",
+          "fa": "کاملاً مطمئنی؟",
+          "tile": 11
+        },
+        {
+          "en": "Not much chance.",
+          "fa": "احتمالش زیاد نیست.",
+          "tile": 4
+        },
+        {
+          "en": "Probably not.",
+          "fa": "احتمالاً نه.",
+          "tile": 5
+        },
+        {
+          "en": "It’s very unlikely.",
+          "fa": "بسیار بعید است.",
+          "tile": 21
+        },
+        {
+          "en": "I’d be surprised.",
+          "fa": "تعجب می‌کردم.",
+          "tile": 22
+        },
+        {
+          "en": "Let’s wait and see.",
+          "fa": "صبر کنیم ببینیم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط اول یا شرط دوم؟",
+      "subtitle": "واقعی و ممکن با حال ساده؛ خیالی و بعید با گذشته و would.",
+      "comparisons": [
+        {
+          "title": "واقعی / آینده",
+          "left": {
+            "en": "If you keep eating, you’ll get ill.",
+            "fa": "اگر به خوردن ادامه بدهی، مریض می‌شوی.",
+            "tile": 0
+          },
+          "right": {
+            "en": "If she calls, I’ll answer.",
+            "fa": "اگر زنگ بزند، جواب می‌دهم.",
+            "tile": 0
+          },
+          "rule": "If + present, will + verb."
+        },
+        {
+          "title": "فرض خیالی",
+          "left": {
+            "en": "If I had money, I’d hire a lawyer.",
+            "fa": "اگر پول داشتم، وکیل می‌گرفتم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "What would you do if you were me?",
+            "fa": "اگر جای من بودی، چه‌کار می‌کردی؟",
+            "tile": 2
+          },
+          "rule": "If + past, would + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "probably یا must have؟",
+      "subtitle": "probably پیش‌بینی یا حدس کلی؛ must have حدس قوی دربارهٔ گذشته.",
+      "comparisons": [
+        {
+          "title": "احتمال کلی",
+          "left": {
+            "en": "She’ll probably come home.",
+            "fa": "احتمالاً خانه می‌آید.",
+            "tile": 5
+          },
+          "right": {
+            "en": "It’ll probably rain.",
+            "fa": "احتمالاً باران می‌بارد.",
+            "tile": 5
+          },
+          "rule": "probably + verb / will probably + verb."
+        },
+        {
+          "title": "حدس دربارهٔ گذشته",
+          "left": {
+            "en": "She must have come home.",
+            "fa": "حتماً خانه آمده است.",
+            "tile": 24
+          },
+          "right": {
+            "en": "He must have eaten.",
+            "fa": "حتماً غذا خورده است.",
+            "tile": 24
+          },
+          "rule": "must have + past participle."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اگر پول داشتم",
+      "subtitle": "دوستان دربارهٔ پول و خرید خانه فرض‌پردازی می‌کنند.",
+      "cards": [
+        {
+          "en": "What would you do if you had extra money?",
+          "fa": "اگر پول اضافه داشتی، چه‌کار می‌کردی؟",
+          "tile": 2
+        },
+        {
+          "en": "I’d hire a lawyer and apply to immigrate.",
+          "fa": "وکیل می‌گرفتم و درخواست مهاجرت می‌دادم.",
+          "tile": 9
+        },
+        {
+          "en": "Would you buy a house?",
+          "fa": "خانه می‌خریدی؟",
+          "tile": 15
+        },
+        {
+          "en": "If I saved enough, I would.",
+          "fa": "اگر به‌اندازهٔ کافی پس‌انداز می‌کردم، بله.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عادت خرج‌کردن",
+      "subtitle": "یک نفر دربارهٔ خرج بی‌رویه هشدار می‌دهد.",
+      "cards": [
+        {
+          "en": "If you keep spending like this, you’ll get into trouble.",
+          "fa": "اگر همین‌طور خرج کنی، به دردسر می‌افتی.",
+          "tile": 1
+        },
+        {
+          "en": "I know. I should save more.",
+          "fa": "می‌دانم. باید بیشتر پس‌انداز کنم.",
+          "tile": 8
+        },
+        {
+          "en": "Instead of wasting it, put some aside.",
+          "fa": "به‌جای هدر دادنش، کمی کنار بگذار.",
+          "tile": 3
+        },
+        {
+          "en": "You’re right. I’ll try.",
+          "fa": "حق با توست. سعی می‌کنم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · شرط و احتمال",
+      "formulas": [
+        [
+          {
+            "text": "If you keep ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[spending everything]",
+            "tone": "variable"
+          },
+          {
+            "text": "…",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What would you do if you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[had this money]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There isn’t much chance of ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[that happening]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ll ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[probably stay at home]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "keep -ing",
+        "instead of",
+        "chance of",
+        "probably",
+        "if + past",
+        "would"
+      ],
+      "exercises": [
+        {
+          "prompt": "If you ___ eating, you’ll feel sick.",
+          "answer": "keep",
+          "fa": "اگر به خوردن ادامه بدهی، حالت بد می‌شود."
+        },
+        {
+          "prompt": "Instead of ___ it, save it.",
+          "answer": "spending",
+          "fa": "به‌جای خرج‌کردنش، پس‌اندازش کن."
+        },
+        {
+          "prompt": "What ___ you do if you had money?",
+          "answer": "would",
+          "fa": "اگر پول داشتی چه‌کار می‌کردی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر همین‌طور خرج کنی، به دردسر می‌افتی.",
+          "answer": "If you keep spending like this, you’ll get into trouble."
+        },
+        {
+          "fa": "اگر این پول را داشتم، وکیل می‌گرفتم.",
+          "answer": "If I had this money, I would hire a lawyer."
+        },
+        {
+          "fa": "احتمال رخ‌دادن آن زیاد نیست.",
+          "answer": "There isn’t much chance of that happening."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "احتمالاً خانه می‌مانم و تلویزیون می‌بینم.",
+          "answer": "I’ll probably stay at home and watch TV."
+        },
+        {
+          "fa": "به‌جای هدر دادنش، پس‌اندازش کن.",
+          "answer": "Save it instead of throwing it down the drain."
+        },
+        {
+          "fa": "اگر پول داشتی چه‌کار می‌کردی؟",
+          "answer": "What would you do if you had the money?"
+        }
+      ]
+    }
+  ]
+}
