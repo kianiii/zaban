@@ -105,3 +105,4 @@
 | ۹۹ | درخواست و اجازه · Do you mind if I…? | [پیش‌نمایش](previews/overview-99.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-99.png) |
 | ۱۰۰ | اجازه و پاسخ · Do you mind if I…? | [پیش‌نمایش](previews/overview-100.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-100.png) |
 | ۱۰۱ | whether و انتخاب · فرقی نمی‌کند | [پیش‌نمایش](previews/overview-101.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-101.png) |
+| ۱۰۲ | تکرار و برنامه · be always doing | [پیش‌نمایش](previews/overview-102.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-102.png) |
