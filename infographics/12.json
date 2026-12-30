@@ -1,0 +1,817 @@
+{
+  "lessonId": 12,
+  "title": "آدرس پرسیدن · نزدیک، دور و مسیر",
+  "atlas": {
+    "path": "/infographics/12-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "پرسیدن از وجود مکان در اطراف",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Is there ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a place]",
+          "tone": "variable"
+        },
+        {
+          "text": " near here?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اینجا نزدیک ... هست؟",
+      "use": "Is there برای مکان مفرد است؛ near here یعنی همین نزدیکی. برای شروع مودبانه بگو Excuse me.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there a post office near here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ادارهٔ پست این نزدیکی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there a pharmacy near here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داروخانه این نزدیکی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there a petrol station near here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پمپ‌بنزین این نزدیکی هست؟"
+        }
+      ],
+      "swap": "اسم مکان را عوض کن؛ پاسخ مثبت کوتاه: Yes, there is.",
+      "mistake": {
+        "wrong": "Are there a bank near here?",
+        "right": "Is there a bank near here?",
+        "note": "bank مفرد است؛ از Is there استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فاصله را بپرس و جواب بده",
+      "tile": 19,
+      "formula": [
+        {
+          "text": "How far is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / It isn’t very [far].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر دور است؟ / خیلی دور نیست.",
+      "use": "How far دربارهٔ فاصله می‌پرسد. far دور، near و close نزدیک هستند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How far is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر دور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it far? — It isn’t very far.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دور است؟ — خیلی دور نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it close? — It isn’t very close.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نزدیک است؟ — خیلی نزدیک نیست."
+        }
+      ],
+      "swap": "far را برای دوری و near/close را برای نزدیکی به کار ببر.",
+      "mistake": {
+        "wrong": "How far it is?",
+        "right": "How far is it?",
+        "note": "در پرسش، فعل is پیش از it می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مسیر را مرحله‌به‌مرحله بگو",
+      "tile": 15,
+      "formula": [
+        {
+          "text": "Go ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[direction]",
+          "tone": "variable"
+        },
+        {
+          "text": " [landmark].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "[جهت] برو تا ...",
+      "use": "جهت را اول بگو و بعد نشانهٔ مسیر را اضافه کن. straight ahead یعنی مستقیم؛ first right یعنی اولین خیابان راست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Straight ahead, after the crossing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مستقیم، بعد از چهارراه."
+        },
+        {
+          "parts": [
+            {
+              "text": "Straight ahead, before the crossing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مستقیم، پیش از چهارراه."
+        },
+        {
+          "parts": [
+            {
+              "text": "First right, second left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اولی راست، دومی چپ."
+        }
+      ],
+      "swap": "after یعنی بعد از و before یعنی پیش از چهارراه.",
+      "mistake": {
+        "wrong": "Go to straight ahead.",
+        "right": "Go straight ahead.",
+        "note": "straight ahead بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان را با کنار و روبه‌رو مشخص کن",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[location]",
+          "tone": "variable"
+        },
+        {
+          "text": " the [landmark].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در ...ِ نشانهٔ مسیر است.",
+      "use": "next to یعنی کنار؛ opposite یعنی روبه‌روی؛ on the corner یعنی سرِ نبش. در راهنمایی مسیر جمله را با straight ahead هم می‌توان آغاز کرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s next to the hospital.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کنار بیمارستان است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s opposite the bank.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روبروی بانک است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s on the corner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سر نبش است."
+        }
+      ],
+      "swap": "پس از next to و opposite اسم مکان بیاید.",
+      "mistake": {
+        "wrong": "It’s next the hospital.",
+        "right": "It’s next to the hospital.",
+        "note": "ترکیب کامل next to است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تشکر کن و پاسخ طبیعی بده",
+      "tile": 24,
+      "formula": [
+        {
+          "text": "Thank you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[very much indeed]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / [You’re welcome].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خیلی ممنون. / خواهش می‌کنم.",
+      "use": "برای تشکر از Thank you استفاده کن. پاسخ‌های طبیعی: You’re welcome، That’s alright و My pleasure.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Thank you very much indeed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً خیلی ممنونم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’re welcome.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواهش می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My pleasure.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باعث خوشحالی من است؛ خواهش می‌کنم."
+        }
+      ],
+      "swap": "پاسخ کوتاه را بر اساس موقعیت انتخاب کن؛ هر سه پاسخ مودبانه‌اند.",
+      "mistake": {
+        "wrong": "Thank you very indeed much.",
+        "right": "Thank you very much indeed.",
+        "note": "indeed معمولاً پس از very much می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان‌های شهری",
+      "subtitle": "برای پرسیدن آدرس، اسم مقصد را جایگزین کن.",
+      "cards": [
+        {
+          "en": "post office",
+          "fa": "ادارهٔ پست",
+          "tile": 0
+        },
+        {
+          "en": "bank",
+          "fa": "بانک",
+          "tile": 1
+        },
+        {
+          "en": "restaurant",
+          "fa": "رستوران",
+          "tile": 2
+        },
+        {
+          "en": "laundry",
+          "fa": "خشکشویی",
+          "tile": 3
+        },
+        {
+          "en": "pharmacy / drugstore",
+          "fa": "داروخانه",
+          "tile": 4
+        },
+        {
+          "en": "hotel",
+          "fa": "هتل",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "خدمات و نشانه‌های مسیر",
+      "subtitle": "چند جای دیگر و نشانهٔ مسیر که در گفت‌وگو می‌آیند.",
+      "cards": [
+        {
+          "en": "hospital",
+          "fa": "بیمارستان",
+          "tile": 6
+        },
+        {
+          "en": "telephone box",
+          "fa": "باجهٔ تلفن",
+          "tile": 7
+        },
+        {
+          "en": "petrol station",
+          "fa": "پمپ‌بنزین (بریتانیا)",
+          "tile": 8
+        },
+        {
+          "en": "gas station",
+          "fa": "پمپ‌بنزین (آمریکا)",
+          "tile": 8
+        },
+        {
+          "en": "church",
+          "fa": "کلیسا",
+          "tile": 9
+        },
+        {
+          "en": "mosque",
+          "fa": "مسجد",
+          "tile": 10
+        },
+        {
+          "en": "crossing",
+          "fa": "چهارراه / محل عبور",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "جهت‌ها و جایگاه‌ها",
+      "subtitle": "قیدهای مسیر را با تصویر و جمله به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "right / first right",
+          "fa": "راست / اولین خیابان راست",
+          "tile": 12
+        },
+        {
+          "en": "left / second left",
+          "fa": "چپ / دومین خیابان چپ",
+          "tile": 13
+        },
+        {
+          "en": "straight ahead",
+          "fa": "مستقیم",
+          "tile": 15
+        },
+        {
+          "en": "on the corner",
+          "fa": "سر نبش",
+          "tile": 14
+        },
+        {
+          "en": "next to",
+          "fa": "کنار",
+          "tile": 18
+        },
+        {
+          "en": "opposite",
+          "fa": "روبروی",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دو کاربرد متفاوت opposite",
+      "subtitle": "opposite در نشانی و opposite of در مقایسه فرق دارند.",
+      "cards": [
+        {
+          "en": "opposite the bank",
+          "fa": "روبروی بانک",
+          "tile": 19
+        },
+        {
+          "en": "the opposite of my brother",
+          "fa": "برخلاف برادرم",
+          "tile": 7
+        },
+        {
+          "en": "opposite the hotel",
+          "fa": "روبروی هتل",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · فاصله",
+      "subtitle": "واژه‌های شبیه را با نشانهٔ درست به کار ببر.",
+      "comparisons": [
+        {
+          "title": "near یا far",
+          "left": {
+            "en": "near / close",
+            "fa": "نزدیک",
+            "tile": 18
+          },
+          "right": {
+            "en": "far",
+            "fa": "دور",
+            "tile": 19
+          },
+          "rule": "Is it near/close? در برابر Is it far?"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · جایگاه و ترتیب",
+      "subtitle": "واژه‌های شبیه را با نشانهٔ درست به کار ببر.",
+      "comparisons": [
+        {
+          "title": "next to یا opposite",
+          "left": {
+            "en": "next to",
+            "fa": "کنار",
+            "tile": 18
+          },
+          "right": {
+            "en": "opposite",
+            "fa": "روبروی",
+            "tile": 19
+          },
+          "rule": "کنار بودن با روبه‌روی بودن فرق دارد."
+        },
+        {
+          "title": "after یا before",
+          "left": {
+            "en": "after the crossing",
+            "fa": "بعد از چهارراه",
+            "tile": 16
+          },
+          "right": {
+            "en": "before the crossing",
+            "fa": "قبل از چهارراه",
+            "tile": 16
+          },
+          "rule": "after بعد از؛ before قبل از."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مکالمه · پیدا کردن ادارهٔ پست",
+      "subtitle": "یک مسیر کوتاه را با سؤال، پاسخ و تشکر تمرین کن.",
+      "cards": [
+        {
+          "en": "A: Excuse me.",
+          "fa": "الف: ببخشید.",
+          "tile": 20
+        },
+        {
+          "en": "B: Yes.",
+          "fa": "ب: بله.",
+          "tile": 20
+        },
+        {
+          "en": "A: Is there a post office near here?",
+          "fa": "الف: این نزدیکی ادارهٔ پست هست؟",
+          "tile": 0
+        },
+        {
+          "en": "B: Yes, there is.",
+          "fa": "ب: بله، هست.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مکالمه · گرفتن راهنمایی",
+      "subtitle": "مقصد را پیدا کن و راه را تکرار کن.",
+      "cards": [
+        {
+          "en": "A: Is it far?",
+          "fa": "الف: دور است؟",
+          "tile": 19
+        },
+        {
+          "en": "B: No, it isn’t very far.",
+          "fa": "ب: نه، خیلی دور نیست.",
+          "tile": 19
+        },
+        {
+          "en": "B: First right, second left.",
+          "fa": "ب: اولی راست، دومی چپ.",
+          "tile": 12
+        },
+        {
+          "en": "A: Thank you very much.",
+          "fa": "الف: خیلی ممنونم.",
+          "tile": 24
+        },
+        {
+          "en": "B: That’s alright.",
+          "fa": "ب: خواهش می‌کنم.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نشانی‌ها با یک نشانه",
+      "subtitle": "مقصد را نسبت به یک ساختمان یا محل شناخته‌شده پیدا کن.",
+      "cards": [
+        {
+          "en": "The pharmacy is opposite the bank.",
+          "fa": "داروخانه روبه‌روی بانک است.",
+          "tile": 4
+        },
+        {
+          "en": "The hotel is next to the hospital.",
+          "fa": "هتل کنار بیمارستان است.",
+          "tile": 5
+        },
+        {
+          "en": "The restaurant is on the corner.",
+          "fa": "رستوران سر نبش است.",
+          "tile": 2
+        },
+        {
+          "en": "Go straight ahead after the crossing.",
+          "fa": "بعد از چهارراه مستقیم برو.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن دربارهٔ مکان‌های دیگر",
+      "subtitle": "برای هر مکان از الگوی Is there … near here? استفاده کن.",
+      "cards": [
+        {
+          "en": "Is there a restaurant near here?",
+          "fa": "رستوران این نزدیکی هست؟",
+          "tile": 2
+        },
+        {
+          "en": "Is there a laundry near here?",
+          "fa": "خشکشویی این نزدیکی هست؟",
+          "tile": 3
+        },
+        {
+          "en": "Is there a hospital near here?",
+          "fa": "بیمارستان این نزدیکی هست؟",
+          "tile": 6
+        },
+        {
+          "en": "Is there a mosque near here?",
+          "fa": "مسجد این نزدیکی هست؟",
+          "tile": 10
+        },
+        {
+          "en": "Is there a telephone box near here?",
+          "fa": "باجهٔ تلفن این نزدیکی هست؟",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فرمول‌ها و کلمات",
+      "formulas": [
+        [
+          {
+            "text": "Is there ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a place]",
+            "tone": "variable"
+          },
+          {
+            "text": " near here?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How far is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Go ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[direction]",
+            "tone": "variable"
+          },
+          {
+            "text": " [landmark].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[next to / opposite]",
+            "tone": "variable"
+          },
+          {
+            "text": " the [place].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "post office",
+        "pharmacy / drugstore",
+        "petrol station / gas station",
+        "straight ahead",
+        "crossing",
+        "next to",
+        "opposite",
+        "on the corner",
+        "indeed"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ there a bank near here?",
+          "answer": "Is",
+          "fa": "این نزدیکی بانک هست؟"
+        },
+        {
+          "prompt": "Go straight ahead ___ the crossing.",
+          "answer": "after / before",
+          "fa": "بعد / قبل از چهارراه مستقیم برو."
+        },
+        {
+          "prompt": "The hotel is next ___ the hospital.",
+          "answer": "to",
+          "fa": "هتل کنار بیمارستان است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "این نزدیکی داروخانه هست؟",
+          "answer": "Is there a pharmacy near here?"
+        },
+        {
+          "fa": "چقدر دور است؟",
+          "answer": "How far is it?"
+        },
+        {
+          "fa": "مستقیم برو، بعد از چهارراه.",
+          "answer": "Go straight ahead, after the crossing."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هتل روبه‌روی بانک است.",
+          "answer": "The hotel is opposite the bank."
+        },
+        {
+          "fa": "واقعاً خیلی ممنونم.",
+          "answer": "Thank you very much indeed."
+        },
+        {
+          "fa": "خواهش می‌کنم.",
+          "answer": "You’re welcome. / That’s alright. / My pleasure."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های مکانی · تمام مسیر",
+      "subtitle": "در جواب Where is it? نشانهٔ راه را مشخص کن.",
+      "cards": [
+        {
+          "en": "Straight ahead, opposite the supermarket.",
+          "fa": "مستقیم، روبه‌روی سوپرمارکت.",
+          "tile": 15
+        },
+        {
+          "en": "Straight ahead, opposite the bank.",
+          "fa": "مستقیم، روبه‌روی بانک.",
+          "tile": 1
+        },
+        {
+          "en": "Straight ahead, opposite the hotel.",
+          "fa": "مستقیم، روبه‌روی هتل.",
+          "tile": 5
+        },
+        {
+          "en": "Straight ahead, opposite the hospital.",
+          "fa": "مستقیم، روبه‌روی بیمارستان.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عبارت‌های مکانی · کنار مقصد",
+      "subtitle": "next to را با مقصدهای مختلف تمرین کن.",
+      "cards": [
+        {
+          "en": "Straight ahead, next to the hospital.",
+          "fa": "مستقیم، کنار بیمارستان.",
+          "tile": 6
+        },
+        {
+          "en": "Straight ahead, next to the bank.",
+          "fa": "مستقیم، کنار بانک.",
+          "tile": 1
+        },
+        {
+          "en": "Straight ahead, next to the petrol station.",
+          "fa": "مستقیم، کنار پمپ‌بنزین.",
+          "tile": 8
+        },
+        {
+          "en": "Straight ahead, next to the telephone box.",
+          "fa": "مستقیم، کنار باجهٔ تلفن.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پاسخ‌های مودبانه",
+      "subtitle": "هر چهار پاسخ کوتاه را در موقعیت مناسب امتحان کن.",
+      "cards": [
+        {
+          "en": "Thank you very much indeed.",
+          "fa": "واقعاً خیلی ممنونم.",
+          "tile": 24
+        },
+        {
+          "en": "That’s alright.",
+          "fa": "اشکالی ندارد؛ خواهش می‌کنم.",
+          "tile": 24
+        },
+        {
+          "en": "You’re welcome.",
+          "fa": "خواهش می‌کنم.",
+          "tile": 24
+        },
+        {
+          "en": "My pleasure.",
+          "fa": "باعث افتخارم است.",
+          "tile": 24
+        }
+      ]
+    }
+  ]
+}
