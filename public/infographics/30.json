@@ -1,0 +1,620 @@
+{
+  "lessonId": 30,
+  "title": "حال استمراری · کارهای روزمره",
+  "atlas": {
+    "path": "/infographics/30-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی همین حالا چه می‌کند",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] [doing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد چه کار می‌کند؟",
+      "use": "What + am/is/are + فاعل + فعل ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کار می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your brother doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت دارد چه کار می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are your children doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایت دارند چه کار می‌کنند؟"
+        }
+      ],
+      "swap": "am با I؛ is با he/she/it؛ are با you/we/they.",
+      "mistake": {
+        "wrong": "What your sister is doing?",
+        "right": "What is your sister doing?",
+        "note": "در سؤال، be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش بله یا خیر بساز",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Am / Is / Are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb-ing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... دارد ... می‌کند؟",
+      "use": "be را پیش از فاعل بیاور و برای پاسخ کوتاه همان را تکرار کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you swimming?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری شنا می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your son eating dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پسرت دارد شام می‌خورد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your mother dancing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت دارد می‌رقصد؟"
+        }
+      ],
+      "swap": "Yes, I am. / No, I’m not.",
+      "mistake": {
+        "wrong": "You are swimming?",
+        "right": "Are you swimming?",
+        "note": "در سؤال استاندارد be اول می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس دلیل یک کار چیست",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Why ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] [verb-ing]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا ... دارد ... می‌کند؟",
+      "use": "Why را اول بگذار؛ سپس be، فاعل و فعل ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why are you crying?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا داری گریه می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why is your son shouting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا پسرت دارد داد می‌زند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why is your sister listening to me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا خواهرت دارد به من گوش می‌دهد؟"
+        }
+      ],
+      "swap": "Why + be + فاعل + فعل ing.",
+      "mistake": {
+        "wrong": "Why your brother is crying?",
+        "right": "Why is your brother crying?",
+        "note": "be در سؤال پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "منفی حال استمراری بساز",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am not / isn’t / aren’t [verb-ing].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... در حال ... نیست.",
+      "use": "not بعد از am/is/are می‌آید؛ don’t را با فعل ing نیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m not swimming.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنا نمی‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He isn’t shouting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او داد نمی‌زند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They aren’t listening to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها به من گوش نمی‌دهند."
+        }
+      ],
+      "swap": "I’m not؛ he/she isn’t؛ you/we/they aren’t.",
+      "mistake": {
+        "wrong": "She doesn’t dancing.",
+        "right": "She isn’t dancing.",
+        "note": "منفی حال استمراری با be + not ساخته می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فعل ing را درست بساز",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "verb + ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ing]",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "فعل + ing",
+      "use": "به فعل معمولاً ing اضافه کن؛ e خاموش حذف می‌شود و گاهی حرف پایانی تکرار می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "listen → listening",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گوش دادن → در حال گوش دادن"
+        },
+        {
+          "parts": [
+            {
+              "text": "dance → dancing",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رقصیدن → در حال رقصیدن"
+        },
+        {
+          "parts": [
+            {
+              "text": "swim → swimming",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنا کردن → در حال شنا کردن"
+        }
+      ],
+      "swap": "dance با حذف e؛ swim با تکرار m.",
+      "mistake": {
+        "wrong": "danceing",
+        "right": "dancing",
+        "note": "e خاموش پیش از ing حذف می‌شود."
+      }
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · الان چه می‌کنی؟",
+      "subtitle": "پرسش را با چند فعالیت واقعی پاسخ بده.",
+      "cards": [
+        {
+          "en": "What are you doing?",
+          "fa": "چه کار می‌کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "I am listening to you.",
+          "fa": "دارم به تو گوش می‌دهم.",
+          "tile": 5
+        },
+        {
+          "en": "I am cooking.",
+          "fa": "دارم آشپزی می‌کنم.",
+          "tile": 11
+        },
+        {
+          "en": "What else are you doing?",
+          "fa": "دیگر داری چه کار می‌کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "I am changing my clothes.",
+          "fa": "دارم لباس‌هایم را عوض می‌کنم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "رقص و مهمانی خانوادگی",
+      "subtitle": "سؤال‌های بله/خیر و پرسش با who را تمرین کن.",
+      "cards": [
+        {
+          "en": "Is your mother dancing?",
+          "fa": "مادرت دارد می‌رقصد؟",
+          "tile": 26
+        },
+        {
+          "en": "My mother is dancing.",
+          "fa": "مادرم دارد می‌رقصد.",
+          "tile": 26
+        },
+        {
+          "en": "Is your mother clapping for the guests?",
+          "fa": "مادرت دارد برای مهمان‌ها دست می‌زند؟",
+          "tile": 15
+        },
+        {
+          "en": "Who is your mother dancing with?",
+          "fa": "مادرت دارد با چه کسی می‌رقصد؟",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام · آماده‌کردن و سرو",
+      "subtitle": "فعالیت‌های پیش از شام را توصیف کن.",
+      "cards": [
+        {
+          "en": "Is your son eating dinner?",
+          "fa": "پسرت دارد شام می‌خورد؟",
+          "tile": 27
+        },
+        {
+          "en": "Is your mother serving dinner?",
+          "fa": "مادرت دارد شام را سرو می‌کند؟",
+          "tile": 28
+        },
+        {
+          "en": "She is warming your food.",
+          "fa": "او دارد غذایت را گرم می‌کند.",
+          "tile": 29
+        },
+        {
+          "en": "My husband is serving the customers.",
+          "fa": "شوهرم دارد به مشتری‌ها سرویس می‌دهد.",
+          "tile": 28
+        },
+        {
+          "en": "He is setting the table.",
+          "fa": "او دارد میز را می‌چیند.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "لباس‌ها · اتو و تا کردن",
+      "subtitle": "کارهای خانه را در قالب سؤال و پاسخ تمرین کن.",
+      "cards": [
+        {
+          "en": "Are you ironing?",
+          "fa": "داری اتو می‌کنی؟",
+          "tile": 18
+        },
+        {
+          "en": "What are you ironing?",
+          "fa": "چه چیزی را اتو می‌کنی؟",
+          "tile": 18
+        },
+        {
+          "en": "Is your father ironing anything?",
+          "fa": "پدرت دارد چیزی را اتو می‌کند؟",
+          "tile": 18
+        },
+        {
+          "en": "I am ironing my clothes.",
+          "fa": "دارم لباس‌هایم را اتو می‌کنم.",
+          "tile": 18
+        },
+        {
+          "en": "Why is your mother folding my clothes?",
+          "fa": "چرا مادرت دارد لباس‌های من را تا می‌کند؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خانه · نظافت و ضبط کلاس",
+      "subtitle": "بگو هر کس در خانه یا کلاس مشغول چه کاری است.",
+      "cards": [
+        {
+          "en": "I am cleaning the room.",
+          "fa": "دارم اتاق را تمیز می‌کنم.",
+          "tile": 20
+        },
+        {
+          "en": "Is your mother vacuuming the house?",
+          "fa": "مادرت دارد خانه را جاروبرقی می‌کشد؟",
+          "tile": 21
+        },
+        {
+          "en": "I am recording the class.",
+          "fa": "دارم کلاس را ضبط می‌کنم.",
+          "tile": 10
+        },
+        {
+          "en": "Is your teacher recording the class?",
+          "fa": "معلمت دارد کلاس را ضبط می‌کند؟",
+          "tile": 10
+        },
+        {
+          "en": "What is your teacher doing?",
+          "fa": "معلمت دارد چه کار می‌کند؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بیرون خانه · حرکت و استراحت",
+      "subtitle": "فعالیت، مالکیت و زمان استمراری را از هم تشخیص بده.",
+      "cards": [
+        {
+          "en": "I am driving.",
+          "fa": "دارم رانندگی می‌کنم.",
+          "tile": 24
+        },
+        {
+          "en": "Is your son taking a nap?",
+          "fa": "پسرت دارد چرت می‌زند؟",
+          "tile": 22
+        },
+        {
+          "en": "What is your sister doing?",
+          "fa": "خواهرت دارد چه کار می‌کند؟",
+          "tile": 0
+        },
+        {
+          "en": "What has your sister got?",
+          "fa": "خواهرت چه چیزی دارد؟",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازیگوشی و احساسات",
+      "subtitle": "فعل‌های واکنش و حالت را در پرسش‌های کوتاه مرور کن.",
+      "cards": [
+        {
+          "en": "Is your brother crying?",
+          "fa": "برادرت دارد گریه می‌کند؟",
+          "tile": 13
+        },
+        {
+          "en": "Why is your brother crying?",
+          "fa": "چرا برادرت دارد گریه می‌کند؟",
+          "tile": 13
+        },
+        {
+          "en": "My brother is pinching me.",
+          "fa": "برادرم دارد نیشگونم می‌گیرد.",
+          "tile": 30
+        },
+        {
+          "en": "Why are you pinching me?",
+          "fa": "چرا داری نیشگونم می‌گیری؟",
+          "tile": 30
+        },
+        {
+          "en": "Is your brother shouting?",
+          "fa": "برادرت دارد داد می‌زند؟",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال استمراری",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are [verb-ing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am not / isn’t / aren’t [verb-ing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Am / Is / Are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb-ing]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Why / What ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] [verb-ing]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "listen to",
+        "look at",
+        "laugh at",
+        "fold",
+        "iron",
+        "vacuum",
+        "take a nap"
+      ],
+      "exercises": [
+        {
+          "prompt": "My sister ___ listening to me.",
+          "answer": "is",
+          "fa": "خواهرم دارد به من گوش می‌دهد."
+        },
+        {
+          "prompt": "Are you ___ your clothes?",
+          "answer": "ironing",
+          "fa": "داری لباس‌هایت را اتو می‌کنی؟"
+        },
+        {
+          "prompt": "Why ___ your son shouting?",
+          "answer": "is",
+          "fa": "چرا پسرت دارد داد می‌زند؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دارم به تو گوش می‌دهم و نگاهت می‌کنم.",
+          "answer": "I am listening to you, looking at you."
+        },
+        {
+          "fa": "چرا خواهرت دارد به من گوش می‌دهد؟",
+          "answer": "Why is your sister listening to me?"
+        },
+        {
+          "fa": "مادرم دارد می‌رقصد.",
+          "answer": "My mother is dancing."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دارم لباس‌هایم را تا می‌کنم.",
+          "answer": "I am folding my clothes."
+        },
+        {
+          "fa": "معلمت دارد کلاس را ضبط می‌کند؟",
+          "answer": "Is your teacher recording the class?"
+        },
+        {
+          "fa": "پدرت دارد چه چیزی را اتو می‌کند؟",
+          "answer": "What is your father ironing?"
+        }
+      ]
+    }
+  ]
+}

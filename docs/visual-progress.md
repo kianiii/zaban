@@ -33,3 +33,4 @@
 | ۲۷ | فروشگاه · نمایش، قیمت و انتخاب | [پیش‌نمایش](previews/overview-27.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-27.png) |
 | ۲۸ | تاکسی · مسیر و بار | [پیش‌نمایش](previews/overview-28.png) | [۲۳ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-28.png) |
 | ۲۹ | مرور · حال استمراری | [پیش‌نمایش](previews/overview-29.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-29.png) |
+| ۳۰ | حال استمراری · کارهای روزمره | [پیش‌نمایش](previews/overview-30.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-30.png) |
