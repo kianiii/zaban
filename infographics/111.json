@@ -1,0 +1,773 @@
+{
+  "lessonId": 111,
+  "title": "یادآوری و اعتماد · remember to do / doing",
+  "atlas": {
+    "path": "/infographics/111-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "یادت باشد کاری را انجام بدهی",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to lock]",
+          "tone": "variable"
+        },
+        {
+          "text": " the door.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادت باشد در را قفل کنی.",
+      "use": "remember + to + فعل برای یادآوری کاری که باید انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Remember to call your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت باشد به پدرت زنگ بزنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Remember to keep this private.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت باشد این را محرمانه نگه داری."
+        },
+        {
+          "parts": [
+            {
+              "text": "Remember to turn off the lights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت باشد چراغ‌ها را خاموش کنی."
+        }
+      ],
+      "swap": "remember to do = یادت باشد انجام بدهی.",
+      "mistake": {
+        "wrong": "Remember locking the door (reminder).",
+        "right": "Remember to lock the door.",
+        "note": "برای کاری که باید انجام شود، to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یادت باشد کاری را انجام داده‌ای",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[locking]",
+          "tone": "variable"
+        },
+        {
+          "text": " the door.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادم هست در را قفل کردم.",
+      "use": "remember + verb-ing برای به‌یادآوردن تجربه یا عمل گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I remember locking the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم هست در را قفل کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember meeting him years ago.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم هست سال‌ها پیش دیدمش."
+        },
+        {
+          "parts": [
+            {
+              "text": "She remembers telling me the truth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادش هست حقیقت را به من گفت."
+        }
+      ],
+      "swap": "remember doing = یادآوری عمل گذشته.",
+      "mistake": {
+        "wrong": "I remember to lock it yesterday.",
+        "right": "I remember locking it yesterday.",
+        "note": "برای خاطرهٔ گذشته از فعل ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو یادت هست قرار بوده چه‌کار کنی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Do you remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[we were supposed to keep it private]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادت هست قرار بود محرمانه نگهش داریم؟",
+      "use": "remember + جملهٔ کامل برای یادآوری برنامه یا قول.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you remember I was supposed to save you a seat?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت هست قرار بود برایت جا نگه دارم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember we were supposed to call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم هست قرار بود زنگ بزنیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you remember what he promised?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت هست چه قولی داد؟"
+        }
+      ],
+      "swap": "remember + subject + verb.",
+      "mistake": {
+        "wrong": "Do you remember to we had a plan?",
+        "right": "Do you remember we had a plan?",
+        "note": "پس از remember می‌توانی جملهٔ کامل بیاوری."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از trust برای اعتمادکردن به کسی بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[trust]",
+          "tone": "variable"
+        },
+        {
+          "text": " him; we’ve worked together for years.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به او اعتماد دارم؛ سال‌ها با هم کار کرده‌ایم.",
+      "use": "trust + person؛ تجربهٔ طولانی می‌تواند دلیل اعتماد باشد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I trust my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به همکارم اعتماد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been working with him for ten years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ده سال است با او کار می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What makes you trust him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث می‌شود به او اعتماد کنی؟"
+        }
+      ],
+      "swap": "trust + person; have been working + for.",
+      "mistake": {
+        "wrong": "I trust on him.",
+        "right": "I trust him.",
+        "note": "trust مفعول مستقیم می‌گیرد و on نمی‌خواهد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کسی تو را ناامید کرده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "He has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let me down]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او من را ناامید کرده است.",
+      "use": "let someone down یعنی قول یا انتظار کسی را برآورده نکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He has let me down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او من را ناامید کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m sorry I let you down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ببخش که ناامیدت کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My boss let us down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیسم ما را ناامید کرد."
+        }
+      ],
+      "swap": "let + person + down.",
+      "mistake": {
+        "wrong": "He let down me.",
+        "right": "He let me down.",
+        "note": "ضمیر مفعولی میان let و down می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو راز را لو داده‌ای",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let the cat out of the bag]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "من سوتی داده‌ام / راز را لو داده‌ام.",
+      "use": "let the cat out of the bag یعنی ناخواسته راز را آشکارکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I let the cat out of the bag.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راز را لو دادم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Please don’t let the cat out of the bag.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً راز را لو نده."
+        },
+        {
+          "parts": [
+            {
+              "text": "He accidentally told everyone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اتفاقی به همه گفت."
+        }
+      ],
+      "swap": "let the cat out of the bag = لو دادن راز.",
+      "mistake": {
+        "wrong": "I let cat out from the bag.",
+        "right": "I let the cat out of the bag.",
+        "note": "اصطلاح را کامل و با the به خاطر بسپار."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "یادآوری و قول",
+      "subtitle": "کاری را که باید انجام شود از خاطرهٔ گذشته جدا کن.",
+      "cards": [
+        {
+          "en": "remember to call",
+          "fa": "یادت باشد زنگ بزنی",
+          "tile": 0
+        },
+        {
+          "en": "remember calling",
+          "fa": "یادت هست زنگ زدی",
+          "tile": 1
+        },
+        {
+          "en": "was supposed to save a seat",
+          "fa": "قرار بود جا نگه دارد",
+          "tile": 17
+        },
+        {
+          "en": "keep it under my hat",
+          "fa": "پیش خودم نگه‌دارم",
+          "tile": 5
+        },
+        {
+          "en": "keep my promise",
+          "fa": "به قولم عمل‌کردن",
+          "tile": 28
+        },
+        {
+          "en": "what he promised",
+          "fa": "قولی که داد",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اعتماد و کار",
+      "subtitle": "دربارهٔ همکاری و قول‌شکنی حرف بزن.",
+      "cards": [
+        {
+          "en": "trust my colleague",
+          "fa": "به همکارم اعتمادکردن",
+          "tile": 8
+        },
+        {
+          "en": "work together",
+          "fa": "با هم کارکردن",
+          "tile": 7
+        },
+        {
+          "en": "for ten years",
+          "fa": "به‌مدت ده سال",
+          "tile": 21
+        },
+        {
+          "en": "let me down",
+          "fa": "ناامیدم‌کردن",
+          "tile": 13
+        },
+        {
+          "en": "get a job",
+          "fa": "کار پیدا کردن",
+          "tile": 19
+        },
+        {
+          "en": "raise my salary",
+          "fa": "حقوقم را زیادکردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "راز و رازداری",
+      "subtitle": "چیزی را پیش خودت نگه دار یا ناخواسته لو بده.",
+      "cards": [
+        {
+          "en": "let the cat out",
+          "fa": "راز را لو دادن",
+          "tile": 11
+        },
+        {
+          "en": "keep it private",
+          "fa": "محرمانه نگه‌داشتن",
+          "tile": 5
+        },
+        {
+          "en": "my lips are sealed",
+          "fa": "به کسی نمی‌گویم",
+          "tile": 12
+        },
+        {
+          "en": "tell the truth",
+          "fa": "حقیقت را گفتن",
+          "tile": 10
+        },
+        {
+          "en": "a secret",
+          "fa": "یک راز",
+          "tile": 32
+        },
+        {
+          "en": "accidentally reveal it",
+          "fa": "اتفاقی لو دادنش",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "remember to do یا remember doing؟",
+      "subtitle": "to انجامی در آینده را یادآوری می‌کند؛ ing خاطره‌ای از گذشته است.",
+      "cards": [
+        {
+          "en": "remember to call",
+          "fa": "یادت باشد زنگ بزنی",
+          "tile": 0
+        },
+        {
+          "en": "remember calling",
+          "fa": "یادت هست زنگ زدی",
+          "tile": 1
+        },
+        {
+          "en": "remember to lock it",
+          "fa": "یادت باشد قفلش کنی",
+          "tile": 18
+        },
+        {
+          "en": "remember locking it",
+          "fa": "یادت هست قفلش کردی",
+          "tile": 18
+        },
+        {
+          "en": "remember to tell him",
+          "fa": "یادت باشد به او بگویی",
+          "tile": 10
+        },
+        {
+          "en": "remember telling him",
+          "fa": "یادت هست به او گفتی",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اعتماد یا ناامیدی",
+      "subtitle": "رفتار گذشته روی رابطه اثر می‌گذارد.",
+      "cards": [
+        {
+          "en": "I trust him.",
+          "fa": "به او اعتماد دارم.",
+          "tile": 8
+        },
+        {
+          "en": "we’ve worked together for years",
+          "fa": "سال‌ها با هم کار کرده‌ایم",
+          "tile": 7
+        },
+        {
+          "en": "he let me down",
+          "fa": "او ناامیدم کرد",
+          "tile": 13
+        },
+        {
+          "en": "I won’t let you down",
+          "fa": "ناامیدت نمی‌کنم",
+          "tile": 13
+        },
+        {
+          "en": "count on me",
+          "fa": "روی من حساب کن",
+          "tile": 0
+        },
+        {
+          "en": "what makes you trust him?",
+          "fa": "چرا به او اعتماد می‌کنی؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قول و راز",
+      "subtitle": "قول بده موضوع پیش خودتان بماند.",
+      "cards": [
+        {
+          "en": "keep this private",
+          "fa": "پیش خودمان نگهش داریم",
+          "tile": 5
+        },
+        {
+          "en": "let the cat out of the bag",
+          "fa": "راز را لو دادن",
+          "tile": 11
+        },
+        {
+          "en": "I’ve let the cat out",
+          "fa": "سوتی داده‌ام",
+          "tile": 11
+        },
+        {
+          "en": "keep it private",
+          "fa": "قول می‌دهم محرمانه بماند",
+          "tile": 5
+        },
+        {
+          "en": "I didn’t mean to tell",
+          "fa": "قصد نداشتم بگویم",
+          "tile": 10
+        },
+        {
+          "en": "Let bygones be bygones.",
+          "fa": "گذشته‌ها گذشته.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "یادآوری کار یا خاطره؟",
+      "subtitle": "معنی remember با شکل فعل بعدش تغییر می‌کند.",
+      "comparisons": [
+        {
+          "title": "کاری که باید انجام شود",
+          "left": {
+            "en": "Remember to lock the door.",
+            "fa": "یادت باشد در را قفل کنی.",
+            "tile": 18
+          },
+          "right": {
+            "en": "Remember to call him.",
+            "fa": "یادت باشد به او زنگ بزنی.",
+            "tile": 10
+          },
+          "rule": "remember + to do = یادت باشد انجام بدهی"
+        },
+        {
+          "title": "عملی که انجام شده",
+          "left": {
+            "en": "I remember locking the door.",
+            "fa": "یادم هست در را قفل کردم.",
+            "tile": 18
+          },
+          "right": {
+            "en": "I remember calling him.",
+            "fa": "یادم هست به او زنگ زدم.",
+            "tile": 10
+          },
+          "rule": "remember + doing = خاطرهٔ انجام‌شده"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قول جا نگه‌داشتن",
+      "subtitle": "یادت می‌آید قرار بود برای دوستت در سینما صندلی رزرو کنی.",
+      "cards": [
+        {
+          "en": "Do you remember I was supposed to save you a seat?",
+          "fa": "یادت هست قرار بود برایت جا نگه دارم؟",
+          "tile": 17
+        },
+        {
+          "en": "I’m afraid I couldn’t do it.",
+          "fa": "متأسفم، نتوانستم انجامش بدهم.",
+          "tile": 33
+        },
+        {
+          "en": "The usher didn’t let me.",
+          "fa": "مسئول اجازه نداد.",
+          "tile": 24
+        },
+        {
+          "en": "I’m sorry; you were counting on me.",
+          "fa": "ببخش، روی من حساب کرده بودی.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرار بود محرمانه بماند",
+      "subtitle": "راز را لو داده‌ای و می‌خواهی از دلخوری جلوگیری کنی.",
+      "cards": [
+        {
+          "en": "I have let the cat out of the bag.",
+          "fa": "راز را لو داده‌ام.",
+          "tile": 11
+        },
+        {
+          "en": "You were supposed to keep it under your hat.",
+          "fa": "قرار بود پیش خودت نگهش داری.",
+          "tile": 5
+        },
+        {
+          "en": "I’m sorry I let you down.",
+          "fa": "ببخش ناامیدت کردم.",
+          "tile": 13
+        },
+        {
+          "en": "Let bygones be bygones.",
+          "fa": "گذشته‌ها گذشته.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · remember و trust",
+      "formulas": [
+        [
+          {
+            "text": "Remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to call]",
+            "tone": "variable"
+          },
+          {
+            "text": " him.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[calling]",
+            "tone": "variable"
+          },
+          {
+            "text": " him.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let me down]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "supposed to",
+        "trust",
+        "let down",
+        "cat out of the bag",
+        "under your hat"
+      ],
+      "exercises": [
+        {
+          "prompt": "Remember ___ lock the door.",
+          "answer": "to",
+          "fa": "یادت باشد در را قفل کنی."
+        },
+        {
+          "prompt": "I remember ___ him yesterday. (call)",
+          "answer": "calling",
+          "fa": "یادم هست دیروز به او زنگ زدم."
+        },
+        {
+          "prompt": "He has let me ___.",
+          "answer": "down",
+          "fa": "او من را ناامید کرده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یادت باشد چراغ‌ها را خاموش کنی.",
+          "answer": "Remember to turn off the lights."
+        },
+        {
+          "fa": "یادم هست در را قفل کردم.",
+          "answer": "I remember locking the door."
+        },
+        {
+          "fa": "او ناامیدم کرده است.",
+          "answer": "He has let me down."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قرار بود این موضوع پیش خودمان بماند.",
+          "answer": "We were supposed to keep this matter under our hats."
+        },
+        {
+          "fa": "راز را لو داده‌ام.",
+          "answer": "I have let the cat out of the bag."
+        },
+        {
+          "fa": "بالاخره همکاریم.",
+          "answer": "After all, we are colleagues."
+        }
+      ]
+    }
+  ]
+}
