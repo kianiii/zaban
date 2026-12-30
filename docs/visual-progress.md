@@ -149,3 +149,4 @@
 | ۱۴۳ | خواهش، احتیاط و مخالفت · favor / object to / need | [پیش‌نمایش](previews/overview-143.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-143.png) |
 | ۱۴۴ | درخواست و راهکار · ask someone to / the best thing to do | [پیش‌نمایش](previews/overview-144.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-144.png) |
 | ۱۴۵ | دعوت و تضاد · interested in / although / though | [پیش‌نمایش](previews/overview-145.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-145.png) |
+| ۱۴۶ | راهکار و محدودیت · the best thing to do / let alone | [پیش‌نمایش](previews/overview-146.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-146.png) |
