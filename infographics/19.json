@@ -1,0 +1,816 @@
+{
+  "lessonId": 19,
+  "title": "پیشنهاد گروهی · Shall we…? Let’s…",
+  "atlas": {
+    "path": "/infographics/19-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای خودت پیشنهاد یا اجازه بپرس",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Shall I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do something]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کنم؟ / اجازه می‌دهید ...؟",
+      "use": "Shall I برای پیشنهاد دادن کاری از طرف خودت یا پرسیدن اینکه چه کار کنی به کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Shall I serve dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شام را سرو کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I park here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا پارک کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When shall I start?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی شروع کنم؟"
+        }
+      ],
+      "swap": "پس از Shall I شکل سادهٔ فعل بیاور.",
+      "mistake": {
+        "wrong": "Shall I to start?",
+        "right": "Shall I start?",
+        "note": "پس از shall، فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای گروه پیشنهاد بده",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "Shall we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do something]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کنیم؟",
+      "use": "Shall we پیشنهاد مشترک است و معمولاً از شنونده نظر می‌خواهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Shall we stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا بمانیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall we go to the cinema?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به سینما برویم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall we order a steak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "استیک سفارش بدهیم؟"
+        }
+      ],
+      "swap": "we شامل گوینده و مخاطب است.",
+      "mistake": {
+        "wrong": "Shall we to go to the cinema?",
+        "right": "Shall we go to the cinema?",
+        "note": "بعد از shall، فعل پایه بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال را با what، where و when بساز",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "What / Where / When shall ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I / we]",
+          "tone": "variable"
+        },
+        {
+          "text": " [do]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه / کجا / کی ... کنم؟",
+      "use": "واژهٔ پرسشی اول می‌آید؛ سپس shall، فاعل و فعل پایه. برای پرسیدن مقصد فیلم، بگو Which film shall we go and see?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What shall I order?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه سفارش بدهم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where shall we park?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا پارک کنیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Which film shall we go and see?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کدام فیلم را برویم و ببینیم؟"
+        }
+      ],
+      "swap": "مکان با where، زمان با when، انتخاب با what/which.",
+      "mistake": {
+        "wrong": "Which film shall we go?",
+        "right": "Which film shall we go and see?",
+        "note": "برای رفتن و دیدن فیلم، فعل see را اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد مستقیم با Let’s",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "Let’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بیا ... کنیم.",
+      "use": "Let’s مخفف Let us است و برای پیشنهاد مستقیم به گروه به کار می‌رود. پاسخ می‌تواند موافقت یا پیشنهاد جایگزین باشد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let’s stay.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیا بمانیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let’s go.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیا برویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let’s order a steak.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیا استیک سفارش بدهیم."
+        }
+      ],
+      "swap": "پس از Let’s، فعل پایه بیاور؛ منفی: Let’s not…",
+      "mistake": {
+        "wrong": "Let’s to go.",
+        "right": "Let’s go.",
+        "note": "پس از Let’s، to لازم نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فرمان بده یا مودبانه درخواست کن",
+      "tile": 5,
+      "formula": [
+        {
+          "text": "[Verb…] / Could you [verb…]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "استیک سفارش بده. / ممکن است استیک سفارش بدهی؟",
+      "use": "فعل امری بدون فاعل درخواست مستقیم است؛ Could you آن را مودبانه‌تر می‌کند. Shall I/shall we پیشنهاد است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Order a steak.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "استیک سفارش بده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you order a steak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است استیک سفارش بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I order a steak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "من استیک سفارش بدهم؟"
+        }
+      ],
+      "swap": "دستور: فعل پایه. درخواست: Could you + فعل. پیشنهاد خود: Shall I + فعل.",
+      "mistake": {
+        "wrong": "Could you to order a steak?",
+        "right": "Could you order a steak?",
+        "note": "پس از could، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با هم برنامهٔ شام یا تفریح بچین",
+      "tile": 2,
+      "formula": [
+        {
+          "text": "Shall we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[activity]",
+          "tone": "variable"
+        },
+        {
+          "text": " [place / time]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کنیم؟",
+      "use": "بعد از پیشنهاد با shall we می‌توان دربارهٔ زمان، مکان یا کار بعدی پرسید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Shall we eat dinner out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیرون شام بخوریم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall we go to the park?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به پارک برویم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall we sit here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا بنشینیم؟"
+        }
+      ],
+      "swap": "کار را بعد از shall we و مکان را پس از فعل حرکت بیاور.",
+      "mistake": {
+        "wrong": "Shall we go the park?",
+        "right": "Shall we go to the park?",
+        "note": "go به مقصد با to می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای گروهی و قرارها",
+      "subtitle": "فعل مناسب را در پرسش Shall I / Shall we بگذار.",
+      "cards": [
+        {
+          "en": "serve dinner",
+          "fa": "شام را سرو کردن",
+          "tile": 2
+        },
+        {
+          "en": "sit here",
+          "fa": "اینجا نشستن",
+          "tile": 3
+        },
+        {
+          "en": "park here",
+          "fa": "اینجا پارک کردن",
+          "tile": 4
+        },
+        {
+          "en": "order a steak",
+          "fa": "استیک سفارش دادن",
+          "tile": 6
+        },
+        {
+          "en": "go to the cinema",
+          "fa": "به سینما رفتن",
+          "tile": 7
+        },
+        {
+          "en": "go to the park",
+          "fa": "به پارک رفتن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چه چیزی، کجا و کی؟",
+      "subtitle": "واژهٔ پرسشی را به نوع اطلاعاتی که می‌خواهی وصل کن.",
+      "cards": [
+        {
+          "en": "What shall I order?",
+          "fa": "چه سفارش بدهم؟",
+          "tile": 5
+        },
+        {
+          "en": "Where shall we park?",
+          "fa": "کجا پارک کنیم؟",
+          "tile": 10
+        },
+        {
+          "en": "When shall I start?",
+          "fa": "کی شروع کنم؟",
+          "tile": 9
+        },
+        {
+          "en": "Which film shall we see?",
+          "fa": "کدام فیلم را ببینیم؟",
+          "tile": 7
+        },
+        {
+          "en": "Shall I lock the door?",
+          "fa": "در را قفل کنم؟",
+          "tile": 13
+        },
+        {
+          "en": "Shall we eat out?",
+          "fa": "بیرون غذا بخوریم؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پاسخ به پیشنهاد",
+      "subtitle": "برای موافقت، پیشنهاد مستقیم یا درخواست اطلاعات بگو.",
+      "cards": [
+        {
+          "en": "Let’s stay.",
+          "fa": "بیا بمانیم.",
+          "tile": 18
+        },
+        {
+          "en": "Let’s go.",
+          "fa": "بیا برویم.",
+          "tile": 17
+        },
+        {
+          "en": "Let’s sit.",
+          "fa": "بیا بنشینیم.",
+          "tile": 3
+        },
+        {
+          "en": "Let’s serve dinner.",
+          "fa": "بیا شام را سرو کنیم.",
+          "tile": 2
+        },
+        {
+          "en": "Let’s park here.",
+          "fa": "بیا اینجا پارک کنیم.",
+          "tile": 4
+        },
+        {
+          "en": "Let’s order a steak.",
+          "fa": "بیا استیک سفارش بدهیم.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · Shall I و we",
+      "subtitle": "گوینده می‌خواهد چه کسی اقدام کند؟",
+      "comparisons": [
+        {
+          "title": "Shall I یا Shall we",
+          "left": {
+            "en": "Shall I order?",
+            "fa": "من سفارش بدهم؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Shall we order?",
+            "fa": "با هم سفارش بدهیم؟",
+            "tile": 1
+          },
+          "rule": "I گوینده؛ we گوینده و مخاطب."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · Shall we و Let’s",
+      "subtitle": "گوینده می‌خواهد چه کسی اقدام کند؟",
+      "comparisons": [
+        {
+          "title": "Shall we یا Let’s",
+          "left": {
+            "en": "Shall we go?",
+            "fa": "برویم؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Let’s go.",
+            "fa": "بیا برویم.",
+            "tile": 17
+          },
+          "rule": "Shall we نظر می‌پرسد؛ Let’s پیشنهاد مستقیم می‌دهد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · فرمان و درخواست",
+      "subtitle": "گوینده می‌خواهد چه کسی اقدام کند؟",
+      "comparisons": [
+        {
+          "title": "دستور یا درخواست",
+          "left": {
+            "en": "Order a steak.",
+            "fa": "استیک سفارش بده.",
+            "tile": 5
+          },
+          "right": {
+            "en": "Could you order a steak?",
+            "fa": "ممکن است استیک سفارش بدهی؟",
+            "tile": 5
+          },
+          "rule": "فعل امری مستقیم‌تر؛ Could you مودبانه‌تر."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · بیرون غذا خوردن",
+      "subtitle": "یک پیشنهاد را بپرس، انتخاب کن و موافقت کن.",
+      "cards": [
+        {
+          "en": "A: Shall we eat dinner out?",
+          "fa": "الف: بیرون شام بخوریم؟",
+          "tile": 19
+        },
+        {
+          "en": "B: Yes. Where shall we go?",
+          "fa": "ب: بله. کجا برویم؟",
+          "tile": 10
+        },
+        {
+          "en": "A: Shall we go to the restaurant?",
+          "fa": "الف: به رستوران برویم؟",
+          "tile": 14
+        },
+        {
+          "en": "B: Let’s go.",
+          "fa": "ب: بیا برویم.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · سفارش شام",
+      "subtitle": "بین دستور، درخواست و پیشنهاد تفاوت بگذار.",
+      "cards": [
+        {
+          "en": "A: What shall we order?",
+          "fa": "الف: چه سفارش بدهیم؟",
+          "tile": 5
+        },
+        {
+          "en": "B: Could you order a steak?",
+          "fa": "ب: ممکن است استیک سفارش بدهی؟",
+          "tile": 6
+        },
+        {
+          "en": "A: Shall I order it?",
+          "fa": "الف: من سفارش بدهم؟",
+          "tile": 0
+        },
+        {
+          "en": "B: Let’s order a steak.",
+          "fa": "ب: بیا استیک سفارش بدهیم.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · شروع کار",
+      "subtitle": "برای شروع اجازه بخواه یا پیشنهاد بده.",
+      "cards": [
+        {
+          "en": "A: Shall we start?",
+          "fa": "الف: شروع کنیم؟",
+          "tile": 9
+        },
+        {
+          "en": "B: Yes, let’s start.",
+          "fa": "ب: بله، شروع کنیم.",
+          "tile": 17
+        },
+        {
+          "en": "A: When shall I start?",
+          "fa": "الف: کی شروع کنم؟",
+          "tile": 9
+        },
+        {
+          "en": "B: Start now.",
+          "fa": "ب: حالا شروع کن.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوت به نشستن یا ماندن",
+      "subtitle": "Shall we برای تصمیم مشترک؛ دستور ساده برای فرمان.",
+      "cards": [
+        {
+          "en": "Shall we stay here?",
+          "fa": "اینجا بمانیم؟",
+          "tile": 18
+        },
+        {
+          "en": "Shall I stay here?",
+          "fa": "من اینجا بمانم؟",
+          "tile": 0
+        },
+        {
+          "en": "Shall we sit here?",
+          "fa": "اینجا بنشینیم؟",
+          "tile": 3
+        },
+        {
+          "en": "Stay here.",
+          "fa": "اینجا بمان.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سینما یا پارک؟",
+      "subtitle": "فعل حرکت و مقصد را کامل کن.",
+      "cards": [
+        {
+          "en": "Shall we go to the cinema?",
+          "fa": "به سینما برویم؟",
+          "tile": 7
+        },
+        {
+          "en": "Which film shall we go and see?",
+          "fa": "کدام فیلم را برویم و ببینیم؟",
+          "tile": 29
+        },
+        {
+          "en": "Shall we go to the park?",
+          "fa": "به پارک برویم؟",
+          "tile": 12
+        },
+        {
+          "en": "Where shall I park?",
+          "fa": "کجا پارک کنم؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · Shall و Let’s",
+      "formulas": [
+        [
+          {
+            "text": "Shall I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Shall we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What / Where / When shall ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[I / we]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Let’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "agreement",
+        "order",
+        "go to the cinema",
+        "eat dinner out",
+        "park",
+        "serve dinner",
+        "sit",
+        "stay"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ we go to the park?",
+          "answer": "Shall",
+          "fa": "به پارک برویم؟"
+        },
+        {
+          "prompt": "Let’s ___ a steak.",
+          "answer": "order",
+          "fa": "بیا استیک سفارش بدهیم."
+        },
+        {
+          "prompt": "Where shall I ___?",
+          "answer": "park",
+          "fa": "کجا پارک کنم؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بیرون شام بخوریم؟",
+          "answer": "Shall we eat dinner out?"
+        },
+        {
+          "fa": "کجا پارک کنم؟",
+          "answer": "Where shall I park?"
+        },
+        {
+          "fa": "چه سفارش بدهیم؟",
+          "answer": "What shall we order?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بیا برویم.",
+          "answer": "Let’s go."
+        },
+        {
+          "fa": "کدام فیلم را برویم و ببینیم؟",
+          "answer": "Which film shall we go and see?"
+        },
+        {
+          "fa": "ممکن است استیک سفارش بدهی؟",
+          "answer": "Could you order a steak?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "واژه‌های افزودهٔ متن",
+      "subtitle": "این واژه‌ها در فهرست آمده‌اند؛ bullet اینجا به معنی گلوله است.",
+      "cards": [
+        {
+          "en": "agreement",
+          "fa": "توافق",
+          "tile": 15
+        },
+        {
+          "en": "bullet",
+          "fa": "گلوله",
+          "tile": 16
+        },
+        {
+          "en": "order",
+          "fa": "سفارش",
+          "tile": 5
+        }
+      ]
+    }
+  ]
+}
