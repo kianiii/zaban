@@ -1,0 +1,728 @@
+{
+  "lessonId": 83,
+  "title": "خبر خوب و بد · تبریک و همدردی",
+  "atlas": {
+    "path": "/infographics/83-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "خبر خوش یا بد را معرفی کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I have got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[some good / bad news]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک خبر خوب / بد دارم.",
+      "use": "some good/bad news را بدون a به کار ببر؛ news غیرقابل‌شمارش است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got some good news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک خبر خوب دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have got some bad news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک خبر بد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Really? What is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعاً؟ چه خبر است؟"
+        }
+      ],
+      "swap": "some good news / some bad news.",
+      "mistake": {
+        "wrong": "I have got a good news.",
+        "right": "I have got some good news.",
+        "note": "news معمولاً بدون a می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به خبر خوب با شادی واکنش نشان بده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "That’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[fantastic]",
+          "tone": "variable"
+        },
+        {
+          "text": "! You must be ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[thrilled]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "عالی است! حتماً خیلی خوشحالی.",
+      "use": "must be + صفت برای حدس دربارهٔ احساس فعلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "That’s fantastic! You must be thrilled.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "عالی است! حتماً خیلی خوشحالی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You must be on top of the world.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً از خوشحالی روی ابری."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am very happy to hear that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از شنیدن این خبر خیلی خوشحالم."
+        }
+      ],
+      "swap": "must be + adjective؛ thrilled = بسیار خوشحال.",
+      "mistake": {
+        "wrong": "You must thrilled.",
+        "right": "You must be thrilled.",
+        "note": "پس از must فعل be بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به خبر ناراحت‌کننده همدردی کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m very sorry to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[hear that]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از شنیدن آن خیلی متأسفم.",
+      "use": "برای خبر غم‌انگیز: متأسفم یا تسلیت می‌گویم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am very sorry to hear that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از شنیدن آن خیلی متأسفم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Please accept my condolences.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً تسلیت مرا بپذیر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for sympathizing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که همدردی می‌کنی."
+        }
+      ],
+      "swap": "sorry to hear that / accept my condolences.",
+      "mistake": {
+        "wrong": "I am sorry hear that.",
+        "right": "I am sorry to hear that.",
+        "note": "پس از sorry در این عبارت to + فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای یک موفقیت تبریک بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Congratulations]",
+          "tone": "variable"
+        },
+        {
+          "text": " on ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your promotion]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "برای ارتقایت تبریک می‌گویم.",
+      "use": "congratulations on + رویداد یا دستاورد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Congratulations on your promotion.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای ارتقایت تبریک می‌گویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Happy birthday!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تولدت مبارک!"
+        },
+        {
+          "parts": [
+            {
+              "text": "Happy wedding anniversary!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سالگرد ازدواج مبارک!"
+        }
+      ],
+      "swap": "congratulations on + noun/event.",
+      "mistake": {
+        "wrong": "Congratulations for your promotion.",
+        "right": "Congratulations on your promotion.",
+        "note": "برای تبریک رویداد از on استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خبر را در مجهول حال کامل بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[My application]",
+          "tone": "variable"
+        },
+        {
+          "text": " has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[accepted]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "درخواستم پذیرفته شده است.",
+      "use": "have/has been + قسمت سوم برای خبری که نتیجه‌اش اکنون مهم است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My application has been accepted.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "درخواستم پذیرفته شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have just been made assistant manager.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان دستیار مدیر شده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father has been laid up in the hospital.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم در بیمارستان بستری شده است."
+        }
+      ],
+      "swap": "has been + p.p. مفرد؛ have been + p.p. جمع.",
+      "mistake": {
+        "wrong": "My application has accepted.",
+        "right": "My application has been accepted.",
+        "note": "برای مجهول بودن، been لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ بستری‌بودن یا اخراج‌شدن خبر بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[He]",
+          "tone": "variable"
+        },
+        {
+          "text": " has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[laid up / fired]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او بستری / اخراج شده است.",
+      "use": "laid up برای ناتوانی یا بستری‌بودن؛ fired یعنی اخراج‌شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father has been laid up in the hospital.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم در بیمارستان بستری بوده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My son has been fired from the company.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پسرم از شرکت اخراج شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The doctor is going to operate on him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دکتر قرار است او را عمل کند."
+        }
+      ],
+      "swap": "laid up / fired + where or reason.",
+      "mistake": {
+        "wrong": "He has laid up in hospital.",
+        "right": "He has been laid up in the hospital.",
+        "note": "فاعل جمله عمل را دریافت می‌کند."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبرهای خوب",
+      "subtitle": "نتیجه‌های مثبت در کار و درخواست‌ها.",
+      "cards": [
+        {
+          "en": "promotion",
+          "fa": "ارتقا",
+          "tile": 2
+        },
+        {
+          "en": "assistant manager",
+          "fa": "دستیار مدیر",
+          "tile": 2
+        },
+        {
+          "en": "application accepted",
+          "fa": "درخواست پذیرفته‌شده",
+          "tile": 15
+        },
+        {
+          "en": "win the lottery",
+          "fa": "در لاتاری برنده شدن",
+          "tile": 17
+        },
+        {
+          "en": "be thrilled",
+          "fa": "بسیار خوشحال بودن",
+          "tile": 4
+        },
+        {
+          "en": "on top of the world",
+          "fa": "از خوشحالی روی ابرها",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبرهای دشوار",
+      "subtitle": "عبارت‌هایی برای موقعیت‌های ناراحت‌کننده.",
+      "cards": [
+        {
+          "en": "be laid up",
+          "fa": "بستری بودن",
+          "tile": 13
+        },
+        {
+          "en": "be fired",
+          "fa": "اخراج شدن",
+          "tile": 14
+        },
+        {
+          "en": "be killed in an accident",
+          "fa": "در تصادف کشته شدن",
+          "tile": 25
+        },
+        {
+          "en": "be very sad",
+          "fa": "خیلی ناراحت بودن",
+          "tile": 5
+        },
+        {
+          "en": "condolences",
+          "fa": "تسلیت",
+          "tile": 10
+        },
+        {
+          "en": "sympathize",
+          "fa": "همدردی کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های تبریک",
+      "subtitle": "رویداد شاد را نام ببر و تبریک بگو.",
+      "cards": [
+        {
+          "en": "Congratulations!",
+          "fa": "تبریک می‌گویم!",
+          "tile": 3
+        },
+        {
+          "en": "Happy birthday!",
+          "fa": "تولدت مبارک!",
+          "tile": 6
+        },
+        {
+          "en": "Happy wedding anniversary!",
+          "fa": "سالگرد ازدواج مبارک!",
+          "tile": 7
+        },
+        {
+          "en": "Happy Valentine’s Day!",
+          "fa": "ولنتاین مبارک!",
+          "tile": 8
+        },
+        {
+          "en": "Happy Thanksgiving!",
+          "fa": "روز شکرگزاری مبارک!",
+          "tile": 9
+        },
+        {
+          "en": "Thank you very much.",
+          "fa": "خیلی ممنون.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های همدردی",
+      "subtitle": "خبر سخت را با همدلی پاسخ بده.",
+      "cards": [
+        {
+          "en": "That’s awful.",
+          "fa": "خیلی ناراحت‌کننده است.",
+          "tile": 5
+        },
+        {
+          "en": "I’m sorry to hear that.",
+          "fa": "از شنیدنش متأسفم.",
+          "tile": 2
+        },
+        {
+          "en": "Please accept my condolences.",
+          "fa": "لطفاً تسلیت مرا بپذیر.",
+          "tile": 10
+        },
+        {
+          "en": "Thanks for sympathizing.",
+          "fa": "ممنون از همدردی‌ات.",
+          "tile": 11
+        },
+        {
+          "en": "You must be very sad.",
+          "fa": "حتماً خیلی ناراحتی.",
+          "tile": 5
+        },
+        {
+          "en": "What a dreadful thing.",
+          "fa": "چه اتفاق وحشتناکی.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پاسخ مناسب به خبر",
+      "subtitle": "برای موفقیت تبریک؛ برای فقدان همدردی.",
+      "comparisons": [
+        {
+          "title": "خبر خوب",
+          "left": {
+            "en": "I have been promoted.",
+            "fa": "ارتقا گرفته‌ام.",
+            "tile": 2
+          },
+          "right": {
+            "en": "Congratulations!",
+            "fa": "تبریک می‌گویم!",
+            "tile": 3
+          },
+          "rule": "موفقیت → تبریک"
+        },
+        {
+          "title": "خبر ناراحت‌کننده",
+          "left": {
+            "en": "My brother was killed.",
+            "fa": "برادرم کشته شد.",
+            "tile": 25
+          },
+          "right": {
+            "en": "I’m sorry to hear that.",
+            "fa": "از شنیدن آن متأسفم.",
+            "tile": 2
+          },
+          "rule": "فقدان → همدردی"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر ارتقا",
+      "subtitle": "خبر را به دوستت بگو و واکنش طبیعی بگیر.",
+      "cards": [
+        {
+          "en": "I have got some good news.",
+          "fa": "یک خبر خوب دارم.",
+          "tile": 0
+        },
+        {
+          "en": "I have just been made assistant manager.",
+          "fa": "همین الان دستیار مدیر شده‌ام.",
+          "tile": 2
+        },
+        {
+          "en": "That’s fantastic!",
+          "fa": "عالی است!",
+          "tile": 1
+        },
+        {
+          "en": "You must be thrilled.",
+          "fa": "حتماً خیلی خوشحالی.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر ناراحت‌کننده",
+      "subtitle": "خبر دشوار را با تسلیت و همدردی پاسخ بده.",
+      "cards": [
+        {
+          "en": "My brother was killed in an accident.",
+          "fa": "برادرم در تصادف کشته شد.",
+          "tile": 25
+        },
+        {
+          "en": "That’s awful.",
+          "fa": "خیلی ناراحت‌کننده است.",
+          "tile": 5
+        },
+        {
+          "en": "Please accept my condolences.",
+          "fa": "لطفاً تسلیت مرا بپذیر.",
+          "tile": 10
+        },
+        {
+          "en": "Thanks for sympathizing.",
+          "fa": "ممنون از همدردی‌ات.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · تبریک و همدردی",
+      "formulas": [
+        [
+          {
+            "text": "[Congratulations]",
+            "tone": "variable"
+          },
+          {
+            "text": " on ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[your promotion]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m very sorry to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[hear that]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " has been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[accepted / promoted]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "good news",
+        "bad news",
+        "thrilled",
+        "condolences",
+        "accepted",
+        "laid up"
+      ],
+      "exercises": [
+        {
+          "prompt": "Congratulations ___ your promotion.",
+          "answer": "on",
+          "fa": "برای ارتقایت تبریک می‌گویم."
+        },
+        {
+          "prompt": "I’m sorry to ___ that.",
+          "answer": "hear",
+          "fa": "از شنیدن آن متأسفم."
+        },
+        {
+          "prompt": "My application has ___ accepted.",
+          "answer": "been",
+          "fa": "درخواستم پذیرفته شده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یک خبر خوب دارم.",
+          "answer": "I have got some good news."
+        },
+        {
+          "fa": "درخواستم پذیرفته شده است.",
+          "answer": "My application has been accepted."
+        },
+        {
+          "fa": "برای ارتقایت تبریک می‌گویم.",
+          "answer": "Congratulations on your promotion."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از شنیدن آن خیلی متأسفم.",
+          "answer": "I am very sorry to hear that."
+        },
+        {
+          "fa": "پدرم در بیمارستان بستری شده است.",
+          "answer": "My father has been laid up in the hospital."
+        },
+        {
+          "fa": "ممنون که همدردی می‌کنی.",
+          "answer": "Thanks for sympathizing."
+        }
+      ]
+    }
+  ]
+}
