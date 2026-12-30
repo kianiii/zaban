@@ -1,0 +1,619 @@
+{
+  "lessonId": 42,
+  "title": "مرور · سلیقه، نیاز و برنامه",
+  "atlas": {
+    "path": "/infographics/42-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از علاقه و نظر مطمئن شو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Are you sure ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " likes [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مطمئنی ... را دوست دارد؟",
+      "use": "sure برای اطمینان؛ پس از Does، فعل پایهٔ like می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you sure your brother likes this food?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مطمئنی برادرت این غذا را دوست دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your mother like seafood?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت غذای دریایی دوست دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What kind of music do you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع موسیقی دوست داری؟"
+        }
+      ],
+      "swap": "sure + جمله؛ like/likes با فاعل هماهنگ.",
+      "mistake": {
+        "wrong": "Does she likes music?",
+        "right": "Does she like music?",
+        "note": "پس از does، فعل پایه بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خواستن، نیاز و نخواستن را بیان کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " don’t / doesn’t want [something]; [only] need [something].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را نمی‌خواهد؛ فقط ... لازم دارد.",
+      "use": "don’t/doesn’t برای منفی؛ only پیش از چیزی که تنها نیاز است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My mother doesn’t want these things.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم این چیزها را نمی‌خواهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She only needs quiet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او فقط آرامش می‌خواهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My wife doesn’t like pets.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسرم حیوانات خانگی را دوست ندارد."
+        }
+      ],
+      "swap": "doesn’t + فعل پایه.",
+      "mistake": {
+        "wrong": "She doesn’t wants pets.",
+        "right": "She doesn’t want pets.",
+        "note": "بعد از doesn’t، فعل s نمی‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برنامهٔ آینده را با going to بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are gonna [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد دارد ...",
+      "use": "gonna شکل محاوره‌ای going to؛ بعد از آن فعل ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where are you gonna open the shop?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا می‌خواهی مغازه را باز کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother is gonna change jobs.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم قصد دارد شغلش را عوض کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am gonna send her pictures tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب قصد دارم برایش عکس بفرستم."
+        }
+      ],
+      "swap": "gonna + فعل ساده.",
+      "mistake": {
+        "wrong": "He is gonna changing jobs.",
+        "right": "He is gonna change jobs.",
+        "note": "بعد از gonna فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از know و عبارت‌های تصویری استفاده کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " know [a place] like the back of my hand.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را مثل کف دستم می‌شناسم.",
+      "use": "know دربارهٔ دانش یا آشنایی؛ like the back of my hand یعنی خیلی خوب شناختن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I know this place like the back of my hand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این‌جا را مثل کف دستم می‌شناسم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your mother know my email?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت ایمیلم را می‌داند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "As far as I know, she doesn’t like pets.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا جایی که می‌دانم، او حیوانات خانگی دوست ندارد."
+        }
+      ],
+      "swap": "as far as I know = تا جایی که می‌دانم.",
+      "mistake": {
+        "wrong": "I know here like my hand.",
+        "right": "I know this place like the back of my hand.",
+        "note": "عبارت کامل back of my hand است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حالتی از همدردی یا تنگدستی را بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "My heart ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[goes out to]",
+          "tone": "variable"
+        },
+        {
+          "text": " [someone]. / live [from hand to mouth].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دلم برای کسی می‌سوزد / بخورونمیر زندگی کردن.",
+      "use": "این‌ها عبارت‌های اصطلاحی‌اند؛ از ساخت ثابتشان استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My heart goes out to your friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلم برای دوستت می‌سوزد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She lives from hand to mouth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او بخورونمیر زندگی می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "You haven’t got any investment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرمایه‌گذاری نداری."
+        }
+      ],
+      "swap": "goes out to؛ from hand to mouth.",
+      "mistake": {
+        "wrong": "My heart goes to your friend.",
+        "right": "My heart goes out to your friend.",
+        "note": "عبارت ثابت heart goes out to است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سلیقه و سرگرمی",
+      "subtitle": "نوع غذا، موسیقی و فعالیت مورد علاقه.",
+      "cards": [
+        {
+          "en": "seafood",
+          "fa": "غذای دریایی",
+          "tile": 5
+        },
+        {
+          "en": "music",
+          "fa": "موسیقی",
+          "tile": 6
+        },
+        {
+          "en": "pets",
+          "fa": "حیوانات خانگی",
+          "tile": 7
+        },
+        {
+          "en": "quiet",
+          "fa": "آرامش",
+          "tile": 8
+        },
+        {
+          "en": "driving",
+          "fa": "رانندگی",
+          "tile": 9
+        },
+        {
+          "en": "cooking",
+          "fa": "آشپزی",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار، پول و همدردی",
+      "subtitle": "عبارت‌های مربوط به شغل و زندگی.",
+      "cards": [
+        {
+          "en": "investment",
+          "fa": "سرمایه‌گذاری",
+          "tile": 11
+        },
+        {
+          "en": "change a job",
+          "fa": "شغل را عوض کردن",
+          "tile": 12
+        },
+        {
+          "en": "open a shop",
+          "fa": "مغازه باز کردن",
+          "tile": 13
+        },
+        {
+          "en": "send pictures",
+          "fa": "عکس فرستادن",
+          "tile": 14
+        },
+        {
+          "en": "heart goes out to",
+          "fa": "دلم برایش می‌سوزد",
+          "tile": 15
+        },
+        {
+          "en": "live from hand to mouth",
+          "fa": "بخورونمیر زندگی کردن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسیدن دربارهٔ سلیقه",
+      "subtitle": "از who، what و what kind of استفاده کن.",
+      "cards": [
+        {
+          "en": "Who do you like?",
+          "fa": "چه کسی را بیشتر دوست داری؟",
+          "tile": 17
+        },
+        {
+          "en": "your wife’s favourite",
+          "fa": "همسرت چه چیزی را بیشتر دوست دارد؟",
+          "tile": 18
+        },
+        {
+          "en": "music preference",
+          "fa": "چه نوع موسیقی دوست داری؟",
+          "tile": 6
+        },
+        {
+          "en": "Do you like driving?",
+          "fa": "رانندگی را دوست داری؟",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · علاقه",
+      "subtitle": "علاقه، خواسته و نیاز را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "علاقه",
+          "left": {
+            "en": "Does your brother like cooking?",
+            "fa": "برادرت آشپزی را دوست دارد؟",
+            "tile": 10
+          },
+          "right": {
+            "en": "Do you like driving?",
+            "fa": "رانندگی را دوست داری؟",
+            "tile": 9
+          },
+          "rule": "like دربارهٔ علاقه است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · نخواستن",
+      "subtitle": "علاقه، خواسته و نیاز را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "نخواستن",
+          "left": {
+            "en": "My mother doesn’t want these things.",
+            "fa": "مادرم این چیزها را نمی‌خواهد.",
+            "tile": 1
+          },
+          "right": {
+            "en": "She only needs quiet.",
+            "fa": "او فقط آرامش می‌خواهد.",
+            "tile": 8
+          },
+          "rule": "want خواستن؛ need نیاز داشتن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · دانسته",
+      "subtitle": "علاقه، خواسته و نیاز را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "دانسته",
+          "left": {
+            "en": "I know this place well.",
+            "fa": "این‌جا را خوب می‌شناسم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "As far as I know, she dislikes pets.",
+            "fa": "تا جایی که می‌دانم، حیوانات دوست ندارد.",
+            "tile": 7
+          },
+          "rule": "know برای دانش یا آشنایی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کار، علاقه و تصمیم",
+      "subtitle": "دربارهٔ شغل و تغییر آن حرف بزن.",
+      "cards": [
+        {
+          "en": "My brother doesn’t like this job.",
+          "fa": "برادرم این شغل را دوست ندارد.",
+          "tile": 12
+        },
+        {
+          "en": "He is gonna change it.",
+          "fa": "قصد دارد آن را عوض کند.",
+          "tile": 12
+        },
+        {
+          "en": "You haven’t got any investment.",
+          "fa": "سرمایه‌گذاری نداری.",
+          "tile": 11
+        },
+        {
+          "en": "Where are you gonna open the shop?",
+          "fa": "کجا می‌خواهی مغازه را باز کنی؟",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شناخت و همدلی",
+      "subtitle": "دربارهٔ دانسته‌ها و وضعیت دیگران بپرس.",
+      "cards": [
+        {
+          "en": "Does your mother know my email?",
+          "fa": "مادرت ایمیلم را می‌داند؟",
+          "tile": 19
+        },
+        {
+          "en": "I am gonna send her pictures tonight.",
+          "fa": "امشب برایش عکس می‌فرستم.",
+          "tile": 14
+        },
+        {
+          "en": "My heart goes out to your friend.",
+          "fa": "دلم برای دوستت می‌سوزد.",
+          "tile": 15
+        },
+        {
+          "en": "She lives from hand to mouth.",
+          "fa": "او بخورونمیر زندگی می‌کند.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال ساده و قصد",
+      "formulas": [
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " like [something]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " don’t / doesn’t want [something].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " is / are gonna [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "As far as I know, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[sentence]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "seafood",
+        "quiet",
+        "investment",
+        "know",
+        "like the back of my hand",
+        "gonna"
+      ],
+      "exercises": [
+        {
+          "prompt": "Does your brother ___ cooking?",
+          "answer": "like",
+          "fa": "برادرت آشپزی را دوست دارد؟"
+        },
+        {
+          "prompt": "She only ___ quiet.",
+          "answer": "needs",
+          "fa": "او فقط آرامش می‌خواهد."
+        },
+        {
+          "prompt": "Where are you gonna ___ the shop?",
+          "answer": "open",
+          "fa": "کجا می‌خواهی مغازه را باز کنی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مطمئنی برادرت این غذا را دوست دارد؟",
+          "answer": "Are you sure your brother likes this food?"
+        },
+        {
+          "fa": "مادرم این چیزها را نمی‌خواهد؛ فقط آرامش می‌خواهد.",
+          "answer": "My mother doesn’t want these things; she only needs quiet."
+        },
+        {
+          "fa": "کجا می‌خواهی مغازه را باز کنی؟",
+          "answer": "Where are you gonna open the shop?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "تا جایی که می‌دانم، او حیوانات خانگی را دوست ندارد.",
+          "answer": "As far as I know, she doesn’t like pets."
+        },
+        {
+          "fa": "دلم برای دوستت می‌سوزد.",
+          "answer": "My heart goes out to your friend."
+        },
+        {
+          "fa": "من این‌جا را مثل کف دستم می‌شناسم.",
+          "answer": "I know this place like the back of my hand."
+        }
+      ]
+    }
+  ]
+}
