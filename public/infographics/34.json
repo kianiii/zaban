@@ -1,0 +1,741 @@
+{
+  "lessonId": 34,
+  "title": "دعوت و برنامه · آیندهٔ نزدیک",
+  "atlas": {
+    "path": "/infographics/34-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای دعوت از کسی بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[come to]",
+          "tone": "variable"
+        },
+        {
+          "text": " [an event]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری به ... بیایی؟",
+      "use": "Would you like to + فعل ساده برای دعوت مودبانه؛ come to پیش از رویداد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like to come to a party?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری به مهمانی بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to come to a wedding?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری به عروسی بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to come to a picnic?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری به پیک‌نیک بیایی؟"
+        }
+      ],
+      "swap": "party مهمانی؛ wedding عروسی؛ picnic پیک‌نیک.",
+      "mistake": {
+        "wrong": "Would you like come to a party?",
+        "right": "Would you like to come to a party?",
+        "note": "پس از would like، to + فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دعوت را بپذیر یا رد کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Yes, I’d like to. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Another time, perhaps.]",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "بله، دوست دارم. / شاید یک وقت دیگر.",
+      "use": "برای پاسخ کوتاه، to می‌ماند و فعل come حذف می‌شود؛ برای رد مودبانه تشکر کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Yes, I’d like to.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بله، دوست دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Another time, perhaps.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شاید یک وقت دیگر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks anyway.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به هر حال ممنون."
+        }
+      ],
+      "swap": "پاسخ مثبت: Yes, I’d like to. پاسخ منفی: Another time, perhaps.",
+      "mistake": {
+        "wrong": "Yes, I’d like.",
+        "right": "Yes, I’d like to.",
+        "note": "در پاسخ کوتاه، to جای فعل حذف‌شده را می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ زمان قرار بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "When ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[is it]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / When [shall we go]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کی است؟ / کی برویم؟",
+      "use": "When دربارهٔ زمان؛ shall we برای پیشنهاد زمان رفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When shall we go?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی برویم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When is your friend coming?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوستت کی می‌آید؟"
+        }
+      ],
+      "swap": "When + be برای زمان رویداد؛ shall we + فعل برای پیشنهاد.",
+      "mistake": {
+        "wrong": "When we shall go?",
+        "right": "When shall we go?",
+        "note": "در سؤال، shall پیش از we می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قرار را برای زمان دقیق بگذار",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Day]",
+          "tone": "variable"
+        },
+        {
+          "text": " [morning / evening]. / [on] [Friday].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "صبح / غروب ...",
+      "use": "on برای روز هفته؛ صبح، بعدازظهر و شب معمولاً با day phrase می‌آیند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "On Saturday evening.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنبه غروب."
+        },
+        {
+          "parts": [
+            {
+              "text": "On Friday morning.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جمعه صبح."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m busy on Saturday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنبه سرم شلوغ است."
+        }
+      ],
+      "swap": "on Saturday؛ Saturday evening.",
+      "mistake": {
+        "wrong": "in Saturday evening",
+        "right": "on Saturday evening",
+        "note": "روزهای هفته با on می‌آیند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مشغله را توضیح بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[busy / tied up / up to my eyes]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سرم شلوغ است.",
+      "use": "سه عبارت برای مشغله: busy ساده؛ tied up و up to my eyes محاوره‌ای‌تر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m busy on Saturday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنبه سرم شلوغ است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m fully tied up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاملاً گرفتارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m up to my eyes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا خرخره گرفتارم."
+        }
+      ],
+      "swap": "busy خنثی؛ tied up و up to my eyes خودمانی.",
+      "mistake": {
+        "wrong": "I have busy.",
+        "right": "I’m busy.",
+        "note": "busy صفت است و با be می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای آیندهٔ نزدیک برنامه بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are [verb-ing] [future time].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... در زمان آینده ...",
+      "use": "حال استمراری برای برنامهٔ قطعی آینده، همراه با زمان آینده مثل tonight یا tomorrow.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am calling you tomorrow.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فردا بهت زنگ می‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m going to the cinema tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب به سینما می‌روم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother is staying here for dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم برای شام اینجا می‌ماند."
+        }
+      ],
+      "swap": "زمان آینده را روشن بگو: tonight/tomorrow/after dinner.",
+      "mistake": {
+        "wrong": "I calling you tomorrow.",
+        "right": "I am calling you tomorrow.",
+        "note": "حال استمراری همچنان به am/is/are نیاز دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مهمانی و رویدادها",
+      "subtitle": "نام رویدادها را با come to به کار ببر.",
+      "cards": [
+        {
+          "en": "party",
+          "fa": "مهمانی",
+          "tile": 6
+        },
+        {
+          "en": "birthday party",
+          "fa": "جشن تولد",
+          "tile": 7
+        },
+        {
+          "en": "wedding",
+          "fa": "عروسی",
+          "tile": 8
+        },
+        {
+          "en": "picnic",
+          "fa": "پیک‌نیک",
+          "tile": 9
+        },
+        {
+          "en": "barbecue",
+          "fa": "مهمانی باربیکیو",
+          "tile": 10
+        },
+        {
+          "en": "hen party",
+          "fa": "مهمانی زنانه",
+          "tile": 11
+        },
+        {
+          "en": "stag party",
+          "fa": "مهمانی مردانه",
+          "tile": 12
+        },
+        {
+          "en": "homely party",
+          "fa": "مهمانی خودمانی",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و برنامه",
+      "subtitle": "عبارت‌های زمان و پاسخ‌های دعوت را تمرین کن.",
+      "cards": [
+        {
+          "en": "tonight",
+          "fa": "امشب",
+          "tile": 14
+        },
+        {
+          "en": "tomorrow",
+          "fa": "فردا",
+          "tile": 15
+        },
+        {
+          "en": "after dinner",
+          "fa": "بعد از شام",
+          "tile": 16
+        },
+        {
+          "en": "on Saturday evening",
+          "fa": "شنبه غروب",
+          "tile": 17
+        },
+        {
+          "en": "another time",
+          "fa": "یک وقت دیگر",
+          "tile": 18
+        },
+        {
+          "en": "by all means",
+          "fa": "با کمال میل",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کارهایی که بعداً انجام می‌شوند",
+      "subtitle": "زمان آینده را با برنامهٔ جاری همراه کن.",
+      "cards": [
+        {
+          "en": "calling you tomorrow",
+          "fa": "فردا به تو زنگ زدن",
+          "tile": 20
+        },
+        {
+          "en": "coming back after dinner",
+          "fa": "بعد از شام برگشتن",
+          "tile": 21
+        },
+        {
+          "en": "washing the dishes after this film",
+          "fa": "بعد از فیلم ظرف شستن",
+          "tile": 22
+        },
+        {
+          "en": "going to the cinema tonight",
+          "fa": "امشب به سینما رفتن",
+          "tile": 23
+        },
+        {
+          "en": "staying here for dinner",
+          "fa": "برای شام اینجا ماندن",
+          "tile": 24
+        },
+        {
+          "en": "going home after dinner",
+          "fa": "بعد از شام به خانه رفتن",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · دعوت",
+      "subtitle": "قالب جمله را با هدف جمله هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "دعوت",
+          "left": {
+            "en": "Would you like to come to a party?",
+            "fa": "دوست داری مهمانی بیایی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Would you like to come to a wedding?",
+            "fa": "دوست داری عروسی بیایی؟",
+            "tile": 8
+          },
+          "rule": "Would you like to + فعل برای دعوت."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مشغله",
+      "subtitle": "قالب جمله را با هدف جمله هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "مشغله",
+          "left": {
+            "en": "I’m busy on Saturday.",
+            "fa": "شنبه سرم شلوغ است.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I’m fully tied up.",
+            "fa": "کاملاً گرفتارم.",
+            "tile": 4
+          },
+          "rule": "be + صفت/عبارت برای توضیح وقت نداشتن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · برنامهٔ آینده",
+      "subtitle": "قالب جمله را با هدف جمله هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "برنامهٔ آینده",
+          "left": {
+            "en": "I’m calling you tomorrow.",
+            "fa": "فردا به تو زنگ می‌زنم.",
+            "tile": 20
+          },
+          "right": {
+            "en": "I’m washing the dishes after the film.",
+            "fa": "بعد از فیلم ظرف‌ها را می‌شویم.",
+            "tile": 22
+          },
+          "rule": "حال استمراری + زمان آینده برای برنامهٔ قطعی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوت به مهمانی",
+      "subtitle": "دعوت را بپذیر، زمان را بپرس و برنامه‌ات را روشن کن.",
+      "cards": [
+        {
+          "en": "Would you like to come to a birthday party?",
+          "fa": "دوست داری به جشن تولد بیایی؟",
+          "tile": 7
+        },
+        {
+          "en": "Yes, I’d like to.",
+          "fa": "بله، دوست دارم.",
+          "tile": 1
+        },
+        {
+          "en": "When is it?",
+          "fa": "کی است؟",
+          "tile": 2
+        },
+        {
+          "en": "On Saturday evening.",
+          "fa": "شنبه غروب.",
+          "tile": 17
+        },
+        {
+          "en": "I’m busy on Saturday.",
+          "fa": "شنبه سرم شلوغ است.",
+          "tile": 4
+        },
+        {
+          "en": "Another time, perhaps.",
+          "fa": "شاید یک وقت دیگر.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامهٔ امشب",
+      "subtitle": "از تماس، شام و کارهای بعدی حرف بزن.",
+      "cards": [
+        {
+          "en": "What are you doing tonight?",
+          "fa": "امشب چه کار می‌کنی؟",
+          "tile": 5
+        },
+        {
+          "en": "I’m eating dinner out.",
+          "fa": "بیرون شام می‌خورم.",
+          "tile": 26
+        },
+        {
+          "en": "I’m calling you tonight.",
+          "fa": "امشب به تو زنگ می‌زنم.",
+          "tile": 20
+        },
+        {
+          "en": "I’m washing the dishes after this film.",
+          "fa": "بعد از این فیلم ظرف‌ها را می‌شویم.",
+          "tile": 22
+        },
+        {
+          "en": "I’m going home after dinner.",
+          "fa": "بعد از شام به خانه می‌روم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفر نوروز و سینما",
+      "subtitle": "دربارهٔ مقصد تعطیلات و همراهی سؤال کن.",
+      "cards": [
+        {
+          "en": "Where are you going on holiday?",
+          "fa": "تعطیلات کجا می‌روی؟",
+          "tile": 27
+        },
+        {
+          "en": "I’m going north. Are you coming with me?",
+          "fa": "دارم به شمال می‌روم؛ با من می‌آیی؟",
+          "tile": 28
+        },
+        {
+          "en": "I’m going to the cinema. Are you coming with me?",
+          "fa": "دارم به سینما می‌روم؛ با من می‌آیی؟",
+          "tile": 23
+        },
+        {
+          "en": "Is your brother coming with you?",
+          "fa": "برادرت با تو می‌آید؟",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · دعوت و برنامه",
+      "formulas": [
+        [
+          {
+            "text": "Would you like to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[come]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "When ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[is it]",
+            "tone": "variable"
+          },
+          {
+            "text": " / When [shall we go]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are [verb-ing] [future time].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[busy / tied up]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "Would you like to",
+        "by all means",
+        "another time",
+        "tonight",
+        "tomorrow",
+        "after dinner"
+      ],
+      "exercises": [
+        {
+          "prompt": "Would you like ___ come?",
+          "answer": "to",
+          "fa": "دوست داری بیایی؟"
+        },
+        {
+          "prompt": "I am ___ you tomorrow.",
+          "answer": "calling",
+          "fa": "فردا به تو زنگ می‌زنم."
+        },
+        {
+          "prompt": "When ___ we go?",
+          "answer": "shall",
+          "fa": "کی برویم؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوست داری به پیک‌نیک بیایی؟",
+          "answer": "Would you like to come to a picnic?"
+        },
+        {
+          "fa": "با کمال میل.",
+          "answer": "By all means."
+        },
+        {
+          "fa": "شنبه غروب سرم شلوغ است.",
+          "answer": "I’m busy on Saturday evening."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "فردا به تو زنگ می‌زنم.",
+          "answer": "I am calling you tomorrow."
+        },
+        {
+          "fa": "دوستت کی می‌آید؟",
+          "answer": "When is your friend coming?"
+        },
+        {
+          "fa": "بعد از شام به خانه می‌روم.",
+          "answer": "I am going home after dinner."
+        }
+      ]
+    }
+  ]
+}
