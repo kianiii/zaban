@@ -1,0 +1,772 @@
+{
+  "lessonId": 132,
+  "title": "تأیید، اعتماد و برداشت · own / seem / tag questions",
+  "atlas": {
+    "path": "/infographics/132-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "یادآوری حرف قبلی",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Last time we talked, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[didn’t you say]",
+          "tone": "variable"
+        },
+        {
+          "text": " you’d close it?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دفعهٔ قبل نگفتی آن را می‌بندی؟",
+      "use": "در پرسش درون‌جمله‌ای، ترتیب خبری بماند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Last time you said you’d close it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دفعهٔ قبل گفتی می‌بندیش."
+        },
+        {
+          "parts": [
+            {
+              "text": "Didn’t you say you’d transfer it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگفتی منتقلش می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Last time you planned to expand.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دفعهٔ قبل قصد توسعه داشتی."
+        }
+      ],
+      "swap": "Last time + past; didn’t you say + statement.",
+      "mistake": {
+        "wrong": "Didn’t you say were you leaving?",
+        "right": "Didn’t you say you were leaving?",
+        "note": "پس از say فاعل را جلو بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تأیید را با tag question بخواه",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "You were counting on me, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[weren’t you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "روی من حساب کرده بودی، مگر نه؟",
+      "use": "جملهٔ مثبت + tag منفی با همان فعل کمکی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You were counting on me, weren’t you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی من حساب کرده بودی، مگر نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You didn’t tell me, did you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به من نگفتی، مگر نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You own this shop, don’t you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این مغازه مال توست، مگر نه؟"
+        }
+      ],
+      "swap": "positive + negative tag; negative + positive.",
+      "mistake": {
+        "wrong": "You were counting on me, didn’t you?",
+        "right": "You were counting on me, weren’t you?",
+        "note": "فعل کمکی tag را با جمله هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از count on و let down برای رابطه بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I was counting on you; you’ve ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let me down]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "روی تو حساب کرده بودم؛ ناامیدم کردی.",
+      "use": "count on = اعتمادکردن؛ let someone down = ناامیدکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was counting on you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی تو حساب کرده بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Whatever made you let me down?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد ناامیدم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m annoyed with you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دستت دلخورم."
+        }
+      ],
+      "swap": "count on someone; let + person + down.",
+      "mistake": {
+        "wrong": "You let down me.",
+        "right": "You let me down.",
+        "note": "ضمیر مفعولی بین let و down می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از seem/sound/taste برای برداشت حسی بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Your father ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sounds angry]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پدرت عصبانی به نظر می‌رسد.",
+      "use": "sound برای برداشت از صدا/گفتار؛ seem برای ظاهر؛ taste برای مزه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You seem hungry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گرسنه به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your mother sounds stingy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت خسیس به نظر می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The soup tastes sour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سوپ ترش است."
+        }
+      ],
+      "swap": "seem/sound/taste + adjective.",
+      "mistake": {
+        "wrong": "You seem as hungry.",
+        "right": "You seem hungry.",
+        "note": "پیش از صفت ساده as نیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "seem as if + جمله",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It seems as if your brother ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[hasn’t eaten dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "انگار برادرت شام نخورده است.",
+      "use": "seem as if + جملهٔ خبری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It seems as if he wants to sleep.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انگار می‌خواهد بخوابد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It seemed as if he came home late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انگار دیر به خانه آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It seems like someone sent you a message.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انگار کسی برایت پیام فرستاد."
+        }
+      ],
+      "swap": "It seems as if + subject + verb.",
+      "mistake": {
+        "wrong": "It seems as if does he sleep.",
+        "right": "It seems as if he sleeps.",
+        "note": "پس از as if ترتیب خبری است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "own یا own up to؟",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I decided to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[own up to my mistake]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تصمیم گرفتم به اشتباهم اعتراف کنم.",
+      "use": "own یعنی مالک‌بودن؛ own up to یعنی اعتراف‌کردن به کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who owns this shop?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این مغازه مال کیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I took my own camera.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوربین خودم را بردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He owned up to the mistake.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به اشتباهش اعتراف کرد."
+        }
+      ],
+      "swap": "own + object / own up to + action.",
+      "mistake": {
+        "wrong": "I own up this mistake.",
+        "right": "I own up to this mistake.",
+        "note": "در معنی اعتراف، to لازم است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اعتماد و قول",
+      "subtitle": "به کسی تکیه کن و وعده را به یاد بیاور.",
+      "cards": [
+        {
+          "en": "count on someone",
+          "fa": "روی کسی حساب کردن",
+          "tile": 6
+        },
+        {
+          "en": "let someone down",
+          "fa": "کسی را ناامید کردن",
+          "tile": 7
+        },
+        {
+          "en": "keep your word",
+          "fa": "به قولت عمل کردن",
+          "tile": 8
+        },
+        {
+          "en": "under your hat",
+          "fa": "پیش خودت / محرمانه",
+          "tile": 9
+        },
+        {
+          "en": "annoyed with",
+          "fa": "از کسی دلخور",
+          "tile": 10
+        },
+        {
+          "en": "what makes you say that?",
+          "fa": "چرا این را می‌گویی؟",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مالکیت و پول",
+      "subtitle": "فروشگاه، حساب، چک و جابه‌جایی پول.",
+      "cards": [
+        {
+          "en": "own a shop",
+          "fa": "مغازه داشتن",
+          "tile": 12
+        },
+        {
+          "en": "own up to a mistake",
+          "fa": "به اشتباه اعتراف کردن",
+          "tile": 5
+        },
+        {
+          "en": "bounce a cheque",
+          "fa": "چک را برگشت زدن",
+          "tile": 13
+        },
+        {
+          "en": "blank cheque",
+          "fa": "چک سفیدامضا",
+          "tile": 14
+        },
+        {
+          "en": "transfer money",
+          "fa": "پول منتقل کردن",
+          "tile": 15
+        },
+        {
+          "en": "my own car",
+          "fa": "ماشین خودم",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برداشت و توصیف",
+      "subtitle": "صفت‌هایی که از صدا یا ظاهر برداشت می‌کنیم.",
+      "cards": [
+        {
+          "en": "fabulous",
+          "fa": "شگفت‌انگیز",
+          "tile": 17
+        },
+        {
+          "en": "interesting",
+          "fa": "جالب",
+          "tile": 18
+        },
+        {
+          "en": "preoccupied",
+          "fa": "ذهن‌مشغول",
+          "tile": 19
+        },
+        {
+          "en": "solemn",
+          "fa": "جدی و گرفته",
+          "tile": 20
+        },
+        {
+          "en": "determined",
+          "fa": "مصمم",
+          "tile": 21
+        },
+        {
+          "en": "curious",
+          "fa": "کنجکاو",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گفت‌وگو دربارهٔ گذشته",
+      "subtitle": "حرف قبلی را به یاد بیاور و تأیید بخواه.",
+      "cards": [
+        {
+          "en": "Last time we talked…",
+          "fa": "دفعهٔ قبل که حرف زدیم…",
+          "tile": 0
+        },
+        {
+          "en": "didn’t you tell me…?",
+          "fa": "نگفتی که…؟",
+          "tile": 0
+        },
+        {
+          "en": "counting on me, weren’t you?",
+          "fa": "روی من حساب داشتی؟",
+          "tile": 1
+        },
+        {
+          "en": "What makes you say that?",
+          "fa": "چرا این را می‌گویی؟",
+          "tile": 11
+        },
+        {
+          "en": "Whatever made you…?",
+          "fa": "چه چیزی باعث شد…؟",
+          "tile": 23
+        },
+        {
+          "en": "What happened now?",
+          "fa": "حالا چه اتفاقی افتاده؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مالکیت و محرمانگی",
+      "subtitle": "مالکیت را از اعتراف و نگه‌داشتن راز جدا کن.",
+      "cards": [
+        {
+          "en": "my own camera",
+          "fa": "دوربین خودم",
+          "tile": 25
+        },
+        {
+          "en": "own this shop",
+          "fa": "مالک این مغازه بودن",
+          "tile": 12
+        },
+        {
+          "en": "own up to the mistake",
+          "fa": "به اشتباه اعتراف کردن",
+          "tile": 5
+        },
+        {
+          "en": "keep it under your hat",
+          "fa": "پیش خودت نگه‌داشتن",
+          "tile": 9
+        },
+        {
+          "en": "transfer money",
+          "fa": "پول منتقل کردن",
+          "tile": 15
+        },
+        {
+          "en": "That’s my own fault.",
+          "fa": "تقصیر خودم است.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "seem یا sound یا taste؟",
+      "subtitle": "فعل را با نوع نشانه هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "ظاهر و برداشت کلی",
+          "left": {
+            "en": "You seem hungry.",
+            "fa": "گرسنه به نظر می‌رسی.",
+            "tile": 27
+          },
+          "right": {
+            "en": "You seem tired.",
+            "fa": "خسته به نظر می‌رسی.",
+            "tile": 28
+          },
+          "rule": "seem + adjective برای برداشت کلی."
+        },
+        {
+          "title": "صدا و مزه",
+          "left": {
+            "en": "Your father sounds angry.",
+            "fa": "پدرت عصبانی به نظر می‌رسد.",
+            "tile": 29
+          },
+          "right": {
+            "en": "The soup tastes salty.",
+            "fa": "سوپ شور است.",
+            "tile": 30
+          },
+          "rule": "sound از صدا/گفتار؛ taste از مزه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مالکیت یا اعتراف؟",
+      "subtitle": "own و own up دو ساختار و دو معنی دارند.",
+      "comparisons": [
+        {
+          "title": "مالکیت",
+          "left": {
+            "en": "I own two shops.",
+            "fa": "دو مغازه دارم.",
+            "tile": 12
+          },
+          "right": {
+            "en": "I took my own camera.",
+            "fa": "دوربین خودم را بردم.",
+            "tile": 25
+          },
+          "rule": "own = مالک‌بودن؛ my own = مال خودم."
+        },
+        {
+          "title": "اعتراف",
+          "left": {
+            "en": "He owned up to it.",
+            "fa": "او به آن اعتراف کرد.",
+            "tile": 5
+          },
+          "right": {
+            "en": "I own up to my mistake.",
+            "fa": "به اشتباهم اعتراف می‌کنم.",
+            "tile": 5
+          },
+          "rule": "own up to + کار/اشتباه."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قول محرمانه شکسته شد",
+      "subtitle": "یک نفر به قولی اعتماد کرده و از شکستن آن دلخور است.",
+      "cards": [
+        {
+          "en": "Last time we talked, didn’t you promise to keep it under your hat?",
+          "fa": "دفعهٔ قبل قول ندادی این را پیش خودت نگه داری؟",
+          "tile": 9
+        },
+        {
+          "en": "I was counting on you.",
+          "fa": "روی تو حساب کرده بودم.",
+          "tile": 6
+        },
+        {
+          "en": "I haven’t done anything wrong.",
+          "fa": "کار اشتباهی نکرده‌ام.",
+          "tile": 26
+        },
+        {
+          "en": "Whatever made you let me down?",
+          "fa": "چه چیزی باعث شد ناامیدم کنی؟",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چک برگشت خورد",
+      "subtitle": "دو نفر دربارهٔ پول منتقل‌نشده و برداشتشان از نتیجه صحبت می‌کنند.",
+      "cards": [
+        {
+          "en": "Your cheque has bounced.",
+          "fa": "چکت برگشت خورده است.",
+          "tile": 13
+        },
+        {
+          "en": "Last time we spoke, you said you’d transfer the money.",
+          "fa": "دفعهٔ قبل گفتی پول را منتقل می‌کنی.",
+          "tile": 15
+        },
+        {
+          "en": "As it turned out, it was my own fault.",
+          "fa": "دست بر قضا، تقصیر خودم بود.",
+          "tile": 26
+        },
+        {
+          "en": "What makes you say that?",
+          "fa": "چرا این را می‌گویی؟",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اعتماد و برداشت",
+      "formulas": [
+        [
+          {
+            "text": "I was counting on you; you’ve ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let me down]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You were counting on me, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[weren’t you]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Your father ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[sounds angry]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "count on",
+        "under your hat",
+        "own up to",
+        "bounce a cheque",
+        "preoccupied",
+        "determined"
+      ],
+      "exercises": [
+        {
+          "prompt": "I was counting ___ you.",
+          "answer": "on",
+          "fa": "روی تو حساب کرده بودم."
+        },
+        {
+          "prompt": "He owned up ___ the mistake.",
+          "answer": "to",
+          "fa": "او به اشتباهش اعتراف کرد."
+        },
+        {
+          "prompt": "Your father sounds ___.",
+          "answer": "angry",
+          "fa": "پدرت عصبانی به نظر می‌رسد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دفعهٔ قبل نگفتی می‌خواهی شرکت را تعطیل کنی؟",
+          "answer": "Last time we talked, didn’t you tell me you were going to shut down the company?"
+        },
+        {
+          "fa": "روی من حساب کرده بودی، مگر نه؟",
+          "answer": "You were counting on me, weren’t you?"
+        },
+        {
+          "fa": "به اشتباهم اعتراف کردم.",
+          "answer": "I owned up to my mistake."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرت عصبانی به نظر می‌رسد.",
+          "answer": "Your father sounds angry."
+        },
+        {
+          "fa": "انگار برادرت شام نخورده.",
+          "answer": "It seems as if your brother hasn’t eaten dinner."
+        },
+        {
+          "fa": "این مغازه مال کیست؟",
+          "answer": "Who owns this shop?"
+        }
+      ]
+    }
+  ]
+}
