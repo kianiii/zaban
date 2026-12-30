@@ -89,3 +89,4 @@
 | ۸۳ | خبر خوب و بد · تبریک و همدردی | [پیش‌نمایش](previews/overview-83.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-83.png) |
 | ۸۴ | خبر خوب و بد · مسئولیت و همدردی | [پیش‌نمایش](previews/overview-84.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-84.png) |
 | ۸۵ | خبر، تغییر و حکم · make into | [پیش‌نمایش](previews/overview-85.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-85.png) |
+| ۸۶ | شایعه و اطمینان · از کجا شنیدی؟ | [پیش‌نمایش](previews/overview-86.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-86.png) |

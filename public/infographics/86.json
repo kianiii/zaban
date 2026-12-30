@@ -1,0 +1,748 @@
+{
+  "lessonId": 86,
+  "title": "شایعه و اطمینان · از کجا شنیدی؟",
+  "atlas": {
+    "path": "/infographics/86-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "باور نکردن خبر را بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Don’t believe ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it]",
+          "tone": "variable"
+        },
+        {
+          "text": ". It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nonsense]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باورش نکن؛ چرند است.",
+      "use": "برای رد شایعه یا حرف بی‌پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Don’t believe it. It’s nonsense.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باورش نکن. چرند است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s gibberish.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مزخرف است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s a rumor going around the city.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شایعه‌ای است که در شهر پیچیده."
+        }
+      ],
+      "swap": "nonsense/gibberish = حرف بی‌معنی؛ rumor = شایعه.",
+      "mistake": {
+        "wrong": "Don’t believe to it.",
+        "right": "Don’t believe it.",
+        "note": "believe مفعول مستقیم می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس خبر را از چه کسی شنیدی",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Who did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " hear ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[that]",
+          "tone": "variable"
+        },
+        {
+          "text": " from?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این را از چه کسی شنیدی؟",
+      "use": "در پرسش گذشته از did و فعل سادهٔ hear استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where did you hear that?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این را کجا شنیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who did you hear it from?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این را از چه کسی شنیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard it from a neighbor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از یکی از همسایه‌ها شنیدم."
+        }
+      ],
+      "swap": "hear something from someone.",
+      "mistake": {
+        "wrong": "Who did you heard it from?",
+        "right": "Who did you hear it from?",
+        "note": "بعد از did شکل سادهٔ hear بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "منبع خبر را با read یا hear بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[I read it]",
+          "tone": "variable"
+        },
+        {
+          "text": " in ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the newspaper]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آن را در روزنامه خواندم.",
+      "use": "read in a source؛ hear from a person/source.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I read it in the newspaper.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن را در روزنامه خواندم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard the news last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب خبر را شنیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It was written in the newspaper.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در روزنامه نوشته شده بود."
+        }
+      ],
+      "swap": "read in a publication; hear from someone.",
+      "mistake": {
+        "wrong": "I read it on the newspaper.",
+        "right": "I read it in the newspaper.",
+        "note": "برای محتوای روزنامه از in استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو مطمئنی یا شک داری",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for sure]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[doubt it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مطمئنم / به آن شک دارم.",
+      "use": "for sure یعنی با اطمینان؛ doubt یعنی شک داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I know for sure.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با اطمینان می‌دانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m not sure.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مطمئن نیستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Personally, I doubt it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شخصاً به آن شک دارم."
+        }
+      ],
+      "swap": "know for sure; be sure; doubt something.",
+      "mistake": {
+        "wrong": "I am sure for sure.",
+        "right": "I know for sure.",
+        "note": "از یک ساخت طبیعی برای اطمینان استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چیزی بی‌منطق است",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It’s neither ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[rhyme nor reason]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نه سر دارد نه ته.",
+      "use": "neither ... nor برای دو چیز که هیچ‌کدام درست نیستند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s neither rhyme nor reason.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نه سر دارد نه ته."
+        },
+        {
+          "parts": [
+            {
+              "text": "This explanation makes no sense.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این توضیح هیچ معنایی ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s just gibberish.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فقط مزخرف است."
+        }
+      ],
+      "swap": "neither A nor B؛ بدون تکرار not.",
+      "mistake": {
+        "wrong": "It’s not neither rhyme nor reason.",
+        "right": "It’s neither rhyme nor reason.",
+        "note": "neither خودش منفی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو شایعه را خودت ساختی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cooked it up]",
+          "tone": "variable"
+        },
+        {
+          "text": " myself.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خودم از خودم درآوردمش.",
+      "use": "cook something up یعنی ساختن داستان یا طرحی، گاهی غیرواقعی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I cooked it up myself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خودم از خودم درآوردمش."
+        },
+        {
+          "parts": [
+            {
+              "text": "Someone made up the rumor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کسی شایعه را ساخت."
+        },
+        {
+          "parts": [
+            {
+              "text": "A little bird told me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک پرندهٔ کوچک بهم گفت."
+        }
+      ],
+      "swap": "make up/cook up a story; a little bird told me.",
+      "mistake": {
+        "wrong": "I cooked up it myself.",
+        "right": "I cooked it up myself.",
+        "note": "ضمیر مفعولی میان فعل و up می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر درست یا شایعه؟",
+      "subtitle": "نوع خبر را با واژهٔ دقیق نام ببر.",
+      "cards": [
+        {
+          "en": "rumor",
+          "fa": "شایعه",
+          "tile": 4
+        },
+        {
+          "en": "gossip",
+          "fa": "غیبت / حرف مردم",
+          "tile": 5
+        },
+        {
+          "en": "nonsense",
+          "fa": "چرند",
+          "tile": 0
+        },
+        {
+          "en": "gibberish",
+          "fa": "مزخرف",
+          "tile": 0
+        },
+        {
+          "en": "the news",
+          "fa": "خبر",
+          "tile": 2
+        },
+        {
+          "en": "a source",
+          "fa": "منبع",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "منابع اطلاعات",
+      "subtitle": "بگو اطلاعات را کجا یا از چه کسی گرفتی.",
+      "cards": [
+        {
+          "en": "newspaper",
+          "fa": "روزنامه",
+          "tile": 2
+        },
+        {
+          "en": "neighbor",
+          "fa": "همسایه",
+          "tile": 16
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 17
+        },
+        {
+          "en": "read it in the paper",
+          "fa": "در روزنامه خواندن",
+          "tile": 19
+        },
+        {
+          "en": "hear it from someone",
+          "fa": "از کسی شنیدن",
+          "tile": 1
+        },
+        {
+          "en": "talk about it",
+          "fa": "درباره‌اش حرف زدن",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درجهٔ اطمینان",
+      "subtitle": "نظر خودت را روشن و کوتاه بیان کن.",
+      "cards": [
+        {
+          "en": "I know for sure.",
+          "fa": "با اطمینان می‌دانم.",
+          "tile": 7
+        },
+        {
+          "en": "I’m sure.",
+          "fa": "مطمئنم.",
+          "tile": 8
+        },
+        {
+          "en": "I’m not sure.",
+          "fa": "مطمئن نیستم.",
+          "tile": 10
+        },
+        {
+          "en": "I think so.",
+          "fa": "فکر کنم همین‌طور باشد.",
+          "tile": 7
+        },
+        {
+          "en": "I doubt it.",
+          "fa": "شک دارم.",
+          "tile": 10
+        },
+        {
+          "en": "How do you know?",
+          "fa": "از کجا می‌دانی؟",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اصطلاح‌های خبر و شایعه",
+      "subtitle": "معنی را با عبارت کامل حفظ کن.",
+      "cards": [
+        {
+          "en": "neither rhyme nor reason",
+          "fa": "نه سر دارد نه ته",
+          "tile": 23
+        },
+        {
+          "en": "a little bird told me",
+          "fa": "یک پرندهٔ کوچک گفت",
+          "tile": 11
+        },
+        {
+          "en": "cook up a story",
+          "fa": "داستانی سرهم کردن",
+          "tile": 12
+        },
+        {
+          "en": "a rumor going around",
+          "fa": "شایعه‌ای که پیچیده",
+          "tile": 4
+        },
+        {
+          "en": "the name rings a bell",
+          "fa": "اسم آشناست",
+          "tile": 27
+        },
+        {
+          "en": "make no sense",
+          "fa": "هیچ معنایی نداشتن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "خبر را از کجا می‌دانیم؟",
+      "subtitle": "منبع، اعتبار و اطمینان را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "منبع",
+          "left": {
+            "en": "I read it in the newspaper.",
+            "fa": "در روزنامه خواندم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I heard it from a neighbor.",
+            "fa": "از همسایه شنیدم.",
+            "tile": 16
+          },
+          "rule": "کجا خواندم / از چه کسی شنیدم؟"
+        },
+        {
+          "title": "اعتبار",
+          "left": {
+            "en": "I know for sure.",
+            "fa": "با اطمینان می‌دانم.",
+            "tile": 7
+          },
+          "right": {
+            "en": "I doubt it.",
+            "fa": "شک دارم.",
+            "tile": 10
+          },
+          "rule": "باور / تردید"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شایعه در شهر",
+      "subtitle": "خبر را از همسایه شنیدی، اما هنوز مطمئن نیستی.",
+      "cards": [
+        {
+          "en": "It’s a rumor going around the city.",
+          "fa": "شایعه‌ای است که در شهر پیچیده.",
+          "tile": 4
+        },
+        {
+          "en": "Where did you hear that?",
+          "fa": "این را کجا شنیدی؟",
+          "tile": 1
+        },
+        {
+          "en": "I heard it from a neighbor.",
+          "fa": "از همسایه شنیدم.",
+          "tile": 16
+        },
+        {
+          "en": "I’m not sure. I doubt it.",
+          "fa": "مطمئن نیستم. شک دارم.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر در روزنامه",
+      "subtitle": "منبع خبر را بگو و بعد دربارهٔ درستی آن نظر بده.",
+      "cards": [
+        {
+          "en": "I read it in the newspaper.",
+          "fa": "در روزنامه خواندم.",
+          "tile": 2
+        },
+        {
+          "en": "It was written yesterday.",
+          "fa": "دیروز نوشته شده بود.",
+          "tile": 19
+        },
+        {
+          "en": "How do you know it’s true?",
+          "fa": "از کجا می‌دانی درست است؟",
+          "tile": 13
+        },
+        {
+          "en": "I know for sure.",
+          "fa": "با اطمینان می‌دانم.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · شایعه و اطمینان",
+      "formulas": [
+        [
+          {
+            "text": "Who did ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you]",
+            "tone": "variable"
+          },
+          {
+            "text": " hear ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[that]",
+            "tone": "variable"
+          },
+          {
+            "text": " from?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[I read it]",
+            "tone": "variable"
+          },
+          {
+            "text": " in ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the newspaper]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[for sure]",
+            "tone": "variable"
+          },
+          {
+            "text": ". / I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[doubt it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "rumor",
+        "gossip",
+        "nonsense",
+        "source",
+        "for sure",
+        "doubt"
+      ],
+      "exercises": [
+        {
+          "prompt": "Who did you hear that ___?",
+          "answer": "from",
+          "fa": "این را از چه کسی شنیدی؟"
+        },
+        {
+          "prompt": "I read it ___ the newspaper.",
+          "answer": "in",
+          "fa": "آن را در روزنامه خواندم."
+        },
+        {
+          "prompt": "I know ___ sure.",
+          "answer": "for",
+          "fa": "با اطمینان می‌دانم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از کجا این خبر را شنیدی؟",
+          "answer": "Where did you hear the news?"
+        },
+        {
+          "fa": "آن را در روزنامه خواندم.",
+          "answer": "I read it in the newspaper."
+        },
+        {
+          "fa": "شخصاً به آن شک دارم.",
+          "answer": "Personally, I doubt it."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "این شایعه‌ای است که در شهر پیچیده.",
+          "answer": "It’s a rumor going around the city."
+        },
+        {
+          "fa": "خودم از خودم درآوردمش.",
+          "answer": "I cooked it up myself."
+        },
+        {
+          "fa": "نه سر دارد نه ته.",
+          "answer": "It’s neither rhyme nor reason."
+        }
+      ]
+    }
+  ]
+}
