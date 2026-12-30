@@ -1,0 +1,762 @@
+{
+  "lessonId": 98,
+  "title": "انتخاب آزاد · whoever و wherever",
+  "atlas": {
+    "path": "/infographics/98-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "whoever را برای هر کسی به کار ببر",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Whoever]",
+          "tone": "variable"
+        },
+        {
+          "text": " you invite is fine with me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر کسی را دعوت کنی، برای من خوب است.",
+      "use": "whoever یعنی هر کسی که؛ جمله را به صورت یک انتخاب آزاد بیان می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Whoever you invite is fine with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر کسی را دعوت کنی، برایم خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Whoever you want can sit here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر کسی را بخواهی می‌تواند اینجا بنشیند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Give it to whoever needs it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن را به هر کسی که لازم دارد بده."
+        }
+      ],
+      "swap": "whoever = هر کسی که.",
+      "mistake": {
+        "wrong": "Whoever you will invite is fine.",
+        "right": "Whoever you invite is fine.",
+        "note": "در این بندِ زمانی، will لازم نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "wherever و whenever را به کار ببر",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Wherever]",
+          "tone": "variable"
+        },
+        {
+          "text": " you park is fine. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Whenever]",
+          "tone": "variable"
+        },
+        {
+          "text": " you call is fine.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر جا پارک کنی خوب است. / هر وقت زنگ بزنی خوب است.",
+      "use": "wherever برای مکان و whenever برای زمان انتخاب آزاد می‌سازد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Wherever you park is fine with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر جا پارک کنی برایم خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Whenever you want to leave is fine.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر وقت بخواهی بروی خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Wherever you sit, you’ll be comfortable.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر جا بنشینی راحتی."
+        }
+      ],
+      "swap": "wherever = هر جا؛ whenever = هر وقت.",
+      "mistake": {
+        "wrong": "Where you park is fine.",
+        "right": "Wherever you park is fine.",
+        "note": "برای معنی «هر جا» ever را اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "however را برای هر روشی به کار ببر",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[However]",
+          "tone": "variable"
+        },
+        {
+          "text": " you would like to cut my hair is fine.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر طور دوست داری موهایم را کوتاه کنی، خوب است.",
+      "use": "however + clause یعنی به هر روشی که؛ برای روش یا شکل انجام کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "However you decorate the room is fine.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر طور اتاق را تزئین کنی خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "However you want to do it is okay.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر طور بخواهی انجامش بده خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Cut it however you like.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر طور دوست داری کوتاهش کن."
+        }
+      ],
+      "swap": "however = هر طور/به هر روشی.",
+      "mistake": {
+        "wrong": "How you like to decorate is fine.",
+        "right": "However you like to decorate is fine.",
+        "note": "برای آزادی روش، however را به کار ببر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "انتخاب آزاد را با fine with me کامل کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Whatever]",
+          "tone": "variable"
+        },
+        {
+          "text": " you bring is fine with me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر چیزی بیاوری برایم خوب است.",
+      "use": "whatever/wherever/whoever + clause + is fine with me.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Whatever you bring is fine with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هرچه بیاوری برایم خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Wherever you drop me off is fine.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر جا پیاده‌ام کنی خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Whenever you call is fine with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر وقت زنگ بزنی برایم خوب است."
+        }
+      ],
+      "swap": "free choice + is fine with me.",
+      "mistake": {
+        "wrong": "Whatever you bring are fine with me.",
+        "right": "Whatever you bring is fine with me.",
+        "note": "کل بند whatever در اینجا فاعل مفرد است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو نظر یا اصرار خاصی نداری",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I haven’t got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[any strong feelings]",
+          "tone": "variable"
+        },
+        {
+          "text": " about it.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اصرار یا نظر خاصی درباره‌اش ندارم.",
+      "use": "have strong feelings about چیزی یعنی نظر یا احساس قوی داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t got any strong feelings about the party.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصرار خاصی دربارهٔ مهمانی ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your mother got strong feelings about the date?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت دربارهٔ تاریخ نظر محکمی دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It makes no difference to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای من فرقی نمی‌کند."
+        }
+      ],
+      "swap": "have strong feelings about + noun/gerund.",
+      "mistake": {
+        "wrong": "I have strong feeling on it.",
+        "right": "I have strong feelings about it.",
+        "note": "معمولاً feelings جمع و حرف اضافهٔ about است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "افعال عبارتی را از هم جدا کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[Bring up]",
+          "tone": "variable"
+        },
+        {
+          "text": " a topic. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Bring somebody up]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "موضوعی را پیش بکش / کسی را بزرگ کن.",
+      "use": "bring something up یعنی موضوعی را مطرح‌کردن؛ bring somebody up یعنی بزرگ‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She brought up an interesting point.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او نکتهٔ جالبی را مطرح کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "They brought up three children.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها سه بچه را بزرگ کردند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you put me through to room ten?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود به اتاق ده وصلم کنید؟"
+        }
+      ],
+      "swap": "bring up a topic; bring up a child; put through a call.",
+      "mistake": {
+        "wrong": "bring up me to room ten",
+        "right": "put me through to room ten",
+        "note": "برای وصل‌کردن تماس از put through استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "انتخاب آزاد: آدم، جا و زمان",
+      "subtitle": "هر شخص، مکان یا زمانی که بخواهی.",
+      "cards": [
+        {
+          "en": "whoever",
+          "fa": "هر کسی که",
+          "tile": 0
+        },
+        {
+          "en": "wherever",
+          "fa": "هر جا که",
+          "tile": 1
+        },
+        {
+          "en": "whenever",
+          "fa": "هر وقت که",
+          "tile": 2
+        },
+        {
+          "en": "whatever",
+          "fa": "هر چیزی که",
+          "tile": 10
+        },
+        {
+          "en": "however",
+          "fa": "هر طور که",
+          "tile": 3
+        },
+        {
+          "en": "fine with me",
+          "fa": "برایم خوب است",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رفت‌وآمد",
+      "subtitle": "سوارشدن، پیاده‌شدن و رساندن.",
+      "cards": [
+        {
+          "en": "get on the bus",
+          "fa": "سوار اتوبوس‌شدن",
+          "tile": 19
+        },
+        {
+          "en": "get off here",
+          "fa": "اینجا پیاده‌شدن",
+          "tile": 19
+        },
+        {
+          "en": "drop me off",
+          "fa": "من را پیاده‌کن",
+          "tile": 23
+        },
+        {
+          "en": "give me a lift",
+          "fa": "من را برسان",
+          "tile": 23
+        },
+        {
+          "en": "put me through",
+          "fa": "من را وصل‌کن",
+          "tile": 4
+        },
+        {
+          "en": "go through the woods",
+          "fa": "از جنگل عبورکردن",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پیش‌کشیدن و بزرگ‌کردن",
+      "subtitle": "bring up با مفعول‌های مختلف، معنی‌های متفاوت دارد.",
+      "cards": [
+        {
+          "en": "bring up a topic",
+          "fa": "موضوعی را مطرح‌کردن",
+          "tile": 21
+        },
+        {
+          "en": "bring up a question",
+          "fa": "سؤالی را پیش‌کشیدن",
+          "tile": 26
+        },
+        {
+          "en": "bring up a child",
+          "fa": "بچه‌ای را بزرگ‌کردن",
+          "tile": 14
+        },
+        {
+          "en": "have strong feelings",
+          "fa": "نظر محکمی داشتن",
+          "tile": 35
+        },
+        {
+          "en": "cancel the party",
+          "fa": "مهمانی را لغوکردن",
+          "tile": 9
+        },
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "هر کس، هر جا، هر وقت",
+      "subtitle": "انتخاب را آزاد بگذار و بعد بگو برایت مناسب است.",
+      "cards": [
+        {
+          "en": "Whoever you invite",
+          "fa": "هر کس را دعوت کنی",
+          "tile": 9
+        },
+        {
+          "en": "Wherever you park",
+          "fa": "هر جا پارک کنی",
+          "tile": 5
+        },
+        {
+          "en": "Whenever you call",
+          "fa": "هر وقت زنگ بزنی",
+          "tile": 8
+        },
+        {
+          "en": "Whatever you bring",
+          "fa": "هر چه بیاوری",
+          "tile": 10
+        },
+        {
+          "en": "However you decorate",
+          "fa": "هر طور تزئین کنی",
+          "tile": 3
+        },
+        {
+          "en": "is fine with me",
+          "fa": "برایم خوب است",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهاد خنثی",
+      "subtitle": "بگو انتخاب طرف مقابل برایت مناسب است.",
+      "cards": [
+        {
+          "en": "Wherever you want to sit",
+          "fa": "هر جا بخواهی بنشینی",
+          "tile": 6
+        },
+        {
+          "en": "Whenever you want to leave",
+          "fa": "هر وقت بخواهی بروی",
+          "tile": 0
+        },
+        {
+          "en": "whoever you invite",
+          "fa": "هر کس را بخواهی دعوت کنی",
+          "tile": 9
+        },
+        {
+          "en": "It makes no difference.",
+          "fa": "فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "I haven’t got any idea.",
+          "fa": "نظری ندارم.",
+          "tile": 33
+        },
+        {
+          "en": "Search me.",
+          "fa": "واقعاً نمی‌دانم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "رفت‌وآمد و تماس",
+      "subtitle": "مقصد را با فعل عبارتی مناسب روشن کن.",
+      "cards": [
+        {
+          "en": "drop me off here",
+          "fa": "اینجا پیاده‌ام کن",
+          "tile": 23
+        },
+        {
+          "en": "give me a lift",
+          "fa": "من را برسان",
+          "tile": 23
+        },
+        {
+          "en": "put me through to room ten",
+          "fa": "به اتاق ده وصلم کن",
+          "tile": 4
+        },
+        {
+          "en": "get off the bus",
+          "fa": "از اتوبوس پیاده‌شدن",
+          "tile": 19
+        },
+        {
+          "en": "get on the train",
+          "fa": "سوار قطارشدن",
+          "tile": 18
+        },
+        {
+          "en": "go through the woods",
+          "fa": "از میان جنگل رفتن",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کدام کلمهٔ ever؟",
+      "subtitle": "شخص، مکان، زمان، چیز یا روش را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "هر شخص یا مکان",
+          "left": {
+            "en": "Whoever you invite…",
+            "fa": "هر کس را دعوت کنی…",
+            "tile": 9
+          },
+          "right": {
+            "en": "Wherever you park…",
+            "fa": "هر جا پارک کنی…",
+            "tile": 5
+          },
+          "rule": "whoever = شخص؛ wherever = مکان"
+        },
+        {
+          "title": "هر زمان یا روش",
+          "left": {
+            "en": "Whenever you call…",
+            "fa": "هر وقت زنگ بزنی…",
+            "tile": 8
+          },
+          "right": {
+            "en": "However you decorate…",
+            "fa": "هر طور تزئین کنی…",
+            "tile": 3
+          },
+          "rule": "whenever = زمان؛ however = روش"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "برنامهٔ مهمانی",
+      "subtitle": "برای مهمانی انتخاب‌ها را به همراهت واگذار می‌کنی.",
+      "cards": [
+        {
+          "en": "Whoever you want to invite is fine with me.",
+          "fa": "هر کسی را بخواهی دعوت کنی برایم خوب است.",
+          "tile": 9
+        },
+        {
+          "en": "Whenever you want to start is fine.",
+          "fa": "هر وقت بخواهی شروع کنیم خوب است.",
+          "tile": 0
+        },
+        {
+          "en": "Wherever you want to sit is fine.",
+          "fa": "هر جا بخواهی بنشینی خوب است.",
+          "tile": 6
+        },
+        {
+          "en": "I haven’t got any strong feelings about it.",
+          "fa": "اصرار خاصی درباره‌اش ندارم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "از مسیر جنگل",
+      "subtitle": "از همسفرت می‌خواهی هر جا مناسب است پیاده‌ات کند.",
+      "cards": [
+        {
+          "en": "We’re going through the woods.",
+          "fa": "از میان جنگل می‌رویم.",
+          "tile": 34
+        },
+        {
+          "en": "Wherever you want to drop me off is fine.",
+          "fa": "هر جا بخواهی پیاده‌ام کنی خوب است.",
+          "tile": 23
+        },
+        {
+          "en": "It makes no difference to me.",
+          "fa": "برای من فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "Could you give me a lift?",
+          "fa": "می‌توانی من را برسانی؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · انتخاب و نظر",
+      "formulas": [
+        [
+          {
+            "text": "[Whoever]",
+            "tone": "variable"
+          },
+          {
+            "text": " you invite is fine with me.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Wherever]",
+            "tone": "variable"
+          },
+          {
+            "text": " you park is fine.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I haven’t got ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[any strong feelings]",
+            "tone": "variable"
+          },
+          {
+            "text": " about it.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "whoever",
+        "wherever",
+        "whenever",
+        "however",
+        "drop off",
+        "put through"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ you invite is fine with me. (هر کسی)",
+          "answer": "Whoever",
+          "fa": "هر کسی را دعوت کنی برایم خوب است."
+        },
+        {
+          "prompt": "___ you park is fine. (هر جا)",
+          "answer": "Wherever",
+          "fa": "هر جا پارک کنی خوب است."
+        },
+        {
+          "prompt": "It makes no ___.",
+          "answer": "difference",
+          "fa": "فرقی نمی‌کند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هر کسی را بخواهی دعوت کنی خوب است.",
+          "answer": "Whoever you want to invite is fine with me."
+        },
+        {
+          "fa": "هر جا بخواهی پیاده‌ام کنی خوب است.",
+          "answer": "Wherever you want to drop me off is fine."
+        },
+        {
+          "fa": "اصرار خاصی درباره‌اش ندارم.",
+          "answer": "I haven’t got any strong feelings about it."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هر وقت بخواهی زنگ بزنی خوب است.",
+          "answer": "Whenever you want to call is fine."
+        },
+        {
+          "fa": "می‌شود من را به اتاق ده وصل کنید؟",
+          "answer": "Could you put me through to room ten?"
+        },
+        {
+          "fa": "برای من فرقی نمی‌کند.",
+          "answer": "It makes no difference to me."
+        }
+      ]
+    }
+  ]
+}
