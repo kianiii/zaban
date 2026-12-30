@@ -1,0 +1,708 @@
+{
+  "lessonId": 162,
+  "title": "هوس، آرزوی گذشته و تعویق · fancy / wish / rain check",
+  "atlas": {
+    "path": "/infographics/162-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "هوس داشتن: fancy",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I fancy a hot drink.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هوس یک نوشیدنی گرم کرده‌ام.",
+      "use": "fancy + اسم یا فعل ing برای بیان میل یا علاقهٔ غیررسمی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you fancy a coffee?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قهوه می‌خواهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I fancy going on a trip.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هوس سفر کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "She fancies a double espresso.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هوس اسپرسوی دوبل کرده."
+        }
+      ],
+      "swap": "fancy + noun / verb-ing.",
+      "mistake": {
+        "wrong": "I fancy to go out.",
+        "right": "I fancy going out.",
+        "note": "بعد از fancy فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد مودبانه: Would you like…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Would you like a hot drink?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نوشیدنی گرم می‌خواهی؟",
+      "use": "برای پیشنهاد مودبانه: Would you like + اسم / to + فعل؟",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like some coffee?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمی قهوه می‌خواهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to come with us?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری با ما بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like some tea?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چای می‌خواهی؟"
+        }
+      ],
+      "swap": "Would you like + noun / to + verb?",
+      "mistake": {
+        "wrong": "Would you like a coffee? (wrong)",
+        "right": "Would you like some coffee?",
+        "note": "برای پیشنهاد، would you like مؤدبانه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پذیرش بعدی: take a rain check",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m taking a rain check.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فعلاً نه؛ بگذار برای دفعهٔ بعد.",
+      "use": "take a rain check یعنی دعوت را رد کردن و به زمان دیگری موکول‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I take a rain check?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود بگذاریم برای دفعهٔ بعد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll take a rain check on dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شام را بگذاریم برای دفعهٔ بعد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Sorry, I have just eaten. I’ll take a rain check.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ببخشید، تازه غذا خوردم؛ بگذار برای بعد."
+        }
+      ],
+      "swap": "take a rain check (on + noun).",
+      "mistake": {
+        "wrong": "I take a rain check tomorrow.",
+        "right": "I’ll take a rain check.",
+        "note": "این عبارت اصطلاح ثابت است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پشیمانی از گذشته: wish + past perfect",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I wish I had attended the meeting.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش در جلسه شرکت کرده بودم.",
+      "use": "برای گذشتهٔ تغییریافته: wish + had + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish I had taken your advice.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش به حرفت گوش داده بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish I hadn’t spent my savings.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش پس‌اندازم را خرج نکرده بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish you had told me the truth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش حقیقت را گفته بودی."
+        }
+      ],
+      "swap": "I wish + had / hadn’t + past participle.",
+      "mistake": {
+        "wrong": "I wish I attended yesterday.",
+        "right": "I wish I had attended yesterday.",
+        "note": "برای پشیمانی گذشته از past perfect استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "آرزوی حال: wish + past simple",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I wish you came with me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش با من می‌آمدی.",
+      "use": "آرزوی خلاف واقع حال یا آینده: wish + past simple.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish I had more time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش وقت بیشتری داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish she worked with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش با من همکاری می‌کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish we had a newer car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش ماشین جدیدتری داشتیم."
+        }
+      ],
+      "swap": "I wish + past simple.",
+      "mistake": {
+        "wrong": "I wish you come with me.",
+        "right": "I wish you came with me.",
+        "note": "شکل گذشته دربارهٔ آرزوی حال است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به تعویق انداختن: postpone",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I wish you hadn’t postponed the meeting.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش جلسه را عقب نینداخته بودی.",
+      "use": "postpone + اسم یعنی کاری را به زمان دیگری موکول کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "They postponed the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها جلسه را عقب انداختند."
+        },
+        {
+          "parts": [
+            {
+              "text": "We postponed our trip.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سفرمان را عقب انداختیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t postpone your application.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "درخواستت را عقب نینداز."
+        }
+      ],
+      "swap": "postpone + noun.",
+      "mistake": {
+        "wrong": "postpone to the meeting",
+        "right": "postpone the meeting",
+        "note": "پس از postpone مستقیم اسم بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "میل و نوشیدنی",
+      "subtitle": "پیشنهادها و هوس‌های روزمره.",
+      "cards": [
+        {
+          "en": "fancy a hot drink",
+          "fa": "هوس نوشیدنی گرم داشتن",
+          "tile": 6
+        },
+        {
+          "en": "double-shot coffee",
+          "fa": "قهوهٔ دابل‌شات",
+          "tile": 7
+        },
+        {
+          "en": "go on a trip",
+          "fa": "به سفر رفتن",
+          "tile": 8
+        },
+        {
+          "en": "take a rain check",
+          "fa": "به دفعهٔ بعد موکول کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پشیمانی و تصمیم",
+      "subtitle": "کارهایی که کاش انجام نشده یا شده بود.",
+      "cards": [
+        {
+          "en": "attend the meeting",
+          "fa": "در جلسه شرکت کردن",
+          "tile": 10
+        },
+        {
+          "en": "take someone’s advice",
+          "fa": "به حرف کسی گوش کردن",
+          "tile": 11
+        },
+        {
+          "en": "spend savings",
+          "fa": "پس‌انداز را خرج کردن",
+          "tile": 12
+        },
+        {
+          "en": "postpone a meeting",
+          "fa": "جلسه را عقب انداختن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خرج و نتیجه",
+      "subtitle": "صرفه‌جویی و خرج بیهوده.",
+      "cards": [
+        {
+          "en": "in vain",
+          "fa": "بیهوده",
+          "tile": 14
+        },
+        {
+          "en": "nest egg",
+          "fa": "پس‌انداز",
+          "tile": 15
+        },
+        {
+          "en": "give up smoking",
+          "fa": "سیگار را ترک کردن",
+          "tile": 16
+        },
+        {
+          "en": "gate-crasher",
+          "fa": "مهمان ناخوانده",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "هوس یا پیشنهاد؟",
+      "subtitle": "میل خودت را از پیشنهاد به دیگری جدا کن.",
+      "cards": [
+        {
+          "en": "I fancy a hot drink.",
+          "fa": "هوس نوشیدنی گرم کرده‌ام.",
+          "tile": 0
+        },
+        {
+          "en": "Would you like some coffee?",
+          "fa": "کمی قهوه می‌خواهی؟",
+          "tile": 1
+        },
+        {
+          "en": "I’ve just had a coffee.",
+          "fa": "تازه قهوه خورده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "I’ll take a rain check.",
+          "fa": "بگذار برای دفعهٔ بعد.",
+          "tile": 2
+        },
+        {
+          "en": "Maybe next time.",
+          "fa": "شاید دفعهٔ بعد.",
+          "tile": 19
+        },
+        {
+          "en": "What do you fancy?",
+          "fa": "هوس چه چیزی داری؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پشیمانی از گذشته",
+      "subtitle": "آرزوی گذشته را با wish + had بگو.",
+      "cards": [
+        {
+          "en": "I wish I had attended…",
+          "fa": "کاش شرکت کرده بودم…",
+          "tile": 3
+        },
+        {
+          "en": "…the meeting.",
+          "fa": "…در جلسه.",
+          "tile": 10
+        },
+        {
+          "en": "I wish I had…",
+          "fa": "کاش به حرفت گوش داده بودم.",
+          "tile": 3
+        },
+        {
+          "en": "I wish I hadn’t spent it.",
+          "fa": "کاش خرجش نکرده بودم.",
+          "tile": 3
+        },
+        {
+          "en": "I wish you had told me.",
+          "fa": "کاش به من گفته بودی.",
+          "tile": 3
+        },
+        {
+          "en": "I wish we had postponed it.",
+          "fa": "کاش عقب انداخته بودیم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "wish + past simple یا past perfect؟",
+      "subtitle": "آرزوی حال را از پشیمانی گذشته تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "آرزوی وضعیت حال",
+          "left": {
+            "en": "I wish we had a newer car.",
+            "fa": "کاش ماشین جدیدتری داشتیم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I wish you came with me.",
+            "fa": "کاش با من می‌آمدی.",
+            "tile": 4
+          },
+          "rule": "wish + past simple."
+        },
+        {
+          "title": "پشیمانی گذشته",
+          "left": {
+            "en": "I wish I had attended.",
+            "fa": "کاش شرکت کرده بودم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "I wish I hadn’t spent it.",
+            "fa": "کاش خرجش نکرده بودم.",
+            "tile": 3
+          },
+          "rule": "wish + past perfect."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "fancy یا would you like؟",
+      "subtitle": "میل خودت در برابر پیشنهاد به مخاطب.",
+      "comparisons": [
+        {
+          "title": "میل / علاقهٔ خودم",
+          "left": {
+            "en": "I fancy a coffee.",
+            "fa": "هوس قهوه کرده‌ام.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I fancy going out.",
+            "fa": "هوس بیرون رفتن دارم.",
+            "tile": 0
+          },
+          "rule": "fancy + noun / -ing."
+        },
+        {
+          "title": "پیشنهاد به دیگری",
+          "left": {
+            "en": "Would you like some tea?",
+            "fa": "چای می‌خواهی؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Would you like to come?",
+            "fa": "دوست داری بیایی؟",
+            "tile": 1
+          },
+          "rule": "Would you like + noun / to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قهوه یا دفعهٔ بعد؟",
+      "subtitle": "دعوتی را مؤدبانه به فرصت دیگری موکول کن.",
+      "cards": [
+        {
+          "en": "Do you fancy a coffee?",
+          "fa": "هوس قهوه کرده‌ای؟",
+          "tile": 0
+        },
+        {
+          "en": "I’ve just had one.",
+          "fa": "تازه یکی خورده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "I’ll take a rain check.",
+          "fa": "بگذار برای دفعهٔ بعد.",
+          "tile": 2
+        },
+        {
+          "en": "What do you fancy instead?",
+          "fa": "در عوض چه می‌خواهی؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کاش گوش داده بودم",
+      "subtitle": "پشیمانی از تصمیم گذشته.",
+      "cards": [
+        {
+          "en": "I spent all my savings.",
+          "fa": "همهٔ پس‌اندازم را خرج کردم.",
+          "tile": 12
+        },
+        {
+          "en": "I wish I hadn’t spent it.",
+          "fa": "کاش خرجش نکرده بودم.",
+          "tile": 3
+        },
+        {
+          "en": "You should have taken my advice.",
+          "fa": "باید به حرفم گوش می‌دادی.",
+          "tile": 11
+        },
+        {
+          "en": "I know. It was in vain.",
+          "fa": "می‌دانم. بیهوده بود.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · هوس و پشیمانی",
+      "formulas": [
+        [
+          {
+            "text": "I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[fancy]",
+            "tone": "variable"
+          },
+          {
+            "text": " a hot drink.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ll take a ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[rain check]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I wish I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[had attended]",
+            "tone": "variable"
+          },
+          {
+            "text": " the meeting.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I wish we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[had]",
+            "tone": "variable"
+          },
+          {
+            "text": " a newer car.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "fancy",
+        "rain check",
+        "wish + had + pp",
+        "wish + past simple",
+        "postpone",
+        "in vain"
+      ],
+      "exercises": [
+        {
+          "prompt": "I wish I ___ taken your advice.",
+          "answer": "had",
+          "fa": "کاش به حرفت گوش داده بودم."
+        },
+        {
+          "prompt": "I ___ a coffee. (want one)",
+          "answer": "fancy",
+          "fa": "هوس قهوه کرده‌ام."
+        },
+        {
+          "prompt": "We ___ the meeting.",
+          "answer": "postponed",
+          "fa": "جلسه را عقب انداختیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاش در جلسه شرکت کرده بودم.",
+          "answer": "I wish I had attended the meeting."
+        },
+        {
+          "fa": "هوس یک نوشیدنی گرم کرده‌ام.",
+          "answer": "I fancy a hot drink."
+        },
+        {
+          "fa": "بگذار برای دفعهٔ بعد.",
+          "answer": "I’ll take a rain check."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاش پس‌اندازم را خرج نکرده بودم.",
+          "answer": "I wish I hadn’t spent my savings."
+        },
+        {
+          "fa": "کاش ماشین جدیدتری داشتیم.",
+          "answer": "I wish we had a newer car."
+        },
+        {
+          "fa": "جلسه را عقب انداختند.",
+          "answer": "They postponed the meeting."
+        }
+      ]
+    }
+  ]
+}
