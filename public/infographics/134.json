@@ -1,0 +1,786 @@
+{
+  "lessonId": 134,
+  "title": "تغییر، قصد و ارتباط · whatever made you / since",
+  "atlas": {
+    "path": "/infographics/134-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "انتظار یا تعهد گذشته: be supposed to",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Weren’t you supposed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[start a company]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مگر قرار نبود شرکت راه بیندازی؟",
+      "use": "was/were supposed to + فعل پایه دربارهٔ انتظار یا برنامهٔ گذشته است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Weren’t you supposed to start a company?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مگر قرار نبود شرکت راه بیندازی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I was supposed to call you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود به تو زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They were supposed to meet us here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود اینجا ما را ببینند."
+        }
+      ],
+      "swap": "was/were supposed to + base verb.",
+      "mistake": {
+        "wrong": "She was supposed start a company.",
+        "right": "She was supposed to start a company.",
+        "note": "پس از supposed to فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "علت تغییر را بپرس: Whatever made you…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Whatever made you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[close the shop]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی باعث شد مغازه را ببندی؟",
+      "use": "Whatever made you…? پرسشی محاوره‌ای برای علت یک تصمیم یا تغییر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Whatever made you close the shop?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد مغازه را ببندی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Whatever made him resign?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد استعفا بدهد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Whatever made them postpone the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد جلسه را عقب بیندازند؟"
+        }
+      ],
+      "swap": "Whatever made + object + base verb?",
+      "mistake": {
+        "wrong": "Whatever made you to resign?",
+        "right": "Whatever made you resign?",
+        "note": "پس از made + مفعول، فعل بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برداشت یا نتیجه: It seems like / As it turned out",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "It seems like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you postponed the meeting]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به نظر می‌رسد جلسه را عقب انداخته‌ای.",
+      "use": "seem like برای برداشت؛ as it turned out برای نتیجهٔ روشن‌شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It seems like you postponed it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به نظر می‌رسد عقبش انداختی."
+        },
+        {
+          "parts": [
+            {
+              "text": "As it turned out, we disagreed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "معلوم شد اختلاف‌نظر داشتیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Things turned out differently.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اوضاع جور دیگری شد."
+        }
+      ],
+      "swap": "It seems like + clause; As it turned out, + result.",
+      "mistake": {
+        "wrong": "It seems you are postponed the meeting.",
+        "right": "It seems like you postponed the meeting.",
+        "note": "بعد از seem like جملهٔ کامل می‌آید؛ برای انسان مجهول بی‌جا نساز."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از رویداد گذشته تا حال: since",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "A lot has happened ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[since we last met]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از آخرین دیدارمان تا حالا اتفاقات زیادی افتاده است.",
+      "use": "since + رویداد گذشته؛ اگر بازه تا اکنون ادامه دارد، جملهٔ اصلی معمولاً حال کامل است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "A lot has happened since we last met.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Since then, many things have changed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از آن موقع خیلی چیزها عوض شده."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have wanted to tell you since last year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از پارسال می‌خواسته‌ام به تو بگویم."
+        }
+      ],
+      "swap": "present perfect + since + past event/time.",
+      "mistake": {
+        "wrong": "Many things changed since then.",
+        "right": "Many things have changed since then.",
+        "note": "برای بازه‌ای که تا حال ادامه دارد، حال کامل مناسب است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت‌هاست قصد گفتن دارم: have been meaning to",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’ve been meaning to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[tell you something]",
+          "tone": "variable"
+        },
+        {
+          "text": " for a long time.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدت‌هاست می‌خواهم چیزی به تو بگویم.",
+      "use": "have been meaning to + فعل پایه یعنی مدتی است قصد انجام کاری را داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست می‌خواهم زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to tell you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست می‌خواهم به تو بگویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "How long have you been meaning to ask?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند وقت است قصد داری بپرسی؟"
+        }
+      ],
+      "swap": "have/has been meaning to + base verb.",
+      "mistake": {
+        "wrong": "I have been meaning tell you.",
+        "right": "I have been meaning to tell you.",
+        "note": "پس از meaning برای بیان قصد، to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در کار بمان یا رابطه را حفظ کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "We should ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stay in touch]",
+          "tone": "variable"
+        },
+        {
+          "text": " and act on our promises.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید در تماس بمانیم و به قول‌هایمان عمل کنیم.",
+      "use": "stay on at a job یعنی در شغل ماندن؛ stay in touch یعنی در تماس ماندن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I decided to stay on at my job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تصمیم گرفتم در شغلم بمانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We should stay in touch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید در تماس بمانیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You should act on your promise.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به قولت عمل کنی."
+        }
+      ],
+      "swap": "stay on at work / stay in touch / act on a promise.",
+      "mistake": {
+        "wrong": "We should stay on touch.",
+        "right": "We should stay in touch.",
+        "note": "عبارت درست stay in touch است؛ stay on at محل کار به‌کار می‌رود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تغییر و تصمیم",
+      "subtitle": "فعل‌ها و عبارت‌های گفت‌وگو دربارهٔ دگرگونی.",
+      "cards": [
+        {
+          "en": "close the shop",
+          "fa": "مغازه را بستن",
+          "tile": 6
+        },
+        {
+          "en": "get divorced",
+          "fa": "طلاق گرفتن",
+          "tile": 7
+        },
+        {
+          "en": "resign",
+          "fa": "استعفا دادن",
+          "tile": 8
+        },
+        {
+          "en": "postpone a meeting",
+          "fa": "جلسه را به تعویق انداختن",
+          "tile": 9
+        },
+        {
+          "en": "stay on at a job",
+          "fa": "در شغل ماندن",
+          "tile": 10
+        },
+        {
+          "en": "act on a promise",
+          "fa": "به قول عمل کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برداشت و رابطه",
+      "subtitle": "عبارت‌های شنیداری برای نتیجه، حس و ارتباط.",
+      "cards": [
+        {
+          "en": "seem like",
+          "fa": "به نظر رسیدن",
+          "tile": 2
+        },
+        {
+          "en": "as it turned out",
+          "fa": "همان‌طور که معلوم شد",
+          "tile": 12
+        },
+        {
+          "en": "on the same wavelength",
+          "fa": "هم‌فکر / هم‌موج",
+          "tile": 13
+        },
+        {
+          "en": "behind the times",
+          "fa": "از زمانه عقب‌مانده",
+          "tile": 14
+        },
+        {
+          "en": "stay in touch",
+          "fa": "در تماس ماندن",
+          "tile": 5
+        },
+        {
+          "en": "long time no see",
+          "fa": "چه‌قدر وقت است ندیدمت",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قصد و گفت‌وگوی صمیمی",
+      "subtitle": "عبارت‌هایی برای بیان خواسته و کنجکاوی.",
+      "cards": [
+        {
+          "en": "have been meaning to",
+          "fa": "مدت‌هاست قصد داشتن",
+          "tile": 4
+        },
+        {
+          "en": "get everything off my chest",
+          "fa": "حرف دلم را زدن",
+          "tile": 16
+        },
+        {
+          "en": "I don’t have the cheek",
+          "fa": "روم نمی‌شود",
+          "tile": 17
+        },
+        {
+          "en": "probe the matter",
+          "fa": "موضوع را پی‌گیری کردن",
+          "tile": 18
+        },
+        {
+          "en": "be curious to know",
+          "fa": "کنجکاو بودن که بدانی",
+          "tile": 19
+        },
+        {
+          "en": "on your own",
+          "fa": "تنها / به‌تنهایی",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از دیدار تا تغییر",
+      "subtitle": "رویدادها را با since به زمان حال وصل کن.",
+      "cards": [
+        {
+          "en": "since we last met",
+          "fa": "از آخرین دیدارمان",
+          "tile": 3
+        },
+        {
+          "en": "since then",
+          "fa": "از آن موقع",
+          "tile": 3
+        },
+        {
+          "en": "a lot has happened",
+          "fa": "اتفاقات زیادی افتاده",
+          "tile": 3
+        },
+        {
+          "en": "things turned out differently",
+          "fa": "اوضاع طور دیگری شد",
+          "tile": 12
+        },
+        {
+          "en": "water under the bridge",
+          "fa": "گذشته را رها کنیم",
+          "tile": 21
+        },
+        {
+          "en": "long time no see",
+          "fa": "چه‌قدر وقت است ندیدمت",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قصد و پی‌گیری محترمانه",
+      "subtitle": "پیشروی مکالمه از اشاره به پرسش و پیشنهاد کمک.",
+      "cards": [
+        {
+          "en": "meaning to tell you",
+          "fa": "قصد گفتن به تو",
+          "tile": 4
+        },
+        {
+          "en": "I don’t have the cheek",
+          "fa": "روم نمی‌شود",
+          "tile": 17
+        },
+        {
+          "en": "probe this matter",
+          "fa": "این موضوع را پی‌گیری کردن",
+          "tile": 18
+        },
+        {
+          "en": "anything particular?",
+          "fa": "چیز خاصی؟",
+          "tile": 22
+        },
+        {
+          "en": "Are we on the same wavelength?",
+          "fa": "آیا هم‌فکریم؟",
+          "tile": 13
+        },
+        {
+          "en": "We should stay in touch",
+          "fa": "باید در تماس بمانیم",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Whatever made you یا Why did you؟",
+      "subtitle": "هر دو علت را می‌پرسند؛ whatever made you بر علتِ ایجادکنندهٔ تصمیم تأکید محاوره‌ای دارد.",
+      "comparisons": [
+        {
+          "title": "پرسش سادهٔ علت",
+          "left": {
+            "en": "Why did you resign?",
+            "fa": "چرا استعفا دادی؟",
+            "tile": 8
+          },
+          "right": {
+            "en": "Why did you postpone the meeting?",
+            "fa": "چرا جلسه را عقب انداختی؟",
+            "tile": 9
+          },
+          "rule": "Why did + فاعل + فعل پایه؟"
+        },
+        {
+          "title": "تأکید بر عامل تصمیم",
+          "left": {
+            "en": "Whatever made you resign?",
+            "fa": "چه چیزی باعث شد استعفا بدهی؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Whatever made you close the shop?",
+            "fa": "چه چیزی باعث شد مغازه را ببندی؟",
+            "tile": 1
+          },
+          "rule": "Whatever made + مفعول + فعل پایه؛ بدون did و بدون to."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ماندن در شغل یا ماندن در ارتباط؟",
+      "subtitle": "حرف اضافه تعیین می‌کند دربارهٔ کار حرف می‌زنی یا رابطه.",
+      "comparisons": [
+        {
+          "title": "ادامهٔ کار",
+          "left": {
+            "en": "I stayed on at my job.",
+            "fa": "در شغلم ماندم.",
+            "tile": 10
+          },
+          "right": {
+            "en": "She stayed on at the company.",
+            "fa": "او در شرکت ماند.",
+            "tile": 10
+          },
+          "rule": "stay on at + محل کار."
+        },
+        {
+          "title": "حفظ ارتباط",
+          "left": {
+            "en": "We should stay in touch.",
+            "fa": "باید در تماس بمانیم.",
+            "tile": 5
+          },
+          "right": {
+            "en": "Let’s get together soon.",
+            "fa": "زود دور هم جمع شویم.",
+            "tile": 23
+          },
+          "rule": "stay in touch = حفظ تماس؛ get together = دیدار/جمع‌شدن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دربارهٔ مغازه چه شد؟",
+      "subtitle": "دو آشنا از آخرین دیدار و تغییرهای پیش‌آمده حرف می‌زنند.",
+      "cards": [
+        {
+          "en": "Weren’t you supposed to start your own company?",
+          "fa": "مگر قرار نبود شرکت خودت را راه بیندازی؟",
+          "tile": 0
+        },
+        {
+          "en": "I did, but I closed the shop. It’s a long story.",
+          "fa": "راه انداختم، اما مغازه را بستم؛ داستانش طولانی است.",
+          "tile": 6
+        },
+        {
+          "en": "Whatever made you close it?",
+          "fa": "چه چیزی باعث شد ببندی‌اش؟",
+          "tile": 1
+        },
+        {
+          "en": "Things turned out differently, and we weren’t on the same wavelength.",
+          "fa": "اوضاع جور دیگری شد و هم‌فکر نبودیم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مدت‌هاست می‌خواهم بگویم",
+      "subtitle": "دوستان از تغییرها می‌گویند و برای آینده قرار می‌گذارند.",
+      "cards": [
+        {
+          "en": "A lot has happened since we last met.",
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده.",
+          "tile": 3
+        },
+        {
+          "en": "I’ve been meaning to tell you: I got divorced.",
+          "fa": "مدت‌هاست می‌خواهم بگویم: طلاق گرفتم.",
+          "tile": 4
+        },
+        {
+          "en": "I’m sorry. Is there anything particular I can help with?",
+          "fa": "متأسفم. کمک خاصی از دستم برمی‌آید؟",
+          "tile": 22
+        },
+        {
+          "en": "Thanks. Let’s get together soon and stay in touch.",
+          "fa": "ممنون. زود همدیگر را ببینیم و در تماس بمانیم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · تغییر و ارتباط",
+      "formulas": [
+        [
+          {
+            "text": "Weren’t you supposed to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[start a company]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Whatever made you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[close the shop]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "A lot has happened ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[since we last met]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ve been meaning to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[tell you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "supposed to",
+        "whatever made you",
+        "as it turned out",
+        "since",
+        "stay on",
+        "stay in touch"
+      ],
+      "exercises": [
+        {
+          "prompt": "Whatever made you ___?",
+          "answer": "resign",
+          "fa": "چه چیزی باعث شد استعفا بدهی؟"
+        },
+        {
+          "prompt": "I’ve been meaning ___ call you.",
+          "answer": "to",
+          "fa": "مدت‌هاست می‌خواهم به تو زنگ بزنم."
+        },
+        {
+          "prompt": "We should stay ___ touch.",
+          "answer": "in",
+          "fa": "باید در تماس بمانیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مگر قرار نبود شرکت خودت را راه بیندازی؟",
+          "answer": "Weren’t you supposed to start your own company?"
+        },
+        {
+          "fa": "چه چیزی باعث شد استعفا بدهی؟",
+          "answer": "Whatever made you resign?"
+        },
+        {
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده.",
+          "answer": "A lot has happened since we last met."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مدت‌هاست می‌خواهم موضوع را به تو بگویم.",
+          "answer": "I’ve been meaning to tell you about it."
+        },
+        {
+          "fa": "باید در تماس بمانیم.",
+          "answer": "We should stay in touch."
+        },
+        {
+          "fa": "اوضاع طور دیگری از آب درآمد.",
+          "answer": "Things turned out differently."
+        }
+      ]
+    }
+  ]
+}
