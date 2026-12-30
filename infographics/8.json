@@ -1,0 +1,841 @@
+{
+  "lessonId": 8,
+  "title": "Who are you angry with? · از دست چه کسی عصبانی هستی؟",
+  "atlas": {
+    "path": "/infographics/8-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "حال کسی را با look توصیف کن",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "You look ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[angry / worried].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "عصبانی / نگران به نظر می‌رسی.",
+      "use": "بعد از look صفت می‌آید؛ برای پرسیدن علت بگو What’s wrong? نه What’s it?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look ",
+              "tone": "fixed"
+            },
+            {
+              "text": "angry.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "عصبانی به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look ",
+              "tone": "fixed"
+            },
+            {
+              "text": "worried.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look worried. Who are you worried ",
+              "tone": "fixed"
+            },
+            {
+              "text": "about?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران به نظر می‌رسی. نگران چه کسی هستی؟"
+        }
+      ],
+      "swap": "پس از look صفت بگذار؛ برای فرد مورد نگرانی از about استفاده کن.",
+      "mistake": {
+        "wrong": "You look angry, what’s it?",
+        "right": "You look angry. What’s wrong?",
+        "note": "What’s wrong? پرسش طبیعی برای «چه شده؟» است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس از دست چه کسی عصبانی است",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are] [person] angry with?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "... از دست چه کسی عصبانی است؟",
+      "use": "Who مفعولِ حرف اضافهٔ with است؛ در پرسش مستقیم be پیش از فاعل می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who are you angry ",
+              "tone": "fixed"
+            },
+            {
+              "text": "with?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از دست چه کسی عصبانی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who is your father angry ",
+              "tone": "fixed"
+            },
+            {
+              "text": "with?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "پدرت از دست چه کسی عصبانی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who are your children angry ",
+              "tone": "fixed"
+            },
+            {
+              "text": "with?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بچه‌هایت از دست چه کسی عصبانی‌اند؟"
+        }
+      ],
+      "swap": "برای یک نفر از is؛ برای you و جمع از are استفاده کن.",
+      "mistake": {
+        "wrong": "Who your father is angry with?",
+        "right": "Who is your father angry with?",
+        "note": "در پرسش مستقیم، is پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس آیا از کسی عصبانی است",
+      "tile": 16,
+      "formula": [
+        {
+          "text": "Is / Are [person] angry with ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... از دست ... عصبانی است؟",
+      "use": "برای یک شخص از is و برای you یا جمع از are استفاده کن؛ with را پیش از شخص نگه دار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you angry with ",
+              "tone": "fixed"
+            },
+            {
+              "text": "me?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از دست من عصبانی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you angry with ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your father?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از دست پدرت عصبانی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your husband angry with ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شوهرت از دستت عصبانی است؟"
+        }
+      ],
+      "swap": "فاعل و شخص پس از with را جابه‌جا کن.",
+      "mistake": {
+        "wrong": "Is your husband angry about you?",
+        "right": "Is your husband angry with you?",
+        "note": "برای خشم نسبت به شخص، angry with می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو از دست چه کسی عصبانی هستی",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "[I / He / She] am / is angry with ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من / او از دست ... عصبانی هستم / است.",
+      "use": "برای گفتن علت یا شخص، angry with را با ضمیر مفعولی یا اسم به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am angry with ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my mother.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از دست مادرم عصبانی‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am angry with ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my neighbor.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از دست همسایه‌ام عصبانی‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is angry with ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my son.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او از دست پسرم عصبانی است."
+        }
+      ],
+      "swap": "I با am و he/she با is می‌آید؛ me و him بعد از with هستند.",
+      "mistake": {
+        "wrong": "I am angry to my mother.",
+        "right": "I am angry with my mother.",
+        "note": "برای خشم از شخص، حرف اضافهٔ with استفاده می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس نگران چه کسی است",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are] [person] worried about?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "... نگران چه کسی است؟",
+      "use": "برای نگرانی دربارهٔ شخص یا موضوع از worried about استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who are you worried ",
+              "tone": "fixed"
+            },
+            {
+              "text": "about?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران چه کسی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who is your mother worried ",
+              "tone": "fixed"
+            },
+            {
+              "text": "about?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مادرت نگران چه کسی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who are your children worried ",
+              "tone": "fixed"
+            },
+            {
+              "text": "about?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بچه‌هایت نگران چه کسی هستند؟"
+        }
+      ],
+      "swap": "در Who ... worried about?، about در پایان می‌آید.",
+      "mistake": {
+        "wrong": "Who is your mother worried with?",
+        "right": "Who is your mother worried about?",
+        "note": "برای نگرانی دربارهٔ کسی، about به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس آیا نگران کسی هستی",
+      "tile": 16,
+      "formula": [
+        {
+          "text": "Are you worried about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا نگران ... هستی؟",
+      "use": "ساختار yes/no: Are you + worried about + شخص؟",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "me?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران منی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your husband worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شوهرت نگران توست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your son worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "پسرت نگران توست؟"
+        }
+      ],
+      "swap": "برای I/you سؤال را با are و برای he/she با is آغاز کن.",
+      "mistake": {
+        "wrong": "Are you worried with me?",
+        "right": "Are you worried about me?",
+        "note": "نگرانی دربارهٔ شخص با about می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نگرانی خودت را بیان کن",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "[I / He / She] am / is worried about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من / او نگران ... هستم / است.",
+      "use": "worried about برای نگرانی دربارهٔ شخص به کار می‌رود؛ ضمیر پس از about مفعولی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your mother.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران مادرت هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my husband.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران شوهرم هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نگران تو هستم."
+        }
+      ],
+      "swap": "I’m کوتاه‌شدهٔ I am است؛ نام شخص را پس از about بیاور.",
+      "mistake": {
+        "wrong": "I am worried for you about.",
+        "right": "I am worried about you.",
+        "note": "about بلافاصله پیش از شخص یا موضوع می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نگرانی او را دربارهٔ کسی بگو",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "[He / She] is worried about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "او نگران ... است.",
+      "use": "برای he یا she فعل is می‌آید؛ پس از about نام شخص یا ضمیر مفعولی قرار می‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my sister.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او نگران خواهرم است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my boss.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او نگران رئیسم است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is worried about ",
+              "tone": "fixed"
+            },
+            {
+              "text": "my colleague.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "او نگران همکارم است."
+        }
+      ],
+      "swap": "he/she را با فرد مورد نگرانی عوض کن.",
+      "mistake": {
+        "wrong": "She are worried about my son.",
+        "right": "She is worried about my son.",
+        "note": "برای she از is استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشخاص · خانواده و نزدیکان",
+      "subtitle": "نام اشخاصی که در مثال‌ها می‌آیند؛ ضمیر مفعولی را بعد از with/about بگذار.",
+      "cards": [
+        {
+          "en": "father",
+          "fa": "پدر",
+          "tile": 3
+        },
+        {
+          "en": "mother",
+          "fa": "مادر",
+          "tile": 4
+        },
+        {
+          "en": "brother",
+          "fa": "برادر",
+          "tile": 5
+        },
+        {
+          "en": "fiancée",
+          "fa": "نامزد زن",
+          "tile": 6
+        },
+        {
+          "en": "daughter",
+          "fa": "دختر",
+          "tile": 7
+        },
+        {
+          "en": "children",
+          "fa": "فرزندان",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشخاص · همسایه و کار",
+      "subtitle": "این رابطه‌ها را در پرسش Who ... with/about? جایگزین کن.",
+      "cards": [
+        {
+          "en": "neighbor",
+          "fa": "همسایه",
+          "tile": 9
+        },
+        {
+          "en": "husband",
+          "fa": "شوهر",
+          "tile": 10
+        },
+        {
+          "en": "wife",
+          "fa": "همسر زن",
+          "tile": 11
+        },
+        {
+          "en": "boss",
+          "fa": "رئیس",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشخاص · نزدیکان و فرزندان",
+      "subtitle": "این رابطه‌ها را در پرسش Who ... with/about? جایگزین کن.",
+      "cards": [
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 13
+        },
+        {
+          "en": "son",
+          "fa": "پسر؛ فرزند",
+          "tile": 14
+        },
+        {
+          "en": "sister",
+          "fa": "خواهر",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دو صفت و دو حرف اضافه",
+      "subtitle": "با مثال‌های همراه تصویر، هر ترکیب را به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "angry with",
+          "fa": "عصبانی از / از دستِ",
+          "tile": 16
+        },
+        {
+          "en": "worried about",
+          "fa": "نگرانِ / دربارهٔ",
+          "tile": 17
+        },
+        {
+          "en": "angry",
+          "fa": "عصبانی",
+          "tile": 0
+        },
+        {
+          "en": "worried",
+          "fa": "نگران",
+          "tile": 1
+        },
+        {
+          "en": "Who?",
+          "fa": "چه کسی؟",
+          "tile": 18
+        },
+        {
+          "en": "me / you",
+          "fa": "من را / تو را",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ترکیب‌های پرسشی",
+      "subtitle": "پرسش‌ها را کامل بخوان و حرف اضافه را در جای درست نگه دار.",
+      "cards": [
+        {
+          "en": "Who are you angry with?",
+          "fa": "از دست چه کسی عصبانی هستی؟",
+          "tile": 18
+        },
+        {
+          "en": "Who is your mother worried about?",
+          "fa": "مادرت نگران چه کسی است؟",
+          "tile": 18
+        },
+        {
+          "en": "Are you angry with me?",
+          "fa": "از دست من عصبانی هستی؟",
+          "tile": 16
+        },
+        {
+          "en": "Are you worried about me?",
+          "fa": "نگران منی؟",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Angry with در برابر worried about",
+      "subtitle": "هر صفت حرف اضافهٔ خودش را می‌گیرد؛ این دو را جابه‌جا نکن.",
+      "comparisons": [
+        {
+          "title": "خشم نسبت به شخص / نگرانی دربارهٔ شخص",
+          "left": {
+            "en": "angry with",
+            "fa": "از دستِ ... عصبانی",
+            "tile": 16
+          },
+          "right": {
+            "en": "worried about",
+            "fa": "نگرانِ ...",
+            "tile": 17
+          },
+          "rule": "I’m angry with my neighbor. / I’m worried about my neighbor."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Who-question و yes/no question",
+      "subtitle": "Who جای شخص را می‌پرسد؛ سؤال yes/no یک شخص را تأیید می‌کند.",
+      "comparisons": [
+        {
+          "title": "چه کسی؟ / آیا؟",
+          "left": {
+            "en": "Who are you angry with?",
+            "fa": "از دست چه کسی عصبانی هستی؟",
+            "tile": 18
+          },
+          "right": {
+            "en": "Are you angry with me?",
+            "fa": "از دست من عصبانی هستی؟",
+            "tile": 20
+          },
+          "rule": "Who = پرسش دربارهٔ شخص؛ Are you ...? = پرسش بله/خیر."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · عصبانی یا نگران؟",
+      "subtitle": "به حرف اضافهٔ صفت توجه کن و علت را با جملهٔ کامل بگو.",
+      "cards": [
+        {
+          "en": "A: You look angry. What’s wrong?",
+          "fa": "عصبانی به نظر می‌رسی. چه شده؟",
+          "tile": 0
+        },
+        {
+          "en": "B: I’m angry with my neighbor.",
+          "fa": "از دست همسایه‌ام عصبانی‌ام.",
+          "tile": 9
+        },
+        {
+          "en": "A: Are you worried about your husband too?",
+          "fa": "نگران شوهرت هم هستی؟",
+          "tile": 17
+        },
+        {
+          "en": "B: Yes. I’m worried about him.",
+          "fa": "بله. نگران او هستم.",
+          "tile": 10
+        },
+        {
+          "en": "A: Who is your sister worried about?",
+          "fa": "خواهرت نگران چه کسی است؟",
+          "tile": 15
+        },
+        {
+          "en": "B: She is worried about her son.",
+          "fa": "او نگران پسرش است.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · الگو و حرف اضافه",
+      "formulas": [
+        [
+          {
+            "text": "Who is [person] angry with?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is [person] angry with [someone]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[I / He / She] am / is angry with [someone].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who is [person] worried about?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[I / He / She] am / is worried about [someone].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "angry with",
+        "worried about",
+        "neighbor",
+        "fiancée",
+        "mother-in-law",
+        "colleague",
+        "boss",
+        "son"
+      ],
+      "exercises": [
+        {
+          "prompt": "I am angry ___ my neighbor.",
+          "answer": "with",
+          "fa": "از دست همسایه‌ام عصبانی‌ام."
+        },
+        {
+          "prompt": "Are you worried ___ me?",
+          "answer": "about",
+          "fa": "نگران منی؟"
+        },
+        {
+          "prompt": "Who is your father angry ___?",
+          "answer": "with",
+          "fa": "پدرت از دست چه کسی عصبانی است؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فارسی به انگلیسی",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از دست پدرت عصبانی هستی؟",
+          "answer": "Are you angry with your father?"
+        },
+        {
+          "fa": "مادرت نگران چه کسی است؟",
+          "answer": "Who is your mother worried about?"
+        },
+        {
+          "fa": "نگران شوهرم هستم.",
+          "answer": "I am worried about my husband."
+        },
+        {
+          "fa": "همسایه‌ات از دست چه کسی عصبانی است؟",
+          "answer": "Who is your neighbor angry with?"
+        }
+      ]
+    }
+  ]
+}
