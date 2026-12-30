@@ -1,0 +1,800 @@
+{
+  "lessonId": 85,
+  "title": "خبر، تغییر و حکم · make into",
+  "atlas": {
+    "path": "/infographics/85-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس خبری را شنیده‌ای؟",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Have you heard ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the news]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خبر را شنیده‌ای؟",
+      "use": "حال کامل برای خبری که تازه به گوشت رسیده؛ زمان دقیق را نمی‌گوییم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you heard the news?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبر را شنیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you heard about my resignation?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبر استعفایم را شنیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "No, what is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نه، چه شده؟"
+        }
+      ],
+      "swap": "حال کامل برای خبر جدید؛ گذشتهٔ ساده با زمان مشخص.",
+      "mistake": {
+        "wrong": "Did you heard the news?",
+        "right": "Have you heard the news?",
+        "note": "بعد از did شکل سادهٔ hear می‌آید؛ برای تجربهٔ تا حالا از have heard استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان مشخص خبر را با گذشته بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Did you hear ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the news]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[last night]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب خبر را شنیدی؟",
+      "use": "گذشتهٔ ساده با زمان مشخص مثل last night یا after the match.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you hear the news last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب خبر را شنیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you hear it after the football match?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از مسابقه خبر را شنیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you hear it on channel one?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن را از شبکهٔ یک شنیدی؟"
+        }
+      ],
+      "swap": "Did + base verb + past time.",
+      "mistake": {
+        "wrong": "Did you heard it last night?",
+        "right": "Did you hear it last night?",
+        "note": "پس از did شکل سادهٔ فعل بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو جایی را به چیزی دیگر تبدیل می‌کنند",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[They are going to make the park]",
+          "tone": "variable"
+        },
+        {
+          "text": " into ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a car park]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار است پارک را به پارکینگ تبدیل کنند.",
+      "use": "make A into B یعنی A را به B تبدیل‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "They are going to make the park into a car park.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است پارک را به پارکینگ تبدیل کنند."
+        },
+        {
+          "parts": [
+            {
+              "text": "The city will make the garden into a stadium.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شهر باغ را به ورزشگاه تبدیل می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m going to make my shop into a big store.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم مغازه‌ام را به فروشگاه بزرگی تبدیل کنم."
+        }
+      ],
+      "swap": "make + object + into + new form.",
+      "mistake": {
+        "wrong": "make the park to a car park",
+        "right": "make the park into a car park",
+        "note": "برای تبدیل‌شدن از into استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از صدور حکم خبر بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[The judge]",
+          "tone": "variable"
+        },
+        {
+          "text": " handed down ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the verdict]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قاضی حکم را اعلام کرد.",
+      "use": "hand down a verdict؛ شکل مجهول: the verdict was handed down.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The judge handed down my father’s verdict.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قاضی حکم پدرم را صادر کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father’s verdict was handed down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حکم پدرم صادر شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The judge handed down the sentence.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قاضی حکم را اعلام کرد."
+        }
+      ],
+      "swap": "hand down + verdict/sentence.",
+      "mistake": {
+        "wrong": "The verdict was hand down.",
+        "right": "The verdict was handed down.",
+        "note": "در مجهول قسمت سوم handed می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اتهام و مجازات را بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[He]",
+          "tone": "variable"
+        },
+        {
+          "text": " was sentenced to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[four years]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او به چهار سال زندان محکوم شد.",
+      "use": "be sentenced to + مدت یا مجازات؛ be accused of + جرم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father was sentenced to four years in prison.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم به چهار سال زندان محکوم شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have been accused of homicide.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به قتل متهم شده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Someone threatened him with death.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کسی او را به مرگ تهدید کرد."
+        }
+      ],
+      "swap": "sentenced to; accused of; threatened with.",
+      "mistake": {
+        "wrong": "accused for homicide",
+        "right": "accused of homicide",
+        "note": "پس از accused از of استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از بلای طبیعی خبر بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "There has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[an earthquake / a storm]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "زلزله / توفانی رخ داده است.",
+      "use": "there has been برای گفتن اینکه اتفاقی رخ داده است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There has been an earthquake.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زلزله‌ای رخ داده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "There has been a storm.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "توفانی رخ داده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The storm has damaged the park.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "توفان به پارک آسیب زده است."
+        }
+      ],
+      "swap": "an earthquake / a storm.",
+      "mistake": {
+        "wrong": "There have been an earthquake.",
+        "right": "There has been an earthquake.",
+        "note": "there has been با اسم مفرد می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "باور نکردن خبر را بگو",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "I don’t believe ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it]",
+          "tone": "variable"
+        },
+        {
+          "text": ". It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a lie]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باورش نمی‌کنم؛ دروغ است.",
+      "use": "believe + خبر؛ a white lie دروغ کوچک برای حفظ ملاحظه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t believe it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باورش نمی‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s a blatant lie.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دروغ آشکاری است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It was a white lie.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دروغ مصلحتی بود."
+        }
+      ],
+      "swap": "blatant lie = دروغ آشکار؛ white lie = دروغ مصلحتی.",
+      "mistake": {
+        "wrong": "I don’t believe to it.",
+        "right": "I don’t believe it.",
+        "note": "believe مفعول مستقیم می‌گیرد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فضاهای شهر",
+      "subtitle": "از پارک تا کاربری جدید.",
+      "cards": [
+        {
+          "en": "park",
+          "fa": "پارک",
+          "tile": 3
+        },
+        {
+          "en": "car park",
+          "fa": "پارکینگ",
+          "tile": 4
+        },
+        {
+          "en": "garden",
+          "fa": "باغ",
+          "tile": 29
+        },
+        {
+          "en": "stadium",
+          "fa": "ورزشگاه",
+          "tile": 9
+        },
+        {
+          "en": "tennis court",
+          "fa": "زمین تنیس",
+          "tile": 10
+        },
+        {
+          "en": "beauty salon",
+          "fa": "آرایشگاه",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دادگاه و خبر",
+      "subtitle": "واژه‌های دادگاه و اتفاق‌های مهم.",
+      "cards": [
+        {
+          "en": "verdict",
+          "fa": "حکم",
+          "tile": 14
+        },
+        {
+          "en": "sentence",
+          "fa": "مجازات / حکم",
+          "tile": 15
+        },
+        {
+          "en": "imprisonment",
+          "fa": "زندان",
+          "tile": 16
+        },
+        {
+          "en": "homicide",
+          "fa": "قتل",
+          "tile": 18
+        },
+        {
+          "en": "earthquake",
+          "fa": "زلزله",
+          "tile": 20
+        },
+        {
+          "en": "storm",
+          "fa": "توفان",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تبدیل کاربری",
+      "subtitle": "make + فضا + into + کاربری تازه.",
+      "cards": [
+        {
+          "en": "make a park into a car park",
+          "fa": "پارک را پارکینگ کردن",
+          "tile": 3
+        },
+        {
+          "en": "make a garden into a stadium",
+          "fa": "باغ را ورزشگاه کردن",
+          "tile": 29
+        },
+        {
+          "en": "make a shop into a big store",
+          "fa": "مغازه را فروشگاه کردن",
+          "tile": 5
+        },
+        {
+          "en": "make a store into a bakery",
+          "fa": "فروشگاه را نانوایی کردن",
+          "tile": 5
+        },
+        {
+          "en": "turn a street into a market",
+          "fa": "خیابان را بازار کردن",
+          "tile": 30
+        },
+        {
+          "en": "turn a room into an office",
+          "fa": "اتاق را دفتر کردن",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "خبرهای دادگاه",
+      "subtitle": "حکم، اتهام و مجازات را کنار هم بیاور.",
+      "cards": [
+        {
+          "en": "hand down a verdict",
+          "fa": "حکم صادر کردن",
+          "tile": 14
+        },
+        {
+          "en": "be sentenced to life",
+          "fa": "به حبس ابد محکوم شدن",
+          "tile": 16
+        },
+        {
+          "en": "be accused of homicide",
+          "fa": "به قتل متهم شدن",
+          "tile": 18
+        },
+        {
+          "en": "threaten with death",
+          "fa": "به مرگ تهدید کردن",
+          "tile": 17
+        },
+        {
+          "en": "be imprisoned",
+          "fa": "زندانی شدن",
+          "tile": 16
+        },
+        {
+          "en": "not guilty",
+          "fa": "بی‌گناه",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "خبر، حکم یا باور؟",
+      "subtitle": "سه فعل برای سه کارکرد متفاوت.",
+      "comparisons": [
+        {
+          "title": "گزارش حکم",
+          "left": {
+            "en": "The judge handed down the verdict.",
+            "fa": "قاضی حکم را اعلام کرد.",
+            "tile": 14
+          },
+          "right": {
+            "en": "The verdict was handed down.",
+            "fa": "حکم صادر شد.",
+            "tile": 15
+          },
+          "rule": "hand down = رسماً اعلام کردن"
+        },
+        {
+          "title": "باور به خبر",
+          "left": {
+            "en": "I don’t believe it.",
+            "fa": "باورش نمی‌کنم.",
+            "tile": 6
+          },
+          "right": {
+            "en": "It’s a blatant lie.",
+            "fa": "دروغ آشکاری است.",
+            "tile": 27
+          },
+          "rule": "believe + object; lie = دروغ"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر تغییر پارک",
+      "subtitle": "فضای شهری قرار است به کاربری تازه‌ای تبدیل شود.",
+      "cards": [
+        {
+          "en": "Have you heard the news?",
+          "fa": "خبر را شنیده‌ای؟",
+          "tile": 0
+        },
+        {
+          "en": "They are going to make the park into a car park.",
+          "fa": "قرار است پارک را به پارکینگ تبدیل کنند.",
+          "tile": 3
+        },
+        {
+          "en": "Did you hear it last night?",
+          "fa": "دیشب شنیدی؟",
+          "tile": 1
+        },
+        {
+          "en": "I don’t believe it.",
+          "fa": "باورش نمی‌کنم.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "حکم دادگاه",
+      "subtitle": "از صدور حکم و محکومیت گزارش بده.",
+      "cards": [
+        {
+          "en": "The judge handed down the verdict.",
+          "fa": "قاضی حکم را اعلام کرد.",
+          "tile": 14
+        },
+        {
+          "en": "My father was sentenced to four years.",
+          "fa": "پدرم به چهار سال زندان محکوم شد.",
+          "tile": 16
+        },
+        {
+          "en": "I have been accused of homicide.",
+          "fa": "به قتل متهم شده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "It’s a blatant lie.",
+          "fa": "دروغ آشکاری است.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · خبر و حکم",
+      "formulas": [
+        [
+          {
+            "text": "Have you heard ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the news]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[They]",
+            "tone": "variable"
+          },
+          {
+            "text": " make ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the park]",
+            "tone": "variable"
+          },
+          {
+            "text": " into ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a car park]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Someone]",
+            "tone": "variable"
+          },
+          {
+            "text": " was sentenced to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[four years]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "heard the news",
+        "make into",
+        "hand down",
+        "sentenced to",
+        "accused of",
+        "white lie"
+      ],
+      "exercises": [
+        {
+          "prompt": "The judge handed ___ the verdict.",
+          "answer": "down",
+          "fa": "قاضی حکم را اعلام کرد."
+        },
+        {
+          "prompt": "They made the park ___ a car park.",
+          "answer": "into",
+          "fa": "پارک را به پارکینگ تبدیل کردند."
+        },
+        {
+          "prompt": "He was accused ___ homicide.",
+          "answer": "of",
+          "fa": "او به قتل متهم شد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "خبر استعفایم را شنیده‌ای؟",
+          "answer": "Have you heard the news about my resignation?"
+        },
+        {
+          "fa": "قرار است باغ را به ورزشگاه تبدیل کنند.",
+          "answer": "They are going to make the garden into a stadium."
+        },
+        {
+          "fa": "حکم پدرم صادر شد.",
+          "answer": "My father’s verdict was handed down."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "به قتل متهم شده‌ام.",
+          "answer": "I have been accused of homicide."
+        },
+        {
+          "fa": "زلزله‌ای رخ داده است.",
+          "answer": "There has been an earthquake."
+        },
+        {
+          "fa": "باورش نمی‌کنم؛ دروغ آشکاری است.",
+          "answer": "I don’t believe it. It’s a blatant lie."
+        }
+      ]
+    }
+  ]
+}
