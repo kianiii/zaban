@@ -1,0 +1,739 @@
+{
+  "lessonId": 87,
+  "title": "سؤال در جمله · خبر و دزدی",
+  "atlas": {
+    "path": "/infographics/87-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در سؤال غیرمستقیم، واژهٔ پرسشی را نگه دار",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[where I heard it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌دانی کجا شنیدمش؟",
+      "use": "پس از do you know ترتیب جمله خبری است؛ فاعل پیش از فعل می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you know where I heard it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی کجا شنیدمش؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you tell me what it is?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی بگویی چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know how they know it’s true?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی چطور می‌دانند درست است؟"
+        }
+      ],
+      "swap": "direct: Where did I hear it? → embedded: where I heard it.",
+      "mistake": {
+        "wrong": "Do you know where did I hear it?",
+        "right": "Do you know where I heard it?",
+        "note": "در سؤال غیرمستقیم بعد از واژهٔ پرسشی وارونگی نمی‌کنیم."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی از کجا خبر را شنیده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Where did you hear]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[that]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این را کجا شنیدی؟",
+      "use": "در پرسش مستقیم گذشته، did پیش از فاعل می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where did you hear that?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این را کجا شنیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who did you hear it from?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این را از چه کسی شنیدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you hear the news last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب خبر را شنیدی؟"
+        }
+      ],
+      "swap": "Where/Who + did + subject + base verb.",
+      "mistake": {
+        "wrong": "Where you heard that?",
+        "right": "Where did you hear that?",
+        "note": "در سؤال مستقیم گذشته از did استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چطور از درست‌بودن خبر مطمئنی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it’s true]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از کجا می‌دانی درست است؟",
+      "use": "how می‌پرسد روش یا دلیل دانستن را.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How do you know it’s true?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از کجا می‌دانی درست است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you know you are right?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از کجا می‌دانی حق با توست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard it straight from the horse’s mouth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبر را مستقیم از منبع دست‌اول شنیدم."
+        }
+      ],
+      "swap": "straight from the horse’s mouth = از منبع دست‌اول.",
+      "mistake": {
+        "wrong": "How you know it is true?",
+        "right": "How do you know it’s true?",
+        "note": "در حال ساده برای he/she/you از do/does استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای دانستن بیشتر دربارهٔ چیزی سؤال کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Have you checked ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the news]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خبر را بررسی کرده‌ای؟",
+      "use": "حال کامل برای کاری که تا این لحظه انجام شده و نتیجه‌اش مهم است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you checked the news?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبر را بررسی کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have checked it three times.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سه بار بررسی‌اش کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you heard the news?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خبر را شنیده‌ای؟"
+        }
+      ],
+      "swap": "Have you + past participle?",
+      "mistake": {
+        "wrong": "Have you checked it yesterday?",
+        "right": "Have you checked the news?",
+        "note": "اگر زمان مشخص گذشته گفتی، از گذشتهٔ ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چیزی دزدیده شده است؟",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Has anything been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stolen]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چیزی دزدیده شده است؟",
+      "use": "مجهول حال کامل: has/have been + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Has anything been stolen?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیزی دزدیده شده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have the police checked the house?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پلیس خانه را بررسی کرده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My house was burgled last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب به خانه‌ام دستبرد زدند."
+        }
+      ],
+      "swap": "anything مفرد است؛ پس has می‌آید.",
+      "mistake": {
+        "wrong": "Has anything stolen?",
+        "right": "Has anything been stolen?",
+        "note": "برای مجهول، been را اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از دزدی خانه خبر بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[My house]",
+          "tone": "variable"
+        },
+        {
+          "text": " was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[burgled]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[last night]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب به خانه‌ام دستبرد زدند.",
+      "use": "burgle به معنای ورود غیرقانونی به خانه برای دزدی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My house was burgled last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب به خانه‌ام دستبرد زدند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was burgled last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب از خانه‌ام دزدی شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have they stolen anything?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیزی دزدیده‌اند؟"
+        }
+      ],
+      "swap": "burgle a house; passive: house was burgled.",
+      "mistake": {
+        "wrong": "My house was burglar last night.",
+        "right": "My house was burgled last night.",
+        "note": "burgled شکل گذشته و قسمت سوم فعل است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یک چیز را به کاربری تازه تبدیل کن",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "[They are going to make the shop]",
+          "tone": "variable"
+        },
+        {
+          "text": " into ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a restaurant]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار است مغازه را به رستوران تبدیل کنند.",
+      "use": "make + object + into + form.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "They are going to make the shop into a restaurant.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است مغازه را به رستوران تبدیل کنند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They will make the park into a car park.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پارک را به پارکینگ تبدیل خواهند کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am going to make my store into a big shop.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم فروشگاهم را به مغازهٔ بزرگی تبدیل کنم."
+        }
+      ],
+      "swap": "make A into B.",
+      "mistake": {
+        "wrong": "make the shop in a restaurant",
+        "right": "make the shop into a restaurant",
+        "note": "برای تغییر کاربری از into استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "بررسی خبر",
+      "subtitle": "از خبر شنیدن تا سنجیدن اعتبارش.",
+      "cards": [
+        {
+          "en": "check the news",
+          "fa": "خبر را بررسی کردن",
+          "tile": 1
+        },
+        {
+          "en": "hear it from a source",
+          "fa": "از منبع شنیدن",
+          "tile": 3
+        },
+        {
+          "en": "know it’s true",
+          "fa": "دانستن که درست است",
+          "tile": 2
+        },
+        {
+          "en": "rumor going around",
+          "fa": "شایعه‌ای که پیچیده",
+          "tile": 7
+        },
+        {
+          "en": "straight from the source",
+          "fa": "از منبع دست‌اول",
+          "tile": 3
+        },
+        {
+          "en": "newspaper",
+          "fa": "روزنامه",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دزدی و خسارت",
+      "subtitle": "فعل‌ها و چیزهایی که ممکن است دزدیده شوند.",
+      "cards": [
+        {
+          "en": "burgle a house",
+          "fa": "به خانه دستبرد زدن",
+          "tile": 12
+        },
+        {
+          "en": "steal a ring",
+          "fa": "انگشتر دزدیدن",
+          "tile": 13
+        },
+        {
+          "en": "break in",
+          "fa": "وارد خانه شدن",
+          "tile": 11
+        },
+        {
+          "en": "check the lock",
+          "fa": "قفل را بررسی کردن",
+          "tile": 16
+        },
+        {
+          "en": "report a burglary",
+          "fa": "دزدی را گزارش کردن",
+          "tile": 14
+        },
+        {
+          "en": "find the key",
+          "fa": "کلید را پیدا کردن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سؤال مستقیم و غیرمستقیم",
+      "subtitle": "در سؤال غیرمستقیم ترتیب جمله عادی می‌شود.",
+      "cards": [
+        {
+          "en": "Where did you hear it?",
+          "fa": "کجا شنیدیش؟",
+          "tile": 1
+        },
+        {
+          "en": "Do you know where I heard it?",
+          "fa": "می‌دانی کجا شنیدمش؟",
+          "tile": 0
+        },
+        {
+          "en": "How do you know?",
+          "fa": "از کجا می‌دانی؟",
+          "tile": 2
+        },
+        {
+          "en": "Tell me what it is.",
+          "fa": "بگو چیست.",
+          "tile": 3
+        },
+        {
+          "en": "Has anything been stolen?",
+          "fa": "چیزی دزدیده شده؟",
+          "tile": 4
+        },
+        {
+          "en": "Have you checked the news?",
+          "fa": "خبر را بررسی کرده‌ای؟",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پرسش بیرونی یا درونی؟",
+      "subtitle": "سؤال مستقیم وارونگی دارد؛ جملهٔ وابسته ندارد.",
+      "comparisons": [
+        {
+          "title": "سؤال مستقیم",
+          "left": {
+            "en": "Where did you hear it?",
+            "fa": "کجا شنیدی؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "How do you know it’s true?",
+            "fa": "از کجا می‌دانی درست است؟",
+            "tile": 2
+          },
+          "rule": "واژهٔ پرسشی + فعل کمکی + فاعل"
+        },
+        {
+          "title": "سؤال در جمله",
+          "left": {
+            "en": "Do you know where I heard it?",
+            "fa": "می‌دانی کجا شنیدمش؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Can you tell me what it is?",
+            "fa": "می‌گویی چیست؟",
+            "tile": 3
+          },
+          "rule": "پس از wh ترتیب خبری"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آیا خبر درست است؟",
+      "subtitle": "منبع خبر را پیدا کن و میزان اطمینانت را بیان کن.",
+      "cards": [
+        {
+          "en": "Have you checked the news?",
+          "fa": "خبر را بررسی کرده‌ای؟",
+          "tile": 1
+        },
+        {
+          "en": "I heard it in the newspaper.",
+          "fa": "در روزنامه خواندم.",
+          "tile": 15
+        },
+        {
+          "en": "How do you know it’s true?",
+          "fa": "از کجا می‌دانی درست است؟",
+          "tile": 2
+        },
+        {
+          "en": "I heard it straight from the source.",
+          "fa": "از منبع دست‌اول شنیدم.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "به خانه دستبرد زدند",
+      "subtitle": "دربارهٔ دزدی و چیزهایی که گم شده‌اند سؤال کن.",
+      "cards": [
+        {
+          "en": "My house was burgled last night.",
+          "fa": "دیشب به خانه‌ام دستبرد زدند.",
+          "tile": 12
+        },
+        {
+          "en": "Have they stolen anything?",
+          "fa": "چیزی دزدیده‌اند؟",
+          "tile": 13
+        },
+        {
+          "en": "Has anything been stolen?",
+          "fa": "چیزی دزدیده شده؟",
+          "tile": 4
+        },
+        {
+          "en": "I don’t believe it.",
+          "fa": "باورش نمی‌کنم.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · سؤال در جمله",
+      "formulas": [
+        [
+          {
+            "text": "Do you know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[where I heard it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How do you know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[it’s true]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Has anything been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[stolen]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "where did you hear",
+        "straight from the source",
+        "rumor",
+        "burgled",
+        "stolen",
+        "make into"
+      ],
+      "exercises": [
+        {
+          "prompt": "Do you know where I ___ it?",
+          "answer": "heard",
+          "fa": "می‌دانی کجا شنیدمش؟"
+        },
+        {
+          "prompt": "Has anything been ___?",
+          "answer": "stolen",
+          "fa": "چیزی دزدیده شده؟"
+        },
+        {
+          "prompt": "They made the shop ___ a restaurant.",
+          "answer": "into",
+          "fa": "مغازه را به رستوران تبدیل کردند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌دانی این را از چه کسی شنیدم؟",
+          "answer": "Do you know who I heard this from?"
+        },
+        {
+          "fa": "از کجا می‌دانی درست است؟",
+          "answer": "How do you know it’s true?"
+        },
+        {
+          "fa": "چیزی دزدیده شده است؟",
+          "answer": "Has anything been stolen?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دیشب به خانه‌ام دستبرد زدند.",
+          "answer": "My house was burgled last night."
+        },
+        {
+          "fa": "قرار است مغازه را به رستوران تبدیل کنند.",
+          "answer": "They are going to make the shop into a restaurant."
+        },
+        {
+          "fa": "این را مستقیم از منبع دست‌اول شنیدم.",
+          "answer": "I heard it straight from the horse’s mouth."
+        }
+      ]
+    }
+  ]
+}
