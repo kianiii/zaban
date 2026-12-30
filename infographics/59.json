@@ -1,0 +1,704 @@
+{
+  "lessonId": 59,
+  "title": "مجهول · چه کسی، کجا و چه زمانی؟",
+  "atlas": {
+    "path": "/infographics/59-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در مجهول بپرس چه کسی یا چه چیزی؟",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Who / What was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person or thing]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی / چه چیزی ... شد؟",
+      "use": "واژهٔ پرسشی را پیش از was/were بیاور؛ فعل سوم می‌ماند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who was attacked?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به چه کسی حمله شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who was interviewed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی مصاحبه شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What was thrown?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی پرتاب شد؟"
+        }
+      ],
+      "swap": "پرسش دربارهٔ گیرندهٔ عمل در مجهول.",
+      "mistake": {
+        "wrong": "Who did attacked?",
+        "right": "Who was attacked.",
+        "note": "در این الگو جای واژه‌ها و شکل فعل را درست نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در مجهول دربارهٔ مکان و زمان بپرس",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "Where / When was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / چه زمانی ... شد؟",
+      "use": "Where یا when را اول بگذار و بعد was/were + فاعل + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where was the director interviewed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدیر کجا مصاحبه شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When was he attacked?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه زمانی به او حمله شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where were the students interviewed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دانش‌آموزها کجا مصاحبه شدند؟"
+        }
+      ],
+      "swap": "Where/When + was/were + فاعل.",
+      "mistake": {
+        "wrong": "Where the director was interviewed?",
+        "right": "Where was the director interviewed?",
+        "note": "در این الگو جای واژه‌ها و شکل فعل را درست نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فاعلِ انجام‌دهنده را در معلوم بپرس",
+      "tile": 2,
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[object]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی ... کرد؟",
+      "use": "وقتی who خودش فاعل است، در گذشتهٔ ساده did نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who attacked the director?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی به مدیر حمله کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who interviewed the director?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی با مدیر مصاحبه کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who hit Janet?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی جانت را زد؟"
+        }
+      ],
+      "swap": "Who + فعل گذشته + مفعول.",
+      "mistake": {
+        "wrong": "Who did attack him?",
+        "right": "Who attacked him?",
+        "note": "در این الگو جای واژه‌ها و شکل فعل را درست نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مفعول را در معلوم بپرس",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "Who / What did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شخص / چیزی را چه کسی ... کرد؟",
+      "use": "وقتی فاعل را می‌دانی، did را بیاور و فعل را ساده نگه دار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who did the man attack?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن مرد به چه کسی حمله کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who did the policeman interview?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پلیس با چه کسی مصاحبه کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What did the police think?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پلیس چه فکری کرد؟"
+        }
+      ],
+      "swap": "did + فاعل + شکل سادهٔ فعل.",
+      "mistake": {
+        "wrong": "Who did the man attacked?",
+        "right": "Who did the man attack?",
+        "note": "در این الگو جای واژه‌ها و شکل فعل را درست نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در معلوم و مجهول، جای فاعل عوض می‌شود",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "[Person]",
+          "tone": "variable"
+        },
+        {
+          "text": " attacked ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[director]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Director]",
+          "tone": "variable"
+        },
+        {
+          "text": " was attacked.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کسی حمله کرد / به کسی حمله شد.",
+      "use": "در معلوم انجام‌دهنده فاعل است؛ در مجهول گیرندهٔ عمل فاعل است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Someone hit the director.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک نفر مدیر را زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The director was hit.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدیر زده شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "A policeman interviewed him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک پلیس با او مصاحبه کرد."
+        }
+      ],
+      "swap": "معلوم: فاعل + فعل؛ مجهول: گیرنده + was/were + قسمت سوم.",
+      "mistake": {
+        "wrong": "The director hit by someone.",
+        "right": "The director was hit by someone.",
+        "note": "در این الگو جای واژه‌ها و شکل فعل را درست نگه دار."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حادثه و آدم‌ها",
+      "subtitle": "واژه‌های ماجرای مدیر مدرسه و پلیس.",
+      "cards": [
+        {
+          "en": "director",
+          "fa": "مدیر",
+          "tile": 0
+        },
+        {
+          "en": "attacker",
+          "fa": "حمله‌کننده",
+          "tile": 3
+        },
+        {
+          "en": "policeman",
+          "fa": "پلیس",
+          "tile": 4
+        },
+        {
+          "en": "student",
+          "fa": "دانش‌آموز",
+          "tile": 10
+        },
+        {
+          "en": "girl student",
+          "fa": "دانش‌آموز دختر",
+          "tile": 11
+        },
+        {
+          "en": "hospital",
+          "fa": "بیمارستان",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارها و اتفاق‌ها",
+      "subtitle": "فعل‌ها و اسم‌های کلیدی این داستان.",
+      "cards": [
+        {
+          "en": "attack",
+          "fa": "حمله کردن",
+          "tile": 7
+        },
+        {
+          "en": "hit",
+          "fa": "زدن",
+          "tile": 8
+        },
+        {
+          "en": "interview",
+          "fa": "مصاحبه کردن",
+          "tile": 9
+        },
+        {
+          "en": "think",
+          "fa": "فکر کردن",
+          "tile": 18
+        },
+        {
+          "en": "fire",
+          "fa": "اخراج کردن",
+          "tile": 32
+        },
+        {
+          "en": "arrest",
+          "fa": "بازداشت کردن",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان و زمان",
+      "subtitle": "جزئیاتی که در گزارش حادثه می‌آیند.",
+      "cards": [
+        {
+          "en": "office",
+          "fa": "اداره",
+          "tile": 2
+        },
+        {
+          "en": "car",
+          "fa": "ماشین",
+          "tile": 1
+        },
+        {
+          "en": "from behind",
+          "fa": "از پشت",
+          "tile": 14
+        },
+        {
+          "en": "on the head",
+          "fa": "روی سر",
+          "tile": 8
+        },
+        {
+          "en": "last night",
+          "fa": "دیشب",
+          "tile": 15
+        },
+        {
+          "en": "at 9:18",
+          "fa": "ساعت ۹:۱۸",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش‌های مجهول آماده",
+      "subtitle": "فاعل جمله همان کسی است که عمل روی او انجام شده.",
+      "cards": [
+        {
+          "en": "Who was attacked?",
+          "fa": "به چه کسی حمله شد؟",
+          "tile": 7
+        },
+        {
+          "en": "Where was he interviewed?",
+          "fa": "او کجا مصاحبه شد؟",
+          "tile": 9
+        },
+        {
+          "en": "When was he attacked?",
+          "fa": "چه زمانی به او حمله شد؟",
+          "tile": 6
+        },
+        {
+          "en": "How was he hit?",
+          "fa": "چطور او را زدند؟",
+          "tile": 8
+        },
+        {
+          "en": "Were you interviewed?",
+          "fa": "با تو مصاحبه شد؟",
+          "tile": 9
+        },
+        {
+          "en": "I wasn’t interviewed.",
+          "fa": "با من مصاحبه نشد.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "معلوم یا مجهول؟",
+      "subtitle": "به جایگاه انجام‌دهنده و گیرندهٔ عمل دقت کن.",
+      "comparisons": [
+        {
+          "title": "معلوم",
+          "left": {
+            "en": "Someone attacked the director.",
+            "fa": "یک نفر به مدیر حمله کرد.",
+            "tile": 7
+          },
+          "right": {
+            "en": "The policeman interviewed him.",
+            "fa": "پلیس با او مصاحبه کرد.",
+            "tile": 9
+          },
+          "rule": "فاعل، کار را انجام می‌دهد."
+        },
+        {
+          "title": "مجهول",
+          "left": {
+            "en": "The director was attacked.",
+            "fa": "به مدیر حمله شد.",
+            "tile": 7
+          },
+          "right": {
+            "en": "He was interviewed.",
+            "fa": "با او مصاحبه شد.",
+            "tile": 9
+          },
+          "rule": "فاعل، عمل را دریافت می‌کند."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ماجرای دیشب",
+      "subtitle": "گزارش را با پرسش و پاسخ کوتاه مرور کن.",
+      "cards": [
+        {
+          "en": "The director was walking to his car.",
+          "fa": "مدیر داشت به سمت ماشینش می‌رفت.",
+          "tile": 0
+        },
+        {
+          "en": "He was attacked from behind.",
+          "fa": "از پشت به او حمله شد.",
+          "tile": 7
+        },
+        {
+          "en": "The police interviewed him at the hospital.",
+          "fa": "پلیس در بیمارستان با او مصاحبه کرد.",
+          "tile": 9
+        },
+        {
+          "en": "Who attacked the director?",
+          "fa": "چه کسی به مدیر حمله کرد؟",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو در بیمارستان",
+      "subtitle": "پرسش‌های پلیس دربارهٔ زمان، مکان و جزئیات حادثه.",
+      "cards": [
+        {
+          "en": "What time did you leave your office?",
+          "fa": "چه ساعتی اداره را ترک کردی؟",
+          "tile": 6
+        },
+        {
+          "en": "I left at 9:15.",
+          "fa": "ساعت ۹:۱۵ رفتم.",
+          "tile": 6
+        },
+        {
+          "en": "Where were you attacked?",
+          "fa": "کجا به تو حمله شد؟",
+          "tile": 14
+        },
+        {
+          "en": "I was walking to my car.",
+          "fa": "داشتم به سمت ماشینم می‌رفتم.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پرسش مجهول",
+      "formulas": [
+        [
+          {
+            "text": "Who / What was ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[person or thing]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where / When was ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[person]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[people]",
+            "tone": "variable"
+          },
+          {
+            "text": " interviewed?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "attacked",
+        "interviewed",
+        "hit",
+        "director",
+        "policeman",
+        "hospital"
+      ],
+      "exercises": [
+        {
+          "prompt": "Where ___ the director interviewed?",
+          "answer": "was",
+          "fa": "مدیر کجا مصاحبه شد؟"
+        },
+        {
+          "prompt": "Who was ___?",
+          "answer": "attacked",
+          "fa": "به چه کسی حمله شد؟"
+        },
+        {
+          "prompt": "___ the students interviewed?",
+          "answer": "Were",
+          "fa": "دانش‌آموزها مصاحبه شدند؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه کسی به مدیر حمله کرد؟",
+          "answer": "Who attacked the director?"
+        },
+        {
+          "fa": "مدیر کجا مصاحبه شد؟",
+          "answer": "Where was the director interviewed?"
+        },
+        {
+          "fa": "چه زمانی به او حمله شد؟",
+          "answer": "When was he attacked?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پلیس با چه کسی مصاحبه کرد؟",
+          "answer": "Who did the policeman interview?"
+        },
+        {
+          "fa": "به مدیر از پشت حمله شد.",
+          "answer": "The director was attacked from behind."
+        },
+        {
+          "fa": "پلیس دیشب با مدیر مصاحبه کرد.",
+          "answer": "The policeman interviewed the director last night."
+        }
+      ]
+    }
+  ]
+}
