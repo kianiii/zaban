@@ -11,3 +11,4 @@
 | ۵ | مشخصات فردی و تحصیلات | [پیش‌نمایش](previews/overview-5.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-5.png) |
 | ۶ | مرور · خبر، سلام و مشخصات فردی | [پیش‌نمایش](previews/overview-6.png) | [۳۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-6.png) |
 | ۷ | Look + صفت و افعال عبارتی | [پیش‌نمایش](previews/overview-7.png) | [۲۰ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-7.png) |
+| ۸ | angry with و worried about | [پیش‌نمایش](previews/overview-8.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-8.png) |
