@@ -1,0 +1,820 @@
+{
+  "lessonId": 13,
+  "title": "some و any · خوراکی، پول و فضا",
+  "atlas": {
+    "path": "/infographics/13-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مقدار نامشخص با اسم غیرقابل‌شمارش",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "There is some ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[food / liquid]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مقداری ... هست.",
+      "use": "some در جملهٔ مثبت پیش از اسم غیرقابل‌شمارش می‌آید؛ فعل مفرد There is است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is some meat in the fridge.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری گوشت در یخچال هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is some cheese on the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری پنیر روی میز هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is some water in the kettle.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری آب در کتری هست."
+        }
+      ],
+      "swap": "اسم‌هایی مانند milk، butter، tea و sugar را هم همین‌طور به کار ببر.",
+      "mistake": {
+        "wrong": "There are some cheese.",
+        "right": "There is some cheese.",
+        "note": "cheese در این معنی غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در سؤال، any بگذار",
+      "tile": 4,
+      "formula": [
+        {
+          "text": "Is there any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[uncountable noun]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... هست؟",
+      "use": "در پرسش با اسم غیرقابل‌شمارش از Is there any استفاده کن؛ اسم جمع‌شدنی نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there any milk in the fridge?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شیر در یخچال هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any sugar in my tea?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در چایم شکر هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any money in your account?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در حسابت پولی هست؟"
+        }
+      ],
+      "swap": "اسم را عوض کن؛ ساختار سؤال ثابت است.",
+      "mistake": {
+        "wrong": "Are there any milk?",
+        "right": "Is there any milk?",
+        "note": "milk غیرقابل‌شمارش است و با Is there می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "جمع‌شدنی‌ها با any",
+      "tile": 21,
+      "formula": [
+        {
+          "text": "Are there any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[plural countable nouns]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ...‌هایی هستند؟",
+      "use": "اسم قابل‌شمارش جمع، مثل seats، flights و tickets، با Are there any می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are there any seats in the class?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در کلاس صندلی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any flights?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پروازی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are there any tickets?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بلیت هست؟"
+        }
+      ],
+      "swap": "اسم را به صورت جمع بیاور و از Are there استفاده کن.",
+      "mistake": {
+        "wrong": "Is there any tickets?",
+        "right": "Are there any tickets?",
+        "note": "tickets جمع است؛ بپرس Are there any…?"
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن از جا و فضای خالی",
+      "tile": 15,
+      "formula": [
+        {
+          "text": "Is there any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[space]",
+          "tone": "variable"
+        },
+        {
+          "text": " in / on the [place]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در / روی ... جا هست؟",
+      "use": "space در این معنی غیرقابل‌شمارش است. بگو in the drawer، on the table یا in the locker.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there any space in the locker?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در کمدِ بارِ هواپیما جا هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any space on the table?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی میز جا هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "There is some space in the drawer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در کشو کمی جا هست."
+        }
+      ],
+      "swap": "برای مکان داخل از in، برای سطح از on استفاده کن.",
+      "mistake": {
+        "wrong": "Are there any spaces on the table?",
+        "right": "Is there any space on the table?",
+        "note": "برای فضای خالی کلی، space مفرد و غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "money در کیف و حساب",
+      "tile": 7,
+      "formula": [
+        {
+          "text": "Is there any money ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in / with]",
+          "tone": "variable"
+        },
+        {
+          "text": " [someone / place]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پولی در ... / همراه ... هست؟",
+      "use": "money غیرقابل‌شمارش است. برای حساب بانکی می‌توان current account یا deposit account گفت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there any money with you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پولی همراهت هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any money in your pocket?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در جیبت پولی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any money in your current account?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در حساب جاری‌ات پولی هست؟"
+        }
+      ],
+      "swap": "مکان را پس از in و شخص را پس از with بیاور.",
+      "mistake": {
+        "wrong": "Are there any money in my account?",
+        "right": "Is there any money in my account?",
+        "note": "money غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عدد و مبلغ را روشن بیان کن",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "There is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[an amount]",
+          "tone": "variable"
+        },
+        {
+          "text": " in my account.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... در حسابم هست.",
+      "use": "برای مبلغ، واحد پول را مشخص کن. ترجمهٔ فارسی متن با جملهٔ انگلیسی منبع ناهماهنگ بود؛ در مثال‌ها هر دو را یکسان کرده‌ایم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There is five million dollars in my account.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پنج میلیون دلار در حسابم هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is some money in my account.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مقداری پول در حسابم هست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any money in your deposit account?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در حساب سپرده‌ات پولی هست؟"
+        }
+      ],
+      "swap": "پس از عدد نام ارز را بگو؛ برای حساب از in استفاده کن.",
+      "mistake": {
+        "wrong": "There are five million dollars in my account.",
+        "right": "There is five million dollars in my account.",
+        "note": "در این ساختار money مبلغ را بیان می‌کند؛ برای همین فعل مفرد می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خوراکی‌ها و نوشیدنی‌ها",
+      "subtitle": "بیشتر این اسم‌ها در کاربرد معمول غیرقابل‌شمارش‌اند.",
+      "cards": [
+        {
+          "en": "meat",
+          "fa": "گوشت",
+          "tile": 0
+        },
+        {
+          "en": "cheese",
+          "fa": "پنیر",
+          "tile": 1
+        },
+        {
+          "en": "butter",
+          "fa": "کره",
+          "tile": 2
+        },
+        {
+          "en": "milk",
+          "fa": "شیر",
+          "tile": 3
+        },
+        {
+          "en": "water",
+          "fa": "آب",
+          "tile": 4
+        },
+        {
+          "en": "tea",
+          "fa": "چای",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ظرف‌ها و جاها",
+      "subtitle": "محتوا را با ظرف یا محل آن به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "kettle",
+          "fa": "کتری",
+          "tile": 4
+        },
+        {
+          "en": "teapot",
+          "fa": "قوری",
+          "tile": 5
+        },
+        {
+          "en": "bottle",
+          "fa": "بطری",
+          "tile": 19
+        },
+        {
+          "en": "sugar pot",
+          "fa": "قندان",
+          "tile": 6
+        },
+        {
+          "en": "fridge",
+          "fa": "یخچال",
+          "tile": 16
+        },
+        {
+          "en": "table",
+          "fa": "میز",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پول، فضا و اشیای اطراف",
+      "subtitle": "space و money غیرقابل‌شمارش‌اند؛ بقیه اسم‌ها را جداگانه بشناس.",
+      "cards": [
+        {
+          "en": "money",
+          "fa": "پول",
+          "tile": 7
+        },
+        {
+          "en": "pocket",
+          "fa": "جیب",
+          "tile": 8
+        },
+        {
+          "en": "account",
+          "fa": "حساب بانکی",
+          "tile": 9
+        },
+        {
+          "en": "current account",
+          "fa": "حساب جاری",
+          "tile": 12
+        },
+        {
+          "en": "deposit account",
+          "fa": "حساب سپرده",
+          "tile": 10
+        },
+        {
+          "en": "drawer",
+          "fa": "کشو",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · some و any",
+      "subtitle": "نوع جمله و اسم، فعل را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "جملهٔ مثبت و سؤال",
+          "left": {
+            "en": "There is some tea.",
+            "fa": "چای هست.",
+            "tile": 18
+          },
+          "right": {
+            "en": "Is there any tea?",
+            "fa": "چای هست؟",
+            "tile": 18
+          },
+          "rule": "مثبت: some؛ سؤال: any"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اسم‌های غیرقابل‌شمارش",
+      "subtitle": "نوع جمله و اسم، فعل را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "اسم غیرقابل‌شمارش",
+          "left": {
+            "en": "Is there any money?",
+            "fa": "پولی هست؟",
+            "tile": 7
+          },
+          "right": {
+            "en": "Is there any space?",
+            "fa": "جایی هست؟",
+            "tile": 15
+          },
+          "rule": "money و space با Is there any می‌آیند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اسم جمع",
+      "subtitle": "نوع جمله و اسم، فعل را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "اسم جمع قابل‌شمارش",
+          "left": {
+            "en": "Are there any seats?",
+            "fa": "صندلی‌هایی هست؟",
+            "tile": 13
+          },
+          "right": {
+            "en": "Are there any tickets?",
+            "fa": "بلیت‌هایی هست؟",
+            "tile": 22
+          },
+          "rule": "اسم جمع با Are there any می‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در آشپزخانه",
+      "subtitle": "اسم خوراکی را همراه محلش در جملهٔ کامل به کار ببر.",
+      "cards": [
+        {
+          "en": "There is some meat in the fridge.",
+          "fa": "مقداری گوشت در یخچال هست.",
+          "tile": 0
+        },
+        {
+          "en": "There is some milk in the fridge.",
+          "fa": "مقداری شیر در یخچال هست.",
+          "tile": 3
+        },
+        {
+          "en": "There is some butter on the table.",
+          "fa": "مقداری کره روی میز هست.",
+          "tile": 2
+        },
+        {
+          "en": "There is some tea in the teapot.",
+          "fa": "مقداری چای در قوری هست.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسیدن از خوراکی‌ها و نوشیدنی‌ها",
+      "subtitle": "سؤال کوتاه بساز و جای خوراکی یا ظرف را تغییر بده.",
+      "cards": [
+        {
+          "en": "Is there any meat in the fridge?",
+          "fa": "گوشت در یخچال هست؟",
+          "tile": 0
+        },
+        {
+          "en": "Is there any tea in the teapot?",
+          "fa": "چای در قوری هست؟",
+          "tile": 5
+        },
+        {
+          "en": "Is there any water in the bottle?",
+          "fa": "در بطری آب هست؟",
+          "tile": 19
+        },
+        {
+          "en": "Is there any butter?",
+          "fa": "کره هست؟",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کیف پول و حساب",
+      "subtitle": "برای پیدا کردن پول، شخص و جای آن را مشخص کن.",
+      "cards": [
+        {
+          "en": "Is there any money with you?",
+          "fa": "پولی همراهت هست؟",
+          "tile": 7
+        },
+        {
+          "en": "Is there any money in your pocket?",
+          "fa": "در جیبت پولی هست؟",
+          "tile": 8
+        },
+        {
+          "en": "There is five million dollars in my account.",
+          "fa": "پنج میلیون دلار در حسابم هست.",
+          "tile": 11
+        },
+        {
+          "en": "Is there any money in your deposit account?",
+          "fa": "در حساب سپرده‌ات پولی هست؟",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کلاس و فضای خالی",
+      "subtitle": "برای صندلی اسم جمع، برای جای خالی space را به کار ببر.",
+      "cards": [
+        {
+          "en": "Are there any seats in the class?",
+          "fa": "در کلاس صندلی هست؟",
+          "tile": 13
+        },
+        {
+          "en": "Is there any space in the locker?",
+          "fa": "در کمد بارِ هواپیما جا هست؟",
+          "tile": 14
+        },
+        {
+          "en": "Is there any space on the table?",
+          "fa": "روی میز جا هست؟",
+          "tile": 24
+        },
+        {
+          "en": "There is some space in the drawer.",
+          "fa": "در کشو کمی جا هست.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "لغت‌های افزودهٔ متن",
+      "subtitle": "این واژه‌ها در فهرست آمده‌اند؛ توجه کن که همه برای الگوی اصلی امروز نیستند.",
+      "cards": [
+        {
+          "en": "locker",
+          "fa": "کمد / محفظهٔ نگهداری",
+          "tile": 14
+        },
+        {
+          "en": "flight",
+          "fa": "پرواز",
+          "tile": 21
+        },
+        {
+          "en": "ticket",
+          "fa": "بلیت",
+          "tile": 22
+        },
+        {
+          "en": "hen-pecked",
+          "fa": "تحت سلطهٔ همسر (واژه‌ای نامأنوس و غالباً قدیمی)",
+          "tile": 7,
+          "note": "این واژه در فهرست لغت آمده اما در جمله‌های درس به کار نرفته است."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · some و any",
+      "formulas": [
+        [
+          {
+            "text": "There is some ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[uncountable noun]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is there any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[uncountable noun]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Are there any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[plural countable nouns]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is there any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[space / money]",
+            "tone": "variable"
+          },
+          {
+            "text": " in / on…?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "meat",
+        "cheese",
+        "butter",
+        "milk",
+        "kettle",
+        "teapot",
+        "sugar pot",
+        "money",
+        "pocket",
+        "account",
+        "space",
+        "drawer"
+      ],
+      "exercises": [
+        {
+          "prompt": "There ___ some tea in the pot.",
+          "answer": "is",
+          "fa": "در قوری مقداری چای هست."
+        },
+        {
+          "prompt": "Is there ___ money in your pocket?",
+          "answer": "any",
+          "fa": "در جیبت پولی هست؟"
+        },
+        {
+          "prompt": "___ there any tickets?",
+          "answer": "Are",
+          "fa": "بلیت‌هایی هست؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در یخچال شیر هست.",
+          "answer": "There is some milk in the fridge."
+        },
+        {
+          "fa": "در چایم شکر هست؟",
+          "answer": "Is there any sugar in my tea?"
+        },
+        {
+          "fa": "روی میز جا هست؟",
+          "answer": "Is there any space on the table?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی به انگلیسی ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در حساب جاری‌ات پولی هست؟",
+          "answer": "Is there any money in your current account?"
+        },
+        {
+          "fa": "در کلاس صندلی هست؟",
+          "answer": "Are there any seats in the class?"
+        },
+        {
+          "fa": "چای در قوری هست؟",
+          "answer": "Is there any tea in the teapot?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سؤال‌های کوتاه بدون مکان",
+      "subtitle": "وقتی موضوع روشن است، ظرف یا مکان را می‌توان از سؤال حذف کرد.",
+      "cards": [
+        {
+          "en": "Is there any cheese?",
+          "fa": "پنیر هست؟",
+          "tile": 1
+        },
+        {
+          "en": "Is there any water?",
+          "fa": "آب هست؟",
+          "tile": 4
+        },
+        {
+          "en": "Is there any tea?",
+          "fa": "چای هست؟",
+          "tile": 18
+        },
+        {
+          "en": "Is there any money?",
+          "fa": "پولی هست؟",
+          "tile": 7
+        }
+      ]
+    }
+  ]
+}
