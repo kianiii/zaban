@@ -72,3 +72,4 @@
 | ۶۶ | سفر · چند روز و چند کشور؟ | [پیش‌نمایش](previews/overview-66.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-66.png) |
 | ۶۷ | حال کامل · تجربه و پایان کار | [پیش‌نمایش](previews/overview-67.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-67.png) |
 | ۶۸ | معرفی · کار، خانه و رشته | [پیش‌نمایش](previews/overview-68.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-68.png) |
+| ۶۹ | حال کامل استمراری · چه مدتی است؟ | [پیش‌نمایش](previews/overview-69.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-69.png) |

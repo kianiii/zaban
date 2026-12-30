@@ -1,0 +1,780 @@
+{
+  "lessonId": 69,
+  "title": "حال کامل استمراری · چه مدتی است؟",
+  "atlas": {
+    "path": "/infographics/69-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مدت یک فعالیت را با حال کامل استمراری بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": " for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[duration]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... مدت ... مشغول ... بوده‌ام.",
+      "use": "برای کاری که مدتی پیش شروع شده و هنوز ادامه دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have been working here for ten years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ده سال است اینجا کار می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has been playing guitar for five years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پنج سال است گیتار می‌زند."
+        },
+        {
+          "parts": [
+            {
+              "text": "We have been cooperating for four years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چهار سال است همکاری می‌کنیم."
+        }
+      ],
+      "swap": "have/has been + verb-ing + for + مدت",
+      "mistake": {
+        "wrong": "I have working here for ten years.",
+        "right": "I have been working here for ten years.",
+        "note": "پس از have/has been فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کاری از چه مدتی ادامه دارد",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "How long have / has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه مدت است ...؟",
+      "use": "How long را برای پرسیدن از آغاز فعالیت تا حالا به کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long have you been living here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت است اینجا زندگی می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long has your mother been teaching?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت است مادرت تدریس می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long has she been practicing guitar?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت است گیتار تمرین می‌کند؟"
+        }
+      ],
+      "swap": "How long + have/has + subject + been + verb-ing.",
+      "mistake": {
+        "wrong": "How long you have been living here?",
+        "right": "How long have you been living here?",
+        "note": "در سؤال have/has پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "for را برای مدت زمان به کار ببر",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ing]",
+          "tone": "variable"
+        },
+        {
+          "text": " for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[five years]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پنج سال است ... می‌کند.",
+      "use": "for + بازهٔ زمانی مثل two hours یا five years.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have been driving for five hours.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پنج ساعت است رانندگی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father has been calling for two hours.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم دو ساعت است تماس می‌گیرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have been teaching for four hours.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چهار ساعت است تدریس می‌کنم."
+        }
+      ],
+      "swap": "for + duration; since + starting point.",
+      "mistake": {
+        "wrong": "She has been teaching since ten years.",
+        "right": "She has been teaching for ten years.",
+        "note": "برای تعداد سال‌ها یا ساعت‌ها از for استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اکنون یا از گذشته؟",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[I am reading now]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I have been reading]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for an hour]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "الان می‌خوانم / یک ساعت است که می‌خوانم.",
+      "use": "حال استمراری: اکنون؛ کامل استمراری: مدت تا حال.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am reading now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "الان می‌خوانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have been reading for an hour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک ساعت است می‌خوانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has been teaching for years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سال‌هاست تدریس می‌کند."
+        }
+      ],
+      "swap": "now: اکنون؛ for + مدت: ادامه تا حال.",
+      "mistake": {
+        "wrong": "I am read for an hour.",
+        "right": "I have been reading for an hour.",
+        "note": "برای مدت: have/has been + ing."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ موعد بپرس یا خبر بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "When is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " due? / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I am due]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[next month]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "موعدش چه زمانی است؟ / ماه آینده موعد دارم.",
+      "use": "due برای زمان مورد انتظار؛ در این درس دربارهٔ موعد زایمان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When is your sister due?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موعد خواهرت چه زمانی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I am due early next month.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موعدم اوایل ماه آینده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am due any day now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر لحظه ممکن است موعدم برسد."
+        }
+      ],
+      "swap": "early/late next month; any day now.",
+      "mistake": {
+        "wrong": "When your sister is due?",
+        "right": "When is your sister due?",
+        "note": "در سؤال فعل is پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کسی به‌زودی می‌آید",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[She is coming]",
+          "tone": "variable"
+        },
+        {
+          "text": " any minute now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر لحظه ممکن است بیاید.",
+      "use": "any minute now برای زمانی بسیار نزدیک و مورد انتظار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is coming any minute now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر لحظه ممکن است برسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is showing up any minute now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر لحظه سر و کله‌اش پیدا می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother is coming soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم به‌زودی می‌آید."
+        }
+      ],
+      "swap": "be + coming/showing up + any minute now.",
+      "mistake": {
+        "wrong": "She come any minute now.",
+        "right": "She is coming any minute now.",
+        "note": "برای برنامهٔ نزدیک از is coming استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهایی که ادامه دارند",
+      "subtitle": "افعال مناسب برای حال کامل استمراری.",
+      "cards": [
+        {
+          "en": "work in a department",
+          "fa": "در بخشی کار کردن",
+          "tile": 0
+        },
+        {
+          "en": "teach at a university",
+          "fa": "در دانشگاه تدریس کردن",
+          "tile": 1
+        },
+        {
+          "en": "play guitar",
+          "fa": "گیتار زدن",
+          "tile": 2
+        },
+        {
+          "en": "drive",
+          "fa": "رانندگی کردن",
+          "tile": 3
+        },
+        {
+          "en": "call someone",
+          "fa": "به کسی زنگ زدن",
+          "tile": 4
+        },
+        {
+          "en": "cooperate",
+          "fa": "همکاری کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و موعد",
+      "subtitle": "بازهٔ فعالیت و زمان مورد انتظار را بگو.",
+      "cards": [
+        {
+          "en": "for two hours",
+          "fa": "به مدت دو ساعت",
+          "tile": 6
+        },
+        {
+          "en": "for five years",
+          "fa": "به مدت پنج سال",
+          "tile": 7
+        },
+        {
+          "en": "early next month",
+          "fa": "اوایل ماه آینده",
+          "tile": 23
+        },
+        {
+          "en": "late next month",
+          "fa": "اواخر ماه آینده",
+          "tile": 23
+        },
+        {
+          "en": "any day now",
+          "fa": "هر روزی ممکن است",
+          "tile": 14
+        },
+        {
+          "en": "any minute now",
+          "fa": "هر لحظه",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های مدت",
+      "subtitle": "for را با بازهٔ زمانی همراه کن.",
+      "cards": [
+        {
+          "en": "for ten years",
+          "fa": "ده سال است",
+          "tile": 7
+        },
+        {
+          "en": "for five hours",
+          "fa": "پنج ساعت است",
+          "tile": 6
+        },
+        {
+          "en": "for two hours",
+          "fa": "دو ساعت است",
+          "tile": 6
+        },
+        {
+          "en": "for four years",
+          "fa": "چهار سال است",
+          "tile": 7
+        },
+        {
+          "en": "since last year",
+          "fa": "از سال گذشته",
+          "tile": 23
+        },
+        {
+          "en": "since Monday",
+          "fa": "از دوشنبه",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش‌های How long",
+      "subtitle": "دربارهٔ شروع فعالیت تا اکنون سؤال کن.",
+      "cards": [
+        {
+          "en": "How long have you lived?",
+          "fa": "چه مدت ساکن بوده‌ای؟",
+          "tile": 8
+        },
+        {
+          "en": "How long have you worked?",
+          "fa": "چه مدت کار کرده‌ای؟",
+          "tile": 0
+        },
+        {
+          "en": "How long has she practiced?",
+          "fa": "چه مدت تمرین کرده؟",
+          "tile": 2
+        },
+        {
+          "en": "How long has he driven?",
+          "fa": "چه مدت رانندگی کرده؟",
+          "tile": 3
+        },
+        {
+          "en": "How long have you taught?",
+          "fa": "چه مدت تدریس کرده‌ای؟",
+          "tile": 1
+        },
+        {
+          "en": "How long has she called?",
+          "fa": "چه مدت تماس گرفته؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "for یا since؟",
+      "subtitle": "مدت را با for؛ نقطهٔ شروع را با since.",
+      "comparisons": [
+        {
+          "title": "مدت",
+          "left": {
+            "en": "for five years",
+            "fa": "به مدت پنج سال",
+            "tile": 7
+          },
+          "right": {
+            "en": "for two hours",
+            "fa": "به مدت دو ساعت",
+            "tile": 6
+          },
+          "rule": "for + مدت زمان"
+        },
+        {
+          "title": "نقطهٔ شروع",
+          "left": {
+            "en": "since last year",
+            "fa": "از سال گذشته",
+            "tile": 23
+          },
+          "right": {
+            "en": "since Monday",
+            "fa": "از دوشنبه",
+            "tile": 23
+          },
+          "rule": "since + زمان شروع"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مدت کار و تدریس",
+      "subtitle": "از زمان شروع فعالیت تا اکنون را در جمله نگه دار.",
+      "cards": [
+        {
+          "en": "I have been working here for ten years.",
+          "fa": "ده سال است اینجا کار می‌کنم.",
+          "tile": 0
+        },
+        {
+          "en": "My daughter has been playing guitar for five years.",
+          "fa": "دخترم پنج سال است گیتار می‌زند.",
+          "tile": 2
+        },
+        {
+          "en": "I have been teaching for four hours.",
+          "fa": "چهار ساعت است تدریس می‌کنم.",
+          "tile": 1
+        },
+        {
+          "en": "How long have you been living here?",
+          "fa": "چه مدت است اینجا زندگی می‌کنی؟",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "موعد نزدیک",
+      "subtitle": "موعد و رسیدن را با عبارت زمانی نزدیک بیان کن.",
+      "cards": [
+        {
+          "en": "When is your sister due?",
+          "fa": "موعد خواهرت چه زمانی است؟",
+          "tile": 14
+        },
+        {
+          "en": "I am due early next month.",
+          "fa": "موعدم اوایل ماه آینده است.",
+          "tile": 23
+        },
+        {
+          "en": "She is coming any minute now.",
+          "fa": "هر لحظه ممکن است برسد.",
+          "tile": 18
+        },
+        {
+          "en": "She is showing up soon.",
+          "fa": "به‌زودی سر می‌رسد.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مدت تا حالا",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": " for ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[duration]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How long have / has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ing]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "for ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[duration]",
+            "tone": "variable"
+          },
+          {
+            "text": " / since ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[starting point]",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "working",
+        "teaching",
+        "driving",
+        "for five years",
+        "since Monday",
+        "any minute now"
+      ],
+      "exercises": [
+        {
+          "prompt": "I have ___ working here for ten years.",
+          "answer": "been",
+          "fa": "ده سال است اینجا کار می‌کنم."
+        },
+        {
+          "prompt": "How long ___ she been teaching?",
+          "answer": "has",
+          "fa": "چه مدت است او تدریس می‌کند؟"
+        },
+        {
+          "prompt": "I’ve lived here ___ 2020.",
+          "answer": "since",
+          "fa": "از سال ۲۰۲۰ اینجا زندگی می‌کنم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه مدت است اینجا کار می‌کنی؟",
+          "answer": "How long have you been working here?"
+        },
+        {
+          "fa": "پنج ساعت است رانندگی می‌کنم.",
+          "answer": "I have been driving for five hours."
+        },
+        {
+          "fa": "چه مدت است مادرت تدریس می‌کند؟",
+          "answer": "How long has your mother been teaching?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "موعد خواهرت چه زمانی است؟",
+          "answer": "When is your sister due?"
+        },
+        {
+          "fa": "هر لحظه ممکن است برسد.",
+          "answer": "She is coming any minute now."
+        },
+        {
+          "fa": "چهار سال است همکاری می‌کنیم.",
+          "answer": "We have been cooperating for four years."
+        }
+      ]
+    }
+  ]
+}
