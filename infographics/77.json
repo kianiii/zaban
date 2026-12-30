@@ -1,0 +1,744 @@
+{
+  "lessonId": 77,
+  "title": "باید و مهلت · کارهای ضروری",
+  "atlas": {
+    "path": "/infographics/77-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "الزام یا کاری که لازم است را بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید ... .",
+      "use": "have to برای ضرورت یا الزام؛ سوم‌شخص مفرد has to.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have to get the car back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید ماشین را برگردانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your father has to speak with me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت باید با من صحبت کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to buy something at the supermarket.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید از سوپرمارکت چیزی بخرم."
+        }
+      ],
+      "swap": "I/you/we/they have to؛ he/she/it has to.",
+      "mistake": {
+        "wrong": "She have to study.",
+        "right": "She has to study.",
+        "note": "در سوم‌شخص مفرد has to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ الزام سؤال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do / Does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا باید ...؟",
+      "use": "در پرسش با does، have شکل ساده باقی می‌ماند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you have to leave now?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "الان باید بروی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your mother have to work?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت باید کار کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do your children have to study?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایت باید درس بخوانند؟"
+        }
+      ],
+      "swap": "Do + I/you/we/they؛ Does + he/she/it.",
+      "mistake": {
+        "wrong": "Does your mother has to go?",
+        "right": "Does your mother have to go?",
+        "note": "پس از does از have استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "الزام گذشته را با had to بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " had to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مجبور بود ... / باید ... می‌کرد.",
+      "use": "had to برای الزام در گذشته؛ برای سؤال did + have to.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I had to borrow a book yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز مجبور شدم کتابی قرض بگیرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother had to pick up his son.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم مجبور بود پسرش را ببرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you have to stay late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مجبور شدی تا دیر وقت بمانی؟"
+        }
+      ],
+      "swap": "گذشته: had to؛ پرسش گذشته: did + have to.",
+      "mistake": {
+        "wrong": "Did you had to leave?",
+        "right": "Did you have to leave?",
+        "note": "بعد از did از have استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مهلت را با by مشخص کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[I have to return it]",
+          "tone": "variable"
+        },
+        {
+          "text": " by ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[two o’clock]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید تا ساعت دو پسش بدهم.",
+      "use": "by + زمان آخرین مهلت؛ تا آن زمان کار باید انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have to return the book by two o’clock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید کتاب را تا ساعت دو پس بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to pick up my son by two.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید تا ساعت دو دنبال پسرم بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to drop my daughter off by eight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید دخترم را تا ساعت هشت برسانم."
+        }
+      ],
+      "swap": "by 2 / by Friday / by tomorrow.",
+      "mistake": {
+        "wrong": "I have to return it until 2.",
+        "right": "I have to return it by 2.",
+        "note": "برای مهلت از by استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد مؤدبانه برای رفتن بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I think I should be ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going]",
+          "tone": "variable"
+        },
+        {
+          "text": " now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر کنم دیگر باید بروم.",
+      "use": "should be going برای اعلام نرم و مؤدبانهٔ قصد رفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I think I should be going now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کنم دیگر باید بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Actually, I should be going too.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستش من هم باید کم‌کم بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to speak with my father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید با پدرم صحبت کنم."
+        }
+      ],
+      "swap": "should be going = وقت رفتن است.",
+      "mistake": {
+        "wrong": "I should going now.",
+        "right": "I should be going now.",
+        "note": "بعد از should be فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ارتباط را برای بعد حفظ کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Let’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[get together soon]",
+          "tone": "variable"
+        },
+        {
+          "text": " and ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[keep in touch]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به‌زودی همدیگر را ببینیم و در تماس بمانیم.",
+      "use": "عبارت‌های دوستانه برای پایان گفتگو و قرار بعدی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let’s get together soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به‌زودی همدیگر را ببینیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let’s keep in touch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در تماس بمانیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve got your number. I’ll call you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شماره‌ات را دارم. بهت زنگ می‌زنم."
+        }
+      ],
+      "swap": "keep in touch = در تماس ماندن.",
+      "mistake": {
+        "wrong": "Let’s keep touch.",
+        "right": "Let’s keep in touch.",
+        "note": "عبارت کامل keep in touch است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای بیرون از خانه",
+      "subtitle": "کارهای روزانه‌ای که باید انجام بدهی.",
+      "cards": [
+        {
+          "en": "return a rental car",
+          "fa": "ماشین کرایه‌ای را پس دادن",
+          "tile": 1
+        },
+        {
+          "en": "go to the supermarket",
+          "fa": "به سوپرمارکت رفتن",
+          "tile": 5
+        },
+        {
+          "en": "pick up my son",
+          "fa": "دنبال پسرم رفتن",
+          "tile": 9
+        },
+        {
+          "en": "drop off my daughter",
+          "fa": "دخترم را رساندن",
+          "tile": 10
+        },
+        {
+          "en": "speak with my father",
+          "fa": "با پدرم صحبت کردن",
+          "tile": 22
+        },
+        {
+          "en": "get a book back",
+          "fa": "کتاب را پس دادن",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درس و مهمانی",
+      "subtitle": "کارهای فوری در خانه و محل کار.",
+      "cards": [
+        {
+          "en": "study for an exam",
+          "fa": "برای امتحان درس خواندن",
+          "tile": 15
+        },
+        {
+          "en": "burn the midnight oil",
+          "fa": "تا دیر وقت بیدار ماندن",
+          "tile": 7
+        },
+        {
+          "en": "cook dinner",
+          "fa": "شام پختن",
+          "tile": 6
+        },
+        {
+          "en": "invite some guests",
+          "fa": "چند مهمان دعوت کردن",
+          "tile": 11
+        },
+        {
+          "en": "type these letters",
+          "fa": "این نامه‌ها را تایپ کردن",
+          "tile": 14
+        },
+        {
+          "en": "probe the matter",
+          "fa": "موضوع را پیگیری کردن",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "برنامه‌های الزام‌آور",
+      "subtitle": "چه کسی باید چه کاری را انجام دهد؟",
+      "cards": [
+        {
+          "en": "have to leave",
+          "fa": "باید بروم",
+          "tile": 4
+        },
+        {
+          "en": "has to speak",
+          "fa": "باید صحبت کند",
+          "tile": 22
+        },
+        {
+          "en": "had to borrow",
+          "fa": "مجبور شد قرض بگیرد",
+          "tile": 3
+        },
+        {
+          "en": "have to study",
+          "fa": "باید درس بخوانم",
+          "tile": 15
+        },
+        {
+          "en": "have to pick him up",
+          "fa": "باید دنبالش بروم",
+          "tile": 9
+        },
+        {
+          "en": "have to drop her off",
+          "fa": "باید برسانمش",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مهلت و خداحافظی",
+      "subtitle": "زمان نهایی را بگو و رابطه را حفظ کن.",
+      "cards": [
+        {
+          "en": "by two o’clock",
+          "fa": "تا ساعت دو",
+          "tile": 4
+        },
+        {
+          "en": "by eight o’clock",
+          "fa": "تا ساعت هشت",
+          "tile": 31
+        },
+        {
+          "en": "by tomorrow",
+          "fa": "تا فردا",
+          "tile": 21
+        },
+        {
+          "en": "get together soon",
+          "fa": "به‌زودی همدیگر را دیدن",
+          "tile": 25
+        },
+        {
+          "en": "keep in touch",
+          "fa": "در تماس ماندن",
+          "tile": 25
+        },
+        {
+          "en": "so long",
+          "fa": "فعلاً خداحافظ",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ضرورت اکنون یا گذشته؟",
+      "subtitle": "have/has to برای حال؛ had to برای گذشته.",
+      "comparisons": [
+        {
+          "title": "اکنون",
+          "left": {
+            "en": "I have to pick up my son.",
+            "fa": "باید دنبال پسرم بروم.",
+            "tile": 9
+          },
+          "right": {
+            "en": "She has to study.",
+            "fa": "او باید درس بخواند.",
+            "tile": 15
+          },
+          "rule": "have/has to + فعل ساده"
+        },
+        {
+          "title": "گذشته",
+          "left": {
+            "en": "I had to return the book.",
+            "fa": "مجبور شدم کتاب را پس بدهم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Did you have to stay?",
+            "fa": "مجبور شدی بمانی؟",
+            "tile": 27
+          },
+          "rule": "had to؛ پرسش did + have to"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "وقت رفتن است",
+      "subtitle": "کارهای باقی‌مانده را بگو و مؤدبانه خداحافظی کن.",
+      "cards": [
+        {
+          "en": "I have to pick up my son by two.",
+          "fa": "باید تا ساعت دو دنبال پسرم بروم.",
+          "tile": 9
+        },
+        {
+          "en": "I have to speak with my father.",
+          "fa": "باید با پدرم صحبت کنم.",
+          "tile": 22
+        },
+        {
+          "en": "I think I should be going now.",
+          "fa": "فکر کنم دیگر باید بروم.",
+          "tile": 4
+        },
+        {
+          "en": "Let’s keep in touch.",
+          "fa": "در تماس بمانیم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "امتحان و مهمانی",
+      "subtitle": "چند الزام را با مهلت‌های مختلف برنامه‌ریزی کن.",
+      "cards": [
+        {
+          "en": "I have to study for an exam.",
+          "fa": "باید برای امتحان درس بخوانم.",
+          "tile": 15
+        },
+        {
+          "en": "I have to cook dinner.",
+          "fa": "باید شام درست کنم.",
+          "tile": 6
+        },
+        {
+          "en": "I have to invite some guests.",
+          "fa": "باید چند مهمان دعوت کنم.",
+          "tile": 11
+        },
+        {
+          "en": "I have to burn the midnight oil.",
+          "fa": "باید تا دیر وقت بیدار بمانم.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · have to و had to",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " had to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "have to",
+        "has to",
+        "had to",
+        "by two o’clock",
+        "pick up",
+        "keep in touch"
+      ],
+      "exercises": [
+        {
+          "prompt": "Does your mother ___ to work?",
+          "answer": "have",
+          "fa": "مادرت باید کار کند؟"
+        },
+        {
+          "prompt": "I ___ to return it yesterday.",
+          "answer": "had",
+          "fa": "دیروز مجبور شدم آن را پس بدهم."
+        },
+        {
+          "prompt": "I have to pick him ___ by two.",
+          "answer": "up",
+          "fa": "باید تا ساعت دو دنبالش بروم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "باید ماشین کرایه‌ای را پس بدهم.",
+          "answer": "I have to get the rental car back."
+        },
+        {
+          "fa": "مجبور شدی دیروز دیر بمانی؟",
+          "answer": "Did you have to stay late yesterday?"
+        },
+        {
+          "fa": "باید تا ساعت دو دنبال پسرم بروم.",
+          "answer": "I have to pick up my son by two."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "به‌زودی همدیگر را ببینیم.",
+          "answer": "Let’s get together soon."
+        },
+        {
+          "fa": "در تماس بمانیم.",
+          "answer": "Let’s keep in touch."
+        },
+        {
+          "fa": "فکر کنم دیگر باید بروم.",
+          "answer": "I think I should be going now."
+        }
+      ]
+    }
+  ]
+}
