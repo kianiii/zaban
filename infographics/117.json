@@ -1,0 +1,772 @@
+{
+  "lessonId": 117,
+  "title": "حال‌پرسی، نگرانی و آسیب · Are you all right?",
+  "atlas": {
+    "path": "/infographics/117-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "حال کسی را بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Are you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[all right]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حالت خوب است؟",
+      "use": "all right برای پرسیدن حال جسمی یا روحی به کار می‌رود؛ seem off color یعنی رنگ‌پریده به نظر رسیدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you all right? You seem off color.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حالت خوب است؟ رنگت پریده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your mother all right?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت حالش خوب است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What’s wrong? You look pale.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چی شده؟ رنگت پریده."
+        }
+      ],
+      "swap": "Are you all right? / You seem…",
+      "mistake": {
+        "wrong": "You have a vomit?",
+        "right": "I feel sick. / I feel nauseous.",
+        "note": "برای تهوع از feel sick یا nauseous استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دل‌نگرانی را با worried about بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I am ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[worried about]",
+          "tone": "variable"
+        },
+        {
+          "text": " my mother.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نگران مادرم هستم.",
+      "use": "worried about + شخص یا موضوع؛ getting worried نشان‌دهندهٔ افزایش نگرانی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m worried about her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگرانشم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m getting worried about my boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم نگران رئیسم می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What are you worried about?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران چی هستی؟"
+        }
+      ],
+      "swap": "be/get worried about + noun.",
+      "mistake": {
+        "wrong": "I worry her.",
+        "right": "I am worried about her.",
+        "note": "برای بیان نگرانی دربارهٔ کسی، از about استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از حال بدتر یا بهتر شدن بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "He has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going downhill]",
+          "tone": "variable"
+        },
+        {
+          "text": " minute by minute.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دقیقه‌به‌دقیقه حالش بدتر شده است.",
+      "use": "go downhill = بدتر شدن؛ go uphill = بهتر شدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Her condition is going downhill.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حال او رو به بدتر شدن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is going uphill after surgery.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از جراحی حالش بهتر می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "The problem is getting worse day by day.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مسئله روزبه‌روز بدتر می‌شود."
+        }
+      ],
+      "swap": "go downhill / go uphill.",
+      "mistake": {
+        "wrong": "He is going down hill (literal).",
+        "right": "He is going downhill.",
+        "note": "این‌ها ترکیب‌های ثابت و استعاری‌اند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای ناتوانی از انجام کاری بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "There is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nothing I can do about it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاری از دستم برنمی‌آید.",
+      "use": "There is nothing I can do about it برای بیان ناتوانی یا محدودیت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There’s nothing I can do about it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاری از دستم برنمی‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there anything you can do to help?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاری از دستت برمی‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "There was nothing I could do last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب کاری از دستم برنمی‌آمد."
+        }
+      ],
+      "swap": "There is/was nothing + subject + can/could do about it.",
+      "mistake": {
+        "wrong": "There is nothing I can do it.",
+        "right": "There is nothing I can do about it.",
+        "note": "در این عبارت about it را نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تازه اتفاق افتاده را با حال کامل بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "He has just ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had an accident]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او تازه تصادف کرده است.",
+      "use": "just + حال کامل برای اتفاق تازه؛ زمان مشخص گذشته با گذشتهٔ ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She has just had an operation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او تازه عمل کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has just had an accident.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او تازه تصادف کرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I fell down last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب زمین خوردم."
+        }
+      ],
+      "swap": "has/have just + past participle.",
+      "mistake": {
+        "wrong": "I have fallen last night.",
+        "right": "I fell last night.",
+        "note": "با last night از گذشتهٔ ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از knocked down و trip up درست استفاده کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[knocked down]",
+          "tone": "variable"
+        },
+        {
+          "text": " by a cyclist.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک دوچرخه‌سوار مرا به زمین انداخت.",
+      "use": "knock someone down یعنی با برخورد به زمین انداختن؛ trip someone up یعنی پای کسی را گرفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was knocked down by a cyclist.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک دوچرخه‌سوار مرا به زمین انداخت."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your brother tripped me up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت پایم را گرفت."
+        },
+        {
+          "parts": [
+            {
+              "text": "I slipped on the wet floor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی زمین خیس لیز خوردم."
+        }
+      ],
+      "swap": "be knocked down / trip someone up / slip.",
+      "mistake": {
+        "wrong": "I was knocked by a cyclist.",
+        "right": "I was knocked down by a cyclist.",
+        "note": "برای افتادن بر اثر برخورد از knock down استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حال جسمی و نشانه‌ها",
+      "subtitle": "از تهوع و سرگیجه تا درد و خونریزی.",
+      "cards": [
+        {
+          "en": "under the weather",
+          "fa": "کمی ناخوش",
+          "tile": 6
+        },
+        {
+          "en": "off color",
+          "fa": "رنگ‌پریده / ناخوش",
+          "tile": 7
+        },
+        {
+          "en": "feel dizzy",
+          "fa": "سرگیجه داشتن",
+          "tile": 8
+        },
+        {
+          "en": "feel nauseous",
+          "fa": "حالت تهوع داشتن",
+          "tile": 9
+        },
+        {
+          "en": "stomach ache",
+          "fa": "معده‌درد",
+          "tile": 10
+        },
+        {
+          "en": "bleed",
+          "fa": "خونریزی کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درمان و بهبود",
+      "subtitle": "از بستری‌شدن تا برگشتن به فعالیت.",
+      "cards": [
+        {
+          "en": "be laid up",
+          "fa": "بستری / زمین‌گیر بودن",
+          "tile": 12
+        },
+        {
+          "en": "bedridden",
+          "fa": "بستری و ناتوان از برخاستن",
+          "tile": 13
+        },
+        {
+          "en": "have an operation",
+          "fa": "عمل جراحی کردن",
+          "tile": 14
+        },
+        {
+          "en": "be on the mend",
+          "fa": "دوران نقاهت را گذراندن",
+          "tile": 15
+        },
+        {
+          "en": "up and about",
+          "fa": "سرپا و در حال فعالیت",
+          "tile": 16
+        },
+        {
+          "en": "a new lease on life",
+          "fa": "انرژی تازه برای زندگی",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "آسیب و وضعیت",
+      "subtitle": "افتادن، پیچ‌خوردگی و عبارت‌های تصویری.",
+      "cards": [
+        {
+          "en": "break a leg",
+          "fa": "پا را شکستن",
+          "tile": 18
+        },
+        {
+          "en": "sprain an ankle",
+          "fa": "مچ پا را پیچاندن",
+          "tile": 19
+        },
+        {
+          "en": "fall down",
+          "fa": "زمین خوردن",
+          "tile": 20
+        },
+        {
+          "en": "slippery floor",
+          "fa": "زمین لغزنده",
+          "tile": 21
+        },
+        {
+          "en": "be at death’s door",
+          "fa": "در آستانهٔ مرگ بودن",
+          "tile": 22
+        },
+        {
+          "en": "alive and kicking",
+          "fa": "سرحال و قبراق",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کمک و دلگرمی",
+      "subtitle": "حال‌پرسی و پیشنهاد کمک.",
+      "cards": [
+        {
+          "en": "Are you all right?",
+          "fa": "حالت خوب است؟",
+          "tile": 0
+        },
+        {
+          "en": "What happened to you?",
+          "fa": "چه اتفاقی برایت افتاد؟",
+          "tile": 24
+        },
+        {
+          "en": "Why do you say that?",
+          "fa": "چرا این را می‌گویی؟",
+          "tile": 25
+        },
+        {
+          "en": "Can I do anything to help?",
+          "fa": "کاری از دستم برمی‌آید؟",
+          "tile": 26
+        },
+        {
+          "en": "Let me help you up.",
+          "fa": "بگذار کمکت کنم بلند شوی.",
+          "tile": 27
+        },
+        {
+          "en": "I have done my best.",
+          "fa": "تمام تلاشم را کرده‌ام.",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های حال و حرکت",
+      "subtitle": "عبارت‌های طبیعی روزمره را به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "not in the mood",
+          "fa": "حوصله نداشتن",
+          "tile": 29
+        },
+        {
+          "en": "in a rotten mood",
+          "fa": "بدخلق بودن",
+          "tile": 30
+        },
+        {
+          "en": "pull someone’s leg",
+          "fa": "سر به سر کسی گذاشتن",
+          "tile": 31
+        },
+        {
+          "en": "take a leak",
+          "fa": "دستشویی رفتن (عامیانه)",
+          "tile": 32
+        },
+        {
+          "en": "as strong as an ox",
+          "fa": "مثل گاو نر قوی",
+          "tile": 33
+        },
+        {
+          "en": "not all there",
+          "fa": "کمی گیج / نامتعارف",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "نشانهٔ جسمی یا حال روحی؟",
+      "subtitle": "عبارت‌ها را با معنای واقعی‌شان به خاطر بسپار.",
+      "comparisons": [
+        {
+          "title": "ناخوشی جسمی",
+          "left": {
+            "en": "I feel under the weather.",
+            "fa": "کمی ناخوشم.",
+            "tile": 6
+          },
+          "right": {
+            "en": "I feel dizzy.",
+            "fa": "سرگیجه دارم.",
+            "tile": 8
+          },
+          "rule": "under the weather کلی است؛ dizzy نشانهٔ مشخص است."
+        },
+        {
+          "title": "خلق‌وخو",
+          "left": {
+            "en": "I’m not in the mood.",
+            "fa": "حوصله ندارم.",
+            "tile": 29
+          },
+          "right": {
+            "en": "I’m in a rotten mood.",
+            "fa": "خیلی بدخلقم.",
+            "tile": 30
+          },
+          "rule": "not in the mood = بی‌میل؛ rotten mood = خلق بد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "افتادن یا انداختن؟",
+      "subtitle": "فاعل و علت افتادن را در فعل انتخابی روشن کن.",
+      "comparisons": [
+        {
+          "title": "خودت افتادی",
+          "left": {
+            "en": "I fell down.",
+            "fa": "زمین خوردم.",
+            "tile": 20
+          },
+          "right": {
+            "en": "I slipped on the floor.",
+            "fa": "روی زمین لیز خوردم.",
+            "tile": 21
+          },
+          "rule": "fall down کلی است؛ slip یعنی لیز خوردن."
+        },
+        {
+          "title": "دیگری باعث افتادن شد",
+          "left": {
+            "en": "A cyclist knocked me down.",
+            "fa": "دوچرخه‌سواری مرا به زمین انداخت.",
+            "tile": 35
+          },
+          "right": {
+            "en": "Your brother tripped me up.",
+            "fa": "برادرت پایم را گرفت.",
+            "tile": 5
+          },
+          "rule": "knock down با برخورد؛ trip up با گرفتن پا."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دوستت زمین خورده",
+      "subtitle": "کمک پیشنهاد بده و علت آسیب را بپرس.",
+      "cards": [
+        {
+          "en": "Are you all right? You’re bleeding.",
+          "fa": "حالت خوب است؟ خونریزی داری.",
+          "tile": 11
+        },
+        {
+          "en": "I slipped on the wet floor and fell.",
+          "fa": "روی زمین خیس لیز خوردم و افتادم.",
+          "tile": 21
+        },
+        {
+          "en": "Can I do anything to help?",
+          "fa": "کاری از دستم برمی‌آید؟",
+          "tile": 26
+        },
+        {
+          "en": "Please help me up. I think I sprained my ankle.",
+          "fa": "لطفاً کمکم کن بلند شوم. فکر کنم مچم پیچ خورده.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر از بیمارستان",
+      "subtitle": "یک بیمار بعد از عمل کمی‌به‌کمی رو به بهبود است.",
+      "cards": [
+        {
+          "en": "Is your mother all right? I’m worried about her.",
+          "fa": "مادرت حالش خوب است؟ نگرانشم.",
+          "tile": 1
+        },
+        {
+          "en": "She has just had an operation and is laid up.",
+          "fa": "تازه عمل کرده و بستری است.",
+          "tile": 12
+        },
+        {
+          "en": "Don’t worry. She’s going uphill minute by minute.",
+          "fa": "نگران نباش. دقیقه‌به‌دقیقه حالش بهتر می‌شود.",
+          "tile": 2
+        },
+        {
+          "en": "She is on the mend and up and about now.",
+          "fa": "دوران نقاهت را می‌گذراند و حالا سرپا است.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال و آسیب",
+      "formulas": [
+        [
+          {
+            "text": "Are you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[all right]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I am worried ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[about her]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There is nothing I can do ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[about it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "under the weather",
+        "off color",
+        "be laid up",
+        "on the mend",
+        "knock down",
+        "trip up"
+      ],
+      "exercises": [
+        {
+          "prompt": "She feels ___ the weather.",
+          "answer": "under",
+          "fa": "او کمی ناخوش است."
+        },
+        {
+          "prompt": "He has just ___ an accident.",
+          "answer": "had",
+          "fa": "او تازه تصادف کرده است."
+        },
+        {
+          "prompt": "There is nothing I can do ___ it.",
+          "answer": "about",
+          "fa": "کاری از دستم درباره‌اش برنمی‌آید."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حالت خوب است؟ رنگت پریده.",
+          "answer": "Are you all right? You seem off color."
+        },
+        {
+          "fa": "نگران مادرم هستم.",
+          "answer": "I am worried about my mother."
+        },
+        {
+          "fa": "دقیقه‌به‌دقیقه حالش بهتر می‌شود.",
+          "answer": "She is going uphill minute by minute."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یک دوچرخه‌سوار مرا به زمین انداخت.",
+          "answer": "I was knocked down by a cyclist."
+        },
+        {
+          "fa": "دیشب زمین خوردم.",
+          "answer": "I fell down last night."
+        },
+        {
+          "fa": "دوران نقاهت را می‌گذرانم و حالا سرپا هستم.",
+          "answer": "I am on the mend and up and about now."
+        }
+      ]
+    }
+  ]
+}
