@@ -1,0 +1,1092 @@
+{
+  "lessonId": 16,
+  "title": "خدمت، پیشنهاد و درخواست مودبانه",
+  "atlas": {
+    "path": "/infographics/16-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای کمک کردن پیشنهاد بده",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "What can I do for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کمکی از دستم برمی‌آید؟",
+      "use": "Can I help you? و What can I do for you? پیشنهاد کمک مودبانه‌اند؛ can توانایی یا امکان را می‌پرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What can I do for you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کمکی از دستم برمی‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I help you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم کمکتان کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I get you the menu?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم منو را برایتان بیاورم؟"
+        }
+      ],
+      "swap": "در پاسخ مثبت: Yes, please؛ پاسخ منفی: No, thank you.",
+      "mistake": {
+        "wrong": "What I can do for you?",
+        "right": "What can I do for you?",
+        "note": "در پرسش با can، فعل کمکی پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست مودبانه با could",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Could I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have / get]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... داشته باشم / بگیرم؟",
+      "use": "Could I برای درخواست مؤدبانه است و از Can I کمی رسمی‌تر به نظر می‌رسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could I have the menu, please?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است منو را داشته باشم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I get a cup of tea?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است یک فنجان چای بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I speak to Mr. Brown?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است با آقای براون صحبت کنم؟"
+        }
+      ],
+      "swap": "Could I + فعل پایه؛ برای پاسخ بگو Certainly یا Of course.",
+      "mistake": {
+        "wrong": "Could I to have the menu?",
+        "right": "Could I have the menu?",
+        "note": "بعد از فعل کمکی could، شکل سادهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کار با shall",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Shall I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do something]",
+          "tone": "variable"
+        },
+        {
+          "text": " for you?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... انجام بدهم؟",
+      "use": "Shall I برای پیشنهاد کمک یا اقدام از سوی گوینده است. پاسخ: Yes, please یا No, thank you.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Shall I open the curtains?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پرده‌ها را باز کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I fill up the tank?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باک را پر کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I bring you some water?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمی آب برایتان بیاورم؟"
+        }
+      ],
+      "swap": "در پیشنهاد، Shall I + شکل پایهٔ فعل.",
+      "mistake": {
+        "wrong": "Shall I to open the curtains?",
+        "right": "Shall I open the curtains?",
+        "note": "پس از shall، فعل بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مودبانه چیزی بخواه یا برنامه‌ات را بگو",
+      "tile": 5,
+      "formula": [
+        {
+          "text": "I would like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a thing / to do something]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... می‌خواهم / دوست دارم ... کنم.",
+      "use": "would like از want مودبانه‌تر است. برای اسم مفرد a لازم است؛ برای فعل، to + شکل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I would like to buy something.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم چیزی بخرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like some tea.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمی چای می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to take a nap.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم چرتی بزنم."
+        }
+      ],
+      "swap": "اسم یا فعالیت را پس از would like بیاور.",
+      "mistake": {
+        "wrong": "I would you like to buy something.",
+        "right": "I would like to buy something.",
+        "note": "در جملهٔ خبری I would like می‌آید؛ you در آن جایگاه نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "انتخاب را با سؤال کامل کن",
+      "tile": 7,
+      "formula": [
+        {
+          "text": "What / Which would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to do]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی / چه کاری می‌خواهید؟",
+      "use": "What و Which را با ساختار پرسشی would you like کامل کن. برای فعالیت، to + فعل بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you like to cook for dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای شام چه می‌خواهید درست کنید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Which vegetable would you like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کدام سبزی را می‌خواهید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What would you like to play?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه می‌خواهید بازی کنید؟"
+        }
+      ],
+      "swap": "برای انتخاب از چند گزینهٔ مشخص، Which؛ برای سؤال کلی، What.",
+      "mistake": {
+        "wrong": "What you would like to play?",
+        "right": "What would you like to play?",
+        "note": "در پرسش، would پیش از you می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو گزینه را پیشنهاد کن",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "Would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[A]",
+          "tone": "variable"
+        },
+        {
+          "text": " or [B]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را می‌خواهید یا ...؟",
+      "use": "or دو انتخاب را به هم وصل می‌کند. اسم یا دو فعالیت هم‌ساخت را کنار هم بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like to walk or take a taxi?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهید پیاده بروید یا تاکسی بگیرید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to play chess or cards?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شطرنج بازی می‌کنید یا ورق؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to stay here or come with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا می‌مانید یا با من می‌آیید؟"
+        }
+      ],
+      "swap": "دو گزینه را از نظر دستوری هماهنگ کن.",
+      "mistake": {
+        "wrong": "Would you like chess or to play cards?",
+        "right": "Would you like to play chess or cards?",
+        "note": "ساختار دو انتخاب را موازی نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از خستگی بپرس و استراحت پیشنهاد بده",
+      "tile": 10,
+      "formula": [
+        {
+          "text": "You look ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[tired]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Would you like [to rest]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خسته به نظر می‌رسی. می‌خواهی استراحت کنی؟",
+      "use": "پس از look صفت می‌آید. برای پیشنهاد استراحت از Would you like to…? استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look tired. What’s the matter?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خسته به نظر می‌رسی. چی شده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to take a nap?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی چرتی بزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to rest here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی اینجا استراحت کنی؟"
+        }
+      ],
+      "swap": "look + صفت؛ would like + to + فعل.",
+      "mistake": {
+        "wrong": "You look tiredly.",
+        "right": "You look tired.",
+        "note": "پس از look در این معنی صفت می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن از مورد دیگری",
+      "tile": 35,
+      "formula": [
+        {
+          "text": "Anything else ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چیز دیگری هم ...؟",
+      "use": "Anything else? پرسش کوتاه و طبیعی در خدمت‌رسانی است؛ Anything یک واژه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Anything else?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیز دیگری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Anything else for you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چیز دیگری برایتان بیاورم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "No, thank you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نه، ممنون."
+        }
+      ],
+      "swap": "برای پرسیدن کوتاه، Anything else? بگو.",
+      "mistake": {
+        "wrong": "Any things else with me?",
+        "right": "Anything else?",
+        "note": "عبارت ثابت Anything else? است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "معنی draw را از مفعول بفهم",
+      "tile": 14,
+      "formula": [
+        {
+          "text": "draw [a curtain / cheque / picture]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پرده را کشیدن / چک نوشتن / نقاشی کشیدن",
+      "use": "draw چند معنی دارد. draw the curtains یعنی پرده را کشیدن؛ draw a cheque یعنی چک نوشتن؛ draw a picture یعنی نقاشی کشیدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Draw the curtains.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پرده‌ها را بکش."
+        },
+        {
+          "parts": [
+            {
+              "text": "Draw a cheque.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چکی بنویس."
+        },
+        {
+          "parts": [
+            {
+              "text": "Draw a picture.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نقاشی بکش."
+        }
+      ],
+      "swap": "برای چک در انگلیسی آمریکایی بیشتر write a check می‌گویند.",
+      "mistake": {
+        "wrong": "I would like to draw a check (US).",
+        "right": "I would like to write a check.",
+        "note": "در انگلیسی آمریکایی معمولاً write a check؛ در بریتانیایی draw a cheque."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نشانی را با یک نشانه پیدا کن",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "Go straight ahead, [then / next to…].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مستقیم برو، کنار / روبه‌روی ...",
+      "use": "straight ahead یعنی مستقیم. next to یعنی کنار و opposite یعنی روبه‌روی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Go straight ahead.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مستقیم برو."
+        },
+        {
+          "parts": [
+            {
+              "text": "After the crossing, on the right.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از چهارراه، سمت راست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Next to the hotel, opposite the telephone box.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کنار هتل، روبه‌روی باجهٔ تلفن."
+        }
+      ],
+      "swap": "مرحلهٔ مسیر، نشانه و سمت را به ترتیب بگو.",
+      "mistake": {
+        "wrong": "opposite of the telephone box (for location)",
+        "right": "opposite the telephone box",
+        "note": "برای نشانی می‌گوییم opposite + مکان؛ opposite of برای مقایسه است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان‌ها و خدمات روزمره",
+      "subtitle": "برای پرسیدن نزدیکی یا درخواست کمک، این اسم‌ها را جایگزین کن.",
+      "cards": [
+        {
+          "en": "supermarket",
+          "fa": "سوپرمارکت",
+          "tile": 1
+        },
+        {
+          "en": "petrol station",
+          "fa": "پمپ‌بنزین",
+          "tile": 19
+        },
+        {
+          "en": "hotel",
+          "fa": "هتل",
+          "tile": 21
+        },
+        {
+          "en": "telephone box",
+          "fa": "باجهٔ تلفن",
+          "tile": 22
+        },
+        {
+          "en": "crossing",
+          "fa": "چهارراه",
+          "tile": 2
+        },
+        {
+          "en": "classroom",
+          "fa": "کلاس درس",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "غذا و نوشیدنی",
+      "subtitle": "در سفارش شام، گزینه یا پیشنهاد را با جملهٔ کامل بگو.",
+      "cards": [
+        {
+          "en": "menu",
+          "fa": "منو",
+          "tile": 7
+        },
+        {
+          "en": "main course",
+          "fa": "غذای اصلی",
+          "tile": 6
+        },
+        {
+          "en": "steak",
+          "fa": "استیک",
+          "tile": 8
+        },
+        {
+          "en": "seafood",
+          "fa": "غذای دریایی",
+          "tile": 9
+        },
+        {
+          "en": "vegetable",
+          "fa": "سبزی",
+          "tile": 11
+        },
+        {
+          "en": "tea in a kettle",
+          "fa": "چای و کتری",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پول، وسیله و کارهای روزمره",
+      "subtitle": "افعال چندمعنایی را با مفعول مناسب یاد بگیر.",
+      "cards": [
+        {
+          "en": "money in my account",
+          "fa": "پول در حسابم",
+          "tile": 4
+        },
+        {
+          "en": "current account",
+          "fa": "حساب جاری",
+          "tile": 16
+        },
+        {
+          "en": "cheese in the fridge",
+          "fa": "پنیر در یخچال",
+          "tile": 17
+        },
+        {
+          "en": "curtains",
+          "fa": "پرده‌ها",
+          "tile": 14
+        },
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پر کردن",
+          "tile": 20
+        },
+        {
+          "en": "truck",
+          "fa": "کامیون",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پیشنهاد کمک",
+      "subtitle": "برای کمک، درخواست یا پیشنهاد، فرم مناسب را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "کمک را پیشنهاد بده",
+          "left": {
+            "en": "What can I do for you?",
+            "fa": "چه کمکی از دستم برمی‌آید؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Can I help you?",
+            "fa": "می‌توانم کمکتان کنم؟",
+            "tile": 0
+          },
+          "rule": "هر دو برای پیشنهاد کمک معمولی و مودبانه‌اند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · درخواست مودبانه",
+      "subtitle": "برای کمک، درخواست یا پیشنهاد، فرم مناسب را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "درخواست خودم",
+          "left": {
+            "en": "Can I have…?",
+            "fa": "می‌توانم ... بگیرم؟",
+            "tile": 7
+          },
+          "right": {
+            "en": "Could I have…?",
+            "fa": "ممکن است ... بگیرم؟",
+            "tile": 7
+          },
+          "rule": "Could I معمولاً نرم‌تر و رسمی‌تر است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پیشنهاد اقدام",
+      "subtitle": "برای کمک، درخواست یا پیشنهاد، فرم مناسب را انتخاب کن.",
+      "comparisons": [
+        {
+          "title": "اقدامی را پیشنهاد کن",
+          "left": {
+            "en": "Shall I open…?",
+            "fa": "باز کنم؟",
+            "tile": 14
+          },
+          "right": {
+            "en": "Would you like me to…?",
+            "fa": "می‌خواهید من ...؟",
+            "tile": 0
+          },
+          "rule": "هر دو پیشنهاد اقدام از طرف گوینده‌اند."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · در خدمت شما",
+      "subtitle": "پیشخدمت یا کارمند کمک پیشنهاد می‌دهد.",
+      "cards": [
+        {
+          "en": "A: I’m at your service. What can I do for you?",
+          "fa": "الف: در خدمتم. چه کمکی از دستم برمی‌آید؟",
+          "tile": 0
+        },
+        {
+          "en": "B: Is there a supermarket near here?",
+          "fa": "ب: این نزدیکی سوپرمارکت هست؟",
+          "tile": 1
+        },
+        {
+          "en": "A: Straight ahead, after the crossing, on the right.",
+          "fa": "الف: مستقیم، بعد از چهارراه، سمت راست.",
+          "tile": 3
+        },
+        {
+          "en": "B: Thank you very much indeed.",
+          "fa": "ب: واقعاً خیلی ممنونم.",
+          "tile": 35
+        },
+        {
+          "en": "A: You’re welcome.",
+          "fa": "الف: خواهش می‌کنم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · شام و استراحت",
+      "subtitle": "سفارش و پیشنهاد را با would like کامل کن.",
+      "cards": [
+        {
+          "en": "A: What would you like to cook for dinner?",
+          "fa": "الف: برای شام چه می‌خواهی درست کنی؟",
+          "tile": 6
+        },
+        {
+          "en": "B: I’d like to make some tea.",
+          "fa": "ب: می‌خواهم چای درست کنم.",
+          "tile": 12
+        },
+        {
+          "en": "A: You look tired. Would you like to take a nap?",
+          "fa": "الف: خسته‌ای. می‌خواهی چرتی بزنی؟",
+          "tile": 10
+        },
+        {
+          "en": "B: I’d like to serve dinner; it’s late.",
+          "fa": "ب: می‌خواهم شام را سرو کنم؛ دیر شده.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · حساب و پمپ‌بنزین",
+      "subtitle": "پرسش دربارهٔ پول را با خرید و پرکردن باک همراه کن.",
+      "cards": [
+        {
+          "en": "Is there any money with you?",
+          "fa": "پولی همراهت هست؟",
+          "tile": 4
+        },
+        {
+          "en": "There is some money in my account.",
+          "fa": "مقداری پول در حسابم هست.",
+          "tile": 16
+        },
+        {
+          "en": "Is there any money in your current account?",
+          "fa": "در حسابت پولی هست؟",
+          "tile": 16
+        },
+        {
+          "en": "I’d like to fill up the tank.",
+          "fa": "می‌خواهم باک را پر کنم.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · پرده و چک",
+      "subtitle": "draw را با دو مفعول متفاوت به کار ببر.",
+      "cards": [
+        {
+          "en": "Would you like to draw the curtains?",
+          "fa": "می‌خواهید پرده را بکشید؟",
+          "tile": 14
+        },
+        {
+          "en": "It’s very dark here.",
+          "fa": "اینجا خیلی تاریک است.",
+          "tile": 14
+        },
+        {
+          "en": "I would like to draw a cheque.",
+          "fa": "می‌خواهم چکی بنویسم.",
+          "tile": 15
+        },
+        {
+          "en": "In US English: I’d like to write a check.",
+          "fa": "در انگلیسی آمریکایی: می‌خواهم چکی بنویسم.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · بازی یا راه خانه",
+      "subtitle": "انتخاب را با or بساز و همراه را مشخص کن.",
+      "cards": [
+        {
+          "en": "Would you like to play chess or cards?",
+          "fa": "شطرنج بازی می‌کنی یا ورق؟",
+          "tile": 23
+        },
+        {
+          "en": "Would you like to play with me?",
+          "fa": "می‌خواهی با من بازی کنی؟",
+          "tile": 23
+        },
+        {
+          "en": "Who would you like to play with?",
+          "fa": "با چه کسی می‌خواهی بازی کنی؟",
+          "tile": 23
+        },
+        {
+          "en": "Would you like to walk or take a taxi?",
+          "fa": "می‌خواهی پیاده بروی یا تاکسی بگیری؟",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شروع کلاس و مورد دیگری",
+      "subtitle": "Anything else? را به عنوان پرسش پایانی تمرین کن.",
+      "cards": [
+        {
+          "en": "Anything else?",
+          "fa": "چیز دیگری؟",
+          "tile": 35
+        },
+        {
+          "en": "I’d like to start the class.",
+          "fa": "می‌خواهم کلاس را شروع کنم.",
+          "tile": 27
+        },
+        {
+          "en": "What would you like to play?",
+          "fa": "چه می‌خواهی بازی کنی؟",
+          "tile": 23
+        },
+        {
+          "en": "What can I do for you?",
+          "fa": "چه کمکی از دستم برمی‌آید؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · کمک و درخواست",
+      "formulas": [
+        [
+          {
+            "text": "What can I do for ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[have / get]",
+            "tone": "variable"
+          },
+          {
+            "text": " [something]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Shall I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do something]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "supermarket",
+        "crossing",
+        "main course",
+        "seafood",
+        "draw the curtains"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ I help you?",
+          "answer": "Can",
+          "fa": "می‌توانم کمکتان کنم؟"
+        },
+        {
+          "prompt": "Could I ___ the menu?",
+          "answer": "have / get",
+          "fa": "ممکن است منو را داشته باشم؟"
+        },
+        {
+          "prompt": "Shall I ___ the curtains?",
+          "answer": "open / draw",
+          "fa": "پرده‌ها را باز / بکشم؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · انتخاب و کاربرد",
+      "formulas": [
+        [
+          {
+            "text": "I would like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to + verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[A]",
+            "tone": "variable"
+          },
+          {
+            "text": " or [B]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Anything else?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "draw a cheque",
+        "fill up the tank",
+        "current account",
+        "take a nap"
+      ],
+      "exercises": [
+        {
+          "prompt": "___ I help you?",
+          "answer": "Can",
+          "fa": "می‌توانم کمکتان کنم؟"
+        },
+        {
+          "prompt": "Could I ___ the menu?",
+          "answer": "have / get",
+          "fa": "ممکن است منو را داشته باشم؟"
+        },
+        {
+          "prompt": "Shall I ___ the curtains?",
+          "answer": "open / draw",
+          "fa": "پرده‌ها را باز / بکشم؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه کمکی از دستم برمی‌آید؟",
+          "answer": "What can I do for you?"
+        },
+        {
+          "fa": "ممکن است یک فنجان چای بگیرم؟",
+          "answer": "Could I get a cup of tea?"
+        },
+        {
+          "fa": "می‌خواهی چرتی بزنی؟",
+          "answer": "Would you like to take a nap?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌خواهی شطرنج بازی کنی یا ورق؟",
+          "answer": "Would you like to play chess or cards?"
+        },
+        {
+          "fa": "می‌خواهم باک را پر کنم.",
+          "answer": "I would like to fill up the tank."
+        },
+        {
+          "fa": "چیز دیگری؟ — نه، ممنون.",
+          "answer": "Anything else? — No, thank you."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · Come what may",
+      "subtitle": "یعنی هر اتفاقی هم که بیفتد، تصمیم یا تلاش ادامه پیدا می‌کند.",
+      "cards": [
+        {
+          "en": "Come what may.",
+          "fa": "هرچه پیش آید، خوش آید.",
+          "tile": 35
+        },
+        {
+          "en": "We’ll keep going, come what may.",
+          "fa": "هرچه پیش آید، به راهمان ادامه می‌دهیم.",
+          "tile": 25
+        }
+      ]
+    }
+  ]
+}

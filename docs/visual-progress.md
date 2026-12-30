@@ -19,3 +19,4 @@
 | ۱۳ | some و any · خوراکی، پول و فضا | [پیش‌نمایش](previews/overview-13.png) | [۲۱ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-13.png) |
 | ۱۴ | در رستوران · سفارش مودبانه | [پیش‌نمایش](previews/overview-14.png) | [۲۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-14.png) |
 | ۱۵ | would like · درخواست و انتخاب | [پیش‌نمایش](previews/overview-15.png) | [۲۲ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-15.png) |
+| ۱۶ | خدمت، پیشنهاد و درخواست مودبانه | [پیش‌نمایش](previews/overview-16.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-16.png) |
