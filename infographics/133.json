@@ -1,0 +1,772 @@
+{
+  "lessonId": 133,
+  "title": "پیچیدگی، زمان و ارتباط · since / stay in touch",
+  "atlas": {
+    "path": "/infographics/133-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "قصد فضولی ندارم: I don’t mean to…",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I don’t mean to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make it complicated]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد ندارم موضوع را پیچیده کنم.",
+      "use": "I don’t mean to + فعل برای گفتن اینکه قصد انجام کاری را نداری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t mean to pry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد فضولی ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t mean to make it complicated.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد ندارم پیچیده‌اش کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t mean to bother you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد مزاحمت ندارم."
+        }
+      ],
+      "swap": "I don’t mean to + base verb.",
+      "mistake": {
+        "wrong": "I don’t mean making it complicated.",
+        "right": "I don’t mean to make it complicated.",
+        "note": "پس از mean در معنی قصد از to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای چیز خصوصی، probe و confidential بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "It’s confidential; I don’t want to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[probe the matter]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این محرمانه است؛ نمی‌خواهم موضوع را واکاوی کنم.",
+      "use": "probe یعنی با پرس‌وجوی عمیق بررسی‌کردن؛ confidential یعنی محرمانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s confidential.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این محرمانه است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t want to probe the matter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم موضوع را واکاوی کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m sure you don’t want all the details.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مطمئنم همهٔ جزئیات را نمی‌خواهی."
+        }
+      ],
+      "swap": "probe a matter / keep it confidential.",
+      "mistake": {
+        "wrong": "I want not to pry.",
+        "right": "I don’t want to pry.",
+        "note": "برای منفی‌کردن، don’t را پیش از want بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای انتخاب نامناسب بگو It isn’t for me",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I decided the job ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[just wasn’t for me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تصمیم گرفتم این کار مناسبم نبود.",
+      "use": "It’s not for me یعنی کار یا انتخابی به سلیقه/توان گوینده نمی‌خورد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "This job just isn’t for me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این کار مناسب من نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Psychology wasn’t for me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روان‌شناسی مناسبم نبود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I decided to stay at my old job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تصمیم گرفتم در کار قبلی‌ام بمانم."
+        }
+      ],
+      "swap": "something is/isn’t for me.",
+      "mistake": {
+        "wrong": "I decided the job wasn’t at me.",
+        "right": "I decided the job wasn’t for me.",
+        "note": "از for me برای تناسب شخصی استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از since برای زمان شروع استفاده کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "A lot has happened ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[since we last met]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از آخرین دیدارمان تا حالا اتفاقات زیادی افتاده است.",
+      "use": "since + زمان/رویداد گذشته؛ معمولاً جملهٔ اصلی حال کامل است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "A lot has happened since we last met.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been here since yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دیروز اینجا هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Since then, many things have changed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از آن موقع خیلی چیزها عوض شده."
+        }
+      ],
+      "swap": "present perfect + since + past event/time.",
+      "mistake": {
+        "wrong": "A lot happened since we last met.",
+        "right": "A lot has happened since we last met.",
+        "note": "وقتی بازه تا اکنون ادامه دارد، حال کامل به‌کار ببر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از past it برای «از سنش گذشته» بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I decided I was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past it]",
+          "tone": "variable"
+        },
+        {
+          "text": " and changed direction.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تصمیم گرفتم دیگر برایم دیر شده و مسیرم را عوض کردم.",
+      "use": "past it یعنی برای کاری از سن/توان/علاقه گذشته‌بودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m past it for late-night parties.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیگر از سن مهمانی نیمه‌شب گذشته‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "He thinks he’s past it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کند دیگر از سنش گذشته."
+        },
+        {
+          "parts": [
+            {
+              "text": "It isn’t too late to start.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای شروع دیر نیست."
+        }
+      ],
+      "swap": "be past it = too old / no longer suitable.",
+      "mistake": {
+        "wrong": "I am passed it.",
+        "right": "I am past it.",
+        "note": "past صفت/حرف اضافه است، نه passed."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در تماس بمان و گذشته را رها کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "We should ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stay in touch]",
+          "tone": "variable"
+        },
+        {
+          "text": "; a lot of water has gone under the bridge.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید در تماس بمانیم؛ از آن زمان خیلی چیزها گذشته است.",
+      "use": "stay in touch = در تماس‌ماندن؛ water under the bridge = اتفاق گذشته را رهاکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We should stay in touch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید در تماس بمانیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let’s get together soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زود دور هم جمع شویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "A lot of water has gone under the bridge.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از آن زمان خیلی اتفاق‌ها افتاده."
+        }
+      ],
+      "swap": "stay in touch / get together / water under the bridge.",
+      "mistake": {
+        "wrong": "Stay on touch with me.",
+        "right": "Stay in touch with me.",
+        "note": "در این عبارت حرف اضافه in است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پرس‌وجو و حریم شخصی",
+      "subtitle": "دربارهٔ موضوع حساس با احترام حرف بزن.",
+      "cards": [
+        {
+          "en": "pry",
+          "fa": "فضولی کردن",
+          "tile": 6
+        },
+        {
+          "en": "confidential",
+          "fa": "محرمانه",
+          "tile": 7
+        },
+        {
+          "en": "probe a matter",
+          "fa": "موضوع را موشکافی کردن",
+          "tile": 8
+        },
+        {
+          "en": "complicated",
+          "fa": "پیچیده",
+          "tile": 9
+        },
+        {
+          "en": "all the details",
+          "fa": "همهٔ جزئیات",
+          "tile": 10
+        },
+        {
+          "en": "don’t mean to…",
+          "fa": "قصد ندارم…",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تصمیم و کار",
+      "subtitle": "ترک‌کردن، ماندن یا تغییر مسیر.",
+      "cards": [
+        {
+          "en": "stay on at my old job",
+          "fa": "در کار قبلی ماندن",
+          "tile": 11
+        },
+        {
+          "en": "leave the job",
+          "fa": "کار را ترک کردن",
+          "tile": 12
+        },
+        {
+          "en": "change my mind",
+          "fa": "نظرم را عوض کردن",
+          "tile": 13
+        },
+        {
+          "en": "remarry",
+          "fa": "دوباره ازدواج کردن",
+          "tile": 14
+        },
+        {
+          "en": "out of service",
+          "fa": "از کار افتاده",
+          "tile": 15
+        },
+        {
+          "en": "out of tune",
+          "fa": "ناکوک / تنظیم‌نبودن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان و ارتباط",
+      "subtitle": "از آخرین دیدار تا خبرگرفتن دوباره.",
+      "cards": [
+        {
+          "en": "since yesterday",
+          "fa": "از دیروز",
+          "tile": 17
+        },
+        {
+          "en": "since last year",
+          "fa": "از پارسال",
+          "tile": 18
+        },
+        {
+          "en": "hear from someone",
+          "fa": "از کسی خبر داشتن",
+          "tile": 19
+        },
+        {
+          "en": "stay in touch",
+          "fa": "در تماس ماندن",
+          "tile": 5
+        },
+        {
+          "en": "get together",
+          "fa": "دور هم جمع شدن",
+          "tile": 20
+        },
+        {
+          "en": "behind the times",
+          "fa": "از زمانه عقب‌مانده",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حریم و پیچیدگی",
+      "subtitle": "موضوع را بی‌جهت سخت نکن و به حریم احترام بگذار.",
+      "cards": [
+        {
+          "en": "It’s very complicated.",
+          "fa": "خیلی پیچیده است.",
+          "tile": 9
+        },
+        {
+          "en": "I don’t mean to pry.",
+          "fa": "قصد فضولی ندارم.",
+          "tile": 6
+        },
+        {
+          "en": "It’s confidential.",
+          "fa": "محرمانه است.",
+          "tile": 7
+        },
+        {
+          "en": "all the details",
+          "fa": "همهٔ جزئیات",
+          "tile": 10
+        },
+        {
+          "en": "I don’t want to bore you.",
+          "fa": "نمی‌خواهم خسته‌ات کنم.",
+          "tile": 22
+        },
+        {
+          "en": "Let’s drop the subject.",
+          "fa": "بگذریم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از آخرین دیدار تا حال",
+      "subtitle": "مدت و برنامهٔ تماس را بیان کن.",
+      "cards": [
+        {
+          "en": "since we last met",
+          "fa": "از آخرین دیدارمان",
+          "tile": 3
+        },
+        {
+          "en": "since I came back",
+          "fa": "از وقتی برگشتم",
+          "tile": 24
+        },
+        {
+          "en": "A lot has happened.",
+          "fa": "اتفاقات زیادی افتاده.",
+          "tile": 3
+        },
+        {
+          "en": "stay in touch",
+          "fa": "در تماس ماندن",
+          "tile": 5
+        },
+        {
+          "en": "get together soon",
+          "fa": "به‌زودی دور هم جمع شدن",
+          "tile": 20
+        },
+        {
+          "en": "hear from you",
+          "fa": "از تو خبر داشتن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "since یا from؟",
+      "subtitle": "since زمان شروع را تا اکنون وصل می‌کند؛ from نقطهٔ آغاز را برای بازه‌ای می‌گوید.",
+      "comparisons": [
+        {
+          "title": "since تا حالا",
+          "left": {
+            "en": "A lot has happened since we met.",
+            "fa": "از دیدارمان تا حال اتفاقات زیادی افتاده.",
+            "tile": 3
+          },
+          "right": {
+            "en": "I’ve been here since yesterday.",
+            "fa": "از دیروز اینجا هستم.",
+            "tile": 17
+          },
+          "rule": "since + گذشته؛ جملهٔ اصلی معمولاً حال کامل."
+        },
+        {
+          "title": "from برای بازهٔ مشخص",
+          "left": {
+            "en": "The shop is open from nine.",
+            "fa": "مغازه از ساعت نه باز است.",
+            "tile": 25
+          },
+          "right": {
+            "en": "From tomorrow, I’ll stay on.",
+            "fa": "از فردا می‌مانم.",
+            "tile": 11
+          },
+          "rule": "from آغازِ بازه یا برنامه را معرفی می‌کند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "stay on یا stay in touch؟",
+      "subtitle": "یکی ماندن در کار است؛ دیگری حفظ رابطه.",
+      "comparisons": [
+        {
+          "title": "ادامه‌دادن کار",
+          "left": {
+            "en": "I decided to stay on at my old job.",
+            "fa": "تصمیم گرفتم در کار قبلی بمانم.",
+            "tile": 11
+          },
+          "right": {
+            "en": "She stayed on at the company.",
+            "fa": "او در شرکت ماند.",
+            "tile": 11
+          },
+          "rule": "stay on at + محل کار."
+        },
+        {
+          "title": "حفظ ارتباط",
+          "left": {
+            "en": "We should stay in touch.",
+            "fa": "باید در تماس بمانیم.",
+            "tile": 5
+          },
+          "right": {
+            "en": "Let’s get together soon.",
+            "fa": "زود دور هم جمع شویم.",
+            "tile": 20
+          },
+          "rule": "stay in touch / get together."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چرا نظرت عوض شد؟",
+      "subtitle": "دوستش دربارهٔ تصمیم کاری می‌پرسد، اما او نمی‌خواهد وارد جزئیات شود.",
+      "cards": [
+        {
+          "en": "What made you change your mind?",
+          "fa": "چه چیزی باعث شد نظرت را عوض کنی؟",
+          "tile": 13
+        },
+        {
+          "en": "It’s complicated. I don’t mean to pry into it.",
+          "fa": "پیچیده است؛ قصد ندارم فضولی کنم.",
+          "tile": 9
+        },
+        {
+          "en": "I decided the job just wasn’t for me.",
+          "fa": "تصمیم گرفتم کار مناسبم نبود.",
+          "tile": 2
+        },
+        {
+          "en": "To cut a long story short, I stayed on at my old job.",
+          "fa": "خلاصه بگویم، در کار قبلی‌ام ماندم.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مدت‌ها از آخرین دیدار گذشته",
+      "subtitle": "دو نفر تصمیم می‌گیرند دوباره در تماس باشند.",
+      "cards": [
+        {
+          "en": "A lot has happened since we last met.",
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده.",
+          "tile": 3
+        },
+        {
+          "en": "I haven’t heard from you in ages.",
+          "fa": "مدت‌هاست از تو خبری ندارم.",
+          "tile": 19
+        },
+        {
+          "en": "Let’s get together soon and have a chat.",
+          "fa": "زود دور هم جمع شویم و گپی بزنیم.",
+          "tile": 20
+        },
+        {
+          "en": "Yes. We should stay in touch.",
+          "fa": "بله، باید در تماس بمانیم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پیچیدگی و زمان",
+      "formulas": [
+        [
+          {
+            "text": "I don’t mean to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[make it complicated]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "A lot has happened ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[since we last met]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "We should ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[stay in touch]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "pry",
+        "confidential",
+        "not for me",
+        "stay on",
+        "since",
+        "behind the times"
+      ],
+      "exercises": [
+        {
+          "prompt": "I don’t mean ___ pry.",
+          "answer": "to",
+          "fa": "قصد فضولی ندارم."
+        },
+        {
+          "prompt": "A lot has happened ___ we last met.",
+          "answer": "since",
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده."
+        },
+        {
+          "prompt": "We should stay ___ touch.",
+          "answer": "in",
+          "fa": "باید در تماس بمانیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قصد ندارم موضوع را پیچیده کنم.",
+          "answer": "I don’t mean to make it complicated."
+        },
+        {
+          "fa": "از آخرین دیدارمان اتفاقات زیادی افتاده.",
+          "answer": "A lot has happened since we last met."
+        },
+        {
+          "fa": "تصمیم گرفتم در کار قبلی‌ام بمانم.",
+          "answer": "I decided to stay on at my old job."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قصد فضولی ندارم.",
+          "answer": "I don’t mean to pry."
+        },
+        {
+          "fa": "این کار مناسب من نیست.",
+          "answer": "It just isn’t for me."
+        },
+        {
+          "fa": "باید در تماس بمانیم.",
+          "answer": "We should stay in touch."
+        }
+      ]
+    }
+  ]
+}
