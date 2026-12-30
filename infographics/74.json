@@ -1,0 +1,724 @@
+{
+  "lessonId": 74,
+  "title": "شناختن و احوال‌پرسی · همان کسی که…",
+  "atlas": {
+    "path": "/infographics/74-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کسی را با the one who معرفی کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[She is the one who]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[saved my life]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همان کسی است که جانم را نجات داد.",
+      "use": "the one who برای مشخص‌کردن فردی که کاری انجام داده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is the one who saved my life.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همان کسی است که جانم را نجات داد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is the one who taught me English.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همان کسی است که انگلیسی یادم داد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is the one who invited you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همان کسی است که دعوتت کرد."
+        }
+      ],
+      "swap": "the one who + فعل؛ who فاعل جملهٔ وابسته است.",
+      "mistake": {
+        "wrong": "She is the one who did saved me.",
+        "right": "She is the one who saved me.",
+        "note": "پس از who فعل جمله می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فرد را با کاری که کرد مشخص کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[the one who]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cured my father]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همان کسی که پدرم را درمان کرد.",
+      "use": "پس از who فعل را با زمان مناسب بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is the one who cured my father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همان کسی است که پدرم را درمان کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is the one who was my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همان کسی است که همکارم بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is the one who saved my life.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همان کسی است که جانم را نجات داد."
+        }
+      ],
+      "swap": "who + فعل در زمان مناسب.",
+      "mistake": {
+        "wrong": "the one who cure my father",
+        "right": "the one who cured my father",
+        "note": "برای گذشته، فعل را گذشته کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کسی فریبت داده یا برایت پاپوش ساخته",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[She is the one who]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[deceived / framed]",
+          "tone": "variable"
+        },
+        {
+          "text": " me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همان کسی است که فریبم داد / برایم پاپوش ساخت.",
+      "use": "deceive یعنی فریب دادن؛ frame someone یعنی برای کسی پاپوش ساختن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She deceived you in that contract.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در آن قرارداد فریبت داد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She framed me at work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در محل کار برایم پاپوش ساخت."
+        },
+        {
+          "parts": [
+            {
+              "text": "She set me up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او برایم پاپوش ساخت."
+        }
+      ],
+      "swap": "deceive someone; frame/set someone up.",
+      "mistake": {
+        "wrong": "She framed me up in the company.",
+        "right": "She framed me at work.",
+        "note": "frame someone یعنی متهم‌کردن نادرست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اصطلاح‌های فریب را بشناس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[pull the wool over someone’s eyes]",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "کسی را فریب دادن.",
+      "use": "اصطلاح pull the wool over someone’s eyes یعنی گول‌زدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She pulled the wool over your eyes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او سرت کلاه گذاشت."
+        },
+        {
+          "parts": [
+            {
+              "text": "The name rings a bell.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اسمش آشناست."
+        },
+        {
+          "parts": [
+            {
+              "text": "My penny has just dropped.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تازه متوجه شدم."
+        }
+      ],
+      "swap": "wool over your eyes = فریب؛ penny dropped = بالاخره فهمیدم.",
+      "mistake": {
+        "wrong": "She pulled wool over your eyes.",
+        "right": "She pulled the wool over your eyes.",
+        "note": "این اصطلاح معمولاً the می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ حال و کار کسی بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "How ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[are you]",
+          "tone": "variable"
+        },
+        {
+          "text": " doing ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with your new job]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کارت / حالت چطور پیش می‌رود؟",
+      "use": "How are you doing? برای احوال‌پرسی؛ how are you doing with... دربارهٔ پیشرفت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How are you doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حالت چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How is your father doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حال پدرت چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How are you doing with your new job?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کارت جدید چطور پیش می‌رود؟"
+        }
+      ],
+      "swap": "How is/are + person + doing?",
+      "mistake": {
+        "wrong": "How you are doing?",
+        "right": "How are you doing?",
+        "note": "در پرسش فعل be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی چطور کنار می‌آید",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "How are you getting along ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with your new life]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "با زندگی جدیدت چطور کنار می‌آیی؟",
+      "use": "get along برای وضعیت رابطه یا سازگاری با موقعیت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How are you getting along?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اوضاعت چطور پیش می‌رود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How are you getting along with your new life?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با زندگی جدیدت چطور کنار می‌آیی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "We get along well.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ما خوب با هم کنار می‌آییم."
+        }
+      ],
+      "swap": "get along with + person/situation.",
+      "mistake": {
+        "wrong": "How do you getting along?",
+        "right": "How are you getting along?",
+        "note": "در حال استمراری از are + getting استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهایی که آدم‌ها می‌کنند",
+      "subtitle": "فعل‌های مهم برای توصیف آدم‌ها و خاطره‌ها.",
+      "cards": [
+        {
+          "en": "save someone’s life",
+          "fa": "جان کسی را نجات دادن",
+          "tile": 19
+        },
+        {
+          "en": "invite someone",
+          "fa": "کسی را دعوت کردن",
+          "tile": 2
+        },
+        {
+          "en": "teach English",
+          "fa": "انگلیسی درس دادن",
+          "tile": 27
+        },
+        {
+          "en": "cure a patient",
+          "fa": "بیماری را درمان کردن",
+          "tile": 4
+        },
+        {
+          "en": "deceive someone",
+          "fa": "کسی را فریب دادن",
+          "tile": 7
+        },
+        {
+          "en": "embezzle money",
+          "fa": "پول اختلاس کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشتباه و فریب",
+      "subtitle": "چند اصطلاح برای تجربه‌های تلخ و یادآوری.",
+      "cards": [
+        {
+          "en": "frame someone",
+          "fa": "برای کسی پاپوش ساختن",
+          "tile": 7
+        },
+        {
+          "en": "set someone up",
+          "fa": "برای کسی پاپوش ساختن",
+          "tile": 25
+        },
+        {
+          "en": "pull the wool over your eyes",
+          "fa": "سرت کلاه گذاشتن",
+          "tile": 8
+        },
+        {
+          "en": "have a crush on someone",
+          "fa": "دل‌باختهٔ کسی بودن",
+          "tile": 10
+        },
+        {
+          "en": "the penny dropped",
+          "fa": "تازه متوجه شدن",
+          "tile": 12
+        },
+        {
+          "en": "remember someone",
+          "fa": "کسی را به یاد آوردن",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "the one who",
+      "subtitle": "برای یادآوری اینکه چه کسی یک کار را انجام داده.",
+      "cards": [
+        {
+          "en": "the one who saved me",
+          "fa": "همان کسی که نجاتم داد",
+          "tile": 19
+        },
+        {
+          "en": "the one who invited you",
+          "fa": "همان کسی که دعوتت کرد",
+          "tile": 2
+        },
+        {
+          "en": "the one who taught me",
+          "fa": "همان کسی که یادم داد",
+          "tile": 27
+        },
+        {
+          "en": "who cured him",
+          "fa": "کسی که درمانش کرد",
+          "tile": 4
+        },
+        {
+          "en": "who was my colleague",
+          "fa": "کسی که همکارم بود",
+          "tile": 17
+        },
+        {
+          "en": "who likes you",
+          "fa": "کسی که دوستت دارد",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "احوال‌پرسی و گفت‌وگو",
+      "subtitle": "پرسش کوتاه را با خبر یا پاسخ ادامه بده.",
+      "cards": [
+        {
+          "en": "How are you doing?",
+          "fa": "حالت چطور است؟",
+          "tile": 13
+        },
+        {
+          "en": "How is your father doing?",
+          "fa": "حال پدرت چطور است؟",
+          "tile": 23
+        },
+        {
+          "en": "Getting along?",
+          "fa": "اوضاعت خوب است؟",
+          "tile": 14
+        },
+        {
+          "en": "We only spoke for a minute.",
+          "fa": "فقط یک دقیقه حرف زدیم.",
+          "tile": 13
+        },
+        {
+          "en": "Everything is fine.",
+          "fa": "همه‌چیز خوب است.",
+          "tile": 21
+        },
+        {
+          "en": "It was good to see her.",
+          "fa": "دیدنش خوب بود.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "فریب یا شناخت؟",
+      "subtitle": "اصطلاح را با تصویر ذهنی‌اش به خاطر بسپار.",
+      "comparisons": [
+        {
+          "title": "فریب دادن",
+          "left": {
+            "en": "She deceived you.",
+            "fa": "او فریبت داد.",
+            "tile": 7
+          },
+          "right": {
+            "en": "She pulled the wool over your eyes.",
+            "fa": "او سرت کلاه گذاشت.",
+            "tile": 8
+          },
+          "rule": "معنای نزدیک در دو ساخت متفاوت"
+        },
+        {
+          "title": "بالاخره شناختن",
+          "left": {
+            "en": "The name rings a bell.",
+            "fa": "اسم آشناست.",
+            "tile": 12
+          },
+          "right": {
+            "en": "My penny has just dropped.",
+            "fa": "تازه فهمیدم.",
+            "tile": 12
+          },
+          "rule": "یادآوری یا فهم ناگهانی"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بالاخره او را شناختم",
+      "subtitle": "از معرفی گذشته به احوال‌پرسی امروز برس.",
+      "cards": [
+        {
+          "en": "She is the one who saved my life.",
+          "fa": "او همان کسی است که جانم را نجات داد.",
+          "tile": 19
+        },
+        {
+          "en": "Now, I remember her.",
+          "fa": "حالا او را یادم آمد.",
+          "tile": 0
+        },
+        {
+          "en": "How is she doing?",
+          "fa": "حال او چطور است؟",
+          "tile": 13
+        },
+        {
+          "en": "We only spoke for a minute.",
+          "fa": "فقط یک دقیقه حرف زدیم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگوی کوتاه",
+      "subtitle": "با احوال‌پرسی و پرسش دربارهٔ شرایط ادامه بده.",
+      "cards": [
+        {
+          "en": "How are you getting along?",
+          "fa": "اوضاعت چطور است؟",
+          "tile": 14
+        },
+        {
+          "en": "How are you doing with your new job?",
+          "fa": "کارت جدید چطور پیش می‌رود؟",
+          "tile": 17
+        },
+        {
+          "en": "Everything is fine.",
+          "fa": "همه‌چیز خوب است.",
+          "tile": 21
+        },
+        {
+          "en": "It was really good to see her.",
+          "fa": "دیدنش خیلی خوب بود.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · the one who و احوال‌پرسی",
+      "formulas": [
+        [
+          {
+            "text": "[She is the one who]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[saved my life]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[are you]",
+            "tone": "variable"
+          },
+          {
+            "text": " doing ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with your new job]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How are you getting along ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with your new life]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "deceive",
+        "frame someone",
+        "the penny dropped",
+        "getting along",
+        "the one who",
+        "a crush"
+      ],
+      "exercises": [
+        {
+          "prompt": "She is the one ___ taught me.",
+          "answer": "who",
+          "fa": "او همان کسی است که یادم داد."
+        },
+        {
+          "prompt": "How ___ you getting along?",
+          "answer": "are",
+          "fa": "اوضاعت چطور پیش می‌رود؟"
+        },
+        {
+          "prompt": "The name rings a ___.",
+          "answer": "bell",
+          "fa": "اسمش آشناست."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "او همان کسی است که جانم را نجات داد.",
+          "answer": "She is the one who saved my life."
+        },
+        {
+          "fa": "او در آن قرارداد فریبت داد.",
+          "answer": "She deceived you in that contract."
+        },
+        {
+          "fa": "با کار جدیدت چطور پیش می‌روی؟",
+          "answer": "How are you doing with your new job?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "او سرت کلاه گذاشت.",
+          "answer": "She pulled the wool over your eyes."
+        },
+        {
+          "fa": "تازه متوجه شدم.",
+          "answer": "My penny has just dropped."
+        },
+        {
+          "fa": "فقط یک دقیقه با هم حرف زدیم.",
+          "answer": "We only spoke for a minute."
+        }
+      ]
+    }
+  ]
+}
