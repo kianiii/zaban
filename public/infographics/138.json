@@ -1,0 +1,786 @@
+{
+  "lessonId": 138,
+  "title": "قرارداد، اجازه و ممنوعیت · sleep on it / under no circumstances",
+  "atlas": {
+    "path": "/infographics/138-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "قبل از انجام کار: Before + -ing",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Before ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[signing the lease]",
+          "tone": "variable"
+        },
+        {
+          "text": "…",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قبل از امضای قرارداد اجاره…",
+      "use": "Before + اسم یا فعل ing برای رویدادی که زودتر اتفاق می‌افتد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Before signing the lease, read the terms.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبل از امضای اجاره‌نامه، شرایط را بخوان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Before you renew the lease, check the dates.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبل از تمدید اجاره، تاریخ‌ها را بررسی کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Before making a will, consult a lawyer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبل از نوشتن وصیت‌نامه با وکیل مشورت کن."
+        }
+      ],
+      "swap": "Before + gerund / subject + verb.",
+      "mistake": {
+        "wrong": "Before sign the lease…",
+        "right": "Before signing the lease…",
+        "note": "بعد از حرف اضافهٔ before فعل -ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد محترمانه: Would you like to…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take a look at it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری نگاهی به آن بیندازی؟",
+      "use": "Would you like to + فعل پایه برای پیشنهاد یا دعوت مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like to take a look at it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری نگاهی به آن بیندازی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to sleep on it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری کمی درباره‌اش فکر کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to consult your lawyer?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری با وکیلت مشورت کنی؟"
+        }
+      ],
+      "swap": "Would you like to + base verb?",
+      "mistake": {
+        "wrong": "Would you like take a look?",
+        "right": "Would you like to take a look?",
+        "note": "پس از like در این پیشنهاد to لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه برای پرسیدن: Do you mind if…?",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ask about the contract]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد دربارهٔ قرارداد بپرسم؟",
+      "use": "Do you mind if + جملهٔ حال ساده برای اجازه‌خواستن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask a question?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد سؤالی بپرسم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I check the lease?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اجاره‌نامه را بررسی کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if we use the fireplace?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد از شومینه استفاده کنیم؟"
+        }
+      ],
+      "swap": "Do you mind if + subject + verb?",
+      "mistake": {
+        "wrong": "Do you mind if I to ask?",
+        "right": "Do you mind if I ask?",
+        "note": "بعد از if جملهٔ خبری کامل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فکرکردن یا بررسی‌کردن؟",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[look into the previous contract]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری قرارداد قبلی را بررسی کنی؟",
+      "use": "sleep on it = برای تصمیم فکرکردن؛ look into = بررسی/تحقیق کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me sleep on it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار کمی درباره‌اش فکر کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We should look into the old contract.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید قرارداد قبلی را بررسی کنیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Take a look at the terms.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگاهی به شرایط بینداز."
+        }
+      ],
+      "swap": "sleep on a decision; look into a matter.",
+      "mistake": {
+        "wrong": "I will sleep it on.",
+        "right": "I will sleep on it.",
+        "note": "در sleep on it ضمیر بعد از on می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازهٔ اجاره به غیر",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Is subletting ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[permitted]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجاره‌دادن به غیر مجاز است؟",
+      "use": "sublet یعنی اجاره‌دادن به شخص ثالث؛ permitted و allowed یعنی مجاز.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is subletting permitted?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجاره به غیر مجاز است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Subletting isn’t allowed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجاره به غیر مجاز نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are we allowed to sublet the flat?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه داریم آپارتمان را به غیر اجاره بدهیم؟"
+        }
+      ],
+      "swap": "Subletting is / isn’t permitted.",
+      "mistake": {
+        "wrong": "Subletting isn’t permit.",
+        "right": "Subletting isn’t permitted.",
+        "note": "بعد از be از صفت permitted استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ممنوعیت قاطع",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Under no circumstances ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[must you change the contract]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تحت هیچ شرایطی قرارداد را عوض نکن.",
+      "use": "Under no circumstances + modal + subject + verb.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Under no circumstances must you change it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تحت هیچ شرایطی نباید تغییرش بدهی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You mustn’t use the fireplace.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید از شومینه استفاده کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Under no circumstances can you enter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تحت هیچ شرایطی نمی‌توانی وارد شوی."
+        }
+      ],
+      "swap": "Never / under no circumstances + modal + subject.",
+      "mistake": {
+        "wrong": "Under no circumstances you can enter.",
+        "right": "Under no circumstances can you enter.",
+        "note": "با عبارت منفی در آغاز، فعل کمکی جلو می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اجاره و قرارداد",
+      "subtitle": "واژگان کلیدی خانه و توافق.",
+      "cards": [
+        {
+          "en": "lease",
+          "fa": "اجاره‌نامه",
+          "tile": 6
+        },
+        {
+          "en": "tenant",
+          "fa": "مستأجر",
+          "tile": 7
+        },
+        {
+          "en": "landlord",
+          "fa": "صاحب‌خانه",
+          "tile": 8
+        },
+        {
+          "en": "sublet",
+          "fa": "به غیر اجاره دادن",
+          "tile": 9
+        },
+        {
+          "en": "renew a lease",
+          "fa": "اجاره را تمدید کردن",
+          "tile": 10
+        },
+        {
+          "en": "terminate a contract",
+          "fa": "قرارداد را فسخ کردن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مشورت و بررسی",
+      "subtitle": "برای تصمیم مهم از این فعل‌ها استفاده کن.",
+      "cards": [
+        {
+          "en": "consult a lawyer",
+          "fa": "با وکیل مشورت کردن",
+          "tile": 12
+        },
+        {
+          "en": "make a will",
+          "fa": "وصیت‌نامه نوشتن",
+          "tile": 13
+        },
+        {
+          "en": "inherit money",
+          "fa": "ارث بردن پول",
+          "tile": 14
+        },
+        {
+          "en": "look into",
+          "fa": "بررسی کردن",
+          "tile": 3
+        },
+        {
+          "en": "sleep on it",
+          "fa": "درباره‌اش فکر کردن",
+          "tile": 15
+        },
+        {
+          "en": "take a look",
+          "fa": "نگاهی انداختن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ساختمان و مقررات",
+      "subtitle": "چیزهایی که ممکن است در اجاره‌نامه باشند.",
+      "cards": [
+        {
+          "en": "fireplace",
+          "fa": "شومینه",
+          "tile": 17
+        },
+        {
+          "en": "elevator",
+          "fa": "آسانسور",
+          "tile": 18
+        },
+        {
+          "en": "escalator",
+          "fa": "پله‌برقی",
+          "tile": 19
+        },
+        {
+          "en": "staircase",
+          "fa": "راه‌پله",
+          "tile": 20
+        },
+        {
+          "en": "parking space",
+          "fa": "جای پارک",
+          "tile": 21
+        },
+        {
+          "en": "premises",
+          "fa": "ملک / محل",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیش از امضا",
+      "subtitle": "مکالمه را با بررسی شرایط و سؤال ادامه بده.",
+      "cards": [
+        {
+          "en": "fireplace use?",
+          "fa": "استفاده از شومینه؟",
+          "tile": 0
+        },
+        {
+          "en": "take a look at the terms",
+          "fa": "نگاهی به شرایط بینداز",
+          "tile": 16
+        },
+        {
+          "en": "Do you mind if I ask?",
+          "fa": "اشکالی دارد بپرسم؟",
+          "tile": 2
+        },
+        {
+          "en": "consult with your lawyer",
+          "fa": "با وکیلت مشورت کن",
+          "tile": 12
+        },
+        {
+          "en": "sleep on it",
+          "fa": "درباره‌اش فکر کن",
+          "tile": 15
+        },
+        {
+          "en": "renew the lease",
+          "fa": "اجاره را تمدید کن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "در آپارتمان",
+      "subtitle": "دربارهٔ امکانات و محدودیت‌ها سؤال کن.",
+      "cards": [
+        {
+          "en": "fireplace okay?",
+          "fa": "شومینه اشکالی دارد؟",
+          "tile": 17
+        },
+        {
+          "en": "elevator use?",
+          "fa": "آسانسور؟",
+          "tile": 18
+        },
+        {
+          "en": "parking okay?",
+          "fa": "پارک اشکالی دارد؟",
+          "tile": 21
+        },
+        {
+          "en": "Subletting isn’t allowed.",
+          "fa": "اجاره به غیر مجاز نیست.",
+          "tile": 9
+        },
+        {
+          "en": "Check with your landlord.",
+          "fa": "با صاحب‌خانه چک کن.",
+          "tile": 8
+        },
+        {
+          "en": "show you to the door",
+          "fa": "تا در همراهی‌کردن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "sleep on یا look into؟",
+      "subtitle": "یکی فرصت فکر می‌دهد؛ دیگری بررسی اطلاعات را می‌گوید.",
+      "comparisons": [
+        {
+          "title": "فکرکردن پیش از تصمیم",
+          "left": {
+            "en": "I’ll sleep on it.",
+            "fa": "درباره‌اش فکر می‌کنم.",
+            "tile": 15
+          },
+          "right": {
+            "en": "Let’s decide tomorrow.",
+            "fa": "فردا تصمیم بگیریم.",
+            "tile": 24
+          },
+          "rule": "sleep on it = برای تصمیم فکرکردن."
+        },
+        {
+          "title": "بررسی‌کردن موضوع",
+          "left": {
+            "en": "I’ll look into the contract.",
+            "fa": "قرارداد را بررسی می‌کنم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Take a look at the terms.",
+            "fa": "نگاهی به شرایط بینداز.",
+            "tile": 16
+          },
+          "rule": "look into = بررسی؛ take a look at = نگاهی انداختن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "allowed یا permitted؟",
+      "subtitle": "هر دو مجازبودن را می‌گویند؛ ساختار جمله می‌تواند عوض شود.",
+      "comparisons": [
+        {
+          "title": "فعل مجهول",
+          "left": {
+            "en": "Subletting is allowed.",
+            "fa": "اجاره به غیر مجاز است.",
+            "tile": 9
+          },
+          "right": {
+            "en": "Subletting is permitted.",
+            "fa": "اجاره به غیر مجاز است.",
+            "tile": 9
+          },
+          "rule": "be + allowed / permitted."
+        },
+        {
+          "title": "پرسش دربارهٔ شخص",
+          "left": {
+            "en": "Are we allowed to sublet?",
+            "fa": "اجازه داریم اجاره بدهیم؟",
+            "tile": 9
+          },
+          "right": {
+            "en": "Is it permitted to sublet?",
+            "fa": "اجاره‌دادن مجاز است؟",
+            "tile": 9
+          },
+          "rule": "allowed to + verb؛ permitted نیز رسمی‌تر است."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیش از امضای اجاره‌نامه",
+      "subtitle": "مستأجر از بندهای قرارداد و اجازهٔ اجاره به غیر می‌پرسد.",
+      "cards": [
+        {
+          "en": "Before signing the lease, can we sublet the flat?",
+          "fa": "قبل از امضای اجاره‌نامه، می‌توانیم خانه را به غیر اجاره بدهیم؟",
+          "tile": 0
+        },
+        {
+          "en": "I’m afraid subletting isn’t permitted.",
+          "fa": "متأسفانه اجاره به غیر مجاز نیست.",
+          "tile": 4
+        },
+        {
+          "en": "Do you mind if I check the contract?",
+          "fa": "اشکالی دارد قرارداد را بررسی کنم؟",
+          "tile": 2
+        },
+        {
+          "en": "Of course. You can also consult your lawyer.",
+          "fa": "البته. می‌توانی با وکیلت هم مشورت کنی.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قانون شومینه",
+      "subtitle": "مدیر ساختمان دربارهٔ یک قانون مهم توضیح می‌دهد.",
+      "cards": [
+        {
+          "en": "Is it alright to use the fireplace?",
+          "fa": "استفاده از شومینه اشکالی دارد؟",
+          "tile": 17
+        },
+        {
+          "en": "No. Under no circumstances may you use it.",
+          "fa": "نه. تحت هیچ شرایطی حق استفاده نداری.",
+          "tile": 5
+        },
+        {
+          "en": "I see. I’ll sleep on it.",
+          "fa": "متوجه شدم. درباره‌اش فکر می‌کنم.",
+          "tile": 15
+        },
+        {
+          "en": "Please check the lease before making changes.",
+          "fa": "لطفاً پیش از تغییر، اجاره‌نامه را بررسی کن.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · قرارداد و ممنوعیت",
+      "formulas": [
+        [
+          {
+            "text": "Before ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[signing the lease]",
+            "tone": "variable"
+          },
+          {
+            "text": "…",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[take a look]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is subletting ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[permitted]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Under no circumstances ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[must you change it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "lease",
+        "sublet",
+        "permitted",
+        "sleep on it",
+        "look into",
+        "under no circumstances"
+      ],
+      "exercises": [
+        {
+          "prompt": "Before ___ the lease, read it.",
+          "answer": "signing",
+          "fa": "قبل از امضای اجاره، آن را بخوان."
+        },
+        {
+          "prompt": "Would you like ___ consult a lawyer?",
+          "answer": "to",
+          "fa": "دوست داری با وکیل مشورت کنی؟"
+        },
+        {
+          "prompt": "Under no circumstances ___ you change it.",
+          "answer": "must",
+          "fa": "تحت هیچ شرایطی نباید تغییرش بدهی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوست داری درباره‌اش فکر کنی؟",
+          "answer": "Would you like to sleep on it?"
+        },
+        {
+          "fa": "اشکالی دارد دربارهٔ قرارداد بپرسم؟",
+          "answer": "Do you mind if I ask about the contract?"
+        },
+        {
+          "fa": "اجاره به غیر مجاز نیست.",
+          "answer": "Subletting isn’t permitted."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قبل از تمدید اجاره، شرایط را بررسی کن.",
+          "answer": "Before renewing the lease, check the terms."
+        },
+        {
+          "fa": "تحت هیچ شرایطی نباید قرارداد را تغییر بدهی.",
+          "answer": "Under no circumstances must you change the contract."
+        },
+        {
+          "fa": "دوست داری نگاهی به آن بیندازی؟",
+          "answer": "Would you like to take a look at it?"
+        }
+      ]
+    }
+  ]
+}
