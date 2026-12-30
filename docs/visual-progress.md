@@ -46,3 +46,4 @@
 | ۴۰ | حال ساده · سلیقه و علاقه | [پیش‌نمایش](previews/overview-40.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-40.png) |
 | ۴۱ | حال ساده · خواستن، نیاز و دانستن | [پیش‌نمایش](previews/overview-41.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-41.png) |
 | ۴۲ | مرور · سلیقه، نیاز و برنامه | [پیش‌نمایش](previews/overview-42.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-42.png) |
+| ۴۳ | حال ساده و آینده · عادت و برنامه | [پیش‌نمایش](previews/overview-43.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-43.png) |
