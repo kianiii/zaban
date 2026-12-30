@@ -1,0 +1,772 @@
+{
+  "lessonId": 124,
+  "title": "موجودی، انتظار و اعتماد · out of / expect",
+  "atlas": {
+    "path": "/infographics/124-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "موجودنبودن: be out of",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "We are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[out of this model]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این مدل را نداریم.",
+      "use": "be out of یعنی چیزی در دسترس یا موجود نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We’re out of this size.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این سایز را نداریم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They’re out of meat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گوشت تمام کرده‌اند."
+        },
+        {
+          "parts": [
+            {
+              "text": "The shop is out of digital watches.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فروشگاه ساعت دیجیتال ندارد."
+        }
+      ],
+      "swap": "be + out of + noun.",
+      "mistake": {
+        "wrong": "I am out this model.",
+        "right": "I am out of this model.",
+        "note": "پس از out از of استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تمام‌کردن موجودی: run out of",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "We have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[run out of CDs]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سی‌دی‌هایمان تمام شده است.",
+      "use": "have run out of وقتی گوینده یا گروه تمام موجودی‌اش را مصرف کرده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We’ve run out of this model.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این مدل را تمام کرده‌ایم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you run out of this size?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این سایز را تمام کرده‌اید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "They have run out of CDs.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سی‌دی‌هایشان تمام شده است."
+        }
+      ],
+      "swap": "have/has run out of + noun.",
+      "mistake": {
+        "wrong": "They have run out this size.",
+        "right": "They have run out of this size.",
+        "note": "of را جا نگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از expect + person + to do استفاده کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I expect you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to lend me this money]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "انتظار دارم این پول را به من قرض بدهی.",
+      "use": "expect someone to do برای گفتن انتظار از شخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I expect you to help me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انتظار دارم کمکم کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t expect you to deceive me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "انتظار نداشتم فریبم بدهی."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother doesn’t expect you to help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم انتظار ندارد کمک کنی."
+        }
+      ],
+      "swap": "expect + person + to + base verb.",
+      "mistake": {
+        "wrong": "I expect you lend me money.",
+        "right": "I expect you to lend me money.",
+        "note": "to + فعل ساده لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای تمام‌کردن یک فعالیت finish + ing",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Have you finished ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[reviewing the CDs]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مرور سی‌دی‌ها را تمام کرده‌ای؟",
+      "use": "پس از finish فعل ing می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you finished reviewing the CDs?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مرور سی‌دی‌ها را تمام کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I finished the project yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز پروژه را تمام کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She finished checking the stock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بررسی موجودی را تمام کرد."
+        }
+      ],
+      "swap": "finish + noun / verb-ing.",
+      "mistake": {
+        "wrong": "I finished to review the CDs.",
+        "right": "I finished reviewing the CDs.",
+        "note": "پس از finish از ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از count on برای اطمینان‌کردن بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Can I count on you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to bring more]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم مطمئن باشم که بیشتر می‌آورید؟",
+      "use": "count on someone to do یعنی روی انجام کاری توسط کسی حساب‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to bring more?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم روی آوردنِ بیشتر حساب کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You can count on me to help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی روی کمک من حساب کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I count on them to deliver soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی تحویل زودشان حساب می‌کنم."
+        }
+      ],
+      "swap": "count on + person + to + verb.",
+      "mistake": {
+        "wrong": "Can I count you to bring more?",
+        "right": "Can I count on you to bring more?",
+        "note": "on را فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سه اصطلاح دربارهٔ ثروت، زمان و پشیمانی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "My brother ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[struck it rich]",
+          "tone": "variable"
+        },
+        {
+          "text": " last year.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "برادرم پارسال پولدار شد.",
+      "use": "strike it rich = ناگهان ثروتمندشدن؛ strike while the iron is hot = فرصت را غنیمت شمردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He struck it rich by investing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با سرمایه‌گذاری پولدار شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Strike while the iron is hot.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا تنور داغ است، نان را بچسبان."
+        },
+        {
+          "parts": [
+            {
+              "text": "I could kick myself for missing it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از اینکه از دستش دادم، خودم را سرزنش می‌کنم."
+        }
+      ],
+      "swap": "strike it rich / strike while the iron is hot.",
+      "mistake": {
+        "wrong": "He struck rich last year.",
+        "right": "He struck it rich last year.",
+        "note": "it بخشی از این اصطلاح است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کالا و موجودی",
+      "subtitle": "سایز، مدل و چیزهایی که ممکن است تمام شوند.",
+      "cards": [
+        {
+          "en": "digital watch",
+          "fa": "ساعت دیجیتال",
+          "tile": 6
+        },
+        {
+          "en": "this model",
+          "fa": "این مدل",
+          "tile": 7
+        },
+        {
+          "en": "your size",
+          "fa": "سایز شما",
+          "tile": 8
+        },
+        {
+          "en": "meat",
+          "fa": "گوشت",
+          "tile": 9
+        },
+        {
+          "en": "sugar",
+          "fa": "شکر",
+          "tile": 10
+        },
+        {
+          "en": "CDs for class",
+          "fa": "سی‌دی‌های کلاس",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "انتظار و اعتماد",
+      "subtitle": "انتظار، تکیه‌کردن به کسی و درخواست کمک.",
+      "cards": [
+        {
+          "en": "expect someone to",
+          "fa": "از کسی انتظار داشتن که",
+          "tile": 2
+        },
+        {
+          "en": "count on someone",
+          "fa": "روی کسی حساب کردن",
+          "tile": 4
+        },
+        {
+          "en": "lend money",
+          "fa": "پول قرض دادن",
+          "tile": 12
+        },
+        {
+          "en": "deceive someone",
+          "fa": "کسی را فریب دادن",
+          "tile": 13
+        },
+        {
+          "en": "help me",
+          "fa": "کمکم کردن",
+          "tile": 14
+        },
+        {
+          "en": "pay a visit",
+          "fa": "سری زدن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "موفقیت و فرصت",
+      "subtitle": "از پایان‌دادن کار تا پولدارشدن.",
+      "cards": [
+        {
+          "en": "finish a project",
+          "fa": "پروژه را تمام کردن",
+          "tile": 16
+        },
+        {
+          "en": "finish reviewing",
+          "fa": "مرور را تمام کردن",
+          "tile": 3
+        },
+        {
+          "en": "strike it rich",
+          "fa": "ثروتمندشدن",
+          "tile": 17
+        },
+        {
+          "en": "strike while the iron is hot",
+          "fa": "فرصت را غنیمت شمردن",
+          "tile": 18
+        },
+        {
+          "en": "kick myself",
+          "fa": "خودم را سرزنش کردن",
+          "tile": 19
+        },
+        {
+          "en": "stockroom",
+          "fa": "انبار",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرس‌وجو دربارهٔ کالا",
+      "subtitle": "از موجودی و زمان رسیدن دوباره بپرس.",
+      "cards": [
+        {
+          "en": "We’re out of this model.",
+          "fa": "این مدل را نداریم.",
+          "tile": 0
+        },
+        {
+          "en": "Have you run out of my size?",
+          "fa": "سایز من تمام شده؟",
+          "tile": 1
+        },
+        {
+          "en": "We expect more in soon.",
+          "fa": "به‌زودی بیشتر می‌رسد.",
+          "tile": 21
+        },
+        {
+          "en": "count on you to bring it?",
+          "fa": "روی آوردنش حساب کنم؟",
+          "tile": 4
+        },
+        {
+          "en": "Let me check the stockroom.",
+          "fa": "بگذار انبار را بررسی کنم.",
+          "tile": 20
+        },
+        {
+          "en": "looking for a digital watch",
+          "fa": "دنبال ساعت دیجیتال",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "انتظار و تمام‌کردن",
+      "subtitle": "کار را تمام کن و از کسی انتظار انجامش را داشته باش.",
+      "cards": [
+        {
+          "en": "I expect you to help.",
+          "fa": "انتظار دارم کمک کنی.",
+          "tile": 2
+        },
+        {
+          "en": "I didn’t expect that.",
+          "fa": "انتظارش را نداشتم.",
+          "tile": 13
+        },
+        {
+          "en": "finish CD review",
+          "fa": "پایان مرور سی‌دی‌ها",
+          "tile": 3
+        },
+        {
+          "en": "pay a visit soon",
+          "fa": "به‌زودی سری‌زدن",
+          "tile": 15
+        },
+        {
+          "en": "I could kick myself.",
+          "fa": "از خودم ناراحتم.",
+          "tile": 19
+        },
+        {
+          "en": "Strike while the iron is hot.",
+          "fa": "فرصت را غنیمت بشمار.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "out of یا run out of؟",
+      "subtitle": "یکی وضعیت موجودی را می‌گوید؛ دیگری تمام‌شدن آن را.",
+      "comparisons": [
+        {
+          "title": "وضعیت کالا",
+          "left": {
+            "en": "We’re out of this model.",
+            "fa": "این مدل را نداریم.",
+            "tile": 7
+          },
+          "right": {
+            "en": "The shop is out of meat.",
+            "fa": "فروشگاه گوشت ندارد.",
+            "tile": 9
+          },
+          "rule": "be out of = موجودنبودن در حال حاضر."
+        },
+        {
+          "title": "تمام‌شدن",
+          "left": {
+            "en": "We’ve run out of sugar.",
+            "fa": "شکرمان تمام شده است.",
+            "tile": 10
+          },
+          "right": {
+            "en": "They’ve run out of CDs.",
+            "fa": "سی‌دی‌هایشان تمام شده است.",
+            "tile": 11
+          },
+          "rule": "have run out of = موجودی تمام شده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "expect یا count on؟",
+      "subtitle": "انتظارداشتن را از اعتمادکردن به انجام کار جدا کن.",
+      "comparisons": [
+        {
+          "title": "انتظار",
+          "left": {
+            "en": "I expect you to help.",
+            "fa": "انتظار دارم کمک کنی.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I didn’t expect you to deceive me.",
+            "fa": "انتظار نداشتم فریبم بدهی.",
+            "tile": 13
+          },
+          "rule": "expect + person + to + verb."
+        },
+        {
+          "title": "اعتماد",
+          "left": {
+            "en": "I count on you to bring more.",
+            "fa": "روی آوردن بیشتر حساب می‌کنم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "You can count on me.",
+            "fa": "می‌توانی روی من حساب کنی.",
+            "tile": 4
+          },
+          "rule": "count on + person + to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مدل ساعت موجود نیست",
+      "subtitle": "فروشنده موجودی را بررسی می‌کند و مشتری برای شارژ دوباره حساب می‌کند.",
+      "cards": [
+        {
+          "en": "looking for a digital watch",
+          "fa": "دنبال ساعت دیجیتال",
+          "tile": 6
+        },
+        {
+          "en": "I’m afraid we’re out of this model.",
+          "fa": "متأسفم، این مدل را نداریم.",
+          "tile": 0
+        },
+        {
+          "en": "We expect some in very soon.",
+          "fa": "انتظار داریم به‌زودی برسد.",
+          "tile": 21
+        },
+        {
+          "en": "Can I count on you to let me know?",
+          "fa": "می‌توانم روی خبر دادنتان حساب کنم؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خرید سر راه",
+      "subtitle": "چند قلم کالا تمام شده و از کسی می‌خواهند خرید کند.",
+      "cards": [
+        {
+          "en": "We’ve run out of sugar. Could you buy some on the way?",
+          "fa": "شکرمان تمام شده؛ می‌توانی سر راه کمی بخری؟",
+          "tile": 10
+        },
+        {
+          "en": "They’re out of meat, so I’ll get something else.",
+          "fa": "گوشت ندارند، پس چیز دیگری می‌خرم.",
+          "tile": 9
+        },
+        {
+          "en": "Have you finished reviewing the CDs?",
+          "fa": "مرور سی‌دی‌ها را تمام کرده‌ای؟",
+          "tile": 3
+        },
+        {
+          "en": "Yes. I finished the project too.",
+          "fa": "بله. پروژه را هم تمام کردم.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · موجودی و انتظار",
+      "formulas": [
+        [
+          {
+            "text": "We have run out ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[of this size]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I expect you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to help me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Can I count ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[on you]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "out of",
+        "run out of",
+        "expect",
+        "count on",
+        "finish reviewing",
+        "strike it rich"
+      ],
+      "exercises": [
+        {
+          "prompt": "We’ve run out ___ sugar.",
+          "answer": "of",
+          "fa": "شکرمان تمام شده است."
+        },
+        {
+          "prompt": "I expect you ___ help.",
+          "answer": "to",
+          "fa": "انتظار دارم کمک کنی."
+        },
+        {
+          "prompt": "Have you finished ___ the CDs?",
+          "answer": "reviewing",
+          "fa": "مرور سی‌دی‌ها را تمام کرده‌ای؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "این مدل را نداریم.",
+          "answer": "We are out of this model."
+        },
+        {
+          "fa": "انتظار نداشتم فریبم بدهی.",
+          "answer": "I didn’t expect you to deceive me."
+        },
+        {
+          "fa": "می‌توانم روی آوردن بیشتر حساب کنم؟",
+          "answer": "Can I count on you to bring more?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مرور سی‌دی‌ها را تمام کرده‌ای؟",
+          "answer": "Have you finished reviewing the CDs?"
+        },
+        {
+          "fa": "برادرم با سرمایه‌گذاری پولدار شد.",
+          "answer": "My brother struck it rich by investing."
+        },
+        {
+          "fa": "تا تنور داغ است، نان را بچسبان.",
+          "answer": "Strike while the iron is hot."
+        }
+      ]
+    }
+  ]
+}
