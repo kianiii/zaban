@@ -1,0 +1,772 @@
+{
+  "lessonId": 123,
+  "title": "نیاز، جست‌وجو و موجودی · need / needn’t",
+  "atlas": {
+    "path": "/infographics/123-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "need + اسم یا مصدر",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I need ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[an ashtray]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "زیرسیگاری لازم دارم.",
+      "use": "need + اسم برای نیاز به چیز؛ need to + فعل برای نیاز به انجام کار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I need some help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمی کمک لازم دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I need an ashtray.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زیرسیگاری لازم دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I need to buy sugar.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید شکر بخرم."
+        }
+      ],
+      "swap": "need + noun / need to + base verb.",
+      "mistake": {
+        "wrong": "I need buy sugar.",
+        "right": "I need to buy sugar.",
+        "note": "برای فعل، need to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نداشتن ضرورت: don’t need to",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "You don’t need to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take this tablet]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "لازم نیست این قرص را بخوری.",
+      "use": "don’t need to یعنی کاری لازم نیست؛ دربارهٔ اسم از don’t need + noun استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You don’t need to take this tablet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست این قرص را بخوری."
+        },
+        {
+          "parts": [
+            {
+              "text": "You don’t need to come back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست برگردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You don’t need my money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به پول من نیاز نداری."
+        }
+      ],
+      "swap": "don’t need to + base verb.",
+      "mistake": {
+        "wrong": "You don’t need taking this.",
+        "right": "You don’t need to take this.",
+        "note": "پس از need to فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "needn’t را بدون to بیاور",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[needn’t pay]",
+          "tone": "variable"
+        },
+        {
+          "text": " for the service.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "لازم نیست هزینهٔ سرویس را بپردازی.",
+      "use": "needn’t + فعل ساده؛ needn’t to نادرست است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You needn’t pay. It’s free.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست پول بدهی؛ رایگان است."
+        },
+        {
+          "parts": [
+            {
+              "text": "You needn’t come back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست برگردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You needn’t wake up early.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لازم نیست زود بیدار شوی."
+        }
+      ],
+      "swap": "needn’t + base verb.",
+      "mistake": {
+        "wrong": "You needn’t to pay.",
+        "right": "You needn’t pay.",
+        "note": "بعد از needn’t، to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای پیدا کردن چیزی look for بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I’m looking for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a sofa bed]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دنبال تخت‌خواب‌شو می‌گردم.",
+      "use": "look for یعنی دنبال چیزی گشتن؛ look forward to معنی دیگری دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m looking for a sugar-free gum.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دنبال آدامس بدون شکر می‌گردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m looking for a quiet spot.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دنبال جای دنج می‌گردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m looking for the smoking area.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دنبال محل سیگارکشیدن می‌گردم."
+        }
+      ],
+      "swap": "look for + person / thing.",
+      "mistake": {
+        "wrong": "I’m looking a sofa bed.",
+        "right": "I’m looking for a sofa bed.",
+        "note": "for را فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از run out of برای تمام‌شدن بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "We have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[run out of sugar]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "شکرمان تمام شده است.",
+      "use": "run out of + چیزی که تمام شده؛ برای فروشگاه بگو they’re out of…",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We’ve run out of sugar.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شکرمان تمام شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "They’ve run out of this size.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این سایز را تمام کرده‌اند."
+        },
+        {
+          "parts": [
+            {
+              "text": "The butcher has run out of meat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصابی گوشتش را تمام کرده است."
+        }
+      ],
+      "swap": "have/has run out of + noun.",
+      "mistake": {
+        "wrong": "We ran out the sugar.",
+        "right": "We’ve run out of sugar.",
+        "note": "of بخشی از این عبارت است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای خرید کمک مشخصی بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Is there anything particular I can help you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کمک مشخصی از دستم برمی‌آید؟",
+      "use": "anything particular برای پرسیدن نیاز مشخص؛ فروشنده می‌تواند offer کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there anything particular I can help you with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کمک مشخصی از دستم برمی‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m just looking, thanks.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فقط دارم نگاه می‌کنم، ممنون."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I help you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم کمکتان کنم؟"
+        }
+      ],
+      "swap": "Can I help? / Anything particular…?",
+      "mistake": {
+        "wrong": "What particular can help you?",
+        "right": "Is there anything particular I can help you with?",
+        "note": "with در پایان جمله می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نیاز و کمک",
+      "subtitle": "چیزی لازم‌داشتن یا پیشنهاد راهنمایی.",
+      "cards": [
+        {
+          "en": "need help",
+          "fa": "کمک لازم داشتن",
+          "tile": 0
+        },
+        {
+          "en": "need an ashtray",
+          "fa": "زیرسیگاری لازم داشتن",
+          "tile": 6
+        },
+        {
+          "en": "need to take a tablet",
+          "fa": "لازم‌بودنِ قرص‌خوردن",
+          "tile": 7
+        },
+        {
+          "en": "Can I help you?",
+          "fa": "می‌توانم کمکتان کنم؟",
+          "tile": 5
+        },
+        {
+          "en": "just looking",
+          "fa": "فقط دارم نگاه می‌کنم",
+          "tile": 8
+        },
+        {
+          "en": "attendant",
+          "fa": "فروشنده / متصدی راهنما",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خرید و کالا",
+      "subtitle": "از نوع تخت تا اندازه و موجودی.",
+      "cards": [
+        {
+          "en": "sofa bed",
+          "fa": "تخت‌خواب‌شو",
+          "tile": 10
+        },
+        {
+          "en": "sugar-free gum",
+          "fa": "آدامس بدون شکر",
+          "tile": 11
+        },
+        {
+          "en": "cholesterol-free oil",
+          "fa": "روغن بدون کلسترول",
+          "tile": 12
+        },
+        {
+          "en": "smoking area",
+          "fa": "محل سیگارکشیدن",
+          "tile": 13
+        },
+        {
+          "en": "size",
+          "fa": "سایز / اندازه",
+          "tile": 14
+        },
+        {
+          "en": "model",
+          "fa": "مدل",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان و موجودی",
+      "subtitle": "جای دنج و چیزهایی که فروشگاه تمام کرده.",
+      "cards": [
+        {
+          "en": "out-of-the-way spot",
+          "fa": "جای دنج و خلوت",
+          "tile": 16
+        },
+        {
+          "en": "stamping ground",
+          "fa": "پاتوق همیشگی",
+          "tile": 17
+        },
+        {
+          "en": "stockroom",
+          "fa": "انبار",
+          "tile": 18
+        },
+        {
+          "en": "run out of meat",
+          "fa": "گوشت تمام کردن",
+          "tile": 19
+        },
+        {
+          "en": "be out of stock",
+          "fa": "ناموجود بودن",
+          "tile": 20
+        },
+        {
+          "en": "a charge",
+          "fa": "هزینه / مبلغ",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسیدن و پاسخ در فروشگاه",
+      "subtitle": "درخواست کمک را مؤدبانه مطرح کن.",
+      "cards": [
+        {
+          "en": "Can I help you?",
+          "fa": "می‌توانم کمکتان کنم؟",
+          "tile": 5
+        },
+        {
+          "en": "I’m just looking, thanks.",
+          "fa": "فقط نگاه می‌کنم، ممنون.",
+          "tile": 8
+        },
+        {
+          "en": "Anything particular?",
+          "fa": "چیز مشخصی لازم دارید؟",
+          "tile": 22
+        },
+        {
+          "en": "looking for a sofa bed",
+          "fa": "دنبال تخت‌خواب‌شو",
+          "tile": 10
+        },
+        {
+          "en": "Could you bring it for me?",
+          "fa": "ممکن است برایم بیاورید؟",
+          "tile": 23
+        },
+        {
+          "en": "Is there a charge?",
+          "fa": "هزینه‌ای دارد؟",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کالاهای ناموجود",
+      "subtitle": "دربارهٔ سایز، مدل و خرید جایگزین بپرس.",
+      "cards": [
+        {
+          "en": "We’ve run out of your size.",
+          "fa": "سایز شما تمام شده.",
+          "tile": 14
+        },
+        {
+          "en": "Let me check the stockroom.",
+          "fa": "بگذار انبار را بررسی کنم.",
+          "tile": 18
+        },
+        {
+          "en": "We’ve run out of this model.",
+          "fa": "این مدل تمام شده.",
+          "tile": 15
+        },
+        {
+          "en": "They’re out of digital watches.",
+          "fa": "ساعت دیجیتال ندارند.",
+          "tile": 24
+        },
+        {
+          "en": "We expect some in soon.",
+          "fa": "به‌زودی موجود می‌شود.",
+          "tile": 25
+        },
+        {
+          "en": "buy sugar on the way",
+          "fa": "سر راه شکر بخر",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "needn’t یا don’t need to؟",
+      "subtitle": "هر دو از نبودِ ضرورت می‌گویند، اما ساختارشان فرق دارد.",
+      "comparisons": [
+        {
+          "title": "needn’t",
+          "left": {
+            "en": "You needn’t take the tablet.",
+            "fa": "لازم نیست قرص را بخوری.",
+            "tile": 2
+          },
+          "right": {
+            "en": "You needn’t pay; it’s free.",
+            "fa": "لازم نیست پول بدهی؛ رایگان است.",
+            "tile": 2
+          },
+          "rule": "needn’t + فعل ساده؛ بدون to."
+        },
+        {
+          "title": "don’t need to",
+          "left": {
+            "en": "You don’t need to come back.",
+            "fa": "لازم نیست برگردی.",
+            "tile": 1
+          },
+          "right": {
+            "en": "You don’t need to wake up early.",
+            "fa": "لازم نیست زود بیدار شوی.",
+            "tile": 1
+          },
+          "rule": "don’t need to + فعل ساده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "نیاز به چیز یا جست‌وجو؟",
+      "subtitle": "need و look for کارهای متفاوتی را بیان می‌کنند.",
+      "comparisons": [
+        {
+          "title": "چیزی لازم‌داشتن",
+          "left": {
+            "en": "I need an ashtray.",
+            "fa": "زیرسیگاری لازم دارم.",
+            "tile": 6
+          },
+          "right": {
+            "en": "Do you need help?",
+            "fa": "کمک لازم داری؟",
+            "tile": 0
+          },
+          "rule": "need + چیز یا شخص."
+        },
+        {
+          "title": "دنبال چیزی گشتن",
+          "left": {
+            "en": "I’m looking for a sofa bed.",
+            "fa": "دنبال تخت‌خواب‌شو می‌گردم.",
+            "tile": 10
+          },
+          "right": {
+            "en": "I’m looking for a quiet spot.",
+            "fa": "دنبال جای دنج می‌گردم.",
+            "tile": 16
+          },
+          "rule": "look for + چیزی که دنبالش می‌گردی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مشتری فقط نگاه می‌کند",
+      "subtitle": "فروشنده کمک پیشنهاد می‌دهد و نیاز مشخص را می‌پرسد.",
+      "cards": [
+        {
+          "en": "Can I help you?",
+          "fa": "می‌توانم کمکتان کنم؟",
+          "tile": 5
+        },
+        {
+          "en": "I’m just looking, thanks.",
+          "fa": "فقط دارم نگاه می‌کنم، ممنون.",
+          "tile": 8
+        },
+        {
+          "en": "Is there anything particular I can help you with?",
+          "fa": "کمک مشخصی از دستم برمی‌آید؟",
+          "tile": 22
+        },
+        {
+          "en": "Actually, I’m looking for a sofa bed.",
+          "fa": "راستش دنبال تخت‌خواب‌شو می‌گردم.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اندازه تمام شده",
+      "subtitle": "فروشنده انبار را بررسی می‌کند و مشتری به‌دنبال جایگزین می‌گردد.",
+      "cards": [
+        {
+          "en": "Have you run out of this model?",
+          "fa": "این مدل را تمام کرده‌اید؟",
+          "tile": 15
+        },
+        {
+          "en": "Let me check the stockroom.",
+          "fa": "بگذار انبار را بررسی کنم.",
+          "tile": 18
+        },
+        {
+          "en": "We’ve run out of your size, but more are coming soon.",
+          "fa": "سایز شما تمام شده، اما به‌زودی دوباره می‌رسد.",
+          "tile": 25
+        },
+        {
+          "en": "No problem. I’ll look for another one.",
+          "fa": "اشکالی ندارد. دنبال مدل دیگری می‌گردم.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · نیاز و موجودی",
+      "formulas": [
+        [
+          {
+            "text": "You ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[needn’t take]",
+            "tone": "variable"
+          },
+          {
+            "text": " the tablet.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m looking ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[for a sofa bed]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "We have run out ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[of sugar]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "needn’t",
+        "need to",
+        "look for",
+        "attendant",
+        "stockroom",
+        "run out of"
+      ],
+      "exercises": [
+        {
+          "prompt": "You needn’t ___ any money.",
+          "answer": "pay",
+          "fa": "لازم نیست هیچ پولی بدهی."
+        },
+        {
+          "prompt": "I’m looking ___ a quiet place.",
+          "answer": "for",
+          "fa": "دنبال جای دنج می‌گردم."
+        },
+        {
+          "prompt": "We have run out ___ sugar.",
+          "answer": "of",
+          "fa": "شکرمان تمام شده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "لازم نیست این قرص را بخوری.",
+          "answer": "You don’t need to take this tablet."
+        },
+        {
+          "fa": "دنبال یک تخت‌خواب‌شو می‌گردم.",
+          "answer": "I’m looking for a sofa bed."
+        },
+        {
+          "fa": "شکرمان تمام شده است.",
+          "answer": "We’ve run out of sugar."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "لازم نیست برگردی.",
+          "answer": "You needn’t come back."
+        },
+        {
+          "fa": "کمک مشخصی از دستم برمی‌آید؟",
+          "answer": "Is there anything particular I can help you with?"
+        },
+        {
+          "fa": "می‌توانم کمکتان کنم؟",
+          "answer": "Can I help you?"
+        }
+      ]
+    }
+  ]
+}
