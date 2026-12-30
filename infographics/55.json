@@ -1,0 +1,666 @@
+{
+  "lessonId": 55,
+  "title": "گذشتهٔ ساده · نامه و رزرو",
+  "atlas": {
+    "path": "/infographics/55-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "تمام کردن کار را در گذشته بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [finish] [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را تمام کردی؟",
+      "use": "Did برای سؤال گذشته؛ پس از آن فعل پایه finish.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you finish those letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن نامه‌ها را تمام کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When did you finish the project?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پروژه را کی تمام کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why did you finish so late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا این‌قدر دیر تمام کردی؟"
+        }
+      ],
+      "swap": "did + finish؛ نه finished.",
+      "mistake": {
+        "wrong": "Did you finished the letters?",
+        "right": "Did you finish the letters?",
+        "note": "پس از did، فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کارهای گذشته را با فعل باقاعده بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [typed / signed / copied] [the letters].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را تایپ / امضا / کپی کرد.",
+      "use": "افعال باقاعده در گذشته معمولاً ed می‌گیرند؛ منفی: didn’t + شکل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I typed the letters.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نامه‌ها را تایپ کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Who signed the letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی نامه‌ها را امضا کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t copy these letters.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این نامه‌ها را کپی نکردم."
+        }
+      ],
+      "swap": "typed؛ signed؛ copied.",
+      "mistake": {
+        "wrong": "I didn’t copied them.",
+        "right": "I didn’t copy them.",
+        "note": "پس از didn’t فعل پایه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فاعل کار را با who پیدا کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb-ed]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کسی ... را انجام داد؟",
+      "use": "وقتی who فاعل است، did نمی‌آید؛ فعل گذشته مستقیماً پس از who می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who typed the letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی نامه‌ها را تایپ کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who signed the letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی نامه‌ها را امضا کرد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who called you last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی دیشب به تو زنگ زد؟"
+        }
+      ],
+      "swap": "Who + فعل گذشته برای پرسش از فاعل.",
+      "mistake": {
+        "wrong": "Who did sign the letters?",
+        "right": "Who signed the letters?",
+        "note": "در پرسش از فاعل، did معمولاً نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کار را از طرف کسی انجام بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[sign / invite]",
+          "tone": "variable"
+        },
+        {
+          "text": " [someone] on behalf of [someone].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از طرف کسی.",
+      "use": "on behalf of + شخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I signed the letters on behalf of the chairman.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از طرف رئیس نامه‌ها را امضا کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you sign them on behalf of my father?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است از طرف پدرم امضایشان کنی؟"
+        }
+      ],
+      "swap": "sign on behalf of someone."
+    },
+    {
+      "kind": "pattern",
+      "title": "رزرو را با reserve یا book بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[reserve / book]",
+          "tone": "variable"
+        },
+        {
+          "text": " [someone] [a room / table].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "برای کسی اتاق / میز رزرو کردن.",
+      "use": "reserve و book هر دو برای رزرو؛ در الگوی دو مفعولی شخص پیش از چیز می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I reserved a room for you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای تو اتاق رزرو کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I booked you a room.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای تو اتاق رزرو کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you reserve a table for two?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "میز دونفره رزرو کردی؟"
+        }
+      ],
+      "swap": "book someone a room؛ reserve a table.",
+      "mistake": {
+        "wrong": "I booked a room you.",
+        "right": "I booked you a room.",
+        "note": "مفعول شخصی می‌تواند پیش از چیز بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان انجام کار را بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "When / How long ago did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کی / چند وقت پیش ...؟",
+      "use": "when برای زمان؛ how long ago برای فاصله تا اکنون؛ did + فعل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When did your father arrive?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت کی رسید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long ago did you post the letters?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند وقت پیش نامه‌ها را پست کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What time did he arrive?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او چه ساعتی رسید؟"
+        }
+      ],
+      "swap": "How long ago + did + فعل پایه.",
+      "mistake": {
+        "wrong": "When did he arrived?",
+        "right": "When did he arrive?",
+        "note": "بعد از did از arrive استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نامه و کار اداری",
+      "subtitle": "فعل‌های نامه و سند را به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "finish a project",
+          "fa": "پروژه را تمام کردن",
+          "tile": 6
+        },
+        {
+          "en": "type letters",
+          "fa": "نامه تایپ کردن",
+          "tile": 7
+        },
+        {
+          "en": "sign a letter",
+          "fa": "نامه امضا کردن",
+          "tile": 8
+        },
+        {
+          "en": "copy a document",
+          "fa": "سند کپی کردن",
+          "tile": 9
+        },
+        {
+          "en": "post a letter",
+          "fa": "نامه پست کردن",
+          "tile": 10
+        },
+        {
+          "en": "permission",
+          "fa": "اجازه",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رزرو و تماس",
+      "subtitle": "عبارت‌های مربوط به میز، اتاق و تلفن.",
+      "cards": [
+        {
+          "en": "reserve a table",
+          "fa": "میز رزرو کردن",
+          "tile": 12
+        },
+        {
+          "en": "book a room",
+          "fa": "اتاق رزرو کردن",
+          "tile": 13
+        },
+        {
+          "en": "a table for two",
+          "fa": "میز دونفره",
+          "tile": 14
+        },
+        {
+          "en": "call someone",
+          "fa": "به کسی زنگ زدن",
+          "tile": 15
+        },
+        {
+          "en": "crank call",
+          "fa": "تماس مزاحم",
+          "tile": 16
+        },
+        {
+          "en": "on behalf of",
+          "fa": "از طرف",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نامه‌ها را آماده کن",
+      "subtitle": "چند کار را به ترتیب بیان کن.",
+      "cards": [
+        {
+          "en": "typed the letters",
+          "fa": "نامه‌ها را تایپ کرد",
+          "tile": 7
+        },
+        {
+          "en": "signed the letters",
+          "fa": "نامه‌ها را امضا کرد",
+          "tile": 8
+        },
+        {
+          "en": "copied the letters",
+          "fa": "نامه‌ها را کپی کرد",
+          "tile": 9
+        },
+        {
+          "en": "posted the letters",
+          "fa": "نامه‌ها را پست کرد",
+          "tile": 10
+        },
+        {
+          "en": "finished the project",
+          "fa": "پروژه را تمام کرد",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · حال",
+      "subtitle": "did با فاعل دستوری متفاوت می‌آید.",
+      "comparisons": [
+        {
+          "title": "فاعل نامشخص",
+          "left": {
+            "en": "Who signed the letters?",
+            "fa": "چه کسی نامه‌ها را امضا کرد؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "Who called you?",
+            "fa": "چه کسی به تو زنگ زد؟",
+            "tile": 15
+          },
+          "rule": "who فاعل؛ فعل گذشته مستقیم."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · گذشته",
+      "subtitle": "did با فاعل دستوری متفاوت می‌آید.",
+      "comparisons": [
+        {
+          "title": "فاعل مشخص",
+          "left": {
+            "en": "Did you sign the letters?",
+            "fa": "نامه‌ها را امضا کردی؟",
+            "tile": 8
+          },
+          "right": {
+            "en": "When did you post them?",
+            "fa": "کی آن‌ها را پست کردی؟",
+            "tile": 10
+          },
+          "rule": "در سؤال دربارهٔ مفعول/زمان، did + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · پاسخ منفی",
+      "subtitle": "did با فاعل دستوری متفاوت می‌آید.",
+      "comparisons": [
+        {
+          "title": "رزرو",
+          "left": {
+            "en": "I reserved a room for you.",
+            "fa": "برای تو اتاق رزرو کردم.",
+            "tile": 13
+          },
+          "right": {
+            "en": "I booked you a room.",
+            "fa": "برای تو اتاق رزرو کردم.",
+            "tile": 13
+          },
+          "rule": "reserve و book هر دو یعنی رزرو کردن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نامه‌های فوری",
+      "subtitle": "چند کار اداری و مسئولیت را در روایت گذشته بیاور.",
+      "cards": [
+        {
+          "en": "Did you finish those letters?",
+          "fa": "نامه‌ها را تمام کردی؟",
+          "tile": 0
+        },
+        {
+          "en": "I typed and signed them.",
+          "fa": "آن‌ها را تایپ و امضا کردم.",
+          "tile": 7
+        },
+        {
+          "en": "Why did you sign them without permission?",
+          "fa": "چرا بدون اجازه امضایشان کردی؟",
+          "tile": 8
+        },
+        {
+          "en": "I copied them and posted them.",
+          "fa": "آن‌ها را کپی و پست کردم.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "رزرو میز و اتاق",
+      "subtitle": "ظرفیت رزرو را مشخص کن و زمان را بپرس.",
+      "cards": [
+        {
+          "en": "Did you reserve a table at Mario’s?",
+          "fa": "در رستوران ماریو میز رزرو کردی؟",
+          "tile": 12
+        },
+        {
+          "en": "I reserved a table for two at eight.",
+          "fa": "میز دونفره برای ساعت هشت رزرو کردم.",
+          "tile": 14
+        },
+        {
+          "en": "Why did you reserve a table for eight?",
+          "fa": "چرا میز هشت‌نفره رزرو کردی؟",
+          "tile": 14
+        },
+        {
+          "en": "I booked your mother a table.",
+          "fa": "برای مادرت میز رزرو کردم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · کارهای گذشته",
+      "formulas": [
+        [
+          {
+            "text": "Did ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb-ed]",
+            "tone": "variable"
+          },
+          {
+            "text": " [object]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " didn’t [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " on behalf of [someone].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "finish",
+        "typed",
+        "signed",
+        "copied",
+        "posted",
+        "reserved"
+      ],
+      "exercises": [
+        {
+          "prompt": "Did you ___ the letters?",
+          "answer": "finish",
+          "fa": "نامه‌ها را تمام کردی؟"
+        },
+        {
+          "prompt": "Who ___ the letter?",
+          "answer": "signed",
+          "fa": "چه کسی نامه را امضا کرد؟"
+        },
+        {
+          "prompt": "I didn’t ___ them.",
+          "answer": "copy",
+          "fa": "آن‌ها را کپی نکردم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه کسی نامه‌ها را تایپ کرد؟",
+          "answer": "Who typed the letters?"
+        },
+        {
+          "fa": "چند وقت پیش نامه‌ها را پست کردی؟",
+          "answer": "How long ago did you post the letters?"
+        },
+        {
+          "fa": "از طرف رئیس امضایشان کردم.",
+          "answer": "I signed them on behalf of the chairman."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برای تو اتاق رزرو کردم.",
+          "answer": "I booked you a room."
+        },
+        {
+          "fa": "چرا بدون اجازه‌ام نامه‌ها را امضا کردی؟",
+          "answer": "Why did you sign the letters without my permission?"
+        },
+        {
+          "fa": "آن‌ها را کپی و پست کردم.",
+          "answer": "I copied them and posted them."
+        }
+      ]
+    }
+  ]
+}
