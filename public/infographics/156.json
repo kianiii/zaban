@@ -1,0 +1,756 @@
+{
+  "lessonId": 156,
+  "title": "گذشتهٔ فرضی · past perfect / third conditional",
+  "atlas": {
+    "path": "/infographics/156-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ پیش از گذشته: past perfect",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I forgot to fill up before we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[left]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادم رفت پیش از رفتن بنزین بزنم.",
+      "use": "past perfect = had + past participle برای کاری که پیش از زمان گذشته رخ داده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I had filled up before we left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیش از رفتن بنزین زده بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He had eaten before dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیش از شام غذا خورده بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "She had locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در را قفل کرده بود."
+        }
+      ],
+      "swap": "had + past participle (earlier past).",
+      "mistake": {
+        "wrong": "He had ate dinner.",
+        "right": "He had eaten dinner.",
+        "note": "پس از had از قسمت سوم فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط سوم: If + had + قسمت سوم",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "If I had filled up, we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wouldn’t have run out]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر بنزین زده بودم، بنزینمان تمام نمی‌شد.",
+      "use": "شرط سوم دربارهٔ گذشتهٔ خلاف واقع: if + past perfect؛ نتیجه would have + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I had filled up, we wouldn’t have run out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بنزین زده بودم، تمام نمی‌کردیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you had set the alarm, you wouldn’t have overslept.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر زنگ گذاشته بودی، خواب نمی‌ماندی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she had called, I would have answered.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر زنگ زده بود، جواب می‌دادم."
+        }
+      ],
+      "swap": "If + had + past participle, would have + past participle.",
+      "mistake": {
+        "wrong": "If I would have filled up…",
+        "right": "If I had filled up…",
+        "note": "در بند if از had + قسمت سوم استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نتیجهٔ گذشته: would have",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "If you had saved, you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would have bought the house]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر پس‌انداز کرده بودی، خانه را می‌خریدی.",
+      "use": "would have + قسمت سوم برای نتیجه‌ای که در گذشته ممکن بود رخ دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You would have bought the house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خانه را می‌خریدی."
+        },
+        {
+          "parts": [
+            {
+              "text": "He would have gotten rich.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او پولدار می‌شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We wouldn’t have been late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیر نمی‌رسیدیم."
+        }
+      ],
+      "swap": "would / wouldn’t have + past participle.",
+      "mistake": {
+        "wrong": "We would have buy it.",
+        "right": "We would have bought it.",
+        "note": "پس از have از قسمت سوم فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پشیمانی: I could kick myself",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I could ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[kick myself]",
+          "tone": "variable"
+        },
+        {
+          "text": " for forgetting.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از فراموش‌کردنم به خودم لعنت می‌فرستم.",
+      "use": "I could kick myself اصطلاحی برای سرزنش‌کردن خود بابت اشتباه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I could kick myself for forgetting the fuel.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از فراموش‌کردن بنزین به خودم لعنت می‌فرستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What a mistake I made!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه اشتباهی کردم!"
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s all my fault.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همه‌اش تقصیر من است."
+        }
+      ],
+      "swap": "I could kick myself for + noun / -ing.",
+      "mistake": {
+        "wrong": "I could kick me.",
+        "right": "I could kick myself.",
+        "note": "myself ضمیر انعکاسی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیش از آن زمان چه شده بود؟",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Why didn’t he eat? He ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had already eaten]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا غذا نخورد؟ قبلاً غذا خورده بود.",
+      "use": "past perfect نشان می‌دهد یک اتفاق پیش از اتفاق گذشتهٔ دیگری رخ داده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He didn’t eat because he had already eaten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "غذا نخورد چون قبلاً خورده بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I called, but she had gone out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زنگ زدم، اما او بیرون رفته بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "They were late because they had missed the bus.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیر کردند چون اتوبوس را از دست داده بودند."
+        }
+      ],
+      "swap": "past event + because + had + past participle.",
+      "mistake": {
+        "wrong": "He didn’t eat because he ate already.",
+        "right": "He didn’t eat because he had already eaten.",
+        "note": "برای رویداد زودتر از یک زمان گذشته از had استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش دربارهٔ گذشتهٔ فرضی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "What would you have done if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had told you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر به تو گفته بودم، چه‌کار می‌کردی؟",
+      "use": "برای پرسش شرط سوم: would have + قسمت سوم؛ if + had + قسمت سوم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you have done if I had told you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر گفته بودم، چه می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you have come if I had invited you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر دعوت کرده بودم، می‌آمدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where would you have gone?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا می‌رفتی؟"
+        }
+      ],
+      "swap": "What would + subject + have + past participle…?",
+      "mistake": {
+        "wrong": "What would you did if I told you?",
+        "right": "What would you have done if I had told you?",
+        "note": "هر دو بند به ساختار گذشته نیاز دارند."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشتباه و مسئولیت",
+      "subtitle": "عبارت‌های خطا",
+      "cards": [
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 6
+        },
+        {
+          "en": "it’s all my fault",
+          "fa": "همه‌اش تقصیر من است",
+          "tile": 7
+        },
+        {
+          "en": "forget to fill up",
+          "fa": "بنزین نزدن را از یاد بردن",
+          "tile": 8
+        },
+        {
+          "en": "run out of petrol",
+          "fa": "بنزین تمام‌کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "توصیف آدم‌ها",
+      "subtitle": "صفت‌های رایج برای رفتار و منش.",
+      "cards": [
+        {
+          "en": "curious",
+          "fa": "کنجکاو",
+          "tile": 11
+        },
+        {
+          "en": "stingy",
+          "fa": "خسیس",
+          "tile": 12
+        },
+        {
+          "en": "kind",
+          "fa": "مهربان",
+          "tile": 13
+        },
+        {
+          "en": "forgetful",
+          "fa": "فراموش‌کار",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پول و تصمیم",
+      "subtitle": "ترکیب‌های شرطی دربارهٔ انتخاب گذشته.",
+      "cards": [
+        {
+          "en": "save your money",
+          "fa": "پولت را پس‌انداز کردن",
+          "tile": 17
+        },
+        {
+          "en": "hire a lawyer",
+          "fa": "وکیل گرفتن",
+          "tile": 18
+        },
+        {
+          "en": "approve a bill",
+          "fa": "لایحه را تصویب کردن",
+          "tile": 19
+        },
+        {
+          "en": "buy a house",
+          "fa": "خانه خریدن",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از اشتباه تا نتیجه",
+      "subtitle": "اتفاق‌ها را به ترتیب گذشته تعریف کن.",
+      "cards": [
+        {
+          "en": "I forgot to fill up.",
+          "fa": "فراموش کردم بنزین بزنم.",
+          "tile": 8
+        },
+        {
+          "en": "We had already left.",
+          "fa": "ما قبلاً رفته بودیم.",
+          "tile": 0
+        },
+        {
+          "en": "We ran out of petrol.",
+          "fa": "بنزینمان تمام شد.",
+          "tile": 9
+        },
+        {
+          "en": "It was all my fault.",
+          "fa": "همه‌اش تقصیر من بود.",
+          "tile": 7
+        },
+        {
+          "en": "I could kick myself.",
+          "fa": "به خودم لعنت می‌فرستم.",
+          "tile": 3
+        },
+        {
+          "en": "If I had filled up…",
+          "fa": "اگر بنزین زده بودم…",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نتیجهٔ خلاف واقع",
+      "subtitle": "شرط سوم را در سه نمونه تمرین کن.",
+      "cards": [
+        {
+          "en": "If I had saved…",
+          "fa": "اگر پس‌انداز کرده بودم…",
+          "tile": 17
+        },
+        {
+          "en": "…I would have bought it.",
+          "fa": "…آن را می‌خریدم.",
+          "tile": 20
+        },
+        {
+          "en": "If we had left earlier…",
+          "fa": "اگر زودتر رفته بودیم…",
+          "tile": 23
+        },
+        {
+          "en": "…we wouldn’t have been late.",
+          "fa": "…دیر نمی‌رسیدیم.",
+          "tile": 24
+        },
+        {
+          "en": "If she had called…",
+          "fa": "اگر زنگ زده بود…",
+          "tile": 25
+        },
+        {
+          "en": "…I would have answered.",
+          "fa": "…جواب می‌دادم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط دوم یا سوم؟",
+      "subtitle": "دوم برای فرض حال/آینده؛ سوم برای گذشته‌ای که دیگر تغییر نمی‌کند.",
+      "comparisons": [
+        {
+          "title": "فرض حال / آینده",
+          "left": {
+            "en": "If I had money, I’d buy a house.",
+            "fa": "اگر پول داشتم خانه می‌خریدم.",
+            "tile": 27
+          },
+          "right": {
+            "en": "If she called, I’d answer.",
+            "fa": "اگر زنگ می‌زد جواب می‌دادم.",
+            "tile": 27
+          },
+          "rule": "if + past; would + verb."
+        },
+        {
+          "title": "فرض گذشته",
+          "left": {
+            "en": "If I had saved, I’d have bought a house.",
+            "fa": "اگر پس‌انداز کرده بودم خانه می‌خریدم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "If she had called, I’d have answered.",
+            "fa": "اگر زنگ زده بود جواب می‌دادم.",
+            "tile": 1
+          },
+          "rule": "if + had + pp; would have + pp."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "past simple یا past perfect؟",
+      "subtitle": "past perfect رویدادی را مشخص می‌کند که پیش از رویداد گذشتهٔ دیگری اتفاق افتاده.",
+      "comparisons": [
+        {
+          "title": "رویداد اصلی گذشته",
+          "left": {
+            "en": "I called him.",
+            "fa": "به او زنگ زدم.",
+            "tile": 28
+          },
+          "right": {
+            "en": "She didn’t eat.",
+            "fa": "او غذا نخورد.",
+            "tile": 29
+          },
+          "rule": "past simple = رخداد گذشته."
+        },
+        {
+          "title": "رویداد زودتر",
+          "left": {
+            "en": "He had gone out.",
+            "fa": "او بیرون رفته بود.",
+            "tile": 0
+          },
+          "right": {
+            "en": "She had already eaten.",
+            "fa": "او قبلاً غذا خورده بود.",
+            "tile": 0
+          },
+          "rule": "had + past participle = پیش از آن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بنزین تمام شد",
+      "subtitle": "راننده می‌فهمد پیش از حرکت بنزین نزده بود.",
+      "cards": [
+        {
+          "en": "We’ve run out of petrol.",
+          "fa": "بنزینمان تمام شده.",
+          "tile": 9
+        },
+        {
+          "en": "I forgot to fill up before we left.",
+          "fa": "پیش از رفتن فراموش کردم بنزین بزنم.",
+          "tile": 8
+        },
+        {
+          "en": "It’s all my fault.",
+          "fa": "همه‌اش تقصیر من است.",
+          "tile": 7
+        },
+        {
+          "en": "If I had filled up, we wouldn’t have run out.",
+          "fa": "اگر بنزین زده بودم، بنزینمان تمام نمی‌شد.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اگر پس‌انداز کرده بودم",
+      "subtitle": "دوستش به فرصت ازدست‌رفتهٔ خرید خانه فکر می‌کند.",
+      "cards": [
+        {
+          "en": "If I had saved more, I would have bought the house.",
+          "fa": "اگر بیشتر پس‌انداز کرده بودم، خانه را می‌خریدم.",
+          "tile": 1
+        },
+        {
+          "en": "What a mistake I made.",
+          "fa": "چه اشتباهی کردم.",
+          "tile": 6
+        },
+        {
+          "en": "You could have hired a lawyer.",
+          "fa": "می‌توانستی وکیل بگیری.",
+          "tile": 18
+        },
+        {
+          "en": "I know. I could kick myself.",
+          "fa": "می‌دانم. از خودم عصبانی‌ام.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشتهٔ فرضی",
+      "formulas": [
+        [
+          {
+            "text": "If I had filled up, we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wouldn’t have run out]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would have bought the house]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I could ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[kick myself]",
+            "tone": "variable"
+          },
+          {
+            "text": " for forgetting.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What would you have done if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[had told you]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "had + past participle",
+        "would have",
+        "kick myself",
+        "run out",
+        "fault",
+        "oversleep"
+      ],
+      "exercises": [
+        {
+          "prompt": "If I had known, I ___ have called.",
+          "answer": "would",
+          "fa": "اگر می‌دانستم، زنگ می‌زدم."
+        },
+        {
+          "prompt": "We wouldn’t have ___ out.",
+          "answer": "run",
+          "fa": "بنزینمان تمام نمی‌شد."
+        },
+        {
+          "prompt": "He had ___ dinner already.",
+          "answer": "eaten",
+          "fa": "او قبلاً شام خورده بود."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر بنزین زده بودم، تمام نمی‌کردیم.",
+          "answer": "If I had filled up, we wouldn’t have run out."
+        },
+        {
+          "fa": "اگر پس‌انداز کرده بودی، خانه را می‌خریدی.",
+          "answer": "If you had saved, you would have bought the house."
+        },
+        {
+          "fa": "از فراموش‌کردنم به خودم لعنت می‌فرستم.",
+          "answer": "I could kick myself for forgetting."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چرا غذا نخورد؟ قبلاً شام خورده بود.",
+          "answer": "Why didn’t he eat? He had already eaten dinner."
+        },
+        {
+          "fa": "اگر به تو گفته بودم، چه‌کار می‌کردی؟",
+          "answer": "What would you have done if I had told you?"
+        },
+        {
+          "fa": "همه‌اش تقصیر من بود.",
+          "answer": "It was all my fault."
+        }
+      ]
+    }
+  ]
+}
