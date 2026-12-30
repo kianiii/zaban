@@ -127,3 +127,4 @@
 | ۱۲۱ | اصرار، تعارف و مزاحم‌نشدن · I insist | [پیش‌نمایش](previews/overview-121.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-121.png) |
 | ۱۲۲ | پیشنهاد کمک و توانایی · cope with it | [پیش‌نمایش](previews/overview-122.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-122.png) |
 | ۱۲۳ | نیاز، جست‌وجو و موجودی · need / needn’t | [پیش‌نمایش](previews/overview-123.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-123.png) |
+| ۱۲۴ | موجودی، انتظار و اعتماد · out of / expect | [پیش‌نمایش](previews/overview-124.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-124.png) |
