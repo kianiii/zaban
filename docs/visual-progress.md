@@ -49,3 +49,4 @@
 | ۴۳ | حال ساده و آینده · عادت و برنامه | [پیش‌نمایش](previews/overview-43.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-43.png) |
 | ۴۴ | حال ساده · کار و بسامد | [پیش‌نمایش](previews/overview-44.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-44.png) |
 | ۴۵ | مرور · عادت و بسامد | [پیش‌نمایش](previews/overview-45.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-45.png) |
+| ۴۶ | رفت‌وآمد · هزینه و مدت | [پیش‌نمایش](previews/overview-46.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-46.png) |
