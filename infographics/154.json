@@ -1,0 +1,786 @@
+{
+  "lessonId": 154,
+  "title": "شرط دوم · If I were you / would",
+  "atlas": {
+    "path": "/infographics/154-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "فرض خیالی: If + گذشته، would",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "If I had the money, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would rent this house]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر پول داشتم، این خانه را اجاره می‌کردم.",
+      "use": "شرط دوم: if + گذشتهٔ ساده؛ نتیجه با would + فعل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I had the money, I would rent this house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر پول داشتم، این خانه را اجاره می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If he called, I would invite you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر زنگ می‌زد، دعوتت می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I knew, I would tell you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر می‌دانستم، به تو می‌گفتم."
+        }
+      ],
+      "swap": "If + past simple, would + base verb.",
+      "mistake": {
+        "wrong": "If I would have the money…",
+        "right": "If I had the money…",
+        "note": "در بند if از would استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "توصیه: If I were you…",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "If I were you, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wouldn’t invest here]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر جای تو بودم، اینجا سرمایه‌گذاری نمی‌کردم.",
+      "use": "If I were you برای توصیهٔ فرضی؛ were برای همهٔ فاعل‌ها در این عبارت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I were you, I wouldn’t invest here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر جای تو بودم، اینجا سرمایه‌گذاری نمی‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I were you, I’d ask first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر جای تو بودم، اول می‌پرسیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I were in your shoes, I’d wait.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر جای تو بودم، صبر می‌کردم."
+        }
+      ],
+      "swap": "If I were you / in your shoes, I would…",
+      "mistake": {
+        "wrong": "If I was you, I will wait.",
+        "right": "If I were you, I would wait.",
+        "note": "برای توصیهٔ فرضی از were + would استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نتیجهٔ فرضی با would not",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "If you took my advice, you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wouldn’t lose your job]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر به حرفم گوش می‌کردی، شغلت را از دست نمی‌دادی.",
+      "use": "wouldn’t + فعل پایه برای نتیجهٔ منفی فرضی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you took my advice, you wouldn’t lose your job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر به حرفم گوش می‌کردی، شغلت را از دست نمی‌دادی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we had a compass, we wouldn’t get lost.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر قطب‌نما داشتیم، گم نمی‌شدیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she studied, she wouldn’t fail.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر درس می‌خواند، مردود نمی‌شد."
+        }
+      ],
+      "swap": "wouldn’t + base verb.",
+      "mistake": {
+        "wrong": "You wouldn’t lost your job.",
+        "right": "You wouldn’t lose your job.",
+        "note": "پس از would از فعل پایه استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال خیالی: What would you do if…?",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "What would you do if you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were short of money]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر پول کم می‌آوردی، چه‌کار می‌کردی؟",
+      "use": "در پرسش شرط دوم، would پیش از فاعل می‌آید؛ if + گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you do if you were short of money?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر پول کم می‌آوردی چه‌کار می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who would you invite if you held a party?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر مهمانی می‌گرفتی چه کسی را دعوت می‌کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you marry me if I got pregnant?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر حامله می‌شدم با من ازدواج می‌کردی؟"
+        }
+      ],
+      "swap": "What / Would + subject + verb… if + past?",
+      "mistake": {
+        "wrong": "What you would do if you were broke?",
+        "right": "What would you do if you were broke?",
+        "note": "در سؤال، would پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فرض یا شرط واقعی؟",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "If I had a car, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would drive you]",
+          "tone": "variable"
+        },
+        {
+          "text": "; if I get one, I’ll call.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر ماشین داشتم، می‌رساندمت؛ اگر گیرم بیاید، زنگ می‌زنم.",
+      "use": "شرط دوم فرضی است؛ شرط اول دربارهٔ امکان واقعی آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I had a car, I’d drive you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر ماشین داشتم، می‌رساندمت."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I get a car, I’ll call you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر ماشین گیرم بیاید، زنگ می‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I were free, I’d come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر آزاد بودم، می‌آمدم."
+        }
+      ],
+      "swap": "If + past / would (imaginary); if + present / will (real).",
+      "mistake": {
+        "wrong": "If I have a car, I would drive you.",
+        "right": "If I had a car, I would drive you.",
+        "note": "ساختار زمان را با نوع شرط هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با would برای نتیجهٔ فرضی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "If you married me, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would make you happy]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر با من ازدواج می‌کردی، خوشبختت می‌کردم.",
+      "use": "If + past, would + verb برای نتیجهٔ فرضی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you married me, I’d help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر با من ازدواج می‌کردی، کمک می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she bought a car, she’d drive.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر ماشین می‌خرید، رانندگی می‌کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we changed the date, they’d come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر تاریخ را عوض می‌کردیم، می‌آمدند."
+        }
+      ],
+      "swap": "If + past, would + verb.",
+      "mistake": {
+        "wrong": "If you marry me, I would help.",
+        "right": "If you married me, I would help.",
+        "note": "برای فرض، بند if گذشته است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شرط دوم: موقعیت‌ها",
+      "subtitle": "عبارت‌های فرضی برای تصمیم و انتخاب.",
+      "cards": [
+        {
+          "en": "if I had the money",
+          "fa": "اگر پول داشتم",
+          "tile": 6
+        },
+        {
+          "en": "if I were you",
+          "fa": "اگر جای تو بودم",
+          "tile": 1
+        },
+        {
+          "en": "short of money",
+          "fa": "کم‌پول",
+          "tile": 7
+        },
+        {
+          "en": "invest here",
+          "fa": "اینجا سرمایه‌گذاری کردن",
+          "tile": 8
+        },
+        {
+          "en": "take my advice",
+          "fa": "به حرفم گوش‌کردن",
+          "tile": 9
+        },
+        {
+          "en": "lose your job",
+          "fa": "شغلت را از دست دادن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و انتخاب",
+      "subtitle": "واژه‌های کاربردی در موقعیت‌های فرضی.",
+      "cards": [
+        {
+          "en": "tender",
+          "fa": "مناقصه",
+          "tile": 11
+        },
+        {
+          "en": "auction",
+          "fa": "مزایده",
+          "tile": 12
+        },
+        {
+          "en": "compass",
+          "fa": "قطب‌نما",
+          "tile": 13
+        },
+        {
+          "en": "betray",
+          "fa": "لو دادن / خیانت کردن",
+          "tile": 14
+        },
+        {
+          "en": "cooperate",
+          "fa": "همکاری کردن",
+          "tile": 15
+        },
+        {
+          "en": "all that glitters",
+          "fa": "هر چیز درخشانی",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نتیجهٔ فرضی",
+      "subtitle": "نتایج رایج در شرط دوم.",
+      "cards": [
+        {
+          "en": "would invite you",
+          "fa": "دعوتت می‌کردم",
+          "tile": 17
+        },
+        {
+          "en": "wouldn’t get lost",
+          "fa": "گم نمی‌شدیم",
+          "tile": 18
+        },
+        {
+          "en": "would be surprised",
+          "fa": "تعجب می‌کردم",
+          "tile": 19
+        },
+        {
+          "en": "wouldn’t be fired",
+          "fa": "اخراج نمی‌شدی",
+          "tile": 20
+        },
+        {
+          "en": "would pass the exam",
+          "fa": "امتحان را قبول می‌شدی",
+          "tile": 21
+        },
+        {
+          "en": "would spend less",
+          "fa": "کمتر خرج می‌کرد",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اگر جای تو بودم",
+      "subtitle": "توصیه را با یک موقعیت فرضی بیان کن.",
+      "cards": [
+        {
+          "en": "If I were you…",
+          "fa": "اگر جای تو بودم…",
+          "tile": 1
+        },
+        {
+          "en": "invest here?",
+          "fa": "اینجا سرمایه‌گذاری؟",
+          "tile": 8
+        },
+        {
+          "en": "I’d take the advice.",
+          "fa": "به حرفش گوش می‌کردم.",
+          "tile": 9
+        },
+        {
+          "en": "I’d check the contract.",
+          "fa": "قرارداد را بررسی می‌کردم.",
+          "tile": 23
+        },
+        {
+          "en": "I’d wait a little.",
+          "fa": "کمی صبر می‌کردم.",
+          "tile": 24
+        },
+        {
+          "en": "That’s what I’d do.",
+          "fa": "من این کار را می‌کردم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسش فرضی",
+      "subtitle": "از مخاطب دربارهٔ تصمیم احتمالی‌اش بپرس.",
+      "cards": [
+        {
+          "en": "What would you do?",
+          "fa": "چه‌کار می‌کردی؟",
+          "tile": 3
+        },
+        {
+          "en": "If you had more money…",
+          "fa": "اگر پول بیشتری داشتی…",
+          "tile": 6
+        },
+        {
+          "en": "invite whom?",
+          "fa": "چه کسی را دعوت؟",
+          "tile": 26
+        },
+        {
+          "en": "Would you change jobs?",
+          "fa": "شغلت را عوض می‌کردی؟",
+          "tile": 27
+        },
+        {
+          "en": "Would you take the risk?",
+          "fa": "ریسک می‌کردی؟",
+          "tile": 28
+        },
+        {
+          "en": "What would happen?",
+          "fa": "چه اتفاقی می‌افتاد؟",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط اول یا دوم؟",
+      "subtitle": "اولی دربارهٔ امکان آینده است؛ دومی موقعیتی فرضی یا بعید را می‌گوید.",
+      "comparisons": [
+        {
+          "title": "واقعی و ممکن",
+          "left": {
+            "en": "If I get a ticket, I’ll call.",
+            "fa": "اگر بلیت گیر بیاورم، زنگ می‌زنم.",
+            "tile": 30
+          },
+          "right": {
+            "en": "If you study, you’ll pass.",
+            "fa": "اگر درس بخوانی، قبول می‌شوی.",
+            "tile": 30
+          },
+          "rule": "if + present; will + verb."
+        },
+        {
+          "title": "فرضی یا بعید",
+          "left": {
+            "en": "If I had a ticket, I’d go.",
+            "fa": "اگر بلیت داشتم، می‌رفتم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "If I were you, I’d wait.",
+            "fa": "اگر جای تو بودم، صبر می‌کردم.",
+            "tile": 1
+          },
+          "rule": "if + past; would + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "was یا were در If I were you؟",
+      "subtitle": "در انگلیسی معیار، برای توصیهٔ فرضی از were استفاده کن.",
+      "comparisons": [
+        {
+          "title": "توصیهٔ ثابت",
+          "left": {
+            "en": "If I were you, I’d wait.",
+            "fa": "اگر جای تو بودم، صبر می‌کردم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "If I were in your shoes…",
+            "fa": "اگر جای تو بودم…",
+            "tile": 1
+          },
+          "rule": "were برای عبارت فرضی If I were you."
+        },
+        {
+          "title": "گذشتهٔ واقعی",
+          "left": {
+            "en": "I was tired yesterday.",
+            "fa": "دیروز خسته بودم.",
+            "tile": 31
+          },
+          "right": {
+            "en": "She was at home.",
+            "fa": "او خانه بود.",
+            "tile": 32
+          },
+          "rule": "was در گزارش گذشتهٔ واقعی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیشنهاد سرمایه‌گذاری",
+      "subtitle": "دوستش برای تصمیم مالی فرضی مشورت می‌گیرد.",
+      "cards": [
+        {
+          "en": "If you were me, would you invest here?",
+          "fa": "اگر جای من بودی، اینجا سرمایه‌گذاری می‌کردی؟",
+          "tile": 1
+        },
+        {
+          "en": "If I were you, I wouldn’t rush.",
+          "fa": "اگر جای تو بودم، عجله نمی‌کردم.",
+          "tile": 1
+        },
+        {
+          "en": "What would you do instead?",
+          "fa": "به‌جایش چه‌کار می‌کردی؟",
+          "tile": 3
+        },
+        {
+          "en": "I’d check the terms and ask for advice.",
+          "fa": "شرایط را بررسی می‌کردم و مشورت می‌گرفتم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اگر پول بیشتری داشتم",
+      "subtitle": "دوستان دربارهٔ خانه و برنامهٔ مالی خیال‌پردازی می‌کنند.",
+      "cards": [
+        {
+          "en": "If you had enough money, what would you do?",
+          "fa": "اگر پول کافی داشتی، چه‌کار می‌کردی؟",
+          "tile": 6
+        },
+        {
+          "en": "I’d rent this house.",
+          "fa": "این خانه را اجاره می‌کردم.",
+          "tile": 33
+        },
+        {
+          "en": "Would you invest the rest?",
+          "fa": "بقیه را سرمایه‌گذاری می‌کردی؟",
+          "tile": 8
+        },
+        {
+          "en": "Maybe. If I had more, I’d help people.",
+          "fa": "شاید. اگر بیشتر داشتم، به مردم کمک می‌کردم.",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · شرط دوم",
+      "formulas": [
+        [
+          {
+            "text": "If I had the money, I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would rent this house]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If I were you, I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wouldn’t invest here]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What would you do if you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were short of money]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If you studied, you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would pass the exam]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "if + past",
+        "would",
+        "If I were you",
+        "short of money",
+        "take advice",
+        "invest"
+      ],
+      "exercises": [
+        {
+          "prompt": "If I ___ you, I’d wait.",
+          "answer": "were",
+          "fa": "اگر جای تو بودم، صبر می‌کردم."
+        },
+        {
+          "prompt": "If she had time, she ___ come.",
+          "answer": "would",
+          "fa": "اگر وقت داشت، می‌آمد."
+        },
+        {
+          "prompt": "What ___ you do if you were me?",
+          "answer": "would",
+          "fa": "اگر جای من بودی، چه‌کار می‌کردی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر پول داشتم، این خانه را اجاره می‌کردم.",
+          "answer": "If I had the money, I would rent this house."
+        },
+        {
+          "fa": "اگر جای تو بودم، اینجا سرمایه‌گذاری نمی‌کردم.",
+          "answer": "If I were you, I wouldn’t invest here."
+        },
+        {
+          "fa": "اگر به حرفم گوش می‌کردی، اخراج نمی‌شدی.",
+          "answer": "If you took my advice, you wouldn’t be fired."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر پول کم می‌آوردی چه‌کار می‌کردی؟",
+          "answer": "What would you do if you were short of money?"
+        },
+        {
+          "fa": "اگر ماشین بهتری می‌خریدی کمتر خرج تعمیر می‌کردی.",
+          "answer": "If you bought a better car, you would spend less on repairs."
+        },
+        {
+          "fa": "اگر جای تو بودم، اول بررسی می‌کردم.",
+          "answer": "If I were you, I would check first."
+        }
+      ]
+    }
+  ]
+}
