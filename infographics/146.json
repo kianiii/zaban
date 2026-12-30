@@ -1,0 +1,786 @@
+{
+  "lessonId": 146,
+  "title": "راهکار و محدودیت · the best thing to do / let alone",
+  "atlas": {
+    "path": "/infographics/146-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کاری از دستم برنمی‌آید",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Unfortunately, there is nothing I can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do about it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "متأسفانه کاری از دستم برنمی‌آید.",
+      "use": "There is nothing I can do about it برای ناتوانی از حل مشکل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Unfortunately, there is nothing I can do about it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "متأسفانه کاری از دستم برنمی‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "There’s nothing we can change now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "الان کاری نیست که بتوانیم عوض کنیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t help with that.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در آن مورد نمی‌توانم کمکی کنم."
+        }
+      ],
+      "swap": "There is nothing + subject + can do.",
+      "mistake": {
+        "wrong": "There is nothing I can to do.",
+        "right": "There is nothing I can do.",
+        "note": "پس از can فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بهترین کار: the best thing to do",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "The best thing to do is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make an appointment]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهترین کار وقت‌گرفتن است.",
+      "use": "the best / only thing to do برای توصیه یا گزینهٔ یگانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The best thing to do is make an appointment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین کار وقت‌گرفتن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The only thing to do is call the doctor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنها کاری که می‌شود کرد تماس با پزشک است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The best way is to ask permission.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین راه درخواست اجازه است."
+        }
+      ],
+      "swap": "The best / only thing to do is + verb.",
+      "mistake": {
+        "wrong": "The best thing do is call.",
+        "right": "The best thing to do is call.",
+        "note": "to do پس از thing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کمک را با at your service پیشنهاد کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m at your service. What can I do ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در خدمتم؛ چه‌کاری می‌توانم برایتان انجام دهم؟",
+      "use": "at your service پاسخ مؤدبانه برای اعلام آمادگی کمک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m at your service.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در خدمتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What can I do for you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه‌کاری می‌توانم برایتان انجام دهم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "No trouble at all.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصلاً زحمتی نیست."
+        }
+      ],
+      "swap": "I’m at your service; what can I do for you?",
+      "mistake": {
+        "wrong": "I am in your service.",
+        "right": "I am at your service.",
+        "note": "در این عبارت حرف اضافهٔ at است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کسی را به دردسر نینداز",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I don’t want to put you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in trouble]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌خواهم تو را به دردسر بیندازم.",
+      "use": "put someone in trouble یعنی کسی را دچار مشکل کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t want to put you in trouble.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم به دردسرت بیندازم."
+        },
+        {
+          "parts": [
+            {
+              "text": "No trouble at all.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصلاً زحمتی نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’re not putting me out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زحمتی برایم درست نمی‌کنی."
+        }
+      ],
+      "swap": "put + person + in trouble.",
+      "mistake": {
+        "wrong": "I don’t want put you in trouble.",
+        "right": "I don’t want to put you in trouble.",
+        "note": "پس از want از to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای کار کوچک، in a jiffy",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I can get your permission ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in a jiffy]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم در یک چشم‌به‌هم‌زدن اجازه‌ات را بگیرم.",
+      "use": "in a jiffy یعنی خیلی زود؛ اصطلاحی غیررسمی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll be back in a jiffy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی زود برمی‌گردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She got the answer in a jiffy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خیلی زود جواب را گرفت."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you help me in a jiffy?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی فوری کمکم کنی؟"
+        }
+      ],
+      "swap": "in a jiffy = very soon.",
+      "mistake": {
+        "wrong": "I’ll be back on a jiffy.",
+        "right": "I’ll be back in a jiffy.",
+        "note": "حرف اضافهٔ درست in است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مقایسهٔ کاری: let alone",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I can’t do that, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let alone talk to her]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌توانم آن کار را بکنم، چه برسد به اینکه با او حرف بزنم.",
+      "use": "let alone برای چیزی دشوارتر یا بعیدتر پس از نفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t call him, let alone visit.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم زنگ بزنم، چه برسد به دیدار."
+        },
+        {
+          "parts": [
+            {
+              "text": "He can’t walk, let alone run.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌تواند راه برود، چه برسد به دویدن."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t afford lunch, let alone dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پول ناهار ندارم، چه برسد به شام."
+        }
+      ],
+      "swap": "negative clause, let alone + harder action.",
+      "mistake": {
+        "wrong": "I can’t do it, let alone to call.",
+        "right": "I can’t do it, let alone call.",
+        "note": "پس از let alone فعل پایه بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کمک و اختیار",
+      "subtitle": "عبارت‌های بیمارستان، کار و مجوز.",
+      "cards": [
+        {
+          "en": "doctor’s permission",
+          "fa": "اجازهٔ پزشک",
+          "tile": 6
+        },
+        {
+          "en": "get permission",
+          "fa": "اجازه گرفتن",
+          "tile": 7
+        },
+        {
+          "en": "release a patient",
+          "fa": "بیمار را مرخص کردن",
+          "tile": 8
+        },
+        {
+          "en": "make an appointment",
+          "fa": "وقت گرفتن",
+          "tile": 9
+        },
+        {
+          "en": "operate on someone",
+          "fa": "کسی را عمل کردن",
+          "tile": 10
+        },
+        {
+          "en": "authorize",
+          "fa": "اجازه / اختیار دادن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مشکل و راه‌حل",
+      "subtitle": "چند واژه دربارهٔ مشکل و کمک.",
+      "cards": [
+        {
+          "en": "put someone in trouble",
+          "fa": "کسی را به دردسر انداختن",
+          "tile": 3
+        },
+        {
+          "en": "no trouble at all",
+          "fa": "اصلاً زحمتی نیست",
+          "tile": 12
+        },
+        {
+          "en": "stockroom",
+          "fa": "انبار",
+          "tile": 13
+        },
+        {
+          "en": "make a mess",
+          "fa": "به‌هم‌ریختگی ایجاد کردن",
+          "tile": 14
+        },
+        {
+          "en": "get someone out",
+          "fa": "کسی را بیرون آوردن",
+          "tile": 15
+        },
+        {
+          "en": "in a jiffy",
+          "fa": "در یک چشم‌به‌هم‌زدن",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درمان و دندان‌پزشکی",
+      "subtitle": "عبارت‌های کوتاه برای مراجعهٔ پزشکی.",
+      "cards": [
+        {
+          "en": "toothache",
+          "fa": "دندان‌درد",
+          "tile": 16
+        },
+        {
+          "en": "decayed tooth",
+          "fa": "دندان پوسیده",
+          "tile": 17
+        },
+        {
+          "en": "pull out a tooth",
+          "fa": "دندان را کشیدن",
+          "tile": 18
+        },
+        {
+          "en": "count to ten",
+          "fa": "تا ده شمردن",
+          "tile": 19
+        },
+        {
+          "en": "it hurts",
+          "fa": "درد می‌کند",
+          "tile": 20
+        },
+        {
+          "en": "admit to hospital",
+          "fa": "در بیمارستان بستری کردن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پاسخ به درخواست کمک",
+      "subtitle": "از اعلام آمادگی تا بیان محدودیت.",
+      "cards": [
+        {
+          "en": "I’m at your service.",
+          "fa": "در خدمتم.",
+          "tile": 2
+        },
+        {
+          "en": "help with?",
+          "fa": "کمک کنم؟",
+          "tile": 2
+        },
+        {
+          "en": "Could you carry these boxes?",
+          "fa": "این جعبه‌ها را می‌بری؟",
+          "tile": 22
+        },
+        {
+          "en": "No trouble at all.",
+          "fa": "اصلاً زحمتی نیست.",
+          "tile": 12
+        },
+        {
+          "en": "I need the doctor’s permission.",
+          "fa": "اجازهٔ پزشک را لازم دارم.",
+          "tile": 6
+        },
+        {
+          "en": "There’s nothing I can do.",
+          "fa": "کاری از دستم برنمی‌آید.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قدم بعدی چیست؟",
+      "subtitle": "برای مشکل، راه‌حل‌های محدود را نام ببر.",
+      "cards": [
+        {
+          "en": "The best thing to do",
+          "fa": "بهترین کار",
+          "tile": 1
+        },
+        {
+          "en": "make an appointment",
+          "fa": "وقت گرفتن",
+          "tile": 9
+        },
+        {
+          "en": "ask the doctor",
+          "fa": "از پزشک پرسیدن",
+          "tile": 23
+        },
+        {
+          "en": "get permission",
+          "fa": "اجازه گرفتن",
+          "tile": 7
+        },
+        {
+          "en": "operate on him",
+          "fa": "او را عمل کردن",
+          "tile": 10
+        },
+        {
+          "en": "There is no other option.",
+          "fa": "گزینهٔ دیگری نیست.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "the best thing to do یا the only thing to do؟",
+      "subtitle": "best بهترین گزینه را می‌گوید؛ only می‌گوید گزینهٔ دیگری نیست.",
+      "comparisons": [
+        {
+          "title": "بهترین گزینه",
+          "left": {
+            "en": "The best thing to do is call.",
+            "fa": "بهترین کار تماس است.",
+            "tile": 1
+          },
+          "right": {
+            "en": "The best way is to ask.",
+            "fa": "بهترین راه پرسیدن است.",
+            "tile": 1
+          },
+          "rule": "best = برگزیده در میان گزینه‌ها."
+        },
+        {
+          "title": "تنها گزینه",
+          "left": {
+            "en": "The only thing to do is wait.",
+            "fa": "تنها کار صبرکردن است.",
+            "tile": 25
+          },
+          "right": {
+            "en": "The only option is to call.",
+            "fa": "تنها گزینه تماس است.",
+            "tile": 25
+          },
+          "rule": "only = گزینهٔ یگانه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "let alone چه زمانی می‌آید؟",
+      "subtitle": "پس از جملهٔ منفی، کاری دشوارتر یا حتی بعیدتر را می‌آورد.",
+      "comparisons": [
+        {
+          "title": "توانایی",
+          "left": {
+            "en": "I can’t walk, let alone run.",
+            "fa": "راه‌رفتن نمی‌توانم، چه برسد به دویدن.",
+            "tile": 5
+          },
+          "right": {
+            "en": "He can’t call, let alone visit.",
+            "fa": "نمی‌تواند زنگ بزند، چه برسد به دیدار.",
+            "tile": 5
+          },
+          "rule": "فعل پایه پس از let alone."
+        },
+        {
+          "title": "هزینه",
+          "left": {
+            "en": "I can’t afford lunch, let alone dinner.",
+            "fa": "پول ناهار ندارم، چه برسد به شام.",
+            "tile": 5
+          },
+          "right": {
+            "en": "We can’t buy one, let alone two.",
+            "fa": "یکی نمی‌توانیم بخریم، چه برسد به دو تا.",
+            "tile": 5
+          },
+          "rule": "let alone پس از محدودیت/نفی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست تعمیر قفل",
+      "subtitle": "مستأجر اجازهٔ تعمیر را می‌خواهد و راه‌حل را می‌شنود.",
+      "cards": [
+        {
+          "en": "Could you change the lock?",
+          "fa": "می‌توانی قفل را عوض کنی؟",
+          "tile": 26
+        },
+        {
+          "en": "I can’t do it without the landlord’s permission.",
+          "fa": "بدون اجازهٔ صاحب‌خانه نمی‌توانم.",
+          "tile": 6
+        },
+        {
+          "en": "How can I get permission?",
+          "fa": "چطور اجازه بگیرم؟",
+          "tile": 7
+        },
+        {
+          "en": "The best thing to do is write a note.",
+          "fa": "بهترین کار نوشتن یادداشت است.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "از دندان‌درد تا وقت‌گرفتن",
+      "subtitle": "یک نفر درد دارد و دوستش پیشنهاد قدم بعدی را می‌دهد.",
+      "cards": [
+        {
+          "en": "My tooth hurts.",
+          "fa": "دندانم درد می‌کند.",
+          "tile": 20
+        },
+        {
+          "en": "The best thing to do is make an appointment.",
+          "fa": "بهترین کار وقت‌گرفتن است.",
+          "tile": 1
+        },
+        {
+          "en": "Can you come with me?",
+          "fa": "می‌توانی با من بیایی؟",
+          "tile": 27
+        },
+        {
+          "en": "Of course. No trouble at all.",
+          "fa": "حتماً. اصلاً زحمتی نیست.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · راهکار و کمک",
+      "formulas": [
+        [
+          {
+            "text": "There is nothing I can ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do about it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "The best thing to do is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[make an appointment]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m at your service; what can I do ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[for you]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I can’t do that, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let alone help more]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "permission",
+        "authorize",
+        "in a jiffy",
+        "put in trouble",
+        "let alone",
+        "no use"
+      ],
+      "exercises": [
+        {
+          "prompt": "The best thing to do is ___ a dentist.",
+          "answer": "call",
+          "fa": "بهترین کار تماس با دندان‌پزشک است."
+        },
+        {
+          "prompt": "I’ll be back ___ a jiffy.",
+          "answer": "in",
+          "fa": "خیلی زود برمی‌گردم."
+        },
+        {
+          "prompt": "I can’t walk, let alone ___.",
+          "answer": "run",
+          "fa": "نمی‌توانم راه بروم، چه برسد به دویدن."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "متأسفانه کاری از دستم برنمی‌آید.",
+          "answer": "Unfortunately, there is nothing I can do about it."
+        },
+        {
+          "fa": "بهترین کار وقت‌گرفتن است.",
+          "answer": "The best thing to do is make an appointment."
+        },
+        {
+          "fa": "در خدمتم؛ چه‌کاری می‌توانم برایتان انجام دهم؟",
+          "answer": "I’m at your service. What can I do for you?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نمی‌توانم آن کار را بکنم، چه برسد به حرف‌زدن.",
+          "answer": "I can’t do that, let alone talk."
+        },
+        {
+          "fa": "خیلی زود برمی‌گردم.",
+          "answer": "I’ll be back in a jiffy."
+        },
+        {
+          "fa": "نمی‌خواهم تو را به دردسر بیندازم.",
+          "answer": "I don’t want to put you in trouble."
+        }
+      ]
+    }
+  ]
+}
