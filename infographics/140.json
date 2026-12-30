@@ -1,0 +1,786 @@
+{
+  "lessonId": 140,
+  "title": "محرمانگی و قرارداد · should mention / if I remember correctly",
+  "atlas": {
+    "path": "/infographics/140-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "منع قاطع: mustn’t under any circumstances",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "You mustn’t under any circumstances ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[share this matter]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تحت هیچ شرایطی نباید این موضوع را در میان بگذاری.",
+      "use": "mustn’t + فعل پایه؛ under any circumstances یعنی تحت هیچ شرایطی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You mustn’t share this matter with anyone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید این موضوع را با کسی در میان بگذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "You mustn’t alter the terms.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید مفاد را تغییر بدهی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You mustn’t interfere in our business.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نباید در کار ما دخالت کنی."
+        }
+      ],
+      "swap": "mustn’t + verb + under any circumstances.",
+      "mistake": {
+        "wrong": "You mustn’t to share it.",
+        "right": "You mustn’t share it.",
+        "note": "پس از mustn’t فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیش از شروع",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Before you start the meeting, would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[consult your partners]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پیش از شروع جلسه با شرکایت مشورت کن.",
+      "use": "Before + جملهٔ حال ساده؛ would you like to برای پیشنهاد محترمانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Read the terms first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اول مفاد را بخوان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to take a look?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری نگاهی بیندازی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Check with your partners.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با شرکایت هماهنگ کن."
+        }
+      ],
+      "swap": "Before + subject + present; would you like to + verb?",
+      "mistake": {
+        "wrong": "Before you will start…",
+        "right": "Before you start…",
+        "note": "پس از before حال ساده بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد مورد نامطلوب را رد کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sharing with foreign companies]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نظرت دربارهٔ شراکت با شرکت‌های خارجی چیست؟",
+      "use": "How about + اسم یا فعل ing برای مطرح‌کردن پیشنهاد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How about partnering with foreign companies?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شراکت با شرکت‌های خارجی چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How about starting the meeting now?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه را حالا شروع کنیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How about taking a look at the terms?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگاهی به مفاد بیندازیم؟"
+        }
+      ],
+      "swap": "How about + noun / verb-ing?",
+      "mistake": {
+        "wrong": "How about to partner with them?",
+        "right": "How about partnering with them?",
+        "note": "بعد از How about از فعل -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یادآوری مهم: I should mention…",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Before we begin, I should ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[mention one thing]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پیش از شروع، باید یک نکته را یادآوری کنم.",
+      "use": "should mention برای واردکردن نکتهٔ مهم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I should mention that the terms are firm.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید بگویم مفاد ثابت‌اند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Before I forget, I should mention one thing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبل از اینکه یادم برود، باید نکته‌ای را بگویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should mention the prescription says so.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید بگویم نسخه همین را نوشته."
+        }
+      ],
+      "swap": "I should mention + noun / clause.",
+      "mistake": {
+        "wrong": "I should to mention one thing.",
+        "right": "I should mention one thing.",
+        "note": "پس از should فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اگر درست یادم باشد",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "If I remember correctly, you said we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[weren’t allowed to do that]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر درست یادم باشد، گفتی این مجاز نیست.",
+      "use": "If I remember correctly برای بازگویی محتاطانهٔ حرفی که قبلاً شنیدی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Read the terms first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اول مفاد را بخوان."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to take a look?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری نگاهی بیندازی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Check with your partners.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با شرکایت هماهنگ کن."
+        }
+      ],
+      "swap": "If I remember correctly, + clause.",
+      "mistake": {
+        "wrong": "If I remember correct…",
+        "right": "If I remember correctly…",
+        "note": "correctly قید است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به نتیجه رسیدن: as it turned out",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "As it turned out, I decided I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wasn’t allowed to hold the auction]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همان‌طور که معلوم شد، تصمیم گرفتم اجازهٔ برگزاری مزایده را ندارم.",
+      "use": "as it turned out برای معرفی نتیجه‌ای که بعداً روشن شد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "As it turned out, the terms were fixed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همان‌طور که معلوم شد، شرایط ثابت بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I found out I wasn’t allowed to hold the auction.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فهمیدم اجازهٔ برگزاری مزایده را ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The prescription says so.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نسخه همین را می‌گوید."
+        }
+      ],
+      "swap": "As it turned out, + result.",
+      "mistake": {
+        "wrong": "As it turned out I am decide…",
+        "right": "As it turned out, I decided…",
+        "note": "برای نتیجهٔ گذشته، فعل گذشته به‌کار ببر."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شرایط و کار",
+      "subtitle": "واژگان جلسات و قرارداد.",
+      "cards": [
+        {
+          "en": "terms of the contract",
+          "fa": "مفاد قرارداد",
+          "tile": 6
+        },
+        {
+          "en": "partner with",
+          "fa": "شراکت کردن با",
+          "tile": 7
+        },
+        {
+          "en": "foreign company",
+          "fa": "شرکت خارجی",
+          "tile": 8
+        },
+        {
+          "en": "interfere in",
+          "fa": "دخالت کردن در",
+          "tile": 9
+        },
+        {
+          "en": "tender",
+          "fa": "مناقصه",
+          "tile": 10
+        },
+        {
+          "en": "auction",
+          "fa": "مزایده",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شروع و مشورت",
+      "subtitle": "برای آماده‌شدن پیش از تصمیم.",
+      "cards": [
+        {
+          "en": "kick off a meeting",
+          "fa": "جلسه را شروع کردن",
+          "tile": 12
+        },
+        {
+          "en": "consult your partners",
+          "fa": "با شرکا مشورت کردن",
+          "tile": 13
+        },
+        {
+          "en": "specify your heirs",
+          "fa": "وارث‌ها را مشخص کردن",
+          "tile": 14
+        },
+        {
+          "en": "make a will",
+          "fa": "وصیت‌نامه نوشتن",
+          "tile": 15
+        },
+        {
+          "en": "take a look",
+          "fa": "نگاهی انداختن",
+          "tile": 16
+        },
+        {
+          "en": "prescription",
+          "fa": "نسخهٔ پزشک",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ممنوعیت و محرمانگی",
+      "subtitle": "عبارت‌های جدی برای قانون یا حریم.",
+      "cards": [
+        {
+          "en": "under any circumstances",
+          "fa": "تحت هیچ شرایطی",
+          "tile": 0
+        },
+        {
+          "en": "confidential",
+          "fa": "محرمانه",
+          "tile": 18
+        },
+        {
+          "en": "share a matter",
+          "fa": "موضوع را در میان گذاشتن",
+          "tile": 19
+        },
+        {
+          "en": "firm terms",
+          "fa": "مفاد ثابت",
+          "tile": 20
+        },
+        {
+          "en": "not allowed to",
+          "fa": "اجازه نداشتن",
+          "tile": 21
+        },
+        {
+          "en": "perish the thought",
+          "fa": "اصلاً فکرش را نکن",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قبل از جلسه",
+      "subtitle": "یک برنامهٔ کوتاه برای آماده‌شدن.",
+      "cards": [
+        {
+          "en": "Before you start the meeting",
+          "fa": "پیش از شروع جلسه",
+          "tile": 1
+        },
+        {
+          "en": "consult your partners",
+          "fa": "با شرکایت مشورت کن",
+          "tile": 13
+        },
+        {
+          "en": "take a look at the terms",
+          "fa": "نگاهی به مفاد بینداز",
+          "tile": 16
+        },
+        {
+          "en": "I should mention one thing",
+          "fa": "باید نکته‌ای بگویم",
+          "tile": 3
+        },
+        {
+          "en": "the terms are firm",
+          "fa": "شرایط ثابت‌اند",
+          "tile": 20
+        },
+        {
+          "en": "kick off the meeting",
+          "fa": "جلسه را شروع کن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قانون و تصمیم",
+      "subtitle": "بازگویی، نتیجه و قاعده را کنار هم بیاور.",
+      "cards": [
+        {
+          "en": "If I remember correctly",
+          "fa": "اگر درست یادم باشد",
+          "tile": 4
+        },
+        {
+          "en": "you said it was not allowed",
+          "fa": "گفتی مجاز نبود",
+          "tile": 21
+        },
+        {
+          "en": "as it turned out",
+          "fa": "همان‌طور که معلوم شد",
+          "tile": 5
+        },
+        {
+          "en": "the prescription says so",
+          "fa": "نسخه همین را می‌گوید",
+          "tile": 17
+        },
+        {
+          "en": "keep it confidential",
+          "fa": "محرمانه نگه‌دار",
+          "tile": 18
+        },
+        {
+          "en": "under no circumstances",
+          "fa": "تحت هیچ شرایطی",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "How about یا Would you like to؟",
+      "subtitle": "هر دو پیشنهاد می‌دهند؛ یکی ساختار کوتاه‌تری دارد.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد فعالیت",
+          "left": {
+            "en": "How about starting now?",
+            "fa": "حالا شروع کنیم؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "How about partnering with them?",
+            "fa": "با آن‌ها شریک شویم؟",
+            "tile": 7
+          },
+          "rule": "How about + اسم / فعل -ing."
+        },
+        {
+          "title": "پرسش مؤدبانه",
+          "left": {
+            "en": "Would you like to take a look?",
+            "fa": "دوست داری نگاهی بیندازی؟",
+            "tile": 16
+          },
+          "right": {
+            "en": "Would you like to consult them?",
+            "fa": "دوست داری با آن‌ها مشورت کنی؟",
+            "tile": 13
+          },
+          "rule": "Would you like to + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "mustn’t یا not allowed to؟",
+      "subtitle": "هر دو منع را بیان می‌کنند؛ mustn’t تأکید مستقیم‌تری دارد.",
+      "comparisons": [
+        {
+          "title": "منع مستقیم",
+          "left": {
+            "en": "You mustn’t share it.",
+            "fa": "نباید آن را در میان بگذاری.",
+            "tile": 0
+          },
+          "right": {
+            "en": "You mustn’t alter the terms.",
+            "fa": "نباید مفاد را تغییر بدهی.",
+            "tile": 0
+          },
+          "rule": "mustn’t + فعل پایه."
+        },
+        {
+          "title": "محدودیت قانون",
+          "left": {
+            "en": "You aren’t allowed to hold an auction.",
+            "fa": "اجازهٔ برگزاری مزایده نداری.",
+            "tile": 21
+          },
+          "right": {
+            "en": "We aren’t allowed to change it.",
+            "fa": "اجازهٔ تغییرش را نداریم.",
+            "tile": 21
+          },
+          "rule": "be not allowed to + فعل پایه."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیش از امضای قرارداد",
+      "subtitle": "دو شریک شرایط قرارداد را مرور می‌کنند.",
+      "cards": [
+        {
+          "en": "Before we conclude the contract, would you like to review the terms?",
+          "fa": "قبل از نهایی‌کردن قرارداد دوست داری مفاد را مرور کنی؟",
+          "tile": 1
+        },
+        {
+          "en": "Yes. I should mention one thing: the terms are firm.",
+          "fa": "بله. باید یک نکته را بگویم: مفاد ثابت‌اند.",
+          "tile": 3
+        },
+        {
+          "en": "If I remember correctly, we agreed to that.",
+          "fa": "اگر درست یادم باشد، با آن موافقت کردیم.",
+          "tile": 4
+        },
+        {
+          "en": "As it turned out, we can’t alter them.",
+          "fa": "همان‌طور که معلوم شد، نمی‌توانیم تغییرشان دهیم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "موضوع محرمانه",
+      "subtitle": "در جلسه دربارهٔ اطلاعاتی که نباید فاش شوند صحبت می‌شود.",
+      "cards": [
+        {
+          "en": "You mustn’t share this with anyone.",
+          "fa": "نباید این را با کسی در میان بگذاری.",
+          "tile": 0
+        },
+        {
+          "en": "Of course. It’s confidential.",
+          "fa": "حتماً. محرمانه است.",
+          "tile": 18
+        },
+        {
+          "en": "How about telling the partners?",
+          "fa": "به شرکا بگوییم چطور؟",
+          "tile": 2
+        },
+        {
+          "en": "Perish the thought. We must keep it private.",
+          "fa": "اصلاً فکرش را نکن. باید خصوصی نگهش داریم.",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · جلسه و قرارداد",
+      "formulas": [
+        [
+          {
+            "text": "Before you start, would you like to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[consult your partners]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I should ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[mention one thing]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If I remember correctly, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you said it was not allowed]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "As it turned out, ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the terms were firm]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "confidential",
+        "firm terms",
+        "kick off",
+        "consult",
+        "as it turned out",
+        "under any circumstances"
+      ],
+      "exercises": [
+        {
+          "prompt": "Before we begin, I should ___ one thing.",
+          "answer": "mention",
+          "fa": "پیش از شروع باید یک نکته بگویم."
+        },
+        {
+          "prompt": "If I remember ___.",
+          "answer": "correctly",
+          "fa": "اگر درست یادم باشد."
+        },
+        {
+          "prompt": "The terms are ___.",
+          "answer": "firm",
+          "fa": "مفاد ثابت‌اند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پیش از شروع جلسه با شرکایت مشورت کن.",
+          "answer": "Before you start the meeting, consult your partners."
+        },
+        {
+          "fa": "باید یک نکته را یادآوری کنم.",
+          "answer": "I should mention one thing."
+        },
+        {
+          "fa": "اگر درست یادم باشد، مفاد ثابت‌اند.",
+          "answer": "If I remember correctly, the terms are firm."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "تحت هیچ شرایطی نباید این موضوع را فاش کنی.",
+          "answer": "You mustn’t under any circumstances share this matter."
+        },
+        {
+          "fa": "همان‌طور که معلوم شد، اجازهٔ برگزاری مزایده نداشتم.",
+          "answer": "As it turned out, I wasn’t allowed to hold the auction."
+        },
+        {
+          "fa": "دوست داری نگاهی به مفاد بیندازی؟",
+          "answer": "Would you like to take a look at the terms?"
+        }
+      ]
+    }
+  ]
+}
