@@ -1,0 +1,930 @@
+{
+  "lessonId": 27,
+  "title": "فروشگاه · نمایش، قیمت و انتخاب",
+  "atlas": {
+    "path": "/infographics/27-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از فروشنده بخواه چیزی نشان بدهد",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Could you show me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[item]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است ... را به من نشان بدهی؟",
+      "use": "show someone something یعنی چیزی را به کسی نشان دادن. برای درخواست مودبانه از Could you استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you show me some cameras, please?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است چند دوربین نشانم بدهید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you show me that suit?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است آن کت‌وشلوار را نشانم بدهید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you show me this address?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است این نشانی را به من نشان بدهید؟"
+        }
+      ],
+      "swap": "درخواست کلی: some + اسم جمع؛ یک مورد: this/that + اسم مفرد.",
+      "mistake": {
+        "wrong": "Could you show to me that suit?",
+        "right": "Could you show me that suit?",
+        "note": "show me something یا show something to me."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو راه برای show به کار ببر",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "show ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something] / show [something] to [someone]",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چیزی را به کسی نشان بده.",
+      "use": "هر دو ترتیب درست است: show me the way یا show the way to me. show me the ropes اصطلاح است؛ یعنی قلق کار را یادم بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you show me the way?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است راه را نشانم بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you show the way to me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است راه را به من نشان بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you show me the ropes?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است قلق کار را یادم بدهی؟"
+        }
+      ],
+      "swap": "ضمیر someone قبل از something یا پس از to می‌آید.",
+      "mistake": {
+        "wrong": "Could you show me to the way?",
+        "right": "Could you show me the way?",
+        "note": "در show me the way، to اضافه نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "این یکی یا آن یکی را مقایسه کن",
+      "tile": 16,
+      "formula": [
+        {
+          "text": "This one is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[good]",
+          "tone": "variable"
+        },
+        {
+          "text": ". That one is [better].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این یکی خوب است؛ آن یکی بهتر است.",
+      "use": "this نزدیک‌تر؛ that دورتر یا پیش‌تر اشاره‌شده. one جای اسم مفرد تکراری را می‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "This one is very good.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این یکی خیلی خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I think that one is better.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کنم آن یکی بهتر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you show me that model?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است آن مدل را نشانم بدهی؟"
+        }
+      ],
+      "swap": "one را برای پرهیز از تکرار item/name به کار ببر.",
+      "mistake": {
+        "wrong": "This is good; that is better one.",
+        "right": "This one is good; that one is better.",
+        "note": "one جای اسم مفردِ قابل‌شمارش را می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدل و ظاهر را توصیف کن",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "It is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[modern / old-fashioned]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدرن / قدیمی‌مدل است.",
+      "use": "modern یا up-to-date یعنی مدرن؛ old-fashioned یعنی قدیمی‌مدل. در گفت‌وگو، Actually برای اصلاح برداشت طبیعی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "This model is modern.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این مدل مدرن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "That suit is old-fashioned.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن کت‌وشلوار قدیمی‌مدل است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Actually, it’s very old-fashioned.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستش، خیلی قدیمی‌مدل است."
+        }
+      ],
+      "swap": "به جای new-fashioned بگو modern یا up-to-date.",
+      "mistake": {
+        "wrong": "This one is new-fashioned.",
+        "right": "This one is modern.",
+        "note": "new-fashioned در این معنی رایج نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قیمت را بپرس و درباره‌اش نظر بده",
+      "tile": 19,
+      "formula": [
+        {
+          "text": "How much is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / It is [£85].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قیمتش چقدر است؟ / ۸۵ پوند است.",
+      "use": "How much is it? طبیعی‌ترین سؤال کوتاه قیمت است. می‌توان گفت The price is £85، اما How much is the price? تکراری است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How much is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قیمتش چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s £85.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "۸۵ پوند است."
+        },
+        {
+          "parts": [
+            {
+              "text": "That one isn’t expensive.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن یکی گران نیست."
+        }
+      ],
+      "swap": "پیش از مبلغ از £ بگذار: £85.",
+      "mistake": {
+        "wrong": "How much is the price?",
+        "right": "How much is it? / What is the price?",
+        "note": "یک بار دربارهٔ قیمت بپرس؛ much و price را با هم تکرار نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ارزان‌تر بخواه یا تخفیف بپرس",
+      "tile": 21,
+      "formula": [
+        {
+          "text": "Have you got a [cheaper one]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ارزان‌تری دارید؟ / می‌شود تخفیف بدهید؟",
+      "use": "cheaper تفضیلی cheap است و برای اسم مفرد one لازم است. برای تخفیف مودبانه بپرس Could you give me a discount?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got a cheaper one?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ارزان‌ترش را دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you give me a discount?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است تخفیف بدهید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you do any better?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانید بهتر حساب کنید؟"
+        }
+      ],
+      "swap": "برای تخفیف مودبانه بگو: Could you give me a discount?"
+    },
+    {
+      "kind": "pattern",
+      "title": "مارک، مدل یا نوع را بپرس",
+      "tile": 27,
+      "formula": [
+        {
+          "text": "What make / brand / model is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مارک / برند / مدلش چیست؟",
+      "use": "make و brand به سازنده/برند؛ model به مدل؛ kind به نوع یا دسته اشاره می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What make is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مارکش چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What model is it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدلی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What brand is your watch?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ساعتت چه برندی است؟"
+        }
+      ],
+      "swap": "برای سازندهٔ یک کالا از make یا brand؛ برای نسخه/مدل از model.",
+      "mistake": {
+        "wrong": "What kind model is it?",
+        "right": "What model is it?",
+        "note": "kind و model را در یک عبارت به این شکل ترکیب نکن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کالاهای فروشگاه",
+      "subtitle": "برای درخواست نشان‌دادن، نام کالا را به جای item بگذار.",
+      "cards": [
+        {
+          "en": "camera",
+          "fa": "دوربین",
+          "tile": 0
+        },
+        {
+          "en": "recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 1
+        },
+        {
+          "en": "fridge",
+          "fa": "یخچال",
+          "tile": 2
+        },
+        {
+          "en": "ring",
+          "fa": "انگشتر",
+          "tile": 3
+        },
+        {
+          "en": "dishwasher",
+          "fa": "ماشین ظرف‌شویی",
+          "tile": 4
+        },
+        {
+          "en": "washing machine",
+          "fa": "ماشین لباس‌شویی",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "لباس و ویترین",
+      "subtitle": "برای یک مورد نزدیک this؛ برای مورد دورتر یا اشاره‌شده that.",
+      "cards": [
+        {
+          "en": "suit",
+          "fa": "کت‌وشلوار",
+          "tile": 6
+        },
+        {
+          "en": "that suit",
+          "fa": "آن کت‌وشلوار",
+          "tile": 10
+        },
+        {
+          "en": "in the shop window",
+          "fa": "داخل ویترین",
+          "tile": 7
+        },
+        {
+          "en": "that ring in the window",
+          "fa": "آن انگشتر در ویترین",
+          "tile": 9
+        },
+        {
+          "en": "this model",
+          "fa": "این مدل",
+          "tile": 8
+        },
+        {
+          "en": "hobby",
+          "fa": "سرگرمی / علاقه",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قیمت و معامله",
+      "subtitle": "قیمت، ارزیابی، تخفیف و چانه‌زدن را از هم جدا کن.",
+      "cards": [
+        {
+          "en": "expensive",
+          "fa": "گران",
+          "tile": 19
+        },
+        {
+          "en": "cheap",
+          "fa": "ارزان",
+          "tile": 20
+        },
+        {
+          "en": "a cheaper one",
+          "fa": "یک مدل ارزان‌تر",
+          "tile": 21
+        },
+        {
+          "en": "give a discount",
+          "fa": "تخفیف دادن",
+          "tile": 23
+        },
+        {
+          "en": "bargain",
+          "fa": "چانه زدن",
+          "tile": 24
+        },
+        {
+          "en": "£85 / £47",
+          "fa": "۸۵ / ۴۷ پوند",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · ارزان و گران",
+      "subtitle": "ارزیابی و انتخاب یک کالا را در چند جمله انجام بده.",
+      "comparisons": [
+        {
+          "title": "گران یا ارزان",
+          "left": {
+            "en": "expensive",
+            "fa": "گران",
+            "tile": 19
+          },
+          "right": {
+            "en": "cheap",
+            "fa": "ارزان",
+            "tile": 20
+          },
+          "rule": "cheap نقطهٔ مقابل expensive است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · این و آن",
+      "subtitle": "ارزیابی و انتخاب یک کالا را در چند جمله انجام بده.",
+      "comparisons": [
+        {
+          "title": "this one یا that one",
+          "left": {
+            "en": "this one",
+            "fa": "این یکی",
+            "tile": 8
+          },
+          "right": {
+            "en": "that one",
+            "fa": "آن یکی",
+            "tile": 10
+          },
+          "rule": "this نزدیک‌تر؛ that دورتر یا قبلاً اشاره‌شده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قیمت و مدل",
+      "subtitle": "ارزیابی و انتخاب یک کالا را در چند جمله انجام بده.",
+      "comparisons": [
+        {
+          "title": "قیمت یا مدل",
+          "left": {
+            "en": "How much is it?",
+            "fa": "قیمتش چقدر است؟",
+            "tile": 19
+          },
+          "right": {
+            "en": "What model is it?",
+            "fa": "چه مدلی است؟",
+            "tile": 27
+          },
+          "rule": "قیمت با how much؛ مدل با what model."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · دوربین",
+      "subtitle": "کالا را ببین، کیفیتش را بسنج و قیمتش را بپرس.",
+      "cards": [
+        {
+          "en": "A: Could you show me some cameras, please?",
+          "fa": "الف: ممکن است چند دوربین نشانم بدهید؟",
+          "tile": 0
+        },
+        {
+          "en": "B: Certainly, sir.",
+          "fa": "ب: حتماً، آقا.",
+          "tile": 15
+        },
+        {
+          "en": "A: This one is very good.",
+          "fa": "الف: این یکی خیلی خوب است.",
+          "tile": 16
+        },
+        {
+          "en": "B: Yes, it is.",
+          "fa": "ب: بله، همین‌طور است.",
+          "tile": 16
+        },
+        {
+          "en": "A: How much is it?",
+          "fa": "الف: قیمتش چقدر است؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · دوربین ارزان‌تر",
+      "subtitle": "دربارهٔ قیمت و برند انتخاب دوم بپرس.",
+      "cards": [
+        {
+          "en": "B: It’s £85, sir.",
+          "fa": "ب: ۸۵ پوند است، آقا.",
+          "tile": 19
+        },
+        {
+          "en": "A: Oh dear, that’s very expensive.",
+          "fa": "الف: اوه، خیلی گران است.",
+          "tile": 19
+        },
+        {
+          "en": "B: That one isn’t expensive.",
+          "fa": "ب: آن یکی گران نیست.",
+          "tile": 20
+        },
+        {
+          "en": "A: What make is it?",
+          "fa": "الف: مارکش چیست؟",
+          "tile": 27
+        },
+        {
+          "en": "B: It’s a Kodak. It’s £47.",
+          "fa": "ب: کداک است. ۴۷ پوند است.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · لباس و انگشتر",
+      "subtitle": "دربارهٔ نمونهٔ پشت ویترین سؤال کن.",
+      "cards": [
+        {
+          "en": "Could you show me that suit in the shop window?",
+          "fa": "ممکن است آن کت‌وشلوار داخل ویترین را نشانم بدهید؟",
+          "tile": 10
+        },
+        {
+          "en": "Which one shall I show you?",
+          "fa": "کدام را نشانتان بدهم؟",
+          "tile": 16
+        },
+        {
+          "en": "Shall I show you that model in the window?",
+          "fa": "آن مدل داخل ویترین را نشانتان بدهم؟",
+          "tile": 8
+        },
+        {
+          "en": "Could you show me that ring in the window?",
+          "fa": "ممکن است آن انگشتر داخل ویترین را نشانم بدهید؟",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست راه یا راهنمایی",
+      "subtitle": "show me the way و show me the ropes معنای متفاوت دارند.",
+      "cards": [
+        {
+          "en": "Could you show me the way?",
+          "fa": "ممکن است راه را نشانم بدهید؟",
+          "tile": 11
+        },
+        {
+          "en": "Could you show me the ropes?",
+          "fa": "ممکن است قلق کار را یادم بدهید؟",
+          "tile": 13
+        },
+        {
+          "en": "Could you show it to me?",
+          "fa": "ممکن است آن را به من نشان بدهید؟",
+          "tile": 15
+        },
+        {
+          "en": "Certainly. Here you are.",
+          "fa": "حتماً، بفرمایید.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · تخفیف",
+      "subtitle": "برای تخفیف یا گزینهٔ ارزان‌تر مودبانه بپرس.",
+      "cards": [
+        {
+          "en": "Could you give me a discount?",
+          "fa": "ممکن است تخفیف بدهید؟",
+          "tile": 23
+        },
+        {
+          "en": "Have you got a cheaper one?",
+          "fa": "ارزان‌ترش را دارید؟",
+          "tile": 21
+        },
+        {
+          "en": "Could you do any better on the price?",
+          "fa": "می‌توانید قیمت بهتری بدهید؟",
+          "tile": 20
+        },
+        {
+          "en": "I see.",
+          "fa": "متوجه شدم.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مدرن یا قدیمی‌مدل",
+      "subtitle": "به جای عبارت تحت‌اللفظی، صفت طبیعی انگلیسی به کار ببر.",
+      "cards": [
+        {
+          "en": "This one is modern.",
+          "fa": "این یکی مدرن است.",
+          "tile": 18
+        },
+        {
+          "en": "That one is old-fashioned.",
+          "fa": "آن یکی قدیمی‌مدل است.",
+          "tile": 18
+        },
+        {
+          "en": "Actually, it’s very old-fashioned.",
+          "fa": "راستش، خیلی قدیمی‌مدل است.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فروشگاه",
+      "formulas": [
+        [
+          {
+            "text": "Could you show me ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[item]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How much is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have you got a ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[cheaper one]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What make / brand / model is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you give me ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a discount]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "camera",
+        "recorder",
+        "fridge",
+        "dishwasher",
+        "washing machine",
+        "suit",
+        "ring",
+        "in the shop window",
+        "expensive",
+        "cheap",
+        "bargain",
+        "discount"
+      ],
+      "exercises": [
+        {
+          "prompt": "How much ___ it?",
+          "answer": "is",
+          "fa": "قیمتش چقدر است؟"
+        },
+        {
+          "prompt": "Have you got a ___ one?",
+          "answer": "cheaper",
+          "fa": "ارزان‌ترش را دارید؟"
+        },
+        {
+          "prompt": "Could you show it ___ me?",
+          "answer": "to",
+          "fa": "ممکن است آن را به من نشان دهید؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است چند دوربین نشانم بدهید؟",
+          "answer": "Could you show me some cameras, please?"
+        },
+        {
+          "fa": "قیمتش چقدر است؟",
+          "answer": "How much is it?"
+        },
+        {
+          "fa": "آن یکی گران نیست.",
+          "answer": "That one isn’t expensive."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه مدلی است؟",
+          "answer": "What model is it?"
+        },
+        {
+          "fa": "ارزان‌ترش را دارید؟",
+          "answer": "Have you got a cheaper one?"
+        },
+        {
+          "fa": "ممکن است تخفیف بدهید؟",
+          "answer": "Could you give me a discount?"
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سه واژه برای نشان‌دادن تفاوت",
+      "subtitle": "on the contrary و opposite of دو کاربرد متفاوت دارند.",
+      "cards": [
+        {
+          "en": "on the contrary",
+          "fa": "برعکس؛ برای مخالفت با حرف قبلی",
+          "tile": 18
+        },
+        {
+          "en": "opposite of",
+          "fa": "متضادِ / در سوی مخالفِ",
+          "tile": 18
+        },
+        {
+          "en": "in contrast",
+          "fa": "در مقایسه؛ در نقطهٔ مقابل",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مارک، مدل یا نوع کالا",
+      "subtitle": "از فروشنده دربارهٔ سازنده یا مدل کالا سؤال کن.",
+      "cards": [
+        {
+          "en": "What make is it?",
+          "fa": "مارکش چیست؟",
+          "tile": 27
+        },
+        {
+          "en": "What kind is it?",
+          "fa": "چه نوعی است؟",
+          "tile": 27
+        },
+        {
+          "en": "It’s a Kodak.",
+          "fa": "کداک است.",
+          "tile": 0
+        },
+        {
+          "en": "It’s a Sony.",
+          "fa": "سونی است.",
+          "tile": 1
+        }
+      ]
+    }
+  ]
+}
