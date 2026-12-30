@@ -31,3 +31,4 @@
 | ۲۵ | مرور · مالکیت، درخواست و برنامه | [پیش‌نمایش](previews/overview-25.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-25.png) |
 | ۲۶ | گمرک · گذرنامه و اظهار کالا | [پیش‌نمایش](previews/overview-26.png) | [۲۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-26.png) |
 | ۲۷ | فروشگاه · نمایش، قیمت و انتخاب | [پیش‌نمایش](previews/overview-27.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-27.png) |
+| ۲۸ | تاکسی · مسیر و بار | [پیش‌نمایش](previews/overview-28.png) | [۲۳ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-28.png) |

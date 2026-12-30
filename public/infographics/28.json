@@ -1,0 +1,896 @@
+{
+  "lessonId": 28,
+  "title": "تاکسی · مسیر و بار",
+  "atlas": {
+    "path": "/infographics/28-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "به مقصدی برسان",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "Could you take me to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a place]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است مرا به ... ببری؟",
+      "use": "take someone to + مقصد برای بردن کسی به جایی است؛ لطفاً را برای ادب اضافه کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you take me to the airport, please?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لطفاً مرا به فرودگاه ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take me to the Sheraton Hotel?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است مرا به هتل شرایتون ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take me to the nearest petrol station?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است مرا به نزدیک‌ترین پمپ‌بنزین ببری؟"
+        }
+      ],
+      "swap": "پس از to، مقصد می‌آید.",
+      "mistake": {
+        "wrong": "Could you take me the airport?",
+        "right": "Could you take me to the airport?",
+        "note": "برای مقصد، take me to + place."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بردن، آوردن و گرفتن",
+      "tile": 12,
+      "formula": [
+        {
+          "text": "[Bring]",
+          "tone": "variable"
+        },
+        {
+          "text": " it [here]. / [Take] it [there]. / [Get] it [for me].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آن را اینجا بیاور / آن را ببر / آن را برایم بیاور یا بگیر.",
+      "use": "bring به سمت گوینده یا مقصد نزدیک؛ take دور از گوینده؛ get یعنی گرفتن/پیدا کردن و رساندن، بسته به زمینه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you bring me my case?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است چمدانم را برایم بیاوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take this bag to the car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است این کیف را به ماشین ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you get my backpack for me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است کوله‌پشتی‌ام را برایم بیاوری؟"
+        }
+      ],
+      "swap": "bring اینجا؛ take آنجا؛ get برداشتن یا تهیه‌کردن.",
+      "mistake": {
+        "wrong": "Could you take me my suitcase? (for carry it here)",
+        "right": "Could you bring me my suitcase?",
+        "note": "برای آوردن چیزی به گوینده، bring مناسب است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس مسافر کجا می‌خواهد برود",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "Where would you like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[go]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / Where shall I [take you]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا می‌خواهید بروید؟ / کجا ببرمتان؟",
+      "use": "Where to? پاسخ سریع و کوتاه در تاکسی است؛ شکل کامل‌تر Where would you like to go? است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where would you like to go, madam?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خانم، کجا می‌خواهید بروید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where shall I take you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا ببرمتان؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "To the airport, please.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً به فرودگاه."
+        }
+      ],
+      "swap": "برای سؤال مقصد، Where + جملهٔ کامل.",
+      "mistake": {
+        "wrong": "Where to madam? (formal full question)",
+        "right": "Where would you like to go, madam?",
+        "note": "Where to? گفتاری و کوتاه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ چمدان بپرس",
+      "tile": 5,
+      "formula": [
+        {
+          "text": "Have you got any ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[luggage / baggage]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بار یا چمدانی دارید؟",
+      "use": "luggage و baggage هر دو غیرقابل‌شمارش‌اند؛ any luggage درست است، نه luggages. برای تعداد از bags/cases استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you got any luggage?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بار یا چمدانی دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got any baggage?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بار سفری دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you got a suitcase?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چمدانی دارید؟"
+        }
+      ],
+      "swap": "luggage/baggage بی‌جمع؛ case قابل‌شمارش.",
+      "mistake": {
+        "wrong": "Have you got any luggages?",
+        "right": "Have you got any luggage?",
+        "note": "luggage معمولاً جمع بسته نمی‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چمدان را از صندوق یا محفظه بردار",
+      "tile": 8,
+      "formula": [
+        {
+          "text": "It’s in the ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[trunk / boot]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / It’s in the [glove compartment].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "در صندوق عقب / محفظهٔ داشبورد است.",
+      "use": "trunk در انگلیسی آمریکایی؛ boot در بریتانیایی. dashboard سطح جلوی راننده است؛ صندوقچهٔ کوچک معمولاً glove compartment نام دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s in the trunk.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در صندوق عقب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s in the boot.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در صندوق عقب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The documents are in the glove compartment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدارک در محفظهٔ داشبورد هستند."
+        }
+      ],
+      "swap": "برای سطح داشبورد: on the dashboard.",
+      "mistake": {
+        "wrong": "It’s in the dashboard.",
+        "right": "It’s on the dashboard. / It’s in the glove compartment.",
+        "note": "dashboard سطح جلویی است، نه محفظهٔ نگهداری."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از سنگینی بگو و کمک بخواه",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "It’s very ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[heavy]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Could you [help me]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خیلی سنگین است. ممکن است کمکم کنی؟",
+      "use": "heavy یعنی سنگین. اگر درخواست کمک داری، Could you help me? بگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s very heavy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی سنگین است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you help me with this case?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است در حمل این چمدان کمکم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m so sorry. It’s very heavy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی متأسفم. خیلی سنگین است."
+        }
+      ],
+      "swap": "Could you help me with + وسیله.",
+      "mistake": {
+        "wrong": "Could you help me this case?",
+        "right": "Could you help me with this case?",
+        "note": "برای کمک در مورد چیزی، with بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چه کاری از دستت برمی‌آید",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "What can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": " do? / What shall [I] do?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کاری می‌توانی بکنی؟ / چه کار کنم؟",
+      "use": "What can you do? دربارهٔ توانایی می‌پرسد؛ What shall I do? از مخاطب راه‌حل می‌خواهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What can you do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کاری می‌توانی بکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What shall I do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کار کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Shall I wait for you here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا منتظرت بمانم؟"
+        }
+      ],
+      "swap": "توانایی: can؛ راهنمایی یا تصمیم: shall.",
+      "mistake": {
+        "wrong": "What you can do?",
+        "right": "What can you do?",
+        "note": "در پرسش با can، can پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مقصدهای تاکسی",
+      "subtitle": "پس از take me to، اسم مقصد را بیاور.",
+      "cards": [
+        {
+          "en": "airport",
+          "fa": "فرودگاه",
+          "tile": 1
+        },
+        {
+          "en": "hotel",
+          "fa": "هتل",
+          "tile": 2
+        },
+        {
+          "en": "square",
+          "fa": "میدان",
+          "tile": 3
+        },
+        {
+          "en": "petrol station",
+          "fa": "پمپ‌بنزین",
+          "tile": 4
+        },
+        {
+          "en": "nearest",
+          "fa": "نزدیک‌ترین",
+          "tile": 27
+        },
+        {
+          "en": "taxi driver",
+          "fa": "رانندهٔ تاکسی",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "بار و وسیلهٔ نقلیه",
+      "subtitle": "luggage و baggage غیرقابل‌شمارش‌اند؛ backpack و case قابل‌شمارش.",
+      "cards": [
+        {
+          "en": "luggage",
+          "fa": "بار و چمدان",
+          "tile": 5
+        },
+        {
+          "en": "baggage",
+          "fa": "بار سفری",
+          "tile": 6
+        },
+        {
+          "en": "case / suitcase",
+          "fa": "چمدان",
+          "tile": 5
+        },
+        {
+          "en": "backpack",
+          "fa": "کوله‌پشتی",
+          "tile": 7
+        },
+        {
+          "en": "trunk (US) / boot (UK)",
+          "fa": "صندوق عقب",
+          "tile": 8
+        },
+        {
+          "en": "dashboard",
+          "fa": "داشبورد",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "فعل‌های جابه‌جایی",
+      "subtitle": "جهت حرکت نسبت به گوینده را مشخص کن.",
+      "cards": [
+        {
+          "en": "bring",
+          "fa": "به اینجا آوردن",
+          "tile": 12
+        },
+        {
+          "en": "take",
+          "fa": "به آنجا بردن",
+          "tile": 13
+        },
+        {
+          "en": "get",
+          "fa": "گرفتن / آوردن",
+          "tile": 12
+        },
+        {
+          "en": "bring it here",
+          "fa": "آن را اینجا بیاور",
+          "tile": 14
+        },
+        {
+          "en": "take it there",
+          "fa": "آن را آنجا ببر",
+          "tile": 13
+        },
+        {
+          "en": "get it for me",
+          "fa": "آن را برایم بگیر / بیاور",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · bring و take",
+      "subtitle": "کالا کجاست و به کجا می‌رود؟",
+      "comparisons": [
+        {
+          "title": "به سمت من",
+          "left": {
+            "en": "bring it here",
+            "fa": "آن را اینجا بیاور",
+            "tile": 12
+          },
+          "right": {
+            "en": "take it there",
+            "fa": "آن را آنجا ببر",
+            "tile": 13
+          },
+          "rule": "bring به سمت گوینده؛ take دور از گوینده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · get و bring",
+      "subtitle": "کالا کجاست و به کجا می‌رود؟",
+      "comparisons": [
+        {
+          "title": "برداشتن از جایی",
+          "left": {
+            "en": "get the backpack",
+            "fa": "کوله را بگیر / پیدا کن",
+            "tile": 7
+          },
+          "right": {
+            "en": "bring it to me",
+            "fa": "آن را برایم بیاور",
+            "tile": 12
+          },
+          "rule": "get گرفتن/پیدا کردن؛ bring آوردن به گوینده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · luggage و case",
+      "subtitle": "کالا کجاست و به کجا می‌رود؟",
+      "comparisons": [
+        {
+          "title": "چمدان یا چمدان‌ها",
+          "left": {
+            "en": "some luggage",
+            "fa": "مقداری بار",
+            "tile": 5
+          },
+          "right": {
+            "en": "two cases",
+            "fa": "دو چمدان",
+            "tile": 5
+          },
+          "rule": "luggage غیرقابل‌شمارش؛ cases جمع‌پذیر."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · انتخاب مقصد",
+      "subtitle": "راننده می‌پرسد مسافر کجا می‌خواهد برود.",
+      "cards": [
+        {
+          "en": "A: Taxi.",
+          "fa": "الف: تاکسی.",
+          "tile": 0
+        },
+        {
+          "en": "B: Where would you like to go, madam?",
+          "fa": "ب: خانم، کجا می‌خواهید بروید؟",
+          "tile": 9
+        },
+        {
+          "en": "A: Could you take me to the airport, please?",
+          "fa": "الف: لطفاً مرا به فرودگاه می‌بری؟",
+          "tile": 1
+        },
+        {
+          "en": "B: Certainly, madam.",
+          "fa": "ب: حتماً، خانم.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · چمدان",
+      "subtitle": "پرسش دربارهٔ بار را با جواب و درخواست کمک ادامه بده.",
+      "cards": [
+        {
+          "en": "B: Have you got any luggage?",
+          "fa": "ب: باری دارید؟",
+          "tile": 5
+        },
+        {
+          "en": "A: Yes. Could you get it for me?",
+          "fa": "الف: بله. ممکن است آن را برایم بیاوری؟",
+          "tile": 12
+        },
+        {
+          "en": "B: It’s over there.",
+          "fa": "ب: آنجاست.",
+          "tile": 11
+        },
+        {
+          "en": "A: It’s very heavy.",
+          "fa": "الف: خیلی سنگین است.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · صندوق خودرو",
+      "subtitle": "چمدان را در محل درست پیدا کن و راهنمایی بده.",
+      "cards": [
+        {
+          "en": "It’s in the trunk.",
+          "fa": "در صندوق عقب است.",
+          "tile": 8
+        },
+        {
+          "en": "It’s in the boot.",
+          "fa": "در صندوق عقب است.",
+          "tile": 8
+        },
+        {
+          "en": "The small item is in the glove compartment.",
+          "fa": "وسیلهٔ کوچک در محفظهٔ داشبورد است.",
+          "tile": 16
+        },
+        {
+          "en": "Could you help me with it?",
+          "fa": "ممکن است در حملش کمکم کنی؟",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · هتل و میدان",
+      "subtitle": "از راننده بخواه به مقصد دقیق برود.",
+      "cards": [
+        {
+          "en": "Could you take me to the Sheraton Hotel?",
+          "fa": "ممکن است مرا به هتل شرایتون ببری؟",
+          "tile": 2
+        },
+        {
+          "en": "Could you take me to Mohseni Square?",
+          "fa": "ممکن است مرا به میدان محسنی ببری؟",
+          "tile": 3
+        },
+        {
+          "en": "Could you take me to the nearest petrol station?",
+          "fa": "ممکن است مرا به نزدیک‌ترین پمپ‌بنزین ببری؟",
+          "tile": 4
+        },
+        {
+          "en": "Where shall I take you?",
+          "fa": "کجا ببرمتان؟",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چه کاری از دستت برمی‌آید؟",
+      "subtitle": "درخواست کمک را با پاسخ یا پیشنهاد ادامه بده.",
+      "cards": [
+        {
+          "en": "Could you help me?",
+          "fa": "ممکن است کمکم کنی؟",
+          "tile": 20
+        },
+        {
+          "en": "I’m very sorry.",
+          "fa": "خیلی متأسفم.",
+          "tile": 30
+        },
+        {
+          "en": "What shall I do?",
+          "fa": "چه کار کنم؟",
+          "tile": 18
+        },
+        {
+          "en": "Shall I wait for you here?",
+          "fa": "اینجا منتظرت بمانم؟",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "واژهٔ special",
+      "subtitle": "special یعنی ویژه؛ در این درس برای دسته‌بندی بار لازم نیست.",
+      "cards": [
+        {
+          "en": "special service",
+          "fa": "خدمت ویژه",
+          "tile": 30
+        },
+        {
+          "en": "special item",
+          "fa": "وسیلهٔ ویژه",
+          "tile": 31
+        },
+        {
+          "en": "special request",
+          "fa": "درخواست ویژه",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · تاکسی و چمدان",
+      "formulas": [
+        [
+          {
+            "text": "Could you take me to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[place]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have you got any ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[luggage]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you get / bring ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[it]",
+            "tone": "variable"
+          },
+          {
+            "text": " for me?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It’s in the ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[trunk / boot]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you help me with ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[this case]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "airport",
+        "hotel",
+        "square",
+        "petrol station",
+        "luggage",
+        "baggage",
+        "case",
+        "backpack",
+        "trunk / boot",
+        "dashboard",
+        "heavy"
+      ],
+      "exercises": [
+        {
+          "prompt": "Could you take me ___ the airport?",
+          "answer": "to",
+          "fa": "ممکن است مرا به فرودگاه ببری؟"
+        },
+        {
+          "prompt": "Have you got any ___?",
+          "answer": "luggage",
+          "fa": "باری دارید؟"
+        },
+        {
+          "prompt": "It’s ___ the trunk.",
+          "answer": "in",
+          "fa": "در صندوق عقب است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است مرا به هتل ببری؟",
+          "answer": "Could you take me to the hotel?"
+        },
+        {
+          "fa": "چمدانت را کجا بگذارم؟",
+          "answer": "Where shall I put your case?"
+        },
+        {
+          "fa": "ممکن است کمکم کنی؟",
+          "answer": "Could you help me?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "باری دارید؟",
+          "answer": "Have you got any luggage?"
+        },
+        {
+          "fa": "در صندوق عقب است.",
+          "answer": "It’s in the trunk. / It’s in the boot."
+        },
+        {
+          "fa": "چه کاری می‌توانی بکنی؟",
+          "answer": "What can you do?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · Out of sight, out of mind",
+      "subtitle": "وقتی کسی یا چیزی مدتی از دید دور باشد، ممکن است کمتر به یاد بیاید.",
+      "cards": [
+        {
+          "en": "Out of sight, out of mind.",
+          "fa": "از دل برود هر آن‌که از دیده برفت.",
+          "tile": 31
+        },
+        {
+          "en": "We haven’t seen him for months. Out of sight, out of mind.",
+          "fa": "ماه‌ها او را ندیده‌ایم؛ از دل برود هر آن‌که از دیده برفت.",
+          "tile": 31
+        }
+      ]
+    }
+  ]
+}
