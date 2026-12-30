@@ -1,0 +1,786 @@
+{
+  "lessonId": 153,
+  "title": "احتمال و شرط · chances / if / must have",
+  "atlas": {
+    "path": "/infographics/153-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "احتمال را با chance of + -ing بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Is there any chance of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[holding the meeting next week]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمال برگزاری جلسهٔ هفتهٔ بعد هست؟",
+      "use": "Is there any chance of + اسم یا فعل -ing برای سنجیدن احتمال.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there any chance of holding the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال برگزاری جلسه هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any chance of rain?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال باران هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any chance of this happening?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال رخ‌دادن این هست؟"
+        }
+      ],
+      "swap": "any chance of + noun / verb-ing.",
+      "mistake": {
+        "wrong": "chance of hold the meeting",
+        "right": "chance of holding the meeting",
+        "note": "پس از حرف اضافهٔ of از -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ احتمال نظر بپرس: What are the chances…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "What are the chances of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[winning the game]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمال بردن چقدر است؟",
+      "use": "What are the chances of + noun or -ing?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are the chances of winning?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال بردن چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are the chances of rain?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال باران چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What are the chances of success?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال موفقیت چقدر است؟"
+        }
+      ],
+      "swap": "What are the chances of + noun / -ing?",
+      "mistake": {
+        "wrong": "What is the chances of winning?",
+        "right": "What are the chances of winning?",
+        "note": "chances جمع است؛ از are استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با likelihood یا possibility بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What is the likelihood of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[this happening]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمال رخ‌دادن این چقدر است؟",
+      "use": "likelihood و possibility رسمی‌تر از chance هستند؛ of + اسم/-ing می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is the likelihood of this happening?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال رخ‌دادن این چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is the possibility of rain?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال باران چقدر است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "There’s little likelihood of success.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال موفقیت کم است."
+        }
+      ],
+      "swap": "likelihood / possibility of + noun / -ing.",
+      "mistake": {
+        "wrong": "possibility this happening",
+        "right": "possibility of this happening",
+        "note": "پس از اسم احتمال، of بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای نتیجهٔ محتمل در آینده: شرط اول",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "If I get a ticket, I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[will let you know]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر بلیت گیر بیاورم، به تو خبر می‌دهم.",
+      "use": "شرط اول: if + حال ساده، نتیجهٔ محتمل + will + فعل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I get a ticket, I’ll let you know.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بلیت پیدا کنم، خبرت می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you study, you’ll pass the exam.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر درس بخوانی، امتحان را قبول می‌شوی."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we change the strategy, we’ll improve.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر راهبرد را عوض کنیم، بهتر می‌شویم."
+        }
+      ],
+      "swap": "If + present, will + base verb.",
+      "mistake": {
+        "wrong": "If I will get a ticket, I’ll tell you.",
+        "right": "If I get a ticket, I’ll tell you.",
+        "note": "در بند if برای آینده از حال ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قانون کلی: شرط صفر",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "If water reaches 100°C, it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[boils]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر آب به ۱۰۰ درجه برسد، می‌جوشد.",
+      "use": "شرط صفر برای واقعیت و قانون کلی: حال ساده در هر دو بند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If water reaches 100°C, it boils.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر آب به ۱۰۰ درجه برسد، می‌جوشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you don’t lock the door, it isn’t secure.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر در را قفل نکنی، امن نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "If the earth warms, ice melts.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر زمین گرم شود، یخ آب می‌شود."
+        }
+      ],
+      "swap": "If + present, present (general truth).",
+      "mistake": {
+        "wrong": "If water will reach 100°C, it boils.",
+        "right": "If water reaches 100°C, it boils.",
+        "note": "برای حقیقت کلی از حال ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با must حدس قوی بزن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "She ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[must have eaten]",
+          "tone": "variable"
+        },
+        {
+          "text": " dinner already.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمالاً شام خورده است.",
+      "use": "must have + قسمت سوم برای حدس قوی دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She must have eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالاً شام خورده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He must have gone home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالاً خانه رفته است."
+        },
+        {
+          "parts": [
+            {
+              "text": "They must have changed the date.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالاً تاریخ را عوض کرده‌اند."
+        }
+      ],
+      "swap": "must have + past participle (past deduction).",
+      "mistake": {
+        "wrong": "She must ate dinner.",
+        "right": "She must have eaten dinner.",
+        "note": "برای حدس دربارهٔ گذشته، must have + past participle بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احتمال و پیش‌بینی",
+      "subtitle": "واژه‌ها برای درجهٔ احتمال.",
+      "cards": [
+        {
+          "en": "chance",
+          "fa": "احتمال / فرصت",
+          "tile": 6
+        },
+        {
+          "en": "likelihood",
+          "fa": "احتمال",
+          "tile": 7
+        },
+        {
+          "en": "possibility",
+          "fa": "امکان",
+          "tile": 8
+        },
+        {
+          "en": "probably",
+          "fa": "احتمالاً",
+          "tile": 9
+        },
+        {
+          "en": "pretty certain",
+          "fa": "نسبتاً مطمئن",
+          "tile": 10
+        },
+        {
+          "en": "absolutely sure",
+          "fa": "کاملاً مطمئن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شرط و نتیجه",
+      "subtitle": "فعل‌های شرط‌های واقعی و عمومی.",
+      "cards": [
+        {
+          "en": "get a ticket",
+          "fa": "بلیت گیر آوردن",
+          "tile": 12
+        },
+        {
+          "en": "let you know",
+          "fa": "به تو خبر دادن",
+          "tile": 13
+        },
+        {
+          "en": "change the strategy",
+          "fa": "راهبرد را عوض کردن",
+          "tile": 14
+        },
+        {
+          "en": "pass the exam",
+          "fa": "امتحان را قبول شدن",
+          "tile": 15
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 16
+        },
+        {
+          "en": "settle the bill",
+          "fa": "صورتحساب را پرداخت کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر و رویداد",
+      "subtitle": "واژگان مربوط به خبر و تصمیم.",
+      "cards": [
+        {
+          "en": "pension",
+          "fa": "حقوق بازنشستگی",
+          "tile": 18
+        },
+        {
+          "en": "approve a bill",
+          "fa": "لایحه را تصویب کردن",
+          "tile": 19
+        },
+        {
+          "en": "victory",
+          "fa": "پیروزی",
+          "tile": 20
+        },
+        {
+          "en": "get the job",
+          "fa": "کار را به‌دست‌آوردن",
+          "tile": 21
+        },
+        {
+          "en": "lose an investment",
+          "fa": "سرمایه را از دست دادن",
+          "tile": 22
+        },
+        {
+          "en": "stay alive",
+          "fa": "زنده ماندن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "شرط و خبر",
+      "subtitle": "شرط را بگو و نتیجه را با will وصل کن.",
+      "cards": [
+        {
+          "en": "If I get a ticket…",
+          "fa": "اگر بلیت گیر بیاورم…",
+          "tile": 12
+        },
+        {
+          "en": "…I’ll let you know.",
+          "fa": "…به تو خبر می‌دهم.",
+          "tile": 13
+        },
+        {
+          "en": "If you study…",
+          "fa": "اگر درس بخوانی…",
+          "tile": 24
+        },
+        {
+          "en": "…you’ll pass.",
+          "fa": "…قبول می‌شوی.",
+          "tile": 15
+        },
+        {
+          "en": "If we change the plan…",
+          "fa": "اگر برنامه را عوض کنیم…",
+          "tile": 25
+        },
+        {
+          "en": "…we’ll meet Monday.",
+          "fa": "…دوشنبه دیدار می‌کنیم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "احتمال را درجه‌بندی کن",
+      "subtitle": "از احتمال کم تا اطمینان بالا پاسخ بده.",
+      "cards": [
+        {
+          "en": "There’s little chance.",
+          "fa": "احتمالش کم است.",
+          "tile": 27
+        },
+        {
+          "en": "There’s some chance.",
+          "fa": "احتمالی هست.",
+          "tile": 28
+        },
+        {
+          "en": "It’s quite likely.",
+          "fa": "احتمالش زیاد است.",
+          "tile": 29
+        },
+        {
+          "en": "Probably not.",
+          "fa": "احتمالاً نه.",
+          "tile": 9
+        },
+        {
+          "en": "I’m pretty certain.",
+          "fa": "نسبتاً مطمئنم.",
+          "tile": 10
+        },
+        {
+          "en": "I’m absolutely sure.",
+          "fa": "کاملاً مطمئنم.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط صفر یا شرط اول؟",
+      "subtitle": "شرط صفر قانون کلی است؛ شرط اول نتیجهٔ آیندهٔ ممکن را می‌گوید.",
+      "comparisons": [
+        {
+          "title": "قانون کلی",
+          "left": {
+            "en": "If water reaches 100°C, it boils.",
+            "fa": "اگر آب ۱۰۰ درجه شود، می‌جوشد.",
+            "tile": 4
+          },
+          "right": {
+            "en": "If you heat ice, it melts.",
+            "fa": "اگر یخ را گرم کنی، آب می‌شود.",
+            "tile": 4
+          },
+          "rule": "If + present, present."
+        },
+        {
+          "title": "نتیجهٔ آینده",
+          "left": {
+            "en": "If I get a ticket, I’ll call.",
+            "fa": "اگر بلیت بگیرم، زنگ می‌زنم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "If you study, you’ll pass.",
+            "fa": "اگر درس بخوانی، قبول می‌شوی.",
+            "tile": 3
+          },
+          "rule": "If + present, will + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "chance یا chances؟",
+      "subtitle": "any chance معمولاً یک امکان کلی را می‌پرسد؛ what are the chances سؤال دربارهٔ میزان احتمال است.",
+      "comparisons": [
+        {
+          "title": "امکان وجود دارد؟",
+          "left": {
+            "en": "Is there any chance of rain?",
+            "fa": "احتمال باران هست؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Is there any chance you can come?",
+            "fa": "احتمال دارد بیایی؟",
+            "tile": 0
+          },
+          "rule": "any chance of + -ing; any chance + clause."
+        },
+        {
+          "title": "احتمال چقدر است؟",
+          "left": {
+            "en": "What are the chances of winning?",
+            "fa": "احتمال بردن چقدر است؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "What are the chances of success?",
+            "fa": "احتمال موفقیت چقدر است؟",
+            "tile": 1
+          },
+          "rule": "What are the chances of + noun / -ing?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بلیت و برنامه",
+      "subtitle": "دوستش برای امتحان بلیت می‌خواهد و دربارهٔ نتیجه سؤال می‌کند.",
+      "cards": [
+        {
+          "en": "Is there any chance of getting a ticket?",
+          "fa": "احتمال پیدا کردن بلیت هست؟",
+          "tile": 0
+        },
+        {
+          "en": "I’ll check. If I get one, I’ll let you know.",
+          "fa": "بررسی می‌کنم. اگر پیدا کنم، خبرت می‌دهم.",
+          "tile": 3
+        },
+        {
+          "en": "Thanks. What are the chances?",
+          "fa": "ممنون. احتمالش چقدر است؟",
+          "tile": 1
+        },
+        {
+          "en": "Probably not very high, but I’ll try.",
+          "fa": "احتمالاً زیاد نیست، اما تلاش می‌کنم.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "اگر دیر برسم",
+      "subtitle": "یک دوست دربارهٔ رسیدن سر وقت و ترافیک می‌پرسد.",
+      "cards": [
+        {
+          "en": "I’m stuck in traffic.",
+          "fa": "در ترافیک گیر کرده‌ام.",
+          "tile": 30
+        },
+        {
+          "en": "What are the chances you’ll arrive by ten?",
+          "fa": "احتمال اینکه تا ده برسی چقدر است؟",
+          "tile": 1
+        },
+        {
+          "en": "If traffic clears, I’ll be there.",
+          "fa": "اگر ترافیک باز شود، می‌رسم.",
+          "tile": 3
+        },
+        {
+          "en": "I’ll let you know.",
+          "fa": "خبرت می‌کنم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · احتمال و شرط",
+      "formulas": [
+        [
+          {
+            "text": "Is there any chance of ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[holding the meeting]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If I get a ticket, I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[will let you know]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If water reaches 100°C, it ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[boils]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "She ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[must have eaten]",
+            "tone": "variable"
+          },
+          {
+            "text": " already.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "chance",
+        "likelihood",
+        "if + present",
+        "will",
+        "must have",
+        "probably"
+      ],
+      "exercises": [
+        {
+          "prompt": "If I ___ a ticket, I’ll call.",
+          "answer": "get",
+          "fa": "اگر بلیت گیر بیاورم، زنگ می‌زنم."
+        },
+        {
+          "prompt": "If water reaches 100°C, it ___.",
+          "answer": "boils",
+          "fa": "اگر آب به ۱۰۰ درجه برسد، می‌جوشد."
+        },
+        {
+          "prompt": "She must ___ eaten already.",
+          "answer": "have",
+          "fa": "احتمالاً تا حالا خورده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "احتمال برگزاری جلسهٔ هفتهٔ بعد هست؟",
+          "answer": "Is there any chance of holding the meeting next week?"
+        },
+        {
+          "fa": "اگر بلیت گیر بیاورم، خبرت می‌کنم.",
+          "answer": "If I get a ticket, I’ll let you know."
+        },
+        {
+          "fa": "اگر آب به ۱۰۰ درجه برسد، می‌جوشد.",
+          "answer": "If water reaches 100°C, it boils."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "احتمال بردن بازی چقدر است؟",
+          "answer": "What are the chances of winning the game?"
+        },
+        {
+          "fa": "احتمالاً شام خورده است.",
+          "answer": "She must have eaten dinner."
+        },
+        {
+          "fa": "اگر درس بخوانی، امتحان را قبول می‌شوی.",
+          "answer": "If you study, you’ll pass the exam."
+        }
+      ]
+    }
+  ]
+}
