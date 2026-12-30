@@ -111,3 +111,4 @@
 | ۱۰۵ | دلخوری و رفتار · annoyed with و idioms | [پیش‌نمایش](previews/overview-105.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-105.png) |
 | ۱۰۶ | اعتماد و رابطه · count on و feel like | [پیش‌نمایش](previews/overview-106.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-106.png) |
 | ۱۰۷ | وعده و اطمینان · promise و will | [پیش‌نمایش](previews/overview-107.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-107.png) |
+| ۱۰۸ | انتظار و تعهد · be supposed to و get around to | [پیش‌نمایش](previews/overview-108.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-108.png) |
