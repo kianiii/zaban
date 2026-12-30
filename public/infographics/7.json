@@ -1,0 +1,778 @@
+{
+  "lessonId": 7,
+  "title": "You look happy · به نظر می‌رسی",
+  "atlas": {
+    "path": "/infographics/7-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با look + adjective ظاهر را توصیف کن",
+      "tile": 1,
+      "formula": [
+        {
+          "text": "You look ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[adjective].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "به نظر ... می‌رسی.",
+      "use": "بعد از look صفت می‌آید؛ اینجا look فعل ربطی است و حرف اضافه نمی‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look ",
+              "tone": "fixed"
+            },
+            {
+              "text": "anxious.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مضطرب به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look ",
+              "tone": "fixed"
+            },
+            {
+              "text": "happy.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "خوشحال به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look ",
+              "tone": "fixed"
+            },
+            {
+              "text": "tired.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "خسته به نظر می‌رسی."
+        }
+      ],
+      "swap": "صفت را عوض کن؛ برای پرسیدن علت بگو What’s wrong?",
+      "mistake": {
+        "wrong": "You look like tired.",
+        "right": "You look tired.",
+        "note": "پیش از صفت، like نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس چه شده است",
+      "tile": 23,
+      "formula": [
+        {
+          "text": "What’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wrong / the matter]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "چه شده؟ / مشکلی هست؟",
+      "use": "What’s wrong? و What’s the matter? راه‌های طبیعی برای پرسیدن علت حال کسی هستند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What’s ",
+              "tone": "fixed"
+            },
+            {
+              "text": "wrong?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چه شده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What’s ",
+              "tone": "fixed"
+            },
+            {
+              "text": "the matter?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مشکلی هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What ",
+              "tone": "fixed"
+            },
+            {
+              "text": "happened?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "چه اتفاقی افتاده؟"
+        }
+      ],
+      "swap": "پرسش کوتاه را پس از مشاهدهٔ حال فرد اضافه کن.",
+      "mistake": {
+        "wrong": "You look sad, what’s it?",
+        "right": "You look sad. What’s wrong?",
+        "note": "what’s it? برای پرسیدن «چه شده؟» طبیعی نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نگاهت را به چیزی معطوف کن",
+      "tile": 16,
+      "formula": [
+        {
+          "text": "Look at ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person / thing].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "به ... نگاه کن.",
+      "use": "look at یعنی نگاه کردن به چیزی یا کسی؛ at بخشی از این ترکیب است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Look at ",
+              "tone": "fixed"
+            },
+            {
+              "text": "the table.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "به میز نگاه کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Look at ",
+              "tone": "fixed"
+            },
+            {
+              "text": "that picture.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "به آن تصویر نگاه کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "Look at ",
+              "tone": "fixed"
+            },
+            {
+              "text": "me.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "به من نگاه کن."
+        }
+      ],
+      "swap": "بعد از at شخص یا چیزی را که می‌بینی قرار بده.",
+      "mistake": {
+        "wrong": "Look the table.",
+        "right": "Look at the table.",
+        "note": "look at برای جهت نگاه به کار می‌رود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چیزی را جست‌وجو کن",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "Look for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person / thing].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "دنبال ... بگرد.",
+      "use": "look for یعنی جست‌وجو کردن یا دنبال چیزی گشتن؛ for را نگه دار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Look for ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your keys.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دنبال کلیدهایت بگرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Look for ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a book.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دنبال یک کتاب بگرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Look for ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a new job.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دنبال شغل تازه بگرد."
+        }
+      ],
+      "swap": "بعد از for چیزی را که دنبالش هستی بگذار.",
+      "mistake": {
+        "wrong": "I look my phone.",
+        "right": "I’m looking for my phone.",
+        "note": "برای «دنبال چیزی گشتن» از look for استفاده می‌کنیم."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شباهت را با look like بگو",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "You look like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person / noun].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "شبیه ... به نظر می‌رسی.",
+      "use": "look like پیش از اسم یا شخص می‌آید؛ برای صفت به تنهایی فقط You look + adjective بگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You look like ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your brother.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شبیه برادرت به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look like ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a teacher.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شبیه یک معلم به نظر می‌رسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You look like ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your mother.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شبیه مادرت به نظر می‌رسی."
+        }
+      ],
+      "swap": "پس از like اسم یا شخص بیاور، نه صفت تنها.",
+      "mistake": {
+        "wrong": "You look like worried.",
+        "right": "You look worried.",
+        "note": "worried صفت است؛ look like با اسم به کار می‌رود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حالت و ظاهر · ۱",
+      "subtitle": "صفت‌ها پس از You look می‌آیند؛ عبارت را یکجا تمرین کن.",
+      "cards": [
+        {
+          "en": "anxious",
+          "fa": "مضطرب؛ دلواپس",
+          "tile": 2
+        },
+        {
+          "en": "happy",
+          "fa": "خوشحال",
+          "tile": 3
+        },
+        {
+          "en": "unhappy",
+          "fa": "ناراحت؛ ناخوشحال",
+          "tile": 4
+        },
+        {
+          "en": "tired",
+          "fa": "خسته",
+          "tile": 5
+        },
+        {
+          "en": "dirty",
+          "fa": "کثیف",
+          "tile": 6
+        },
+        {
+          "en": "sad",
+          "fa": "غمگین",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حالت و ظاهر · ۲",
+      "subtitle": "شدت یا نوع حس را با صفت دقیق‌تر بیان کن.",
+      "cards": [
+        {
+          "en": "depressed",
+          "fa": "افسرده؛ دلگیر",
+          "tile": 8
+        },
+        {
+          "en": "angry",
+          "fa": "عصبانی",
+          "tile": 9
+        },
+        {
+          "en": "worried",
+          "fa": "نگران",
+          "tile": 10
+        },
+        {
+          "en": "solemn",
+          "fa": "جدی؛ عبوس",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حالت جسمی و حس",
+      "subtitle": "شدت یا نوع حس را با صفت دقیق‌تر بیان کن.",
+      "cards": [
+        {
+          "en": "troubled",
+          "fa": "پریشان؛ گرفتار",
+          "tile": 12
+        },
+        {
+          "en": "annoyed",
+          "fa": "دلخور؛ آزرده",
+          "tile": 13
+        },
+        {
+          "en": "hungry",
+          "fa": "گرسنه",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "افعال عبارتی look · ۱",
+      "subtitle": "حرف اضافه یا کلمهٔ بعد از look معنی را عوض می‌کند.",
+      "cards": [
+        {
+          "en": "look",
+          "fa": "نگاه کردن؛ به نظر رسیدن",
+          "tile": 1
+        },
+        {
+          "en": "look at",
+          "fa": "به چیزی نگاه کردن",
+          "tile": 16
+        },
+        {
+          "en": "look for",
+          "fa": "دنبال چیزی گشتن",
+          "tile": 17
+        },
+        {
+          "en": "look like",
+          "fa": "شبیه بودن",
+          "tile": 18
+        },
+        {
+          "en": "preposition",
+          "fa": "حرف اضافه",
+          "tile": 15
+        },
+        {
+          "en": "trouble",
+          "fa": "دردسر؛ مشکل",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان و اشیای مثال",
+      "subtitle": "واژه‌ها را در جمله‌های Look at و look for به کار ببر.",
+      "cards": [
+        {
+          "en": "behind",
+          "fa": "پشت؛ در عقبِ",
+          "tile": 19
+        },
+        {
+          "en": "back",
+          "fa": "عقب؛ به عقب / برگشت",
+          "tile": 35
+        },
+        {
+          "en": "table",
+          "fa": "میز",
+          "tile": 21
+        },
+        {
+          "en": "hello",
+          "fa": "سلام",
+          "tile": 0
+        },
+        {
+          "en": "What’s wrong?",
+          "fa": "چه شده؟",
+          "tile": 23
+        },
+        {
+          "en": "picture",
+          "fa": "تصویر",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های آماده · ۱",
+      "subtitle": "عبارت‌های کامل را بلند بخوان و فقط صفت یا مفعول را عوض کن.",
+      "cards": [
+        {
+          "en": "You look anxious.",
+          "fa": "مضطرب به نظر می‌رسی.",
+          "tile": 2
+        },
+        {
+          "en": "You look unhappy.",
+          "fa": "ناراحت به نظر می‌رسی.",
+          "tile": 4
+        },
+        {
+          "en": "What’s wrong?",
+          "fa": "چه شده؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های آماده · ۲",
+      "subtitle": "عبارت‌های کامل را بلند بخوان و فقط صفت یا مفعول را عوض کن.",
+      "cards": [
+        {
+          "en": "Look at the table.",
+          "fa": "به میز نگاه کن.",
+          "tile": 21
+        },
+        {
+          "en": "Look for your keys.",
+          "fa": "دنبال کلیدهایت بگرد.",
+          "tile": 17
+        },
+        {
+          "en": "look like him",
+          "fa": "شبیه او بودن",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Anxious و worried",
+      "subtitle": "هر دو به نگرانی اشاره می‌کنند؛ anxious می‌تواند اضطراب شدیدتر یا کلی‌تر باشد.",
+      "comparisons": [
+        {
+          "title": "Anxious و worried",
+          "left": {
+            "en": "anxious",
+            "fa": "دلواپس؛ مضطرب",
+            "tile": 2
+          },
+          "right": {
+            "en": "worried",
+            "fa": "نگران",
+            "tile": 10
+          },
+          "rule": "You look anxious. / You look worried. هر دو طبیعی‌اند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Unhappy، sad و depressed",
+      "subtitle": "این صفت‌ها شدت و کاربرد یکسانی ندارند.",
+      "comparisons": [
+        {
+          "title": "Unhappy، sad و depressed",
+          "left": {
+            "en": "unhappy / sad",
+            "fa": "ناخوشحال / غمگین",
+            "tile": 4
+          },
+          "right": {
+            "en": "depressed",
+            "fa": "افسرده؛ دلگیر",
+            "tile": 8
+          },
+          "rule": "depressed می‌تواند حس عمیق‌تر یا اصطلاح بالینی داشته باشد؛ با دقت به کار ببر."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Angry و annoyed",
+      "subtitle": "angry معمولاً خشمگین‌تر است؛ annoyed یعنی آزرده یا دلخور.",
+      "comparisons": [
+        {
+          "title": "Angry و annoyed",
+          "left": {
+            "en": "angry",
+            "fa": "عصبانی",
+            "tile": 9
+          },
+          "right": {
+            "en": "annoyed",
+            "fa": "دلخور؛ آزرده",
+            "tile": 13
+          },
+          "rule": "You look angry. / You look annoyed."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Look at، look for و look like",
+      "subtitle": "کلمهٔ پس از look معنی و ساختار را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "Look at، look for و look like",
+          "left": {
+            "en": "look at / look for",
+            "fa": "نگاه به / جست‌وجو",
+            "tile": 16
+          },
+          "right": {
+            "en": "look like",
+            "fa": "شبیه بودن",
+            "tile": 18
+          },
+          "rule": "at = جهت نگاه؛ for = جست‌وجو؛ like + اسم = شباهت."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Behind و back",
+      "subtitle": "behind معمولاً جایگاه را می‌گوید؛ back می‌تواند جهت عقب یا بازگشت باشد.",
+      "comparisons": [
+        {
+          "title": "Behind و back",
+          "left": {
+            "en": "behind the table",
+            "fa": "پشت میز",
+            "tile": 19
+          },
+          "right": {
+            "en": "go back",
+            "fa": "برگرد؛ عقب برو",
+            "tile": 35
+          },
+          "rule": "The bag is behind the table. / Go back."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · حال دوستت را بپرس",
+      "subtitle": "بعد از دیدن حالت چهره، سؤال کوتاهی برای علت بپرس.",
+      "cards": [
+        {
+          "en": "A: Hello. You look worried.",
+          "fa": "سلام. نگران به نظر می‌رسی.",
+          "tile": 0
+        },
+        {
+          "en": "B: I can’t find my keys.",
+          "fa": "کلیدهایم را پیدا نمی‌کنم.",
+          "tile": 17
+        },
+        {
+          "en": "A: Look for them behind the table.",
+          "fa": "پشت میز دنبالشان بگرد.",
+          "tile": 19
+        },
+        {
+          "en": "B: I found them. Thanks!",
+          "fa": "پیدایشان کردم. ممنون!",
+          "tile": 27
+        },
+        {
+          "en": "A: You look happy now.",
+          "fa": "حالا خوشحال به نظر می‌رسی.",
+          "tile": 3
+        },
+        {
+          "en": "B: Yes. What’s wrong with the lamp?",
+          "fa": "بله. چراغ چه مشکلی دارد؟",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · ساختار و معنی",
+      "formulas": [
+        [
+          {
+            "text": "You look ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[adjective].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "Look at ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[person / thing].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "Look for ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[person / thing].",
+            "tone": "variable"
+          }
+        ],
+        [
+          {
+            "text": "You look like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[person / noun].",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "anxious",
+        "unhappy",
+        "tired",
+        "solemn",
+        "troubled",
+        "annoyed",
+        "hungry",
+        "behind",
+        "back",
+        "table"
+      ],
+      "exercises": [
+        {
+          "prompt": "You look ___ (گرسنه).",
+          "answer": "hungry",
+          "fa": "گرسنه به نظر می‌رسی."
+        },
+        {
+          "prompt": "Look ___ the table.",
+          "answer": "at",
+          "fa": "به میز نگاه کن."
+        },
+        {
+          "prompt": "I’m looking ___ my book.",
+          "answer": "for",
+          "fa": "دنبال کتابم می‌گردم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · فارسی به انگلیسی",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مضطرب به نظر می‌رسی. چه شده؟",
+          "answer": "You look anxious. What’s wrong?"
+        },
+        {
+          "fa": "به میز نگاه کن.",
+          "answer": "Look at the table."
+        },
+        {
+          "fa": "دنبال گوشی‌ات بگرد.",
+          "answer": "Look for your phone."
+        },
+        {
+          "fa": "شبیه برادرت به نظر می‌رسی.",
+          "answer": "You look like your brother."
+        }
+      ]
+    }
+  ]
+}

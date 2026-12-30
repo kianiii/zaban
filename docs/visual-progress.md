@@ -10,3 +10,4 @@
 | ۴ | آشنایی، تعطیلات و مرخصی کاری | [پیش‌نمایش](previews/overview-4.png) | [۲۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-4.png) |
 | ۵ | مشخصات فردی و تحصیلات | [پیش‌نمایش](previews/overview-5.png) | [۲۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-5.png) |
 | ۶ | مرور · خبر، سلام و مشخصات فردی | [پیش‌نمایش](previews/overview-6.png) | [۳۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-6.png) |
+| ۷ | Look + صفت و افعال عبارتی | [پیش‌نمایش](previews/overview-7.png) | [۲۰ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-7.png) |
