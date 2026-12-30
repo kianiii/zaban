@@ -41,3 +41,4 @@
 | ۳۵ | حال استمراری · لباس و حرکت | [پیش‌نمایش](previews/overview-35.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-35.png) |
 | ۳۶ | مرور · برنامه و درخواست | [پیش‌نمایش](previews/overview-36.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-36.png) |
 | ۳۷ | آینده · قصد و برنامه | [پیش‌نمایش](previews/overview-37.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-37.png) |
+| ۳۸ | آینده · قصدها و برنامه‌ها | [پیش‌نمایش](previews/overview-38.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-38.png) |
