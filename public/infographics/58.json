@@ -1,0 +1,621 @@
+{
+  "lessonId": 58,
+  "title": "مجهول گذشته · چه چیزی انجام شد؟",
+  "atlas": {
+    "path": "/infographics/58-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مجهول گذشته را با was/were بساز",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Object]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were [past participle].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... انجام شد / پیدا شد.",
+      "use": "مجهول برای تأکید بر چیزی که کار روی آن انجام شده؛ was/were + قسمت سوم فعل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The door was locked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در قفل شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The class was recorded.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلاس ضبط شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Some people were rescued.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند نفر نجات داده شدند."
+        }
+      ],
+      "swap": "was مفرد؛ were جمع.",
+      "mistake": {
+        "wrong": "The door was lock.",
+        "right": "The door was locked.",
+        "note": "مجهول به قسمت سوم فعل نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مجهول گذشته را منفی کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Object]",
+          "tone": "variable"
+        },
+        {
+          "text": " wasn’t / weren’t [past participle].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... انجام نشد.",
+      "use": "not پس از was/were؛ فاعل جمله همان چیزی است که عمل روی آن انجام می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The class wasn’t recorded.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کلاس ضبط نشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your father wasn’t invited.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت دعوت نشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father wasn’t rescued.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم نجات داده نشد."
+        }
+      ],
+      "swap": "wasn’t مفرد؛ weren’t جمع.",
+      "mistake": {
+        "wrong": "The door didn’t locked.",
+        "right": "The door wasn’t locked.",
+        "note": "منفی مجهول با wasn’t/weren’t است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ نتیجهٔ عمل سؤال کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Was / Were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[object]",
+          "tone": "variable"
+        },
+        {
+          "text": " [past participle]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... انجام شد؟",
+      "use": "Was/were را پیش از چیزی که عمل روی آن شده می‌آوریم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Was the door locked?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در قفل شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Was your mother found?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت پیدا شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who was invited last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی دیشب دعوت شد؟"
+        }
+      ],
+      "swap": "Was مفرد؛ were جمع.",
+      "mistake": {
+        "wrong": "Did the door locked?",
+        "right": "Was the door locked?",
+        "note": "در مجهول از was/were استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فاعل و مجهول را مقایسه کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb-ed] [object]. / [Object] was [verb-ed].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کسی ... را انجام داد / ... انجام شد.",
+      "use": "معلوم بر انجام‌دهنده تمرکز دارد؛ مجهول بر گیرندهٔ عمل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Your father locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت در را قفل کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The door was locked.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در قفل شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I invited your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت را دعوت کردم."
+        }
+      ],
+      "swap": "معلوم: فاعل + فعل؛ مجهول: مفعول + was/were + p.p.",
+      "mistake": {
+        "wrong": "The door locked by your father.",
+        "right": "The door was locked by your father.",
+        "note": "در مجهول فعل be لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اگر لازم است انجام‌دهنده را با by بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Object]",
+          "tone": "variable"
+        },
+        {
+          "text": " was [past participle] [by someone].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... توسط کسی انجام شد.",
+      "use": "by + شخص را وقتی انجام‌دهنده مهم است اضافه کن؛ در غیر این صورت حذفش کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Janet was attacked by Peter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جانت توسط پیتر مورد حمله قرار گرفت."
+        },
+        {
+          "parts": [
+            {
+              "text": "This unit was taught last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این درس هفتهٔ پیش تدریس شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The door was locked by your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در توسط پدرت قفل شد."
+        }
+      ],
+      "swap": "by + انجام‌دهنده.",
+      "mistake": {
+        "wrong": "The door was locked from your father.",
+        "right": "The door was locked by your father.",
+        "note": "انجام‌دهنده با by می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعل‌های مجهول",
+      "subtitle": "شکل سوم فعل را در جملهٔ مجهول مرور کن.",
+      "cards": [
+        {
+          "en": "lock → locked",
+          "fa": "قفل کردن",
+          "tile": 5
+        },
+        {
+          "en": "invite → invited",
+          "fa": "دعوت کردن",
+          "tile": 6
+        },
+        {
+          "en": "record → recorded",
+          "fa": "ضبط کردن",
+          "tile": 7
+        },
+        {
+          "en": "find → found",
+          "fa": "پیدا کردن",
+          "tile": 8
+        },
+        {
+          "en": "rescue → rescued",
+          "fa": "نجات دادن",
+          "tile": 9
+        },
+        {
+          "en": "teach → taught",
+          "fa": "درس دادن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نتیجهٔ عمل",
+      "subtitle": "چیزهایی که ممکن است عمل روی آن‌ها انجام شود.",
+      "cards": [
+        {
+          "en": "the door",
+          "fa": "در",
+          "tile": 11
+        },
+        {
+          "en": "the class",
+          "fa": "کلاس",
+          "tile": 12
+        },
+        {
+          "en": "the recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 13
+        },
+        {
+          "en": "a person",
+          "fa": "یک شخص",
+          "tile": 14
+        },
+        {
+          "en": "the unit",
+          "fa": "درس / واحد",
+          "tile": 15
+        },
+        {
+          "en": "the project",
+          "fa": "پروژه",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "چه چیزی انجام شد؟",
+      "subtitle": "was/were را با قسمت سوم فعل همراه کن.",
+      "cards": [
+        {
+          "en": "was locked",
+          "fa": "قفل شد",
+          "tile": 11
+        },
+        {
+          "en": "was invited",
+          "fa": "دعوت شد",
+          "tile": 14
+        },
+        {
+          "en": "was recorded",
+          "fa": "ضبط شد",
+          "tile": 12
+        },
+        {
+          "en": "was found",
+          "fa": "پیدا شد",
+          "tile": 13
+        },
+        {
+          "en": "were rescued",
+          "fa": "نجات داده شدند",
+          "tile": 14
+        },
+        {
+          "en": "was taught",
+          "fa": "تدریس شد",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · معلوم و مجهول · معلوم",
+      "subtitle": "انجام‌دهنده یا نتیجه را در جایگاه فاعل بگذار.",
+      "comparisons": [
+        {
+          "title": "معلوم",
+          "left": {
+            "en": "Your father locked the door.",
+            "fa": "پدرت در را قفل کرد.",
+            "tile": 11
+          },
+          "right": {
+            "en": "I recorded the class.",
+            "fa": "کلاس را ضبط کردم.",
+            "tile": 12
+          },
+          "rule": "فاعل + فعل گذشته + مفعول."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · معلوم و مجهول · مجهول",
+      "subtitle": "انجام‌دهنده یا نتیجه را در جایگاه فاعل بگذار.",
+      "comparisons": [
+        {
+          "title": "مجهول",
+          "left": {
+            "en": "The door was locked.",
+            "fa": "در قفل شد.",
+            "tile": 11
+          },
+          "right": {
+            "en": "The class was recorded.",
+            "fa": "کلاس ضبط شد.",
+            "tile": 12
+          },
+          "rule": "مفعول + was/were + قسمت سوم."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · معلوم و مجهول · عامل",
+      "subtitle": "انجام‌دهنده یا نتیجه را در جایگاه فاعل بگذار.",
+      "comparisons": [
+        {
+          "title": "عامل",
+          "left": {
+            "en": "The door was locked by your father.",
+            "fa": "در توسط پدرت قفل شد.",
+            "tile": 11
+          },
+          "right": {
+            "en": "Janet was attacked by Peter.",
+            "fa": "جانت توسط پیتر مورد حمله قرار گرفت.",
+            "tile": 17
+          },
+          "rule": "by + انجام‌دهنده، اگر لازم باشد."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در و کلاس",
+      "subtitle": "قفل و ضبط را در معلوم و مجهول مقایسه کن.",
+      "cards": [
+        {
+          "en": "Your father locked the door.",
+          "fa": "پدرت در را قفل کرد.",
+          "tile": 11
+        },
+        {
+          "en": "The door was locked.",
+          "fa": "در قفل شد.",
+          "tile": 11
+        },
+        {
+          "en": "I recorded the class.",
+          "fa": "کلاس را ضبط کردم.",
+          "tile": 12
+        },
+        {
+          "en": "The class wasn’t recorded.",
+          "fa": "کلاس ضبط نشد.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوت و پیدا شدن",
+      "subtitle": "دربارهٔ شخصی که دعوت یا پیدا شد سؤال کن.",
+      "cards": [
+        {
+          "en": "Did your mother find you yesterday?",
+          "fa": "مادرت دیروز پیدایت کرد؟",
+          "tile": 8
+        },
+        {
+          "en": "Was your mother found?",
+          "fa": "مادرت پیدا شد؟",
+          "tile": 8
+        },
+        {
+          "en": "Who invited you last night?",
+          "fa": "چه کسی دیشب دعوتت کرد؟",
+          "tile": 6
+        },
+        {
+          "en": "Who was invited last night?",
+          "fa": "چه کسی دیشب دعوت شد؟",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مجهول گذشته",
+      "formulas": [
+        [
+          {
+            "text": "[Object]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were [past participle].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Object]",
+            "tone": "variable"
+          },
+          {
+            "text": " wasn’t / weren’t [past participle].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Was / Were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[object]",
+            "tone": "variable"
+          },
+          {
+            "text": " [past participle]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Object]",
+            "tone": "variable"
+          },
+          {
+            "text": " was [past participle] [by someone].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "locked",
+        "invited",
+        "recorded",
+        "found",
+        "rescued",
+        "taught"
+      ],
+      "exercises": [
+        {
+          "prompt": "The door ___ locked.",
+          "answer": "was",
+          "fa": "در قفل شد."
+        },
+        {
+          "prompt": "The letters were ___.",
+          "answer": "signed",
+          "fa": "نامه‌ها امضا شدند."
+        },
+        {
+          "prompt": "___ your mother found?",
+          "answer": "Was",
+          "fa": "مادرت پیدا شد؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در قفل شد.",
+          "answer": "The door was locked."
+        },
+        {
+          "fa": "کلاس ضبط نشد.",
+          "answer": "The class wasn’t recorded."
+        },
+        {
+          "fa": "چه کسی دیشب دعوت شد؟",
+          "answer": "Who was invited last night?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرت در را قفل کرد.",
+          "answer": "Your father locked the door."
+        },
+        {
+          "fa": "مادرت پیدا شد؟",
+          "answer": "Was your mother found?"
+        },
+        {
+          "fa": "این درس هفتهٔ پیش تدریس شد.",
+          "answer": "This unit was taught last week."
+        }
+      ]
+    }
+  ]
+}

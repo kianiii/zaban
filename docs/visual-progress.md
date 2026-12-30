@@ -61,3 +61,4 @@
 | ۵۵ | گذشتهٔ ساده · نامه و رزرو | [پیش‌نمایش](previews/overview-55.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-55.png) |
 | ۵۶ | گذشتهٔ استمراری · وقتی اتفاق افتاد | [پیش‌نمایش](previews/overview-56.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-56.png) |
 | ۵۷ | گذشته · فاعل، مفعول و مجهول | [پیش‌نمایش](previews/overview-57.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-57.png) |
+| ۵۸ | مجهول گذشته · چه چیزی انجام شد؟ | [پیش‌نمایش](previews/overview-58.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-58.png) |
