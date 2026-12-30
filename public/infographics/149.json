@@ -1,0 +1,786 @@
+{
+  "lessonId": 149,
+  "title": "امید و پیگیری · keep you posted / look forward to",
+  "atlas": {
+    "path": "/infographics/149-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "امید برای آینده: I hope + present",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I hope you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[understand me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم درکم کنی.",
+      "use": "برای امید دربارهٔ آینده، پس از I hope معمولاً حال ساده یا modal می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you understand me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم درکم کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope she is at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم خانه باشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope you can join us.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم بتوانی به ما ملحق شوی."
+        }
+      ],
+      "swap": "I hope + present / can / will.",
+      "mistake": {
+        "wrong": "I hope you will can come.",
+        "right": "I hope you can come.",
+        "note": "can را با will تکرار نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "امید دربارهٔ گذشته: حال کامل",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I hope you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have eaten lunch]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم ناهار خورده باشی.",
+      "use": "برای امید دربارهٔ کاری که تا حالا باید انجام شده باشد، حال کامل به‌کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you have eaten lunch.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم ناهار خورده باشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope you have enjoyed the party.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم از مهمانی لذت برده باشی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope she has called you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم به تو زنگ زده باشد."
+        }
+      ],
+      "swap": "I hope + have / has + past participle.",
+      "mistake": {
+        "wrong": "I hope you ate lunch already.",
+        "right": "I hope you have eaten lunch.",
+        "note": "برای نتیجهٔ مورد انتظار تا حالا از حال کامل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چشم‌انتظار پاسخ: look forward to",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m looking forward to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[receiving your reply]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چشم‌انتظار دریافت پاسختان هستم.",
+      "use": "look forward to + اسم یا فعل -ing.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m looking forward to receiving your reply.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چشم‌انتظار دریافت پاسختان هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I look forward to hearing from you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چشم‌انتظار خبرگرفتن از تو هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re looking forward to dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چشم‌انتظار شام هستیم."
+        }
+      ],
+      "swap": "look forward to + noun / verb-ing.",
+      "mistake": {
+        "wrong": "I look forward to receive your reply.",
+        "right": "I look forward to receiving your reply.",
+        "note": "to در این عبارت حرف اضافه است، پس -ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قولِ خبررسانی: keep someone posted",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I promise I’ll ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[keep you posted]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قول می‌دهم در جریان بگذارمت.",
+      "use": "keep someone posted یعنی کسی را از تازه‌ترین خبرها باخبر نگه‌داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll keep you posted.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در جریان می‌گذارمت."
+        },
+        {
+          "parts": [
+            {
+              "text": "Please keep me posted.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً در جریانم بگذار."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll let you know tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب به تو خبر می‌دهم."
+        }
+      ],
+      "swap": "keep + person + posted.",
+      "mistake": {
+        "wrong": "I keep you post.",
+        "right": "I’ll keep you posted.",
+        "note": "posted در این عبارت صفت مفعولی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهادِ صبر: Let me see",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Let me see ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[what happens]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بگذار ببینم چه می‌شود.",
+      "use": "Let me see برای مکث و تصمیم‌گیری پیش از پاسخ.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me see what happens.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار ببینم چه می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me see if she is home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار ببینم خانه است یا نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me check the time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار ساعت را بررسی کنم."
+        }
+      ],
+      "swap": "Let me see / check + clause.",
+      "mistake": {
+        "wrong": "Let me to see what happens.",
+        "right": "Let me see what happens.",
+        "note": "پس از let me فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دعوت برای دیدار: invite round",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’d like to invite you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[round for dinner tonight]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم امشب برای شام دعوتت کنم.",
+      "use": "invite someone round برای دعوت به خانه؛ on the occasion of برای مناسبت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like to invite you round for dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم برای شام دعوتت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We haven’t gathered in a long time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست دور هم جمع نشده‌ایم."
+        },
+        {
+          "parts": [
+            {
+              "text": "On what occasion are you inviting us?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به چه مناسبت دعوتمان می‌کنی؟"
+        }
+      ],
+      "swap": "invite someone round; on what occasion?",
+      "mistake": {
+        "wrong": "Invite you to my house round.",
+        "right": "Invite you round to my house.",
+        "note": "round در این کاربرد قید مکان است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قرار و ارتباط",
+      "subtitle": "ترکیب‌های دعوت و تماس.",
+      "cards": [
+        {
+          "en": "invite round",
+          "fa": "دعوت به خانه",
+          "tile": 5
+        },
+        {
+          "en": "gather together",
+          "fa": "دور هم جمع شدن",
+          "tile": 6
+        },
+        {
+          "en": "on what occasion?",
+          "fa": "به چه مناسبت؟",
+          "tile": 7
+        },
+        {
+          "en": "call the number",
+          "fa": "شماره را گرفتن",
+          "tile": 8
+        },
+        {
+          "en": "hear from someone",
+          "fa": "از کسی خبر داشتن",
+          "tile": 9
+        },
+        {
+          "en": "keep someone posted",
+          "fa": "کسی را در جریان گذاشتن",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پاسخ و پذیرایی",
+      "subtitle": "عبارت‌های طبیعی برای مهمانی.",
+      "cards": [
+        {
+          "en": "By all means",
+          "fa": "حتماً / با کمال میل",
+          "tile": 10
+        },
+        {
+          "en": "Let me see",
+          "fa": "بگذار ببینم",
+          "tile": 4
+        },
+        {
+          "en": "enjoy the party",
+          "fa": "از مهمانی لذت بردن",
+          "tile": 11
+        },
+        {
+          "en": "How do you like it?",
+          "fa": "نظرت درباره‌اش چیست؟",
+          "tile": 12
+        },
+        {
+          "en": "I’m doing my best",
+          "fa": "نهایت تلاشم را می‌کنم",
+          "tile": 13
+        },
+        {
+          "en": "I hope you like it",
+          "fa": "امیدوارم دوستش داشته باشی",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر و پاسخ",
+      "subtitle": "عبارت‌های کوتاه برای پیگیری و انتظار.",
+      "cards": [
+        {
+          "en": "send an email",
+          "fa": "ایمیل فرستادن",
+          "tile": 15
+        },
+        {
+          "en": "prompt reply",
+          "fa": "پاسخ فوری",
+          "tile": 16
+        },
+        {
+          "en": "hear from you",
+          "fa": "از تو خبر داشتن",
+          "tile": 9
+        },
+        {
+          "en": "at home",
+          "fa": "در خانه",
+          "tile": 17
+        },
+        {
+          "en": "finish my work",
+          "fa": "کارم را تمام کردن",
+          "tile": 18
+        },
+        {
+          "en": "visit my mother",
+          "fa": "به مادرم سر زدن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مهمانی امشب",
+      "subtitle": "دعوت را بپذیر و از خوراکی تعریف کن.",
+      "cards": [
+        {
+          "en": "I’d like to invite you round.",
+          "fa": "می‌خواهم دعوتت کنم.",
+          "tile": 5
+        },
+        {
+          "en": "By all means.",
+          "fa": "حتماً.",
+          "tile": 10
+        },
+        {
+          "en": "I hope you have eaten.",
+          "fa": "امیدوارم غذا خورده باشی.",
+          "tile": 1
+        },
+        {
+          "en": "like my cooking?",
+          "fa": "آشپزی‌ام چطور است؟",
+          "tile": 12
+        },
+        {
+          "en": "I hope you like it.",
+          "fa": "امیدوارم دوستش داشته باشی.",
+          "tile": 14
+        },
+        {
+          "en": "I did my best.",
+          "fa": "نهایت تلاشم را کردم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیگیری خبر",
+      "subtitle": "زمان انتظار و راه ارتباط را روشن کن.",
+      "cards": [
+        {
+          "en": "I’ve waited for two hours.",
+          "fa": "دو ساعت است منتظرم.",
+          "tile": 20
+        },
+        {
+          "en": "Why don’t you call him?",
+          "fa": "چرا به او زنگ نمی‌زنی؟",
+          "tile": 8
+        },
+        {
+          "en": "I’m dialing his number.",
+          "fa": "دارم شماره‌اش را می‌گیرم.",
+          "tile": 8
+        },
+        {
+          "en": "I hope he’s at home.",
+          "fa": "امیدوارم خانه باشد.",
+          "tile": 17
+        },
+        {
+          "en": "I’ll keep you posted.",
+          "fa": "در جریان می‌گذارمت.",
+          "tile": 3
+        },
+        {
+          "en": "I look forward to hearing from you.",
+          "fa": "چشم‌انتظار خبرت هستم.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "hope یا look forward to؟",
+      "subtitle": "hope نتیجهٔ مطلوب را بیان می‌کند؛ look forward to انتظار خوشایند را.",
+      "comparisons": [
+        {
+          "title": "امید",
+          "left": {
+            "en": "I hope she calls.",
+            "fa": "امیدوارم زنگ بزند.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I hope you have eaten.",
+            "fa": "امیدوارم غذا خورده باشی.",
+            "tile": 1
+          },
+          "rule": "hope + clause."
+        },
+        {
+          "title": "انتظار خوشایند",
+          "left": {
+            "en": "I look forward to hearing from you.",
+            "fa": "چشم‌انتظار خبرت هستم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "We look forward to your visit.",
+            "fa": "چشم‌انتظار دیدارتان هستیم.",
+            "tile": 2
+          },
+          "rule": "look forward to + noun / -ing."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "let me see یا I hope؟",
+      "subtitle": "یکی مکث و بررسی می‌کند؛ دیگری امید را بیان می‌کند.",
+      "comparisons": [
+        {
+          "title": "در حال بررسی",
+          "left": {
+            "en": "Let me see what happens.",
+            "fa": "بگذار ببینم چه می‌شود.",
+            "tile": 4
+          },
+          "right": {
+            "en": "Let me check the time.",
+            "fa": "بگذار زمان را بررسی کنم.",
+            "tile": 4
+          },
+          "rule": "Let me + base verb."
+        },
+        {
+          "title": "بیان امید",
+          "left": {
+            "en": "I hope she is home.",
+            "fa": "امیدوارم خانه باشد.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I hope she has called.",
+            "fa": "امیدوارم زنگ زده باشد.",
+            "tile": 1
+          },
+          "rule": "I hope + clause."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام و دیدار",
+      "subtitle": "دوستش برای شام دعوت می‌کند و از پاسخ مهمان خوشحال می‌شود.",
+      "cards": [
+        {
+          "en": "I’d like to invite you and your mother round tonight.",
+          "fa": "می‌خواهم امشب تو و مادرت را دعوت کنم.",
+          "tile": 5
+        },
+        {
+          "en": "By all means. What time?",
+          "fa": "حتماً. چه ساعتی؟",
+          "tile": 10
+        },
+        {
+          "en": "At seven. I hope you’ve eaten lunch.",
+          "fa": "هفت. امیدوارم ناهار خورده باشی.",
+          "tile": 1
+        },
+        {
+          "en": "Thanks. We’re looking forward to dinner.",
+          "fa": "ممنون. چشم‌انتظار شام هستیم.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "منتظر پاسخ",
+      "subtitle": "دوستان دربارهٔ تماس و خبرگرفتن صحبت می‌کنند.",
+      "cards": [
+        {
+          "en": "I haven’t heard from you in a long time.",
+          "fa": "مدت‌هاست از تو خبری ندارم.",
+          "tile": 9
+        },
+        {
+          "en": "I’m sorry. I sent you an email.",
+          "fa": "ببخشید. برایت ایمیل فرستادم.",
+          "tile": 15
+        },
+        {
+          "en": "I hope you understand.",
+          "fa": "امیدوارم درکم کنی.",
+          "tile": 0
+        },
+        {
+          "en": "I’ll keep you posted next time.",
+          "fa": "دفعهٔ بعد در جریان می‌گذارمت.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · امید و پیگیری",
+      "formulas": [
+        [
+          {
+            "text": "I hope you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[understand me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I hope you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[have eaten lunch]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m looking forward to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[receiving your reply]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ll ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[keep you posted]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "hope",
+        "look forward to",
+        "keep posted",
+        "invite round",
+        "prompt reply",
+        "let me see"
+      ],
+      "exercises": [
+        {
+          "prompt": "I look forward to ___ from you.",
+          "answer": "hearing",
+          "fa": "چشم‌انتظار خبرت هستم."
+        },
+        {
+          "prompt": "I hope you ___ eaten.",
+          "answer": "have",
+          "fa": "امیدوارم غذا خورده باشی."
+        },
+        {
+          "prompt": "I’ll keep you ___.",
+          "answer": "posted",
+          "fa": "در جریان می‌گذارمت."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "امیدوارم بتوانی به ما ملحق شوی.",
+          "answer": "I hope you can join us."
+        },
+        {
+          "fa": "چشم‌انتظار دریافت پاسخ شما هستم.",
+          "answer": "I’m looking forward to receiving your reply."
+        },
+        {
+          "fa": "قول می‌دهم در جریان بگذارمت.",
+          "answer": "I promise I’ll keep you posted."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بگذار ببینم چه می‌شود.",
+          "answer": "Let me see what happens."
+        },
+        {
+          "fa": "می‌خواهم برای شام دعوتت کنم.",
+          "answer": "I’d like to invite you round for dinner."
+        },
+        {
+          "fa": "چشم‌انتظار خبرت هستم.",
+          "answer": "I look forward to hearing from you."
+        }
+      ]
+    }
+  ]
+}
