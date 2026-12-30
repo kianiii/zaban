@@ -1,0 +1,786 @@
+{
+  "lessonId": 136,
+  "title": "قانون و آگاهی · I don’t think / notice",
+  "atlas": {
+    "path": "/infographics/136-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مخالفت را نرم بیان کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I don’t think you’re allowed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[pick the flowers]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر نمی‌کنم اجازه داشته باشی گل بچینی.",
+      "use": "I don’t think + جمله؛ برای نظر منفی مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t think you can pick flowers.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم بتوانی گل بچینی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t think we can park here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم بتوانیم اینجا پارک کنیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t think photos are allowed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم عکس مجاز باشد."
+        }
+      ],
+      "swap": "I don’t think + subject + can / be allowed.",
+      "mistake": {
+        "wrong": "I think you don’t allowed.",
+        "right": "I don’t think you’re allowed.",
+        "note": "I don’t think را ابتدای جمله بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه نداشتن را بیان کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I don’t think you’re allowed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take photos here]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر نمی‌کنم اجازه داشته باشی اینجا عکس بگیری.",
+      "use": "subject + be allowed to در جملهٔ مثبت؛ منفی جملهٔ بالادست می‌تواند نرم‌تر باشد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t think you’re allowed to eat here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم اجازه داشته باشی اینجا غذا بخوری."
+        },
+        {
+          "parts": [
+            {
+              "text": "She isn’t allowed to drive over 120 km/h.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اجازه ندارد بالای ۱۲۰ رانندگی کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "We aren’t allowed to enter after closing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از تعطیلی اجازهٔ ورود نداریم."
+        }
+      ],
+      "swap": "I don’t think + subject + be allowed to…",
+      "mistake": {
+        "wrong": "I don’t think you allowed to enter.",
+        "right": "I don’t think you’re allowed to enter.",
+        "note": "فعل be را با فاعل هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن دلیل: How do you know…?",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How do you know I’m not ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[allowed]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از کجا می‌دانی اجازه ندارم؟",
+      "use": "How do you know + جملهٔ خبری؟ درون جمله ترتیب عادی فاعل و فعل می‌ماند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How do you know I’m not allowed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از کجا می‌دانی اجازه ندارم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you know the shop is closed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از کجا می‌دانی مغازه بسته است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you know this sign is new?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از کجا می‌دانی این تابلو تازه است؟"
+        }
+      ],
+      "swap": "How do you know + subject + verb?",
+      "mistake": {
+        "wrong": "How do you know am I allowed?",
+        "right": "How do you know I am allowed?",
+        "note": "در جملهٔ بعد از know از ترتیب خبری استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تابلو یا قانون را نقل کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "There’s a sign here that ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[says so]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اینجا تابلویی هست که همین را می‌گوید.",
+      "use": "There is/are + اسم؛ that says… برای توضیح متن یا پیام تابلو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There’s a sign that says “No parking.”",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تابلویی هست که می‌گوید «پارک ممنوع»."
+        },
+        {
+          "parts": [
+            {
+              "text": "There’s a rule that says so.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قانونی هست که همین را می‌گوید."
+        },
+        {
+          "parts": [
+            {
+              "text": "The notice says the museum is closed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اعلان می‌گوید موزه بسته است."
+        }
+      ],
+      "swap": "There is a sign / rule that says…",
+      "mistake": {
+        "wrong": "There is a sign which say so.",
+        "right": "There is a sign that says so.",
+        "note": "با sign مفرد، says می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو متوجه چیزی نشدی",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I never even noticed ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the sign]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اصلاً متوجه تابلو نشدم.",
+      "use": "notice + اسم یا جمله؛ never even برای تأکید بر متوجه‌نشدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I never even noticed the sign.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصلاً متوجه تابلو نشدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t notice your warning.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هشدارت را ندیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I never noticed it was off.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اصلاً متوجه نشدم خاموش بود."
+        }
+      ],
+      "swap": "notice + noun / notice + clause.",
+      "mistake": {
+        "wrong": "I never noticed about the sign.",
+        "right": "I never noticed the sign.",
+        "note": "notice مستقیم مفعول می‌گیرد و about نمی‌خواهد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با -ing تشکر کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Thanks for ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[warning me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممنون که به من هشدار دادی.",
+      "use": "Thanks for + اسم یا فعل ing؛ بعد از for فعل پایه نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Thanks for warning me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که به من هشدار دادی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for bringing it to my attention.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که توجهم را به آن جلب کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for reminding me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که یادآوری کردی."
+        }
+      ],
+      "swap": "Thanks for + noun / verb-ing.",
+      "mistake": {
+        "wrong": "Thanks for warn me.",
+        "right": "Thanks for warning me.",
+        "note": "پس از حرف اضافهٔ for از فعل -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تابلوها و مقررات",
+      "subtitle": "نشانه‌های متداول در مکان عمومی.",
+      "cards": [
+        {
+          "en": "sign",
+          "fa": "تابلو",
+          "tile": 6
+        },
+        {
+          "en": "rule",
+          "fa": "قانون",
+          "tile": 7
+        },
+        {
+          "en": "notice",
+          "fa": "اعلان",
+          "tile": 8
+        },
+        {
+          "en": "no parking",
+          "fa": "پارک ممنوع",
+          "tile": 9
+        },
+        {
+          "en": "search warrant",
+          "fa": "حکم بازرسی",
+          "tile": 10
+        },
+        {
+          "en": "court order",
+          "fa": "حکم دادگاه",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "متوجه‌شدن و هشدار",
+      "subtitle": "فعل‌ها و اسم‌های مهم برای فهم مقررات.",
+      "cards": [
+        {
+          "en": "notice",
+          "fa": "متوجه شدن",
+          "tile": 12
+        },
+        {
+          "en": "ignore",
+          "fa": "نادیده گرفتن",
+          "tile": 13
+        },
+        {
+          "en": "warning",
+          "fa": "هشدار",
+          "tile": 14
+        },
+        {
+          "en": "siren",
+          "fa": "آژیر",
+          "tile": 15
+        },
+        {
+          "en": "whistle",
+          "fa": "سوت",
+          "tile": 16
+        },
+        {
+          "en": "bring to my attention",
+          "fa": "توجه من را جلب کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "بانک، جاده و خانه",
+      "subtitle": "فعالیت‌هایی که ممکن است محدودیت داشته باشند.",
+      "cards": [
+        {
+          "en": "transaction",
+          "fa": "تراکنش بانکی",
+          "tile": 18
+        },
+        {
+          "en": "withdraw cash",
+          "fa": "پول برداشت کردن",
+          "tile": 19
+        },
+        {
+          "en": "speed limit",
+          "fa": "محدودیت سرعت",
+          "tile": 20
+        },
+        {
+          "en": "put the garbage out",
+          "fa": "زباله را بیرون گذاشتن",
+          "tile": 21
+        },
+        {
+          "en": "break into a house",
+          "fa": "به خانه دستبرد زدن",
+          "tile": 22
+        },
+        {
+          "en": "arrest warrant",
+          "fa": "حکم جلب",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تابلو چه می‌گوید؟",
+      "subtitle": "قاعده را ببین، بعد بپرس یا پاسخ بده.",
+      "cards": [
+        {
+          "en": "There’s a sign here.",
+          "fa": "اینجا تابلو هست.",
+          "tile": 6
+        },
+        {
+          "en": "It says “No photos.”",
+          "fa": "می‌گوید «عکس‌برداری ممنوع».",
+          "tile": 9
+        },
+        {
+          "en": "How do you know?",
+          "fa": "از کجا می‌دانی؟",
+          "tile": 2
+        },
+        {
+          "en": "The notice says so.",
+          "fa": "اعلان همین را می‌گوید.",
+          "tile": 8
+        },
+        {
+          "en": "I never noticed it.",
+          "fa": "اصلاً متوجهش نشدم.",
+          "tile": 4
+        },
+        {
+          "en": "Thanks for telling me.",
+          "fa": "ممنون که گفتی.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "به چیزی توجه کن",
+      "subtitle": "برای هشدار و یادآوری از این ترکیب‌ها استفاده کن.",
+      "cards": [
+        {
+          "en": "notice the sign",
+          "fa": "متوجه تابلو شدن",
+          "tile": 12
+        },
+        {
+          "en": "ignore the siren",
+          "fa": "آژیر را نادیده گرفتن",
+          "tile": 13
+        },
+        {
+          "en": "notice the warning",
+          "fa": "متوجه هشدار شدن",
+          "tile": 14
+        },
+        {
+          "en": "bring it to my attention",
+          "fa": "توجهم را به آن جلب کردن",
+          "tile": 17
+        },
+        {
+          "en": "thanks for reminding me",
+          "fa": "ممنون که یادآوری کردی",
+          "tile": 5
+        },
+        {
+          "en": "thanks for staying",
+          "fa": "ممنون که ماندی",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "notice یا realize؟",
+      "subtitle": "notice یعنی دیدن/شنیدن و متوجه‌شدن؛ realize یعنی فهمیدن یا پی‌بردن.",
+      "comparisons": [
+        {
+          "title": "دیدن یا شنیدن",
+          "left": {
+            "en": "I noticed the sign.",
+            "fa": "تابلو را دیدم.",
+            "tile": 12
+          },
+          "right": {
+            "en": "I noticed the siren.",
+            "fa": "آژیر را شنیدم.",
+            "tile": 15
+          },
+          "rule": "notice + چیزی که حس یا درک می‌کنی."
+        },
+        {
+          "title": "فهمیدن حقیقت",
+          "left": {
+            "en": "I realized I was late.",
+            "fa": "فهمیدم دیر کرده‌ام.",
+            "tile": 25
+          },
+          "right": {
+            "en": "I realized the shop was closed.",
+            "fa": "فهمیدم مغازه بسته بود.",
+            "tile": 26
+          },
+          "rule": "realize + واقعیت یا جمله."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "قانون، تابلو یا اعلان؟",
+      "subtitle": "sign معمولاً نشانهٔ نصب‌شده است؛ rule قانون؛ notice پیام یا آگهی.",
+      "comparisons": [
+        {
+          "title": "نشانهٔ نصب‌شده",
+          "left": {
+            "en": "There’s a sign here.",
+            "fa": "اینجا تابلو هست.",
+            "tile": 6
+          },
+          "right": {
+            "en": "The sign says “No parking.”",
+            "fa": "تابلو می‌گوید «پارک ممنوع».",
+            "tile": 9
+          },
+          "rule": "sign را می‌بینی؛ says متنش را نقل می‌کند."
+        },
+        {
+          "title": "قانون و اعلان",
+          "left": {
+            "en": "There’s a rule about photos.",
+            "fa": "قانونی دربارهٔ عکس هست.",
+            "tile": 7
+          },
+          "right": {
+            "en": "The notice says the museum is closed.",
+            "fa": "اعلان می‌گوید موزه بسته است.",
+            "tile": 8
+          },
+          "rule": "rule = قانون؛ notice = پیام/اعلان."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در موزه",
+      "subtitle": "یک بازدیدکننده تابلو را نمی‌بیند و مؤدبانه پاسخ می‌دهد.",
+      "cards": [
+        {
+          "en": "I don’t think you’re allowed to take photos.",
+          "fa": "فکر نمی‌کنم اجازهٔ عکس‌گرفتن داشته باشی.",
+          "tile": 1
+        },
+        {
+          "en": "How do you know?",
+          "fa": "از کجا می‌دانی؟",
+          "tile": 2
+        },
+        {
+          "en": "There’s a sign that says “No photos.”",
+          "fa": "تابلویی هست که می‌گوید «عکس‌برداری ممنوع».",
+          "tile": 3
+        },
+        {
+          "en": "Oh, I never noticed it. Thanks for telling me.",
+          "fa": "آه، اصلاً ندیدمش. ممنون که گفتی.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "هشدار در جاده",
+      "subtitle": "راننده از تابلو و آژیر متوجه محدودیت می‌شود.",
+      "cards": [
+        {
+          "en": "I don’t think you’re allowed to drive that fast.",
+          "fa": "فکر نمی‌کنم اجازه داشته باشی این‌قدر تند برانی.",
+          "tile": 1
+        },
+        {
+          "en": "How do you know?",
+          "fa": "از کجا می‌دانی؟",
+          "tile": 2
+        },
+        {
+          "en": "There are signs, and I heard the siren.",
+          "fa": "تابلوهایی هست و آژیر را شنیدم.",
+          "tile": 15
+        },
+        {
+          "en": "Thanks for bringing it to my attention.",
+          "fa": "ممنون که توجهم را به آن جلب کردی.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مقررات و آگاهی",
+      "formulas": [
+        [
+          {
+            "text": "I don’t think you’re allowed to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[pick the flowers]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How do you know I’m not ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[allowed]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "There’s a sign that ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[says so]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Thanks for ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[warning me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "allowed",
+        "sign",
+        "rule",
+        "notice",
+        "ignore",
+        "warning"
+      ],
+      "exercises": [
+        {
+          "prompt": "There’s a sign that ___ so.",
+          "answer": "says",
+          "fa": "تابلویی هست که همین را می‌گوید."
+        },
+        {
+          "prompt": "I never ___ the warning.",
+          "answer": "noticed",
+          "fa": "اصلاً متوجه هشدار نشدم."
+        },
+        {
+          "prompt": "Thanks for ___ me.",
+          "answer": "warning",
+          "fa": "ممنون که به من هشدار دادی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "فکر نمی‌کنم اجازه داشته باشی اینجا عکس بگیری.",
+          "answer": "I don’t think you’re allowed to take photos here."
+        },
+        {
+          "fa": "از کجا می‌دانی اجازه ندارم؟",
+          "answer": "How do you know I’m not allowed?"
+        },
+        {
+          "fa": "اینجا تابلویی هست که همین را می‌گوید.",
+          "answer": "There’s a sign here that says so."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اصلاً متوجه تابلو نشدم.",
+          "answer": "I never even noticed the sign."
+        },
+        {
+          "fa": "ممنون که توجهم را به آن جلب کردی.",
+          "answer": "Thanks for bringing it to my attention."
+        },
+        {
+          "fa": "ممنون که یادآوری کردی.",
+          "answer": "Thanks for reminding me."
+        }
+      ]
+    }
+  ]
+}
