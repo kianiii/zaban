@@ -55,3 +55,4 @@
 | ۴۹ | گذشتهٔ be · was و were | [پیش‌نمایش](previews/overview-49.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-49.png) |
 | ۵۰ | گذشته · کجا و با چه کسی؟ | [پیش‌نمایش](previews/overview-50.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-50.png) |
 | ۵۱ | پذیرایی · تعارف و خوشامد | [پیش‌نمایش](previews/overview-51.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-51.png) |
+| ۵۲ | مرور · گذشته و پیشنهاد | [پیش‌نمایش](previews/overview-52.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-52.png) |
