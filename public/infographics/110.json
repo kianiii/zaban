@@ -1,0 +1,773 @@
+{
+  "lessonId": 110,
+  "title": "توضیح و دلگرمی · The truth is و bygones",
+  "atlas": {
+    "path": "/infographics/110-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای توضیح، از The truth is استفاده کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[The truth is]",
+          "tone": "variable"
+        },
+        {
+          "text": " I tried to save you a seat.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "واقعیت این است که سعی کردم برایت جا نگه دارم.",
+      "use": "The truth is برای معرفی توضیح صادقانه یا دلیل اصلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The truth is I tried to call you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعیت این است که سعی کردم زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The truth is I wanted to come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راستش می‌خواستم بیایم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The truth is I didn’t have enough time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واقعیت این است که وقت کافی نداشتم."
+        }
+      ],
+      "swap": "The truth is + sentence.",
+      "mistake": {
+        "wrong": "The truth I tried to call.",
+        "right": "The truth is I tried to call.",
+        "note": "is را از عبارت ثابت حذف نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تلاش را با مانع گذشته پیوند بده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I tried to, but my boss ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wouldn’t let me leave]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سعی کردم، اما رئیسم نگذاشت بروم.",
+      "use": "wouldn’t let + object + base verb برای اجازه‌ندادن یا امتناع در گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father wouldn’t let me come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم نگذاشت بیایم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My boss wouldn’t let me take two hours off.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیسم نگذاشت دو ساعت مرخصی بگیرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The usher wouldn’t let me in.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مسئول سالن نگذاشت وارد شوم."
+        }
+      ],
+      "swap": "wouldn’t let + person + base verb.",
+      "mistake": {
+        "wrong": "wouldn’t let me to leave",
+        "right": "wouldn’t let me leave",
+        "note": "بعد از let مفعول و فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو وقت یا پول کم داری",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "We are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[short of time]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "وقت کم داریم.",
+      "use": "short of + noun یعنی کمبود داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We are short of time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت کم داریم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m short of money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پول کم دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re short of staff today.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امروز کمبود نیرو داریم."
+        }
+      ],
+      "swap": "be short of + noun.",
+      "mistake": {
+        "wrong": "I am short time.",
+        "right": "I am short of time.",
+        "note": "حرف اضافهٔ of را بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بالاخره را از بالاخره‌که فرق بگذار",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "He came out ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[at last]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[After all]",
+          "tone": "variable"
+        },
+        {
+          "text": ", you trusted me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بالاخره بیرون آمد. / آخر سر، به من اعتماد داشتی.",
+      "use": "at last/finally برای پایان انتظار؛ after all برای یادآوری دلیل یا واقعیت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He finally came out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بالاخره بیرون آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "At last, the bus arrived.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بالاخره اتوبوس رسید."
+        },
+        {
+          "parts": [
+            {
+              "text": "After all, you were counting on me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بالاخره روی من حساب کرده بودی."
+        }
+      ],
+      "swap": "finally/at last = سرانجام؛ after all = با توجه به واقعیت.",
+      "mistake": {
+        "wrong": "After all he came out of the toilet.",
+        "right": "He finally came out.",
+        "note": "برای پایان انتظار از finally یا at last استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به کسی اطمینان بده که اتفاق می‌افتد",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Don’t worry. ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[These things happen]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نگران نباش. این چیزها پیش می‌آید.",
+      "use": "عبارت برای آرام‌کردن کسی پس از اتفاق ناخوشایند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Don’t worry about it; these things happen.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگرانش نباش؛ این چیزها پیش می‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s okay.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let bygones be bygones.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گذشته‌ها گذشته."
+        }
+      ],
+      "swap": "these things happen = این اتفاق‌ها می‌افتد.",
+      "mistake": {
+        "wrong": "This thing happens.",
+        "right": "These things happen.",
+        "note": "در این عبارت، things جمع است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو گذشته را فراموش کنیم",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Let ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[bygones be bygones]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "گذشته‌ها گذشته.",
+      "use": "این اصطلاح برای کنارگذاشتن رنجش‌های قدیمی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let bygones be bygones.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گذشته‌ها گذشته."
+        },
+        {
+          "parts": [
+            {
+              "text": "No hard feelings.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دلخوری‌ای نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s okay; don’t worry about it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی ندارد؛ نگرانش نباش."
+        }
+      ],
+      "swap": "let + object + base verb.",
+      "mistake": {
+        "wrong": "Let bygones are bygones.",
+        "right": "Let bygones be bygones.",
+        "note": "عبارت ثابت be bygones است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "توضیح و دلیل",
+      "subtitle": "واقعیت را بگو و مانع را روشن کن.",
+      "cards": [
+        {
+          "en": "The truth is…",
+          "fa": "واقعیت این است که…",
+          "tile": 0
+        },
+        {
+          "en": "I tried to…",
+          "fa": "سعی کردم…",
+          "tile": 1
+        },
+        {
+          "en": "wouldn’t let me",
+          "fa": "نگذاشت",
+          "tile": 1
+        },
+        {
+          "en": "I didn’t have time",
+          "fa": "وقت نداشتم",
+          "tile": 2
+        },
+        {
+          "en": "a long queue",
+          "fa": "صف طولانی",
+          "tile": 12
+        },
+        {
+          "en": "the usher",
+          "fa": "مسئول سالن",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کمبود و برنامه",
+      "subtitle": "زمان، پول یا نیروی کافی را بررسی کن.",
+      "cards": [
+        {
+          "en": "short of time",
+          "fa": "وقت کم",
+          "tile": 2
+        },
+        {
+          "en": "short of money",
+          "fa": "پول کم",
+          "tile": 4
+        },
+        {
+          "en": "was supposed to",
+          "fa": "قرار بود",
+          "tile": 0
+        },
+        {
+          "en": "save a seat",
+          "fa": "جا نگه‌داشتن",
+          "tile": 25
+        },
+        {
+          "en": "take time off",
+          "fa": "مرخصی گرفتن",
+          "tile": 3
+        },
+        {
+          "en": "go shopping",
+          "fa": "خرید رفتن",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پایان دلخوری",
+      "subtitle": "عبارت‌هایی برای آرام‌کردن و آشتی.",
+      "cards": [
+        {
+          "en": "these things happen",
+          "fa": "این چیزها پیش می‌آید",
+          "tile": 30
+        },
+        {
+          "en": "let bygones be bygones",
+          "fa": "گذشته‌ها گذشته",
+          "tile": 35
+        },
+        {
+          "en": "no hard feelings",
+          "fa": "دلخوری نیست",
+          "tile": 15
+        },
+        {
+          "en": "it’s okay",
+          "fa": "اشکالی ندارد",
+          "tile": 30
+        },
+        {
+          "en": "after all",
+          "fa": "بالاخره / آخرش",
+          "tile": 31
+        },
+        {
+          "en": "at last",
+          "fa": "بالاخره",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "The truth is…",
+      "subtitle": "توضیح اصلی را با جملهٔ کامل ادامه بده.",
+      "cards": [
+        {
+          "en": "The truth is I tried.",
+          "fa": "واقعیت این است که تلاش کردم.",
+          "tile": 0
+        },
+        {
+          "en": "The truth is I wanted to.",
+          "fa": "راستش می‌خواستم.",
+          "tile": 0
+        },
+        {
+          "en": "I was late",
+          "fa": "واقعیت این است دیر کردم.",
+          "tile": 1
+        },
+        {
+          "en": "I didn’t have enough time.",
+          "fa": "وقت کافی نداشتم.",
+          "tile": 2
+        },
+        {
+          "en": "I was short of money.",
+          "fa": "پول کم داشتم.",
+          "tile": 4
+        },
+        {
+          "en": "I got stuck in traffic.",
+          "fa": "در ترافیک گیر کردم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مانع در گذشته",
+      "subtitle": "بگو چه کسی نگذاشت کاری انجام شود.",
+      "cards": [
+        {
+          "en": "wouldn’t let me come",
+          "fa": "نگذاشت بیایم",
+          "tile": 1
+        },
+        {
+          "en": "wouldn’t let me leave",
+          "fa": "نگذاشت بروم",
+          "tile": 1
+        },
+        {
+          "en": "wouldn’t let me speak",
+          "fa": "نگذاشت حرف بزنم",
+          "tile": 2
+        },
+        {
+          "en": "wouldn’t let me take time off",
+          "fa": "نگذاشت مرخصی بگیرم",
+          "tile": 3
+        },
+        {
+          "en": "the usher wouldn’t let me in",
+          "fa": "مسئول سالن راهم نداد",
+          "tile": 24
+        },
+        {
+          "en": "my father wouldn’t let me go",
+          "fa": "پدرم نگذاشت بروم",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نگرانی را برطرف کن",
+      "subtitle": "پس از اشتباه یا تأخیر، دلگرمی بده.",
+      "cards": [
+        {
+          "en": "Don’t worry about it.",
+          "fa": "نگرانش نباش.",
+          "tile": 26
+        },
+        {
+          "en": "These things happen.",
+          "fa": "این چیزها پیش می‌آید.",
+          "tile": 30
+        },
+        {
+          "en": "It’s okay.",
+          "fa": "اشکالی ندارد.",
+          "tile": 30
+        },
+        {
+          "en": "No hard feelings.",
+          "fa": "دلخوری‌ای نیست.",
+          "tile": 15
+        },
+        {
+          "en": "Let bygones be bygones.",
+          "fa": "گذشته‌ها گذشته.",
+          "tile": 35
+        },
+        {
+          "en": "After all, you tried.",
+          "fa": "بالاخره تلاش کردی.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "finally یا after all؟",
+      "subtitle": "یکی پایان انتظار را می‌گوید، دیگری دلیل یا واقعیتی را یادآوری می‌کند.",
+      "comparisons": [
+        {
+          "title": "پایان انتظار",
+          "left": {
+            "en": "He finally came out.",
+            "fa": "بالاخره بیرون آمد.",
+            "tile": 13
+          },
+          "right": {
+            "en": "At last, the queue moved.",
+            "fa": "بالاخره صف حرکت کرد.",
+            "tile": 12
+          },
+          "rule": "finally / at last = سرانجام"
+        },
+        {
+          "title": "یادآوری واقعیت",
+          "left": {
+            "en": "After all, you relied on me.",
+            "fa": "بالاخره روی من حساب کردی.",
+            "tile": 31
+          },
+          "right": {
+            "en": "After all, I did try.",
+            "fa": "بالاخره تلاش کردم.",
+            "tile": 1
+          },
+          "rule": "after all = با توجه به واقعیت"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "صندلی سینما",
+      "subtitle": "قول داده بودی جا نگه داری اما مسئول سالن اجازه نداد.",
+      "cards": [
+        {
+          "en": "I was supposed to save you a seat.",
+          "fa": "قرار بود برایت جا نگه دارم.",
+          "tile": 25
+        },
+        {
+          "en": "The truth is I tried, but the usher wouldn’t let me.",
+          "fa": "واقعیت این است تلاش کردم، اما مسئول نگذاشت.",
+          "tile": 24
+        },
+        {
+          "en": "I’m sorry; you were counting on me.",
+          "fa": "ببخش، روی من حساب کرده بودی.",
+          "tile": 0
+        },
+        {
+          "en": "Don’t worry about it. These things happen.",
+          "fa": "نگرانش نباش؛ این چیزها پیش می‌آید.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ترافیک و تأخیر",
+      "subtitle": "وقت کم بود و در ترافیک گیر کردی.",
+      "cards": [
+        {
+          "en": "The truth is I tried to get there.",
+          "fa": "واقعیت این است که سعی کردم برسم.",
+          "tile": 0
+        },
+        {
+          "en": "I was short of time.",
+          "fa": "وقت کم داشتم.",
+          "tile": 2
+        },
+        {
+          "en": "I got stuck in traffic.",
+          "fa": "در ترافیک گیر کردم.",
+          "tile": 12
+        },
+        {
+          "en": "At last, I made it.",
+          "fa": "بالاخره رسیدم.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · توضیح و دلگرمی",
+      "formulas": [
+        [
+          {
+            "text": "[The truth is]",
+            "tone": "variable"
+          },
+          {
+            "text": " I tried to.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wouldn’t let me leave]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "We are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[short of time]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "finally",
+        "after all",
+        "these things happen",
+        "let bygones be bygones",
+        "usher"
+      ],
+      "exercises": [
+        {
+          "prompt": "The truth ___ I tried.",
+          "answer": "is",
+          "fa": "واقعیت این است که تلاش کردم."
+        },
+        {
+          "prompt": "He wouldn’t ___ me leave.",
+          "answer": "let",
+          "fa": "او نگذاشت بروم."
+        },
+        {
+          "prompt": "We are short ___ time.",
+          "answer": "of",
+          "fa": "وقت کم داریم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "واقعیت این است که تلاش کردم.",
+          "answer": "The truth is I tried."
+        },
+        {
+          "fa": "وقت کم داریم.",
+          "answer": "We are short of time."
+        },
+        {
+          "fa": "این چیزها پیش می‌آید.",
+          "answer": "These things happen."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مسئول سالن نگذاشت وارد شوم.",
+          "answer": "The usher wouldn’t let me in."
+        },
+        {
+          "fa": "بالاخره اتوبوس رسید.",
+          "answer": "At last, the bus arrived."
+        },
+        {
+          "fa": "گذشته‌ها گذشته.",
+          "answer": "Let bygones be bygones."
+        }
+      ]
+    }
+  ]
+}
