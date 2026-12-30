@@ -1,0 +1,773 @@
+{
+  "lessonId": 106,
+  "title": "اعتماد و رابطه · count on و feel like",
+  "atlas": {
+    "path": "/infographics/106-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از count on برای قابل‌اعتماد بودن بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Can I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[count on you]",
+          "tone": "variable"
+        },
+        {
+          "text": " to lock the door?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم رویت حساب کنم که در را قفل کنی؟",
+      "use": "count on/rely on/depend on + person + to + verb.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to turn off the lights?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم چراغ‌ها را خاموش کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I rely on you to water the flowers?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم گل‌ها را آب بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You can depend on me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی روی من حساب کنی."
+        }
+      ],
+      "swap": "count on + person + to + base verb.",
+      "mistake": {
+        "wrong": "Can I count on you lock the door?",
+        "right": "Can I count on you to lock the door?",
+        "note": "پس از شخص، to + فعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حال و حوصلهٔ کاری را بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I don’t feel like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cooking dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حوصلهٔ شام‌پختن ندارم.",
+      "use": "feel like + noun یا verb-ing برای میل‌داشتن به چیزی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t feel like cooking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حوصلهٔ آشپزی ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you feel like going shopping?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حوصلهٔ خرید رفتن داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t feel like playing chess.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حوصلهٔ شطرنج‌بازی ندارم."
+        }
+      ],
+      "swap": "feel like + verb-ing.",
+      "mistake": {
+        "wrong": "I feel like to cook.",
+        "right": "I feel like cooking.",
+        "note": "بعد از feel like فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست کن کسی قولش را نگه دارد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Can I count on you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[not to tell anyone]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم رویت حساب کنم به کسی نگویی؟",
+      "use": "count on + person + not to + verb برای اعتماد به انجام‌ندادن کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I count on you not to invite my friend?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم دوستم را دعوت نکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I count on you not to breathe a word?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم چیزی نگویی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to keep this private?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم رویت حساب کنم این را محرمانه نگه داری؟"
+        }
+      ],
+      "swap": "count on + person + not to + verb.",
+      "mistake": {
+        "wrong": "count on you don’t tell",
+        "right": "count on you not to tell",
+        "note": "برای درخواست منفی از not to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از keep an eye on برای مراقبت بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Can I count on you to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[keep an eye on my car]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم رویت حساب کنم مراقب ماشینم باشی؟",
+      "use": "keep an eye on یعنی مراقب چیزی بودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Keep an eye on my car, please.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً مراقب ماشینم باش."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you keep an eye on the children?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی مراقب بچه‌ها باشی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll keep an eye on the flowers.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مراقب گل‌ها هستم."
+        }
+      ],
+      "swap": "keep an eye on + person/thing.",
+      "mistake": {
+        "wrong": "keep eye at my car",
+        "right": "keep an eye on my car",
+        "note": "عبارت ثابت an eye on است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قهر و آشتی را با speaking terms بیان کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "We are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[not on speaking terms]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ما با هم حرف نمی‌زنیم / قهریم.",
+      "use": "be on speaking terms یعنی با هم رابطه و گفت‌وگو داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m not on speaking terms with my father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با پدرم قهرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you on speaking terms with your brother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با برادرت آشتی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "They aren’t on speaking terms with each other.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها با هم حرف نمی‌زنند."
+        }
+      ],
+      "swap": "be (not) on speaking terms with + person.",
+      "mistake": {
+        "wrong": "I am not on speaking with my father.",
+        "right": "I am not on speaking terms with my father.",
+        "note": "terms را در عبارت ثابت فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یک میانجی را برای آشتی وارد کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Can I count on you to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[act as a go-between]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم رویت حساب کنم بین ما واسطه شوی؟",
+      "use": "go-between کسی است که میان دو نفر پیام می‌برد یا میانجی‌گری می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you act as a go-between for us?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی بین ما میانجی شوی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll go to bat for your son.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای پسرت پا درمیانی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They made peace last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها هفتهٔ پیش آشتی کردند."
+        }
+      ],
+      "swap": "act as a go-between; go to bat for someone.",
+      "mistake": {
+        "wrong": "go-between me and my brother",
+        "right": "act as a go-between for my brother and me",
+        "note": "برای معرفی نقش، act as به‌کار ببر."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قابل‌اعتماد بودن",
+      "subtitle": "از کسی بخواه کاری را انجام دهد یا راز را نگه دارد.",
+      "cards": [
+        {
+          "en": "count on you",
+          "fa": "روی تو حساب‌کردن",
+          "tile": 0
+        },
+        {
+          "en": "rely on me",
+          "fa": "روی من حساب‌کردن",
+          "tile": 0
+        },
+        {
+          "en": "depend on her",
+          "fa": "به او تکیه‌کردن",
+          "tile": 2
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل‌کردن",
+          "tile": 17
+        },
+        {
+          "en": "turn off the lights",
+          "fa": "چراغ‌ها را خاموش‌کردن",
+          "tile": 4
+        },
+        {
+          "en": "keep it private",
+          "fa": "محرمانه نگه‌داشتن",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "میل و مراقبت",
+      "subtitle": "حال‌وحوصله را بگو و از چیزی مراقبت کن.",
+      "cards": [
+        {
+          "en": "feel like cooking",
+          "fa": "حوصلهٔ آشپزی‌داشتن",
+          "tile": 6
+        },
+        {
+          "en": "go shopping",
+          "fa": "خریدرفتن",
+          "tile": 5
+        },
+        {
+          "en": "play chess",
+          "fa": "شطرنج‌بازی‌کردن",
+          "tile": 30
+        },
+        {
+          "en": "keep an eye on the car",
+          "fa": "مراقب ماشین‌بودن",
+          "tile": 5
+        },
+        {
+          "en": "water the flowers",
+          "fa": "گل‌ها را آب‌دادن",
+          "tile": 29
+        },
+        {
+          "en": "take care of children",
+          "fa": "مراقب بچه‌ها بودن",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رابطه و میانجی‌گری",
+      "subtitle": "آشتی، قهر و کمک‌کردن به دیگری.",
+      "cards": [
+        {
+          "en": "on speaking terms",
+          "fa": "آشتی / در ارتباط",
+          "tile": 35
+        },
+        {
+          "en": "make peace",
+          "fa": "آشتی‌کردن",
+          "tile": 35
+        },
+        {
+          "en": "a go-between",
+          "fa": "واسطه",
+          "tile": 14
+        },
+        {
+          "en": "go to bat for someone",
+          "fa": "برای کسی پا درمیانی‌کردن",
+          "tile": 30
+        },
+        {
+          "en": "not on speaking terms",
+          "fa": "با هم قهر",
+          "tile": 35
+        },
+        {
+          "en": "stand by me",
+          "fa": "پشتم بودن",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "روی قولت حساب می‌کنم",
+      "subtitle": "count on + person + to + verb.",
+      "cards": [
+        {
+          "en": "count on you",
+          "fa": "روی تو حساب کنم قفلش کنی",
+          "tile": 17
+        },
+        {
+          "en": "rely on you to call",
+          "fa": "روی تو حساب کنم زنگ بزنی",
+          "tile": 8
+        },
+        {
+          "en": "depend on me",
+          "fa": "روی من حساب کن کمک کنم",
+          "tile": 14
+        },
+        {
+          "en": "water the plants",
+          "fa": "روی تو حساب کنم گل‌ها را آب دهی",
+          "tile": 29
+        },
+        {
+          "en": "count on you not to tell",
+          "fa": "روی تو حساب کنم نگویی",
+          "tile": 26
+        },
+        {
+          "en": "You can rely on me.",
+          "fa": "روی من حساب کن.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "feel like + ing",
+      "subtitle": "برای کارهایی که حوصله یا میلش را داری.",
+      "cards": [
+        {
+          "en": "feel like cooking dinner",
+          "fa": "حوصلهٔ شام‌پختن",
+          "tile": 6
+        },
+        {
+          "en": "feel like going shopping",
+          "fa": "حوصلهٔ خریدرفتن",
+          "tile": 5
+        },
+        {
+          "en": "feel like playing chess",
+          "fa": "حوصلهٔ شطرنج‌بازی",
+          "tile": 30
+        },
+        {
+          "en": "don’t feel like working",
+          "fa": "حوصلهٔ کار ندارم",
+          "tile": 12
+        },
+        {
+          "en": "feel like taking a walk",
+          "fa": "حوصلهٔ پیاده‌روی",
+          "tile": 23
+        },
+        {
+          "en": "Do you feel like it?",
+          "fa": "حوصله‌اش را داری؟",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "راز را حفظ کن",
+      "subtitle": "از دو عبارت طبیعی برای پنهان‌ماندن خبر استفاده کن.",
+      "cards": [
+        {
+          "en": "keep it under your hat",
+          "fa": "پیش خودت نگه‌دار",
+          "tile": 26
+        },
+        {
+          "en": "not breathe a word",
+          "fa": "یک کلمه هم نگو",
+          "tile": 26
+        },
+        {
+          "en": "keep this private",
+          "fa": "این را محرمانه نگه‌دار",
+          "tile": 26
+        },
+        {
+          "en": "my lips are sealed",
+          "fa": "به کسی نمی‌گویم",
+          "tile": 26
+        },
+        {
+          "en": "count on you not to tell",
+          "fa": "رویت حساب کنم نگویی",
+          "tile": 0
+        },
+        {
+          "en": "don’t let it out",
+          "fa": "لو نده",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "قهر یا میانجی‌گری؟",
+      "subtitle": "وضع رابطه و کاری که واسطه می‌کند را جدا کن.",
+      "comparisons": [
+        {
+          "title": "وضع رابطه",
+          "left": {
+            "en": "on speaking terms",
+            "fa": "با هم آشتی‌اند",
+            "tile": 35
+          },
+          "right": {
+            "en": "not on speaking terms",
+            "fa": "با هم قهرند",
+            "tile": 35
+          },
+          "rule": "not، رابطه را منفی می‌کند."
+        },
+        {
+          "title": "کمک برای آشتی",
+          "left": {
+            "en": "act as a go-between",
+            "fa": "واسطه‌شدن",
+            "tile": 14
+          },
+          "right": {
+            "en": "make peace",
+            "fa": "آشتی‌کردن",
+            "tile": 35
+          },
+          "rule": "go-between واسطه است؛ make peace آشتی است."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چراغ‌ها را خاموش کن",
+      "subtitle": "از دوستت می‌خواهی هنگام رفتن در را قفل و چراغ‌ها را خاموش کند.",
+      "cards": [
+        {
+          "en": "Can I count on you to lock the door?",
+          "fa": "می‌توانم رویت حساب کنم در را قفل کنی؟",
+          "tile": 17
+        },
+        {
+          "en": "Please turn off the lights when you leave.",
+          "fa": "لطفاً موقع رفتن چراغ‌ها را خاموش کن.",
+          "tile": 4
+        },
+        {
+          "en": "Yes, you can rely on me.",
+          "fa": "بله، می‌توانی روی من حساب کنی.",
+          "tile": 35
+        },
+        {
+          "en": "I’ll keep an eye on everything.",
+          "fa": "مراقب همه‌چیز هستم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بین دو برادر",
+      "subtitle": "از کسی می‌خواهی برای آشتی‌کردنتان میانجی شود.",
+      "cards": [
+        {
+          "en": "I’m not on speaking terms with my brother.",
+          "fa": "با برادرم قهرم.",
+          "tile": 35
+        },
+        {
+          "en": "Can I count on you to act as a go-between?",
+          "fa": "می‌توانم رویت حساب کنم واسطه شوی؟",
+          "tile": 14
+        },
+        {
+          "en": "I’ll go to bat for you.",
+          "fa": "برای تو پا درمیانی می‌کنم.",
+          "tile": 30
+        },
+        {
+          "en": "I hope you make peace soon.",
+          "fa": "امیدوارم زود آشتی کنید.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اعتماد و میل",
+      "formulas": [
+        [
+          {
+            "text": "Can I count on you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to lock the door]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I don’t feel like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[playing chess]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "We are ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[not on speaking terms]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "rely on",
+        "feel like",
+        "go-between",
+        "keep an eye on",
+        "make peace"
+      ],
+      "exercises": [
+        {
+          "prompt": "Can I count ___ you to help?",
+          "answer": "on",
+          "fa": "می‌توانم روی تو حساب کنم کمک کنی؟"
+        },
+        {
+          "prompt": "I don’t feel like ___ chess.",
+          "answer": "playing",
+          "fa": "حوصلهٔ شطرنج‌بازی ندارم."
+        },
+        {
+          "prompt": "We are not on speaking ___.",
+          "answer": "terms",
+          "fa": "ما با هم قهریم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانم رویت حساب کنم در را قفل کنی؟",
+          "answer": "Can I count on you to lock the door?"
+        },
+        {
+          "fa": "حوصلهٔ شام‌پختن ندارم.",
+          "answer": "I don’t feel like cooking dinner."
+        },
+        {
+          "fa": "با پدرم قهرم.",
+          "answer": "I’m not on speaking terms with my father."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانی مراقب ماشینم باشی؟",
+          "answer": "Can you keep an eye on my car?"
+        },
+        {
+          "fa": "می‌توانی بین ما میانجی شوی؟",
+          "answer": "Can you act as a go-between for us?"
+        },
+        {
+          "fa": "می‌توانم رویت حساب کنم چیزی نگویی؟",
+          "answer": "Can I count on you not to say anything?"
+        }
+      ]
+    }
+  ]
+}
