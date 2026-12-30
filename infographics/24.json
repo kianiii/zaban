@@ -1,0 +1,852 @@
+{
+  "lessonId": 24,
+  "title": "مالکیت · دارایی، زندگی و شخصیت",
+  "atlas": {
+    "path": "/infographics/24-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "نام، شغل و خاستگاه را معرفی کن",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "My name is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[name]",
+          "tone": "variable"
+        },
+        {
+          "text": ". I am [a job] from [place].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اسمم ... است؛ ... از ... هستم.",
+      "use": "برای معرفی نام از My name is؛ برای شغل از I am a/an؛ برای خاستگاه از I’m from استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My name is Gloria. I’m an actress.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اسمم گلوریاست. هنرپیشه‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My name is Tom Atkins.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اسمم تام اتکینز است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m from London.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اهل لندن هستم."
+        }
+      ],
+      "swap": "برای actor مرد و actress زن.",
+      "mistake": {
+        "wrong": "I am actress.",
+        "right": "I am an actress.",
+        "note": "پیش از اسم شغل مفرد a/an لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دارایی و ملک را با have got بگو",
+      "tile": 3,
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has got [property].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... ملک / دارایی دارد.",
+      "use": "have got برای مالکیت است. property می‌تواند ملک یا دارایی باشد؛ flat و house نمونه‌های خانه‌اند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got a flat in London.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در لندن آپارتمانی دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has got a house with a swimming pool.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خانه‌ای با استخر دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve got a new Rolls-Royce.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک رولزرویس نو دارم."
+        }
+      ],
+      "swap": "I/you/we/they با have؛ he/she/it با has.",
+      "mistake": {
+        "wrong": "She have got a house.",
+        "right": "She has got a house.",
+        "note": "برای she از has استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مقدار پول و تعداد فرزند را بپرس",
+      "tile": 7,
+      "formula": [
+        {
+          "text": "How much ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[money]",
+          "tone": "variable"
+        },
+        {
+          "text": " / How many [children] has [she] got?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر پول / چند فرزند دارد؟",
+      "use": "How much با money غیرقابل‌شمارش؛ How many با اسم جمع مثل children.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How much money has she got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر پول دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many children has she got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند فرزند دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What kind of car have you got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه نوع ماشینی داری؟"
+        }
+      ],
+      "swap": "How much + غیرقابل‌شمارش؛ How many + جمع.",
+      "mistake": {
+        "wrong": "How many money has she got?",
+        "right": "How much money has she got?",
+        "note": "money غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "همه‌چیز یا هیچ‌چیز داشته باش",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "[She has got]",
+          "tone": "variable"
+        },
+        {
+          "text": " [everything]. / [Tom hasn’t got] [anything].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همه‌چیز دارد / هیچ‌چیز ندارد.",
+      "use": "everything در جملهٔ مثبت؛ anything با hasn’t/haven’t. برای نبود پول، I’m broke محاوره‌ای است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She has got everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همه‌چیز دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t got anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ‌چیز ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He hasn’t got anything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هیچ‌چیز ندارد."
+        }
+      ],
+      "swap": "منفی hasn’t got + anything.",
+      "mistake": {
+        "wrong": "He hasn’t got nothing.",
+        "right": "He hasn’t got anything.",
+        "note": "در انگلیسی معیار، با منفی از anything استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زندگی را با صفت و عبارت درست وصف کن",
+      "tile": 10,
+      "formula": [
+        {
+          "text": "Life is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[great / awful]",
+          "tone": "variable"
+        },
+        {
+          "text": ". She has got [a luxurious life].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "زندگی محشر / افتضاح است؛ زندگی لوکسی دارد.",
+      "use": "great مثبت؛ awful و terrible منفی‌اند. برای luxury پیش از life صفت luxurious می‌آید؛ یا بگو a life of luxury.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Life is great.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زندگی محشر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Life is terrible.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زندگی افتضاح است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has got a luxurious life.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او زندگی لوکسی دارد."
+        }
+      ],
+      "swap": "luxury اسم؛ luxurious صفت.",
+      "mistake": {
+        "wrong": "She has got a luxury life.",
+        "right": "She has got a luxurious life. / She has a life of luxury.",
+        "note": "پیش از life به صفت luxurious نیاز است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بروک با ورشکستگی فرق دارد",
+      "tile": 18,
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[broke]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / The company is [bankrupt].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بی‌پولم. / شرکت ورشکسته است.",
+      "use": "broke محاوره‌ای یعنی فعلاً پول ندارم. bankrupt معمولاً وضعیت حقوقی ورشکستگی شخص یا کسب‌وکار است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m broke.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بی‌پولم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t got any money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ پولی ندارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The company is bankrupt.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شرکت ورشکسته است."
+        }
+      ],
+      "swap": "برای کمبود پول روزمره broke؛ برای ورشکستگی رسمی bankrupt.",
+      "mistake": {
+        "wrong": "I’m bankrupt. (when simply out of cash)",
+        "right": "I’m broke.",
+        "note": "bankrupt بار حقوقی و رسمی‌تری دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن اینکه چه چیزی دارد",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have / has]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] got?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... چه چیزی دارد؟",
+      "use": "What را اول بیاور؛ سپس have/has، فاعل و got. برای پرسیدن دربارهٔ خانه از in her house کمک بگیر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What has she got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او چه چیزی دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What has she got in her house?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در خانه‌اش چه چیزی دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What has your mother got?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت چه چیزی دارد؟"
+        }
+      ],
+      "swap": "فاعل سوم‌شخص مفرد با has.",
+      "mistake": {
+        "wrong": "What she has got?",
+        "right": "What has she got?",
+        "note": "در سؤال، has قبل از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خانه و ملک",
+      "subtitle": "flat و house را با نمونهٔ ملک و امکانات به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "flat",
+          "fa": "آپارتمان (بریتانیایی)",
+          "tile": 3
+        },
+        {
+          "en": "house",
+          "fa": "خانه",
+          "tile": 4
+        },
+        {
+          "en": "villa",
+          "fa": "ویلا",
+          "tile": 19
+        },
+        {
+          "en": "swimming pool",
+          "fa": "استخر",
+          "tile": 5
+        },
+        {
+          "en": "property",
+          "fa": "ملک / دارایی",
+          "tile": 23
+        },
+        {
+          "en": "Rolls-Royce",
+          "fa": "رولزرویس",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "شغل، خانواده و پول",
+      "subtitle": "چیزهایی که می‌توان داشت یا درباره‌شان پرسید.",
+      "cards": [
+        {
+          "en": "actress",
+          "fa": "هنرپیشهٔ زن",
+          "tile": 0
+        },
+        {
+          "en": "actor",
+          "fa": "هنرپیشهٔ مرد",
+          "tile": 1
+        },
+        {
+          "en": "husband",
+          "fa": "شوهر",
+          "tile": 14
+        },
+        {
+          "en": "children",
+          "fa": "فرزندان",
+          "tile": 8
+        },
+        {
+          "en": "money in the bank",
+          "fa": "پول در بانک",
+          "tile": 7
+        },
+        {
+          "en": "a job",
+          "fa": "یک شغل",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · دارایی زیاد",
+      "subtitle": "دارایی زیاد را با نداشتن چیزی بیان کن.",
+      "comparisons": [
+        {
+          "title": "دارایی زیاد",
+          "left": {
+            "en": "She has got everything.",
+            "fa": "همه‌چیز دارد.",
+            "tile": 9
+          },
+          "right": {
+            "en": "She has got a lot of money.",
+            "fa": "پول زیادی دارد.",
+            "tile": 7
+          },
+          "rule": "everything کلی؛ a lot of money مقدار زیاد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · نبود پول",
+      "subtitle": "دارایی زیاد را با نداشتن چیزی بیان کن.",
+      "comparisons": [
+        {
+          "title": "نبود پول",
+          "left": {
+            "en": "I’m broke.",
+            "fa": "بی‌پولم.",
+            "tile": 18
+          },
+          "right": {
+            "en": "I haven’t got any money.",
+            "fa": "پولی ندارم.",
+            "tile": 18
+          },
+          "rule": "broke محاوره‌ای؛ haven’t got any money مستقیم."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · صفت‌های منفی",
+      "subtitle": "دارایی زیاد را با نداشتن چیزی بیان کن.",
+      "comparisons": [
+        {
+          "title": "شدت منفی زندگی",
+          "left": {
+            "en": "terrible",
+            "fa": "افتضاح",
+            "tile": 11
+          },
+          "right": {
+            "en": "awful",
+            "fa": "افتضاح / وحشتناک",
+            "tile": 30
+          },
+          "rule": "هر دو صفت منفی و نزدیک‌اند."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گلوریا · نام و زندگی",
+      "subtitle": "زندگی و دارایی‌های گلوریا را در چند بخش بخوان.",
+      "cards": [
+        {
+          "en": "My name is Gloria. I’m an actress.",
+          "fa": "اسمم گلوریاست. هنرپیشه‌ام.",
+          "tile": 0
+        },
+        {
+          "en": "I’m from London.",
+          "fa": "اهل لندن هستم.",
+          "tile": 2
+        },
+        {
+          "en": "I have got a flat in London.",
+          "fa": "در لندن آپارتمانی دارم.",
+          "tile": 3
+        },
+        {
+          "en": "I have got a house in Hollywood with a swimming pool.",
+          "fa": "در هالیوود خانه‌ای با استخر دارم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گلوریا · خودرو، پول و خانواده",
+      "subtitle": "دارایی و خانواده را با have got بیان کن.",
+      "cards": [
+        {
+          "en": "I’ve got a new Rolls-Royce.",
+          "fa": "یک رولزرویس نو دارم.",
+          "tile": 6
+        },
+        {
+          "en": "I’ve got a lot of money in the bank.",
+          "fa": "پول زیادی در بانک دارم.",
+          "tile": 7
+        },
+        {
+          "en": "I’ve got a husband and three wonderful children.",
+          "fa": "شوهر و سه فرزند فوق‌العاده دارم.",
+          "tile": 8
+        },
+        {
+          "en": "Life is great. I’ve got everything.",
+          "fa": "زندگی محشر است. همه‌چیز دارم.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تام · شرایط سخت",
+      "subtitle": "با haven’t got و صفات منفی دربارهٔ نداشتن‌ها بگو.",
+      "cards": [
+        {
+          "en": "I’m broke.",
+          "fa": "بی‌پولم.",
+          "tile": 18
+        },
+        {
+          "en": "I haven’t got a job, a house or a car.",
+          "fa": "شغل، خانه یا ماشین ندارم.",
+          "tile": 13
+        },
+        {
+          "en": "I haven’t got a wife or any children.",
+          "fa": "همسر یا فرزندی ندارم.",
+          "tile": 14
+        },
+        {
+          "en": "Life is terrible. I haven’t got anything.",
+          "fa": "زندگی افتضاح است. هیچ‌چیز ندارم.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چیزهای خانهٔ گلوریا",
+      "subtitle": "What has she got? را با جواب کامل تمرین کن.",
+      "cards": [
+        {
+          "en": "What has she got in London?",
+          "fa": "در لندن چه دارد؟",
+          "tile": 3
+        },
+        {
+          "en": "She has got a flat in London.",
+          "fa": "در لندن آپارتمانی دارد.",
+          "tile": 3
+        },
+        {
+          "en": "What has she got in her house?",
+          "fa": "در خانه‌اش چه دارد؟",
+          "tile": 4
+        },
+        {
+          "en": "She has got a house with a swimming pool.",
+          "fa": "خانه‌ای با استخر دارد.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "نوع زندگی و خودرو",
+      "subtitle": "برای نوع، از What kind of…? بپرس.",
+      "cards": [
+        {
+          "en": "What kind of car has she got?",
+          "fa": "چه نوع ماشینی دارد؟",
+          "tile": 6
+        },
+        {
+          "en": "What kind of car have you got?",
+          "fa": "چه نوع ماشینی داری؟",
+          "tile": 6
+        },
+        {
+          "en": "What kind of life has she got?",
+          "fa": "چه نوع زندگی‌ای دارد؟",
+          "tile": 9
+        },
+        {
+          "en": "She has got a luxurious life.",
+          "fa": "زندگی لوکسی دارد.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "یک سؤال دربارهٔ بی‌پولی",
+      "subtitle": "anything را در سؤال و منفی به کار ببر.",
+      "cards": [
+        {
+          "en": "Have you got anything?",
+          "fa": "چیزی داری؟",
+          "tile": 11
+        },
+        {
+          "en": "What have you got?",
+          "fa": "چه چیزی داری؟",
+          "tile": 11
+        },
+        {
+          "en": "Has your husband got anything?",
+          "fa": "شوهرت چیزی دارد؟",
+          "tile": 14
+        },
+        {
+          "en": "He hasn’t got anything.",
+          "fa": "او هیچ‌چیز ندارد.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مالکیت و مقدار",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has got [thing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How much ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[money]",
+            "tone": "variable"
+          },
+          {
+            "text": " has [she] got?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How many ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[children]",
+            "tone": "variable"
+          },
+          {
+            "text": " has [she] got?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " hasn’t got [anything].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What has ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[she]",
+            "tone": "variable"
+          },
+          {
+            "text": " got?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "flat",
+        "house",
+        "villa",
+        "property",
+        "actor / actress",
+        "broke",
+        "bankrupt",
+        "great",
+        "terrible",
+        "awful",
+        "luxurious"
+      ],
+      "exercises": [
+        {
+          "prompt": "How ___ money has she got?",
+          "answer": "much",
+          "fa": "چقدر پول دارد؟"
+        },
+        {
+          "prompt": "He hasn’t got ___.",
+          "answer": "anything",
+          "fa": "او هیچ‌چیز ندارد."
+        },
+        {
+          "prompt": "She has got a ___ life.",
+          "answer": "luxurious",
+          "fa": "زندگی لوکسی دارد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در لندن آپارتمانی دارم.",
+          "answer": "I have got a flat in London."
+        },
+        {
+          "fa": "چقدر پول دارد؟",
+          "answer": "How much money has she got?"
+        },
+        {
+          "fa": "او همه‌چیز دارد.",
+          "answer": "She has got everything."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بی‌پولم.",
+          "answer": "I’m broke."
+        },
+        {
+          "fa": "زندگی افتضاح است. هیچ‌چیز ندارم.",
+          "answer": "Life is terrible. I haven’t got anything."
+        },
+        {
+          "fa": "چه نوع ماشینی داری؟",
+          "answer": "What kind of car have you got?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · A little body has got a great soul",
+      "subtitle": "ترجمهٔ آموزشی: جثه کوچک لزوماً به معنی شخصیت یا توانایی کم نیست.",
+      "cards": [
+        {
+          "en": "A little body has got a great soul.",
+          "fa": "جثه‌ای کوچک، روحی بزرگ دارد.",
+          "tile": 35
+        },
+        {
+          "en": "Don’t judge people by their size.",
+          "fa": "آدم‌ها را از روی جثه‌شان قضاوت نکن.",
+          "tile": 35
+        }
+      ]
+    }
+  ]
+}
