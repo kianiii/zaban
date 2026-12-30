@@ -106,3 +106,4 @@
 | ۱۰۰ | اجازه و پاسخ · Do you mind if I…? | [پیش‌نمایش](previews/overview-100.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-100.png) |
 | ۱۰۱ | whether و انتخاب · فرقی نمی‌کند | [پیش‌نمایش](previews/overview-101.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-101.png) |
 | ۱۰۲ | تکرار و برنامه · be always doing | [پیش‌نمایش](previews/overview-102.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-102.png) |
+| ۱۰۳ | دلخوری و عادت · annoyed with و always doing | [پیش‌نمایش](previews/overview-103.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-103.png) |

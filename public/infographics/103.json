@@ -1,0 +1,789 @@
+{
+  "lessonId": 103,
+  "title": "دلخوری و عادت · annoyed with و always doing",
+  "atlas": {
+    "path": "/infographics/103-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از چیزی یا کسی ناراحت باش",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[annoyed with]",
+          "tone": "variable"
+        },
+        {
+          "text": " my neighbor.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از دست همسایه‌ام دلخورم.",
+      "use": "annoyed with + شخص یا چیز؛ برای دلیل از about هم استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m annoyed with my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دست همکارم دلخورم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you annoyed with me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دستم دلخوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why are you annoyed with him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا از دستش دلخوری؟"
+        }
+      ],
+      "swap": "annoyed with someone; annoyed about something.",
+      "mistake": {
+        "wrong": "I am annoyed from him.",
+        "right": "I am annoyed with him.",
+        "note": "برای شخص از حرف اضافهٔ with استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شدت خشم را با صفت مناسب نشان بده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[angry]",
+          "tone": "variable"
+        },
+        {
+          "text": " / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[furious]",
+          "tone": "variable"
+        },
+        {
+          "text": " with him.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از دستش عصبانی / خشمگین هستم.",
+      "use": "angry معمولی‌تر؛ furious شدت بیشتری دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m angry with my neighbor.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دست همسایه‌ام عصبانی‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m furious with him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دستش خشمگینم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m annoyed with my boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دست رئیسم دلخورم."
+        }
+      ],
+      "swap": "annoyed < angry < furious.",
+      "mistake": {
+        "wrong": "I am furious at my neighbor with.",
+        "right": "I am furious with my neighbor.",
+        "note": "صفت را با with + شخص کامل کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای پیشنهاد، بگو با او صحبت کند",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Why don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[speak with him]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا باهاش صحبت نمی‌کنی؟",
+      "use": "Why don’t you + فعل ساده برای پیشنهاد یا راه‌حل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why don’t you speak with him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا باهاش صحبت نمی‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you spoken with your landlord?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با صاحب‌خانه‌ات صحبت کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I suppose I should talk to him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کنم باید با او حرف بزنم."
+        }
+      ],
+      "swap": "Why don’t you + base verb?",
+      "mistake": {
+        "wrong": "Why don’t you to speak with him?",
+        "right": "Why don’t you speak with him?",
+        "note": "بعد از don’t از فعل ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از همیشه‌کردن برای عادت آزاردهنده بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "He is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[always forgetting]",
+          "tone": "variable"
+        },
+        {
+          "text": " to fix things.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همیشه یادش می‌رود چیزها را تعمیر کند.",
+      "use": "be always + ing برای رفتار تکراری که گوینده از آن ناراضی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is always forgetting to mend things.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همیشه یادش می‌رود تعمیرشان کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "You are always telling me lies.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو همیشه به من دروغ می‌گویی."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is always making mistakes at work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه سر کار اشتباه می‌کند."
+        }
+      ],
+      "swap": "am/is/are + always + verb-ing.",
+      "mistake": {
+        "wrong": "He always is forgetting to fix.",
+        "right": "He is always forgetting to fix things.",
+        "note": "be پیش از always قرار می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "راز را لو بده یا نگه دار",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "My lips are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[sealed]",
+          "tone": "variable"
+        },
+        {
+          "text": ". Don’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let the cat out]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "رازدارم. راز را لو نده.",
+      "use": "let the cat out of the bag = راز را لو دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My lips are sealed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رازدارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t let the cat out of the bag.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راز را لو نده."
+        },
+        {
+          "parts": [
+            {
+              "text": "She let the cat out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او راز را لو داد."
+        }
+      ],
+      "swap": "sealed = رازدار؛ let the cat out = لو دادن.",
+      "mistake": {
+        "wrong": "My lips are closed.",
+        "right": "My lips are sealed.",
+        "note": "اصطلاح ثابت: lips are sealed."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تجربه را با ever و never بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Have you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ever spoken]",
+          "tone": "variable"
+        },
+        {
+          "text": " with him?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا حالا با او صحبت کرده‌ای؟",
+      "use": "حال کامل با ever برای پرسش تجربه؛ never برای تجربه‌ای که رخ نداده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you ever spoken with him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا با او صحبت کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have never spoken with him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هیچ‌وقت با او صحبت نکرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "How many times have you spoken with him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا چند بار با او صحبت کرده‌ای؟"
+        }
+      ],
+      "swap": "Have/has + ever/never + past participle.",
+      "mistake": {
+        "wrong": "Did you ever spoke with him?",
+        "right": "Have you ever spoken with him?",
+        "note": "در این پرسش تجربه از حال کامل استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دلخوری و خشم",
+      "subtitle": "از ناراحتی خفیف تا خشم شدید.",
+      "cards": [
+        {
+          "en": "annoyed with",
+          "fa": "از دست کسی دلخور",
+          "tile": 0
+        },
+        {
+          "en": "angry with",
+          "fa": "از دست کسی عصبانی",
+          "tile": 1
+        },
+        {
+          "en": "furious with",
+          "fa": "از دست کسی خشمگین",
+          "tile": 1
+        },
+        {
+          "en": "my landlord",
+          "fa": "صاحب‌خانه‌ام",
+          "tile": 3
+        },
+        {
+          "en": "my colleague",
+          "fa": "همکارم",
+          "tile": 14
+        },
+        {
+          "en": "my neighbor",
+          "fa": "همسایه‌ام",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تعمیر و رفتار",
+      "subtitle": "دربارهٔ مشکل و رفتار تکراری صحبت کن.",
+      "cards": [
+        {
+          "en": "mend things",
+          "fa": "چیزها را تعمیرکردن",
+          "tile": 30
+        },
+        {
+          "en": "fix the door",
+          "fa": "در را درست‌کردن",
+          "tile": 17
+        },
+        {
+          "en": "forget to call",
+          "fa": "زنگ‌زدن را فراموش‌کردن",
+          "tile": 8
+        },
+        {
+          "en": "pick on me",
+          "fa": "به من گیر دادن",
+          "tile": 15
+        },
+        {
+          "en": "make a face",
+          "fa": "قیافه گرفتن",
+          "tile": 28
+        },
+        {
+          "en": "taunt someone",
+          "fa": "کسی را دست‌انداختن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اصطلاح و رازداری",
+      "subtitle": "چند اصطلاح پرکاربرد را یک‌جا یاد بگیر.",
+      "cards": [
+        {
+          "en": "lips are sealed",
+          "fa": "رازدارم",
+          "tile": 26
+        },
+        {
+          "en": "let the cat out",
+          "fa": "راز را لو دادن",
+          "tile": 27
+        },
+        {
+          "en": "pick on someone",
+          "fa": "به کسی گیر دادن",
+          "tile": 15
+        },
+        {
+          "en": "get on my nerves",
+          "fa": "رو مخم رفتن",
+          "tile": 1
+        },
+        {
+          "en": "have someone on",
+          "fa": "سر کار گذاشتن",
+          "tile": 21
+        },
+        {
+          "en": "set off trouble",
+          "fa": "آشوب به پا کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "annoyed with کی؟",
+      "subtitle": "فاعل و شخصی را که باعث دلخوری شده مشخص کن.",
+      "cards": [
+        {
+          "en": "annoyed with my boss",
+          "fa": "از رئیسم دلخور",
+          "tile": 3
+        },
+        {
+          "en": "annoyed with my neighbor",
+          "fa": "از همسایه دلخور",
+          "tile": 5
+        },
+        {
+          "en": "annoyed with you",
+          "fa": "از تو دلخور",
+          "tile": 2
+        },
+        {
+          "en": "angry with him",
+          "fa": "از او عصبانی",
+          "tile": 1
+        },
+        {
+          "en": "furious with her",
+          "fa": "از او خشمگین",
+          "tile": 2
+        },
+        {
+          "en": "Who are you annoyed with?",
+          "fa": "از دست کی دلخوری؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهاد راه‌حل",
+      "subtitle": "از Why don’t you برای پیشنهاد ساده استفاده کن.",
+      "cards": [
+        {
+          "en": "Why don’t you speak with him?",
+          "fa": "چرا باهاش حرف نمی‌زنی؟",
+          "tile": 14
+        },
+        {
+          "en": "Have you spoken with him?",
+          "fa": "باهاش حرف زده‌ای؟",
+          "tile": 14
+        },
+        {
+          "en": "I suppose I should.",
+          "fa": "فکر کنم باید.",
+          "tile": 33
+        },
+        {
+          "en": "I don’t like complaining.",
+          "fa": "از شکایت خوشم نمی‌آید.",
+          "tile": 21
+        },
+        {
+          "en": "What should I do?",
+          "fa": "چه‌کار کنم؟",
+          "tile": 33
+        },
+        {
+          "en": "talk to your landlord",
+          "fa": "با صاحب‌خانه حرف بزن",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تجربهٔ صحبت‌کردن",
+      "subtitle": "ever و never را در حال کامل ببین.",
+      "cards": [
+        {
+          "en": "Have you ever spoken with him?",
+          "fa": "تا حالا حرف زده‌ای؟",
+          "tile": 14
+        },
+        {
+          "en": "I’ve never spoken with him.",
+          "fa": "هیچ‌وقت حرف نزده‌ام.",
+          "tile": 14
+        },
+        {
+          "en": "I haven’t spoken with him.",
+          "fa": "با او حرف نزده‌ام.",
+          "tile": 14
+        },
+        {
+          "en": "How many times have you spoken?",
+          "fa": "چند بار حرف زده‌ای؟",
+          "tile": 14
+        },
+        {
+          "en": "Did you speak last night?",
+          "fa": "دیشب حرف زدی؟",
+          "tile": 25
+        },
+        {
+          "en": "I spoke with him yesterday.",
+          "fa": "دیروز حرف زدم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ever/never یا زمان مشخص؟",
+      "subtitle": "تجربه تا حالا را از رخداد با زمان گذشته جدا کن.",
+      "comparisons": [
+        {
+          "title": "تجربه تا حالا",
+          "left": {
+            "en": "Have you ever spoken with him?",
+            "fa": "تا حالا با او حرف زده‌ای؟",
+            "tile": 14
+          },
+          "right": {
+            "en": "I have never spoken with him.",
+            "fa": "هیچ‌وقت حرف نزده‌ام.",
+            "tile": 14
+          },
+          "rule": "حال کامل: تجربه تا اکنون"
+        },
+        {
+          "title": "گذشتهٔ مشخص",
+          "left": {
+            "en": "Did you speak last night?",
+            "fa": "دیشب حرف زدی؟",
+            "tile": 25
+          },
+          "right": {
+            "en": "I spoke with him yesterday.",
+            "fa": "دیروز حرف زدم.",
+            "tile": 25
+          },
+          "rule": "گذشتهٔ ساده: زمان مشخص"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مشکل صاحب‌خانه",
+      "subtitle": "از تعمیرنشدن وسایل ناراحتی اما از شکایت خوشت نمی‌آید.",
+      "cards": [
+        {
+          "en": "I’m annoyed with my landlord.",
+          "fa": "از صاحب‌خانه‌ام دلخورم.",
+          "tile": 3
+        },
+        {
+          "en": "He is always forgetting to mend things.",
+          "fa": "همیشه یادش می‌رود چیزها را تعمیر کند.",
+          "tile": 30
+        },
+        {
+          "en": "Have you spoken with him about it?",
+          "fa": "درباره‌اش با او حرف زده‌ای؟",
+          "tile": 14
+        },
+        {
+          "en": "No, I haven’t. I don’t like complaining.",
+          "fa": "نه، خوشم نمی‌آید شکایت کنم.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "راز را نگه دار",
+      "subtitle": "دوستت مدام چیزی را لو می‌دهد و تو از او می‌خواهی رازدار باشد.",
+      "cards": [
+        {
+          "en": "You are always letting the cat out of the bag.",
+          "fa": "همیشه راز را لو می‌دهی.",
+          "tile": 27
+        },
+        {
+          "en": "My lips are sealed.",
+          "fa": "رازدارم.",
+          "tile": 26
+        },
+        {
+          "en": "He is always picking on me.",
+          "fa": "او همیشه به من گیر می‌دهد.",
+          "tile": 15
+        },
+        {
+          "en": "I’m furious with him.",
+          "fa": "از دستش خشمگینم.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · دلخوری و تجربه",
+      "formulas": [
+        [
+          {
+            "text": "I’m ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[annoyed with]",
+            "tone": "variable"
+          },
+          {
+            "text": " my neighbor.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[always forgetting]",
+            "tone": "variable"
+          },
+          {
+            "text": " to fix things.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Have you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[ever spoken]",
+            "tone": "variable"
+          },
+          {
+            "text": " with him?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "furious",
+        "mend",
+        "pick on",
+        "lips are sealed",
+        "let the cat out"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’m annoyed ___ my landlord.",
+          "answer": "with",
+          "fa": "از صاحب‌خانه‌ام دلخورم."
+        },
+        {
+          "prompt": "He is always ___ to fix it. (forget)",
+          "answer": "forgetting",
+          "fa": "همیشه یادش می‌رود درستش کند."
+        },
+        {
+          "prompt": "Have you ___ spoken with him?",
+          "answer": "ever",
+          "fa": "تا حالا با او صحبت کرده‌ای؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از دست همکارم دلخورم.",
+          "answer": "I’m annoyed with my colleague."
+        },
+        {
+          "fa": "او همیشه یادش می‌رود وسایل را تعمیر کند.",
+          "answer": "He is always forgetting to mend things."
+        },
+        {
+          "fa": "تا حالا با او صحبت کرده‌ای؟",
+          "answer": "Have you ever spoken with him?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چرا با او صحبت نمی‌کنی؟",
+          "answer": "Why don’t you speak with him?"
+        },
+        {
+          "fa": "هیچ‌وقت با او صحبت نکرده‌ام.",
+          "answer": "I have never spoken with him."
+        },
+        {
+          "fa": "به کسی نمی‌گویم.",
+          "answer": "My lips are sealed."
+        }
+      ]
+    }
+  ]
+}
