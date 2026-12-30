@@ -1,0 +1,749 @@
+{
+  "lessonId": 35,
+  "title": "حال استمراری · لباس و حرکت",
+  "atlas": {
+    "path": "/infographics/35-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ لباس و ظاهر بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] wearing?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... چه پوشیده؟",
+      "use": "What + am/is/are + فاعل + wearing برای پرسیدن دربارهٔ لباس؛ perfume را هم با wear می‌گویند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you wearing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه پوشیده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your mother wearing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت چه پوشیده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What perfume are you wearing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه عطری زده‌ای؟"
+        }
+      ],
+      "swap": "wear clothes/glasses/a watch/perfume.",
+      "mistake": {
+        "wrong": "What you are wearing?",
+        "right": "What are you wearing?",
+        "note": "در سؤال، be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان و حرکت را توصیف کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are [standing / going] [place].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... در ... ایستاده / دارد می‌رود.",
+      "use": "standing at بیرونِ ورودی؛ go into به داخل رفتن؛ come out of از جایی بیرون آمدن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Peter is standing outside the cinema.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیتر بیرون سینما ایستاده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "A young man is going into the cinema.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مرد جوانی دارد وارد سینما می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "An old man is coming out of the cinema.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مرد پیری دارد از سینما بیرون می‌آید."
+        }
+      ],
+      "swap": "outside بیرون؛ into به داخل؛ out of به بیرون.",
+      "mistake": {
+        "wrong": "He is going in the cinema.",
+        "right": "He is going into the cinema.",
+        "note": "برای حرکت به داخل، into به‌کار ببر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی منتظر چه کسی است",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Who ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] waiting for?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... منتظر چه کسی است؟",
+      "use": "فعل wait با حرف اضافهٔ for می‌آید؛ در سؤال wh، for می‌تواند آخر بیاید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who are you waiting for?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منتظر چه کسی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your mother waiting for?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت منتظر چه چیزی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you waiting for your father?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منتظر پدرت هستی؟"
+        }
+      ],
+      "swap": "wait for + person/thing.",
+      "mistake": {
+        "wrong": "Who are you waiting?",
+        "right": "Who are you waiting for?",
+        "note": "حرف اضافهٔ for را حذف نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس کسی به چه چیزی نگاه می‌کند",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] looking at?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دارد به چه چیزی نگاه می‌کند؟",
+      "use": "look at یعنی نگاه کردن به؛ حرف اضافهٔ at در پایان سؤال می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What is he looking at?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دارد به چه چیزی نگاه می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your mother looking at me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت دارد به من نگاه می‌کند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why are you looking at me like this?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا این‌طوری به من نگاه می‌کنی؟"
+        }
+      ],
+      "swap": "look at؛ نه فقط look.",
+      "mistake": {
+        "wrong": "What is he looking?",
+        "right": "What is he looking at?",
+        "note": "look در معنی نگاه کردن، با at می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بپرس مردی که می‌بینی کیست",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Who is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the man]",
+          "tone": "variable"
+        },
+        {
+          "text": " [standing / coming] [there]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مردی که ... کیست؟",
+      "use": "عبارت ing می‌تواند اسم را توصیف کند: the man standing at the door.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who is that man standing at the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مردی که دم در ایستاده کیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who is that man coming out of the school?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مردی که از مدرسه بیرون می‌آید کیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is that man standing at the door doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مردی که دم در ایستاده دارد چه کار می‌کند؟"
+        }
+      ],
+      "swap": "اسم + فعل ing برای توصیف شخص.",
+      "mistake": {
+        "wrong": "Who is the man is standing there?",
+        "right": "Who is the man standing there?",
+        "note": "در عبارت توصیفی، be دوم لازم نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دیرکردن و نگرانی را بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are [late]. / I’m [worried about you].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... دیر کرده / نگرانت هستم.",
+      "use": "late صفت است و با be می‌آید؛ worried about یعنی نگرانِ کسی بودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I am late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیر کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "Why are you so late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا این‌قدر دیر کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I am worried about you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگرانت هستم."
+        }
+      ],
+      "swap": "be late؛ be worried about + شخص.",
+      "mistake": {
+        "wrong": "I have late.",
+        "right": "I am late.",
+        "note": "late صفت است و با be می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "لباس و زیور",
+      "subtitle": "لباس و وسایل همراه را با فعل wear بیان کن.",
+      "cards": [
+        {
+          "en": "T-shirt",
+          "fa": "تی‌شرت",
+          "tile": 6
+        },
+        {
+          "en": "trousers",
+          "fa": "شلوار",
+          "tile": 7
+        },
+        {
+          "en": "socks",
+          "fa": "جوراب",
+          "tile": 8
+        },
+        {
+          "en": "watch",
+          "fa": "ساعت مچی",
+          "tile": 9
+        },
+        {
+          "en": "ring",
+          "fa": "انگشتر",
+          "tile": 10
+        },
+        {
+          "en": "glasses",
+          "fa": "عینک",
+          "tile": 11
+        },
+        {
+          "en": "necklace",
+          "fa": "گردنبند",
+          "tile": 12
+        },
+        {
+          "en": "scarf",
+          "fa": "روسری / شال",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حرکت در شهر",
+      "subtitle": "جهت‌ها و کارهای بیرون از خانه.",
+      "cards": [
+        {
+          "en": "outside the cinema",
+          "fa": "بیرون سینما",
+          "tile": 14
+        },
+        {
+          "en": "go into",
+          "fa": "وارد شدن به",
+          "tile": 15
+        },
+        {
+          "en": "come out of",
+          "fa": "بیرون آمدن از",
+          "tile": 16
+        },
+        {
+          "en": "run up the steps",
+          "fa": "از پله‌ها بالا دویدن",
+          "tile": 17
+        },
+        {
+          "en": "run down the steps",
+          "fa": "از پله‌ها پایین دویدن",
+          "tile": 18
+        },
+        {
+          "en": "queue at the door",
+          "fa": "دم در صف ایستادن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پرسیدن دربارهٔ مرد دم در",
+      "subtitle": "ظاهر و فعالیت را در پرسش‌های مرحله‌به‌مرحله توصیف کن.",
+      "cards": [
+        {
+          "en": "standing at the door",
+          "fa": "دم در ایستاده",
+          "tile": 1
+        },
+        {
+          "en": "smoking a cigarette",
+          "fa": "سیگار می‌کشد",
+          "tile": 20
+        },
+        {
+          "en": "reading a newspaper",
+          "fa": "روزنامه می‌خواند",
+          "tile": 21
+        },
+        {
+          "en": "whistling",
+          "fa": "سوت می‌زند و دست می‌زند",
+          "tile": 22
+        },
+        {
+          "en": "winking at you",
+          "fa": "به تو چشمک می‌زند",
+          "tile": 23
+        },
+        {
+          "en": "brushing his teeth",
+          "fa": "دندان‌هایش را مسواک می‌زند",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · منتظر بودن",
+      "subtitle": "حرف اضافه معنی فعل را کامل می‌کند.",
+      "comparisons": [
+        {
+          "title": "منتظر بودن",
+          "left": {
+            "en": "I’m waiting for my mother.",
+            "fa": "منتظر مادرم هستم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "Who are you waiting for?",
+            "fa": "منتظر چه کسی هستی؟",
+            "tile": 2
+          },
+          "rule": "wait for + شخص یا چیز."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · نگاه کردن",
+      "subtitle": "حرف اضافه معنی فعل را کامل می‌کند.",
+      "comparisons": [
+        {
+          "title": "نگاه کردن",
+          "left": {
+            "en": "He is looking at his watch.",
+            "fa": "دارد به ساعتش نگاه می‌کند.",
+            "tile": 3
+          },
+          "right": {
+            "en": "What is he looking at?",
+            "fa": "دارد به چه چیزی نگاه می‌کند؟",
+            "tile": 3
+          },
+          "rule": "look at + شخص یا چیز."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · ورود و خروج",
+      "subtitle": "حرف اضافه معنی فعل را کامل می‌کند.",
+      "comparisons": [
+        {
+          "title": "داخل و بیرون",
+          "left": {
+            "en": "going into the cinema",
+            "fa": "وارد سینما شدن",
+            "tile": 15
+          },
+          "right": {
+            "en": "coming out of the cinema",
+            "fa": "از سینما بیرون آمدن",
+            "tile": 16
+          },
+          "rule": "into به داخل؛ out of از داخل به بیرون."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بیرون سینما",
+      "subtitle": "مردم را از ظاهر، رفتار و مکان تشخیص بده.",
+      "cards": [
+        {
+          "en": "Peter is standing outside the cinema.",
+          "fa": "پیتر بیرون سینما ایستاده است.",
+          "tile": 1
+        },
+        {
+          "en": "Who is that man standing at the door?",
+          "fa": "مردی که دم در ایستاده کیست؟",
+          "tile": 4
+        },
+        {
+          "en": "He is waiting for Lolo, his girlfriend.",
+          "fa": "او منتظر لولو، دوست‌دخترش، است.",
+          "tile": 2
+        },
+        {
+          "en": "He is looking at his watch.",
+          "fa": "او دارد به ساعتش نگاه می‌کند.",
+          "tile": 3
+        },
+        {
+          "en": "Because she is late.",
+          "fa": "چون او دیر کرده است.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ورود به سالن",
+      "subtitle": "مسیر رفت‌وآمد و صف خرید بلیت را توصیف کن.",
+      "cards": [
+        {
+          "en": "A young man is going into the cinema.",
+          "fa": "مرد جوانی دارد وارد سینما می‌شود.",
+          "tile": 15
+        },
+        {
+          "en": "A boy is running up the steps.",
+          "fa": "پسری دارد از پله‌ها بالا می‌دود.",
+          "tile": 17
+        },
+        {
+          "en": "A girl is running down the steps.",
+          "fa": "دختری دارد از پله‌ها پایین می‌دود.",
+          "tile": 18
+        },
+        {
+          "en": "A woman is buying a ticket from the cashier.",
+          "fa": "زنی دارد از صندوق‌دار بلیت می‌خرد.",
+          "tile": 25
+        },
+        {
+          "en": "Some people are queuing outside the cinema.",
+          "fa": "چند نفر بیرون سینما صف کشیده‌اند.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "منتظر ماندن و دیر رسیدن",
+      "subtitle": "دربارهٔ زمان، انتظار و نگرانی صحبت کن.",
+      "cards": [
+        {
+          "en": "I am waiting for my mother.",
+          "fa": "منتظر مادرم هستم.",
+          "tile": 2
+        },
+        {
+          "en": "Why are you looking at me over and over?",
+          "fa": "چرا مدام به من نگاه می‌کنی؟",
+          "tile": 3
+        },
+        {
+          "en": "I am late.",
+          "fa": "دیر کرده‌ام.",
+          "tile": 5
+        },
+        {
+          "en": "Why are you so late? I am worried about you.",
+          "fa": "چرا این‌قدر دیر کردی؟ نگرانت شدم.",
+          "tile": 5
+        },
+        {
+          "en": "Where is your mother sitting?",
+          "fa": "مادرت کجا نشسته است؟",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · لباس، مکان و نگاه",
+      "formulas": [
+        [
+          {
+            "text": "What ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] wearing?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] waiting for?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] looking at?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the person]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb-ing] [place]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "wearing",
+        "standing outside",
+        "waiting for",
+        "looking at",
+        "going into",
+        "coming out of"
+      ],
+      "exercises": [
+        {
+          "prompt": "What ___ your mother wearing?",
+          "answer": "is",
+          "fa": "مادرت چه پوشیده؟"
+        },
+        {
+          "prompt": "Who are you waiting ___?",
+          "answer": "for",
+          "fa": "منتظر چه کسی هستی؟"
+        },
+        {
+          "prompt": "He is looking ___ his watch.",
+          "answer": "at",
+          "fa": "او دارد به ساعتش نگاه می‌کند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پیتر بیرون سینما ایستاده است.",
+          "answer": "Peter is standing outside the cinema."
+        },
+        {
+          "fa": "مردی که دم در ایستاده کیست؟",
+          "answer": "Who is that man standing at the door?"
+        },
+        {
+          "fa": "منتظر چه کسی هستی؟",
+          "answer": "Who are you waiting for?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "مرد جوانی دارد وارد سینما می‌شود.",
+          "answer": "A young man is going into the cinema."
+        },
+        {
+          "fa": "چرا این‌قدر دیر کردی؟ نگرانت شدم.",
+          "answer": "Why are you so late? I am worried about you."
+        },
+        {
+          "fa": "مادرت به چه چیزی نگاه می‌کند؟",
+          "answer": "What is your mother looking at?"
+        }
+      ]
+    }
+  ]
+}
