@@ -143,3 +143,4 @@
 | ۱۳۷ | اجازه، هماهنگی و علت · check with / What made you? | [پیش‌نمایش](previews/overview-137.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-137.png) |
 | ۱۳۸ | قرارداد و ممنوعیت · sleep on it / under no circumstances | [پیش‌نمایش](previews/overview-138.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-138.png) |
 | ۱۳۹ | اجازه، پیشنهاد و باقی‌مانده · allow / How about | [پیش‌نمایش](previews/overview-139.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-139.png) |
+| ۱۴۰ | محرمانگی و قرارداد · should mention / if I remember correctly | [پیش‌نمایش](previews/overview-140.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-140.png) |
