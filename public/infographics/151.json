@@ -1,0 +1,786 @@
+{
+  "lessonId": 151,
+  "title": "احتمال و اطلاع‌رسانی · any chance / let me know",
+  "atlas": {
+    "path": "/infographics/151-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست احتمالی: Is there any chance…?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Is there any chance you can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[come to the party]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمالش هست بتوانی به مهمانی بیایی؟",
+      "use": "Is there any chance + جمله برای پرسش مؤدبانه دربارهٔ امکان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you come?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you help me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی کمکم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can we meet Monday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانیم دوشنبه همدیگر را ببینیم؟"
+        }
+      ],
+      "swap": "Is there any chance + subject + can + verb?",
+      "mistake": {
+        "wrong": "Is there chance you can come?",
+        "right": "Is there any chance you can come?",
+        "note": "any را در این پرسش بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از چیزی خلاص‌شدن: get out of",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Can you get out of ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[working overtime]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانی از اضافه‌کاری خلاص شوی؟",
+      "use": "get out of + اسم یا فعل -ing برای رهاشدن از تعهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you get out of working overtime?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی از اضافه‌کاری خلاص شوی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t get out of the responsibility.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم از این مسئولیت خلاص شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She got out of her appointment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او از قرارش خلاص شد."
+        }
+      ],
+      "swap": "get out of + noun / verb-ing.",
+      "mistake": {
+        "wrong": "get out working overtime",
+        "right": "get out of working overtime",
+        "note": "حرف اضافهٔ of لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خبر بده: let someone know",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’ll check and ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let you know]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بررسی می‌کنم و به تو خبر می‌دهم.",
+      "use": "let someone know یعنی به کسی اطلاع‌دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll check and let you know.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بررسی می‌کنم و خبرت می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Will you let me know the date?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تاریخ را به من خبر می‌دهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Please let us know soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً زود به ما اطلاع بده."
+        }
+      ],
+      "swap": "let + person + know + information.",
+      "mistake": {
+        "wrong": "I let know you tomorrow.",
+        "right": "I’ll let you know tomorrow.",
+        "note": "ضمیر شخصی بین let و know می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست رسمی: I would be grateful if…",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I would be grateful if you could ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let me know the date]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سپاسگزار می‌شوم اگر تاریخ را به من اطلاع دهید.",
+      "use": "I would be grateful if you could + فعل پایه برای درخواست رسمی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you come?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you help me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی کمکم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can we meet Monday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانیم دوشنبه همدیگر را ببینیم؟"
+        }
+      ],
+      "swap": "I’d be grateful if you could + verb.",
+      "mistake": {
+        "wrong": "I would be grateful if you can let me know.",
+        "right": "I would be grateful if you could let me know.",
+        "note": "در درخواست رسمی، could را برای نرم‌کردن بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تلاش را پیشنهاد کن: try to",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Try to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[keep him waiting]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سعی کن او را معطل کنی.",
+      "use": "try to + فعل پایه برای تشویق به تلاش.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Try to come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سعی کن بیایی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Try to open the jar.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سعی کن شیشه را باز کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Try to park over there.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سعی کن آنجا پارک کنی."
+        }
+      ],
+      "swap": "try to + base verb.",
+      "mistake": {
+        "wrong": "Try coming to do it.",
+        "right": "Try to do it.",
+        "note": "try to do یعنی تلاش برای انجام کار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بدون تو حال نمی‌دهد",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It won’t be much of a party ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[without you]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بدون تو مهمانی صفایی ندارد.",
+      "use": "It won’t be much of a… یعنی بدون یک چیز/شخص جذاب نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It won’t be much of a party without you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بدون تو مهمانی صفایی ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It isn’t much of a class without them.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بدون آن‌ها کلاس چندان جالب نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "It wasn’t much of a trip without you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بدون تو سفر چندان خوش نگذشت."
+        }
+      ],
+      "swap": "It’s not much of a + noun without…",
+      "mistake": {
+        "wrong": "It won’t be much party without you.",
+        "right": "It won’t be much of a party without you.",
+        "note": "پیش از اسم مفرد از a استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قرار و تعهد",
+      "subtitle": "ترکیب‌های رایج برای تغییر برنامه.",
+      "cards": [
+        {
+          "en": "cancel a meeting",
+          "fa": "جلسه را لغو کردن",
+          "tile": 6
+        },
+        {
+          "en": "postpone a party",
+          "fa": "مهمانی را عقب انداختن",
+          "tile": 7
+        },
+        {
+          "en": "get out of work",
+          "fa": "از کار خلاص شدن",
+          "tile": 1
+        },
+        {
+          "en": "see someone off",
+          "fa": "کسی را بدرقه کردن",
+          "tile": 8
+        },
+        {
+          "en": "keep someone waiting",
+          "fa": "کسی را معطل کردن",
+          "tile": 9
+        },
+        {
+          "en": "catch someone on the hop",
+          "fa": "کسی را غافلگیر کردن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر و درخواست",
+      "subtitle": "عبارت‌های اطلاع‌دادن مؤدبانه.",
+      "cards": [
+        {
+          "en": "let me know",
+          "fa": "به من خبر بده",
+          "tile": 2
+        },
+        {
+          "en": "keep me posted",
+          "fa": "در جریانم بگذار",
+          "tile": 11
+        },
+        {
+          "en": "I’d be grateful if",
+          "fa": "ممنون می‌شوم اگر",
+          "tile": 3
+        },
+        {
+          "en": "I’ll do my best",
+          "fa": "نهایت تلاشم را می‌کنم",
+          "tile": 12
+        },
+        {
+          "en": "no promises",
+          "fa": "قولی نمی‌دهم",
+          "tile": 13
+        },
+        {
+          "en": "right away",
+          "fa": "همین حالا",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شرایط و انتخاب",
+      "subtitle": "اصطلاح‌های تردید و انتخاب.",
+      "cards": [
+        {
+          "en": "any chance",
+          "fa": "احتمالی هست",
+          "tile": 0
+        },
+        {
+          "en": "have it both ways",
+          "fa": "هر دو را با هم خواستن",
+          "tile": 15
+        },
+        {
+          "en": "play it by ear",
+          "fa": "ببینیم چه می‌شود",
+          "tile": 16
+        },
+        {
+          "en": "in two minds",
+          "fa": "دودل",
+          "tile": 17
+        },
+        {
+          "en": "take responsibility",
+          "fa": "مسئولیت پذیرفتن",
+          "tile": 18
+        },
+        {
+          "en": "work overtime",
+          "fa": "اضافه‌کاری کردن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از برنامه‌ریزی تا پاسخ",
+      "subtitle": "دعوتی را مطرح کن، بعد امکان را بررسی کن.",
+      "cards": [
+        {
+          "en": "organize a party",
+          "fa": "مهمانی ترتیب دادن",
+          "tile": 20
+        },
+        {
+          "en": "Is there any chance you can come?",
+          "fa": "احتمالش هست بیایی؟",
+          "tile": 0
+        },
+        {
+          "en": "I’m supposed to work.",
+          "fa": "قرار است کار کنم.",
+          "tile": 21
+        },
+        {
+          "en": "check and let you know",
+          "fa": "بررسی و خبر می‌دهم",
+          "tile": 2
+        },
+        {
+          "en": "I’ll do my best.",
+          "fa": "نهایت تلاشم را می‌کنم.",
+          "tile": 12
+        },
+        {
+          "en": "Please keep me posted.",
+          "fa": "لطفاً در جریانم بگذار.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست رسمی",
+      "subtitle": "اطلاع مشخص را با لحن رسمی بخواه.",
+      "cards": [
+        {
+          "en": "I would be grateful if…",
+          "fa": "سپاسگزار می‌شوم اگر…",
+          "tile": 3
+        },
+        {
+          "en": "you could let me know",
+          "fa": "به من اطلاع دهید",
+          "tile": 2
+        },
+        {
+          "en": "the date of the party",
+          "fa": "تاریخ مهمانی",
+          "tile": 22
+        },
+        {
+          "en": "the interview date",
+          "fa": "تاریخ مصاحبه",
+          "tile": 23
+        },
+        {
+          "en": "your prompt reply",
+          "fa": "پاسخ فوری شما",
+          "tile": 24
+        },
+        {
+          "en": "Thank you in advance.",
+          "fa": "پیشاپیش ممنونم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "get out of یا get rid of؟",
+      "subtitle": "get out of یعنی از تعهد/موقعیت خلاص‌شدن؛ get rid of یعنی دورکردن یک چیز.",
+      "comparisons": [
+        {
+          "title": "رهایی از تعهد",
+          "left": {
+            "en": "Get out of working late.",
+            "fa": "از دیرکاری خلاص شو.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I can’t get out of the meeting.",
+            "fa": "نمی‌توانم از جلسه خلاص شوم.",
+            "tile": 1
+          },
+          "rule": "get out of + obligation / -ing."
+        },
+        {
+          "title": "دورکردن چیز",
+          "left": {
+            "en": "Get rid of the old chair.",
+            "fa": "صندلی قدیمی را دور کن.",
+            "tile": 26
+          },
+          "right": {
+            "en": "We got rid of the clutter.",
+            "fa": "خرت‌وپرت را دور کردیم.",
+            "tile": 26
+          },
+          "rule": "get rid of + noun."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "let me know یا keep me posted؟",
+      "subtitle": "let me know برای یک اطلاع مشخص؛ keep me posted برای خبرهای پی‌درپی.",
+      "comparisons": [
+        {
+          "title": "اطلاع یک‌باره",
+          "left": {
+            "en": "Let me know the date.",
+            "fa": "تاریخ را خبر بده.",
+            "tile": 2
+          },
+          "right": {
+            "en": "Let me know when you arrive.",
+            "fa": "وقتی رسیدی خبر بده.",
+            "tile": 2
+          },
+          "rule": "let + person + know + detail."
+        },
+        {
+          "title": "خبرهای ادامه‌دار",
+          "left": {
+            "en": "Keep me posted about the plan.",
+            "fa": "دربارهٔ برنامه در جریانم بگذار.",
+            "tile": 11
+          },
+          "right": {
+            "en": "I’ll keep you posted.",
+            "fa": "در جریان می‌گذارمت.",
+            "tile": 11
+          },
+          "rule": "keep someone posted."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمانی را عقب بیندازیم؟",
+      "subtitle": "دوستان برای قرار با برنامهٔ اضافه‌کاری روبه‌رو می‌شوند.",
+      "cards": [
+        {
+          "en": "I’m supposed to work overtime Saturday.",
+          "fa": "قرار است شنبه اضافه‌کاری کنم.",
+          "tile": 21
+        },
+        {
+          "en": "Is there any chance you can get out of it?",
+          "fa": "احتمال دارد از آن خلاص شوی؟",
+          "tile": 0
+        },
+        {
+          "en": "I’ll check and let you know.",
+          "fa": "بررسی می‌کنم و خبرت می‌دهم.",
+          "tile": 2
+        },
+        {
+          "en": "Thanks. It won’t be much of a party without you.",
+          "fa": "ممنون. بدون تو مهمانی صفایی ندارد.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تاریخ مصاحبه",
+      "subtitle": "درخواست رسمی برای اطلاع از زمان مصاحبه.",
+      "cards": [
+        {
+          "en": "I would be grateful if you could let me know the interview date.",
+          "fa": "سپاسگزار می‌شوم تاریخ مصاحبه را اطلاع دهید.",
+          "tile": 3
+        },
+        {
+          "en": "Of course. I’ll check the schedule.",
+          "fa": "حتماً. برنامه را بررسی می‌کنم.",
+          "tile": 27
+        },
+        {
+          "en": "Please keep me posted.",
+          "fa": "لطفاً در جریانم بگذارید.",
+          "tile": 11
+        },
+        {
+          "en": "I’ll send you an update tomorrow.",
+          "fa": "فردا خبر تازه می‌فرستم.",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · امکان و اطلاع",
+      "formulas": [
+        [
+          {
+            "text": "Is there any chance you can ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[come]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ll check and ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let you know]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’d be grateful if you could ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[reply]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It won’t be much of a party ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[without you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "any chance",
+        "get out of",
+        "let know",
+        "grateful",
+        "try to",
+        "both ways"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’ll let you ___ tomorrow.",
+          "answer": "know",
+          "fa": "فردا به تو خبر می‌دهم."
+        },
+        {
+          "prompt": "I’d be grateful if you ___ reply.",
+          "answer": "could",
+          "fa": "ممنون می‌شوم اگر پاسخ دهید."
+        },
+        {
+          "prompt": "It won’t be much of ___ party without you.",
+          "answer": "a",
+          "fa": "بدون تو مهمانی صفایی ندارد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "احتمالش هست بتوانی جلسه را لغو کنی؟",
+          "answer": "Is there any chance you can cancel the meeting?"
+        },
+        {
+          "fa": "بررسی می‌کنم و خبرت می‌دهم.",
+          "answer": "I’ll check and let you know."
+        },
+        {
+          "fa": "نهایت تلاشم را می‌کنم.",
+          "answer": "I’ll do my best."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "سپاسگزار می‌شوم اگر تاریخ را اطلاع دهید.",
+          "answer": "I would be grateful if you could let me know the date."
+        },
+        {
+          "fa": "بدون تو مهمانی صفایی ندارد.",
+          "answer": "It won’t be much of a party without you."
+        },
+        {
+          "fa": "نمی‌شود هر دو را با هم خواست.",
+          "answer": "You can’t have it both ways."
+        }
+      ]
+    }
+  ]
+}

@@ -154,3 +154,4 @@
 | ۱۴۸ | آینده و سپردن کار · will be -ing / get something done | [پیش‌نمایش](previews/overview-148.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-148.png) |
 | ۱۴۹ | امید و پیگیری · keep you posted / look forward to | [پیش‌نمایش](previews/overview-149.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-149.png) |
 | ۱۵۰ | دعوت، برنامه و احتمال · in two minds / any chance | [پیش‌نمایش](previews/overview-150.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-150.png) |
+| ۱۵۱ | احتمال و اطلاع‌رسانی · any chance / let me know | [پیش‌نمایش](previews/overview-151.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-151.png) |
