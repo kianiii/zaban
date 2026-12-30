@@ -144,3 +144,4 @@
 | ۱۳۸ | قرارداد و ممنوعیت · sleep on it / under no circumstances | [پیش‌نمایش](previews/overview-138.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-138.png) |
 | ۱۳۹ | اجازه، پیشنهاد و باقی‌مانده · allow / How about | [پیش‌نمایش](previews/overview-139.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-139.png) |
 | ۱۴۰ | محرمانگی و قرارداد · should mention / if I remember correctly | [پیش‌نمایش](previews/overview-140.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-140.png) |
+| ۱۴۱ | درخواست مؤدبانه · Could you possibly / object to | [پیش‌نمایش](previews/overview-141.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-141.png) |

@@ -1,0 +1,786 @@
+{
+  "lessonId": 141,
+  "title": "درخواست مؤدبانه · Could you possibly / object to",
+  "atlas": {
+    "path": "/infographics/141-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست مؤدبانه: Could you possibly…?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Could you possibly ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[bring me a glass of water]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است یک لیوان آب برایم بیاوری؟",
+      "use": "Could you possibly + فعل پایه برای درخواست مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you possibly bring me some water?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است کمی آب برایم بیاوری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you possibly leave the door open?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است در را باز بگذاری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you possibly wait for me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است منتظرم بمانی؟"
+        }
+      ],
+      "swap": "Could you possibly + base verb?",
+      "mistake": {
+        "wrong": "Could you possibly to bring water?",
+        "right": "Could you possibly bring water?",
+        "note": "پس از modal، فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست اجازه برای خودت: Can I possibly…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Can I possibly ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[borrow your car tonight]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است امشب ماشینت را قرض بگیرم؟",
+      "use": "Can I possibly + فعل پایه برای درخواست اجازه یا امکان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I possibly borrow your car?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است ماشینت را قرض بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I possibly pay in installments?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است قسطی پرداخت کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I possibly leave early?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است زودتر بروم؟"
+        }
+      ],
+      "swap": "Can I possibly + base verb?",
+      "mistake": {
+        "wrong": "Can I possibly to borrow it?",
+        "right": "Can I possibly borrow it?",
+        "note": "بعد از can از فعل پایه استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کمک را بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "What would you like me to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوست داری چه‌کار کنم؟",
+      "use": "What would you like me to + فعل پایه برای پرسیدن نوع کمک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What would you like me to do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه‌کار کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What would you like me to bring?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه چیزی بیاورم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What would you like me to check?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری چه چیزی را بررسی کنم؟"
+        }
+      ],
+      "swap": "What would you like me to + verb?",
+      "mistake": {
+        "wrong": "What you would like me to do?",
+        "right": "What would you like me to do?",
+        "note": "در سؤال، would پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چک‌کردن با کسی",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You’d better check ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with your mother]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است با مادرت هماهنگ کنی.",
+      "use": "had better + فعل پایه برای توصیه؛ check with someone برای هماهنگی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You’d better check with your mother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است با مادرت چک کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m checking with her right now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین حالا با او چک می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t you think you’d better check first?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنی بهتر است اول چک کنی؟"
+        }
+      ],
+      "swap": "had better + verb; check with + person.",
+      "mistake": {
+        "wrong": "You’d better to ask her.",
+        "right": "You’d better ask her.",
+        "note": "بعد از had better فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مخالفت با کار: object to + -ing",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’m sure he will object to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[lending you the car]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مطمئنم با قرض‌دادن ماشین به تو مخالفت می‌کند.",
+      "use": "object to + اسم یا فعل -ing؛ to اینجا حرف اضافه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He objects to lending the car.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او با قرض‌دادن ماشین مخالفت می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "She won’t object to helping you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او با کمکت مخالفت نمی‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "They object to investing here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها با سرمایه‌گذاری اینجا مخالف‌اند."
+        }
+      ],
+      "swap": "object to + noun / verb-ing.",
+      "mistake": {
+        "wrong": "He objects to lend the car.",
+        "right": "He objects to lending the car.",
+        "note": "پس از حرف اضافهٔ to از -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدنش ضرر ندارد",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It wouldn’t hurt to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ask]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پرسیدنش ضرری ندارد.",
+      "use": "It wouldn’t hurt to + فعل پایه برای پیشنهاد کم‌ریسک.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It wouldn’t hurt to ask.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پرسیدنش ضرری ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It wouldn’t hurt to try.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امتحان‌کردنش ضرری ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It wouldn’t hurt to call her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به او زنگ‌زدن ضرری ندارد."
+        }
+      ],
+      "swap": "It wouldn’t hurt to + base verb.",
+      "mistake": {
+        "wrong": "It wouldn’t hurt asking.",
+        "right": "It wouldn’t hurt to ask.",
+        "note": "در این عبارت بعد از hurt از to + فعل می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سلامت و درخواست",
+      "subtitle": "عبارت‌هایی برای موقعیت‌های روزمره.",
+      "cards": [
+        {
+          "en": "headache",
+          "fa": "سردرد",
+          "tile": 6
+        },
+        {
+          "en": "stomachache",
+          "fa": "دل‌درد",
+          "tile": 7
+        },
+        {
+          "en": "painkiller",
+          "fa": "مسکن",
+          "tile": 8
+        },
+        {
+          "en": "glass of water",
+          "fa": "لیوان آب",
+          "tile": 9
+        },
+        {
+          "en": "bring it down",
+          "fa": "آن را پایین آوردن",
+          "tile": 10
+        },
+        {
+          "en": "leave me alone",
+          "fa": "تنهایم بگذار",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و پول",
+      "subtitle": "واژه‌ها و عبارت‌های درخواست در محل کار.",
+      "cards": [
+        {
+          "en": "advance on my salary",
+          "fa": "مساعدهٔ حقوق",
+          "tile": 12
+        },
+        {
+          "en": "time off",
+          "fa": "مرخصی",
+          "tile": 13
+        },
+        {
+          "en": "pay in installments",
+          "fa": "قسطی پرداخت کردن",
+          "tile": 14
+        },
+        {
+          "en": "quote on goods",
+          "fa": "قیمت کالا دادن",
+          "tile": 15
+        },
+        {
+          "en": "crop up",
+          "fa": "پیش آمدن",
+          "tile": 16
+        },
+        {
+          "en": "run the company",
+          "fa": "شرکت را اداره کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "نظر و تصمیم",
+      "subtitle": "ترکیب‌های رایج برای مخالفت و بررسی.",
+      "cards": [
+        {
+          "en": "object to",
+          "fa": "مخالفت کردن با",
+          "tile": 4
+        },
+        {
+          "en": "conservative",
+          "fa": "محافظه‌کار",
+          "tile": 18
+        },
+        {
+          "en": "check with",
+          "fa": "با کسی چک کردن",
+          "tile": 3
+        },
+        {
+          "en": "right away",
+          "fa": "همین الان",
+          "tile": 19
+        },
+        {
+          "en": "in a hurry",
+          "fa": "عجله داشتن",
+          "tile": 20
+        },
+        {
+          "en": "play it by ear",
+          "fa": "ببینیم چه می‌شود",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست‌های مودبانه",
+      "subtitle": "چند درخواست کوتاه و طبیعی.",
+      "cards": [
+        {
+          "en": "Could you possibly help me?",
+          "fa": "ممکن است کمکم کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "Can I have a glass of water?",
+          "fa": "یک لیوان آب می‌گیرم؟",
+          "tile": 9
+        },
+        {
+          "en": "bring the check?",
+          "fa": "صورت‌حساب؟",
+          "tile": 22
+        },
+        {
+          "en": "Could I ask you a favor?",
+          "fa": "می‌توانم خواهشی بکنم؟",
+          "tile": 23
+        },
+        {
+          "en": "borrow your car?",
+          "fa": "ماشینت را قرض بگیرم؟",
+          "tile": 24
+        },
+        {
+          "en": "wait a little?",
+          "fa": "کمی صبر کنی؟",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست و پاسخ",
+      "subtitle": "با پرسش، تأیید و بررسی ادامه بده.",
+      "cards": [
+        {
+          "en": "Could I possibly borrow it?",
+          "fa": "ممکن است قرض بگیرم؟",
+          "tile": 1
+        },
+        {
+          "en": "Let me see.",
+          "fa": "بگذار ببینم.",
+          "tile": 26
+        },
+        {
+          "en": "You’d better check with her.",
+          "fa": "بهتر است با او چک کنی.",
+          "tile": 3
+        },
+        {
+          "en": "It wouldn’t hurt to ask.",
+          "fa": "پرسیدنش ضرری ندارد.",
+          "tile": 5
+        },
+        {
+          "en": "I’m checking right away.",
+          "fa": "همین حالا چک می‌کنم.",
+          "tile": 19
+        },
+        {
+          "en": "Thanks for checking.",
+          "fa": "ممنون که چک کردی.",
+          "tile": 27
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Could you possibly یا Can I possibly؟",
+      "subtitle": "یکی از دیگری درخواست می‌کند؛ دیگری اجازهٔ انجام کاری را برای خود می‌پرسد.",
+      "comparisons": [
+        {
+          "title": "درخواست از مخاطب",
+          "left": {
+            "en": "Could you possibly bring water?",
+            "fa": "ممکن است آب بیاوری؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Could you possibly wait?",
+            "fa": "ممکن است صبر کنی؟",
+            "tile": 0
+          },
+          "rule": "Could you possibly + فعل؟"
+        },
+        {
+          "title": "اجازه برای خود",
+          "left": {
+            "en": "Can I possibly borrow the car?",
+            "fa": "ممکن است ماشین را قرض بگیرم؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Can I possibly leave now?",
+            "fa": "ممکن است الان بروم؟",
+            "tile": 1
+          },
+          "rule": "Can I possibly + فعل؟"
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "object to یا disagree with؟",
+      "subtitle": "هر دو مخالفت را بیان می‌کنند؛ object to پیش از اسم یا فعل -ing می‌آید.",
+      "comparisons": [
+        {
+          "title": "مخالفت با فعالیت",
+          "left": {
+            "en": "He objects to lending the car.",
+            "fa": "با قرض‌دادن ماشین مخالف است.",
+            "tile": 4
+          },
+          "right": {
+            "en": "They object to investing here.",
+            "fa": "با سرمایه‌گذاری اینجا مخالف‌اند.",
+            "tile": 4
+          },
+          "rule": "object to + noun / -ing."
+        },
+        {
+          "title": "مخالفت با نظر",
+          "left": {
+            "en": "I disagree with that idea.",
+            "fa": "با آن نظر موافق نیستم.",
+            "tile": 28
+          },
+          "right": {
+            "en": "She disagrees with me.",
+            "fa": "او با من مخالف است.",
+            "tile": 28
+          },
+          "rule": "disagree with + person / idea."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ماشین را قرض می‌گیرم؟",
+      "subtitle": "دوستان دربارهٔ استفاده از ماشین و هماهنگی صحبت می‌کنند.",
+      "cards": [
+        {
+          "en": "Can I possibly borrow your car tonight?",
+          "fa": "ممکن است امشب ماشینت را قرض بگیرم؟",
+          "tile": 1
+        },
+        {
+          "en": "You’d better check with my mother.",
+          "fa": "بهتر است با مادرم چک کنی.",
+          "tile": 3
+        },
+        {
+          "en": "I’m sure she won’t object to lending it.",
+          "fa": "مطمئنم با قرض‌دادنش مخالفت نمی‌کند.",
+          "tile": 4
+        },
+        {
+          "en": "It wouldn’t hurt to ask right away.",
+          "fa": "همین حالا پرسیدنش ضرری ندارد.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چه کمکی لازم است؟",
+      "subtitle": "یک نفر عجله دارد و دوستش پیشنهاد کمک می‌دهد.",
+      "cards": [
+        {
+          "en": "What would you like me to do?",
+          "fa": "دوست داری چه‌کار کنم؟",
+          "tile": 2
+        },
+        {
+          "en": "Could you possibly bring me some water?",
+          "fa": "ممکن است کمی آب برایم بیاوری؟",
+          "tile": 0
+        },
+        {
+          "en": "Of course. Anything else?",
+          "fa": "حتماً. چیز دیگری؟",
+          "tile": 29
+        },
+        {
+          "en": "No, thanks. That’s all I need.",
+          "fa": "نه ممنون. همین کافی است.",
+          "tile": 30
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و پاسخ",
+      "formulas": [
+        [
+          {
+            "text": "Could you possibly ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[bring me some water]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Can I possibly ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[borrow your car]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You’d better check ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with your mother]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It wouldn’t hurt to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[ask]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "possibly",
+        "favor",
+        "check with",
+        "object to",
+        "right away",
+        "crop up"
+      ],
+      "exercises": [
+        {
+          "prompt": "It wouldn’t hurt ___ ask.",
+          "answer": "to",
+          "fa": "پرسیدنش ضرری ندارد."
+        },
+        {
+          "prompt": "He objects to ___ the car.",
+          "answer": "lending",
+          "fa": "او با قرض‌دادن ماشین مخالف است."
+        },
+        {
+          "prompt": "You’d better check ___ her.",
+          "answer": "with",
+          "fa": "بهتر است با او چک کنی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است یک لیوان آب بیاوری؟",
+          "answer": "Could you possibly bring me a glass of water?"
+        },
+        {
+          "fa": "ممکن است امشب ماشینت را قرض بگیرم؟",
+          "answer": "Can I possibly borrow your car tonight?"
+        },
+        {
+          "fa": "بهتر است با مادرت چک کنی.",
+          "answer": "You’d better check with your mother."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوست داری چه‌کار کنم؟",
+          "answer": "What would you like me to do?"
+        },
+        {
+          "fa": "مطمئنم با همکاری مخالفت می‌کند.",
+          "answer": "I’m sure he will object to cooperating."
+        },
+        {
+          "fa": "پرسیدنش ضرری ندارد.",
+          "answer": "It wouldn’t hurt to ask."
+        }
+      ]
+    }
+  ]
+}
