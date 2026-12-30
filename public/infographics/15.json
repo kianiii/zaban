@@ -1,0 +1,850 @@
+{
+  "lessonId": 15,
+  "title": "would like · درخواست و انتخاب",
+  "atlas": {
+    "path": "/infographics/15-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "چیزی را مودبانه بخواه",
+      "tile": 0,
+      "formula": [
+        {
+          "text": "I would like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a thing]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را می‌خواهم / میل دارم.",
+      "use": "would like از want مودبانه‌تر است. برای اسم مفرد قابل‌شمارش a/an می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I would like a T-shirt.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک تی‌شرت می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like a tie.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک کراوات می‌خواهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like a room.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک اتاق می‌خواهم."
+        }
+      ],
+      "swap": "اسم یا چیز موردنیاز را بعد از would like بیاور.",
+      "mistake": {
+        "wrong": "I would like room.",
+        "right": "I would like a room.",
+        "note": "room اسم مفرد قابل‌شمارش است؛ a لازم دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کار یا فعالیتی را بخواه",
+      "tile": 11,
+      "formula": [
+        {
+          "text": "I would like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to + verb]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم ... کنم.",
+      "use": "برای کار موردنظر، would like را با to + شکل سادهٔ فعل بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I would like to stay here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم اینجا بمانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to visit my mother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم به مادرم سر بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to take a nap.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم چرتی بزنم."
+        }
+      ],
+      "swap": "بعد از would like برای فعل، to را فراموش نکن.",
+      "mistake": {
+        "wrong": "I would like stay here.",
+        "right": "I would like to stay here.",
+        "note": "پس از would like و پیش از فعل، to لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد مودبانه به مخاطب",
+      "tile": 2,
+      "formula": [
+        {
+          "text": "Would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a thing / to do something]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... میل دارید؟ / می‌خواهید ... کنید؟",
+      "use": "Would you like می‌تواند پیشنهاد اسم یا فعالیت باشد. پاسخ کوتاه: Yes, please یا No, thank you.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like a double room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتاق دونفره میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like a cup of coffee?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک فنجان قهوه میل دارید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to stay here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهید اینجا بمانید؟"
+        }
+      ],
+      "swap": "اسم بدون to؛ فعل با to.",
+      "mistake": {
+        "wrong": "Would you like stay here?",
+        "right": "Would you like to stay here?",
+        "note": "پیش از فعل، to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش را با واژهٔ پرسشی کامل کن",
+      "tile": 9,
+      "formula": [
+        {
+          "text": "Where / When / Who / Why would you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to + verb]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / کی / چه کسی / چرا می‌خواهید ...؟",
+      "use": "پس از واژهٔ پرسشی، would you like می‌آید و جمله با کاری که انجام می‌شود کامل می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where would you like to stay?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا می‌خواهید بمانید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When would you like to take a nap?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌خواهید چرت بزنید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who would you like to visit?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به دیدن چه کسی می‌خواهید بروید؟"
+        }
+      ],
+      "swap": "سؤال ناقص را با فعل یا متمم کامل کن.",
+      "mistake": {
+        "wrong": "Where would you like?",
+        "right": "Where would you like to stay?",
+        "note": "در این پرسش، کار یا مکان موردنظر را کامل کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو گزینه را با or پیشنهاد بده",
+      "tile": 17,
+      "formula": [
+        {
+          "text": "Would you like [A] or [B]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... را می‌خواهید یا ...؟",
+      "use": "or دو انتخاب را به هم وصل می‌کند. در گزینهٔ فعلی، شکل دستوری دو طرف را هماهنگ کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you like to walk or take a taxi?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی پیاده بروی یا تاکسی بگیری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to stay or come?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی بمانی یا بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like tea or coffee?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چای یا قهوه میل داری؟"
+        }
+      ],
+      "swap": "دو فعل را به شکل پایه بیاور؛ در پیشنهاد، to را پیش از فعل نخست می‌آوریم.",
+      "mistake": {
+        "wrong": "Would you like walking or to take a taxi?",
+        "right": "Would you like to walk or take a taxi?",
+        "note": "ساختار دو گزینه را موازی نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای تغییر، صحبت یا همراهی درخواست کن",
+      "tile": 7,
+      "formula": [
+        {
+          "text": "I would like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " [object / person].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم ... را ... کنم.",
+      "use": "پس از to، فعل بیاید؛ مفعول یا شخص می‌تواند بعد از آن قرار بگیرد. speak to/with هر دو درست‌اند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I would like to change my seat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم صندلی‌ام را عوض کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to lock the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم در را قفل کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to speak with Mr. Brown.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم با آقای براون صحبت کنم."
+        }
+      ],
+      "swap": "change + چیز، lock + چیز، speak to/with + شخص.",
+      "mistake": {
+        "wrong": "I would like speak with Mr. Brown.",
+        "right": "I would like to speak with Mr. Brown.",
+        "note": "ساختار would like to + فعل را نگه دار."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پوشاک و اتاق هتل",
+      "subtitle": "اسم‌های مفرد را با a بیاور.",
+      "cards": [
+        {
+          "en": "T-shirt",
+          "fa": "تی‌شرت",
+          "tile": 0
+        },
+        {
+          "en": "tie",
+          "fa": "کراوات",
+          "tile": 1
+        },
+        {
+          "en": "room",
+          "fa": "اتاق",
+          "tile": 2
+        },
+        {
+          "en": "single room",
+          "fa": "اتاق یک‌نفره",
+          "tile": 3
+        },
+        {
+          "en": "double room",
+          "fa": "اتاق دونفره",
+          "tile": 4
+        },
+        {
+          "en": "sea-view room",
+          "fa": "اتاق با منظرهٔ دریا",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کارهای روزانه و دیدار",
+      "subtitle": "به فعل‌های کاربردی بعد از would like توجه کن.",
+      "cards": [
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 11
+        },
+        {
+          "en": "change my seat",
+          "fa": "صندلی‌ام را عوض کردن",
+          "tile": 8
+        },
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 7
+        },
+        {
+          "en": "speak to / with",
+          "fa": "با ... صحبت کردن",
+          "tile": 29
+        },
+        {
+          "en": "visit my mother",
+          "fa": "به دیدن مادرم رفتن",
+          "tile": 10
+        },
+        {
+          "en": "come with me",
+          "fa": "با من آمدن",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "خانه، غذا و اوقات فراغت",
+      "subtitle": "افعال چندکلمه‌ای را به صورت یک ترکیب یاد بگیر.",
+      "cards": [
+        {
+          "en": "serve dinner",
+          "fa": "شام را سرو کردن",
+          "tile": 12
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 25
+        },
+        {
+          "en": "take a nap",
+          "fa": "چرت زدن",
+          "tile": 15
+        },
+        {
+          "en": "play chess",
+          "fa": "شطرنج بازی کردن",
+          "tile": 16
+        },
+        {
+          "en": "play cards",
+          "fa": "ورق بازی کردن",
+          "tile": 17
+        },
+        {
+          "en": "finish the meeting",
+          "fa": "جلسه را تمام کردن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "رفت‌وآمد و تصمیم",
+      "subtitle": "روش رفتن را با walk، taxi یا hitchhike بیان کن.",
+      "cards": [
+        {
+          "en": "walk",
+          "fa": "پیاده رفتن / قدم زدن",
+          "tile": 18
+        },
+        {
+          "en": "take a taxi",
+          "fa": "تاکسی گرفتن",
+          "tile": 19
+        },
+        {
+          "en": "hitchhike",
+          "fa": "با خودروی عبوری سواری گرفتن",
+          "tile": 20
+        },
+        {
+          "en": "or",
+          "fa": "یا",
+          "tile": 34
+        },
+        {
+          "en": "meeting",
+          "fa": "جلسه",
+          "tile": 21
+        },
+        {
+          "en": "sea view",
+          "fa": "منظرهٔ دریا",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اسم یا فعالیت",
+      "subtitle": "ساختارهای نزدیک را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "خواستن اسم یا فعالیت",
+          "left": {
+            "en": "I would like a room.",
+            "fa": "یک اتاق می‌خواهم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I would like to stay.",
+            "fa": "می‌خواهم بمانم.",
+            "tile": 11
+          },
+          "rule": "اسم: a + noun؛ فعالیت: to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · I یا you",
+      "subtitle": "ساختارهای نزدیک را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "I یا you",
+          "left": {
+            "en": "I would like…",
+            "fa": "من می‌خواهم…",
+            "tile": 0
+          },
+          "right": {
+            "en": "Would you like…?",
+            "fa": "... میل دارید؟",
+            "tile": 2
+          },
+          "rule": "جملهٔ خبری خواستهٔ گوینده؛ پرسش پیشنهادی برای مخاطب."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · walk یا hitchhike",
+      "subtitle": "ساختارهای نزدیک را از هم جدا کن.",
+      "comparisons": [
+        {
+          "title": "walk یا hitchhike",
+          "left": {
+            "en": "walk",
+            "fa": "پیاده رفتن",
+            "tile": 18
+          },
+          "right": {
+            "en": "hitchhike",
+            "fa": "سواری از خودروهای عبوری گرفتن",
+            "tile": 20
+          },
+          "rule": "پیاده رفتن با سفر رایگان از خودروهای عبوری یکی نیست."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · اتاق و نوشیدنی",
+      "subtitle": "گزینهٔ اتاق و نوشیدنی را بپرس و انتخاب کن.",
+      "cards": [
+        {
+          "en": "A: Would you like a sea-view room?",
+          "fa": "الف: اتاق با منظرهٔ دریا میل دارید؟",
+          "tile": 5
+        },
+        {
+          "en": "B: I would like a double room.",
+          "fa": "ب: اتاق دونفره می‌خواهم.",
+          "tile": 4
+        },
+        {
+          "en": "A: Would you like a cup of coffee?",
+          "fa": "الف: یک فنجان قهوه میل دارید؟",
+          "tile": 6
+        },
+        {
+          "en": "B: I’d like a cup of tea, please.",
+          "fa": "ب: یک فنجان چای می‌خواهم، لطفاً.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · برنامهٔ عصر",
+      "subtitle": "میان سرو غذا، چیدن میز و بازی انتخاب کن.",
+      "cards": [
+        {
+          "en": "A: Would you like to serve dinner or set the table?",
+          "fa": "الف: می‌خواهید شام را سرو کنید یا میز را بچینید؟",
+          "tile": 12
+        },
+        {
+          "en": "B: I’d like to set the table.",
+          "fa": "ب: می‌خواهم میز را بچینم.",
+          "tile": 25
+        },
+        {
+          "en": "A: Would you like to play chess or cards?",
+          "fa": "الف: می‌خواهید شطرنج بازی کنید یا ورق؟",
+          "tile": 16
+        },
+        {
+          "en": "B: I’d like to play chess with you.",
+          "fa": "ب: می‌خواهم با تو شطرنج بازی کنم.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · همراهی و رفت‌وآمد",
+      "subtitle": "جای ماندن، آمدن و راه رسیدن را انتخاب کن.",
+      "cards": [
+        {
+          "en": "A: Would you like to stay here or come with me?",
+          "fa": "الف: اینجا می‌مانید یا با من می‌آیید؟",
+          "tile": 11
+        },
+        {
+          "en": "B: I’d like to come with you.",
+          "fa": "ب: می‌خواهم با تو بیایم.",
+          "tile": 28
+        },
+        {
+          "en": "A: Would you like to walk or take a taxi?",
+          "fa": "الف: می‌خواهی پیاده بروی یا تاکسی بگیری؟",
+          "tile": 19
+        },
+        {
+          "en": "B: I’d like to take a taxi.",
+          "fa": "ب: می‌خواهم تاکسی بگیرم.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "گفت‌وگو · قرار و دیدار",
+      "subtitle": "برای تغییر جا، دیدار و پایان جلسه درخواست کن.",
+      "cards": [
+        {
+          "en": "I’d like to change my seat.",
+          "fa": "می‌خواهم صندلی‌ام را عوض کنم.",
+          "tile": 8
+        },
+        {
+          "en": "Would you like to visit your mother?",
+          "fa": "می‌خواهی به مادرت سر بزنی؟",
+          "tile": 10
+        },
+        {
+          "en": "Who would you like to speak with?",
+          "fa": "می‌خواهی با چه کسی صحبت کنی؟",
+          "tile": 29
+        },
+        {
+          "en": "When would you like to finish the meeting?",
+          "fa": "کی می‌خواهی جلسه را تمام کنی؟",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضرب‌المثل · Come what may",
+      "subtitle": "یعنی هر اتفاقی هم که بیفتد، تصمیم یا تعهد ادامه دارد.",
+      "cards": [
+        {
+          "en": "Come what may.",
+          "fa": "هرچه پیش آید، خوش آید.",
+          "tile": 34
+        },
+        {
+          "en": "We’ll keep going, come what may.",
+          "fa": "هرچه پیش آید، ادامه می‌دهیم.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · would like",
+      "formulas": [
+        [
+          {
+            "text": "I would like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a noun]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I would like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to + verb]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a noun / to + verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Where / When / Who would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to + verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you like ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[A]",
+            "tone": "variable"
+          },
+          {
+            "text": " or [B]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "single room",
+        "double room",
+        "sea-view room",
+        "change my seat",
+        "lock the door",
+        "speak to/with",
+        "take a nap",
+        "set the table",
+        "take a taxi",
+        "hitchhike"
+      ],
+      "exercises": [
+        {
+          "prompt": "I would like ___ stay here.",
+          "answer": "to",
+          "fa": "می‌خواهم اینجا بمانم."
+        },
+        {
+          "prompt": "Would you like to walk ___ take a taxi?",
+          "answer": "or",
+          "fa": "می‌خواهی پیاده بروی یا تاکسی بگیری؟"
+        },
+        {
+          "prompt": "Would you like ___ double room?",
+          "answer": "a",
+          "fa": "اتاق دونفره میل دارید؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌خواهم صندلی‌ام را عوض کنم.",
+          "answer": "I would like to change my seat."
+        },
+        {
+          "fa": "کجا می‌خواهید بمانید؟",
+          "answer": "Where would you like to stay?"
+        },
+        {
+          "fa": "چه کسی را می‌خواهید ببینید؟",
+          "answer": "Who would you like to visit?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌خواهید اینجا بمانید یا با من بیایید؟",
+          "answer": "Would you like to stay here or come with me?"
+        },
+        {
+          "fa": "می‌خواهید پیاده بروید یا تاکسی بگیرید؟",
+          "answer": "Would you like to walk or take a taxi?"
+        },
+        {
+          "fa": "می‌خواهم با آقای براون صحبت کنم.",
+          "answer": "I would like to speak to/with Mr. Brown."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرسش‌های کامل",
+      "subtitle": "جملهٔ فارسی را به یک پرسش کامل و طبیعی تبدیل کن.",
+      "cards": [
+        {
+          "en": "Why would you like to change your seat?",
+          "fa": "چرا می‌خواهی صندلی‌ات را عوض کنی؟",
+          "tile": 8
+        },
+        {
+          "en": "Who would you like to play with?",
+          "fa": "با چه کسی می‌خواهی بازی کنی؟",
+          "tile": 16
+        },
+        {
+          "en": "Where would you like to set the table?",
+          "fa": "کجا می‌خواهی میز را بچینی؟",
+          "tile": 25
+        },
+        {
+          "en": "Would you like to lock the door?",
+          "fa": "می‌خواهی در را قفل کنی؟",
+          "tile": 7
+        }
+      ]
+    }
+  ]
+}
