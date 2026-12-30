@@ -73,3 +73,4 @@
 | ۶۷ | حال کامل · تجربه و پایان کار | [پیش‌نمایش](previews/overview-67.png) | [۱۵ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-67.png) |
 | ۶۸ | معرفی · کار، خانه و رشته | [پیش‌نمایش](previews/overview-68.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-68.png) |
 | ۶۹ | حال کامل استمراری · چه مدتی است؟ | [پیش‌نمایش](previews/overview-69.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-69.png) |
+| ۷۰ | پیشنهاد و معرفی · Let me | [پیش‌نمایش](previews/overview-70.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-70.png) |

@@ -1,0 +1,623 @@
+{
+  "lessonId": 70,
+  "title": "پیشنهاد و معرفی · Let me",
+  "atlas": {
+    "path": "/infographics/70-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای معرفی کسی بگو اجازه بده معرفیش کنم",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Let me introduce ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my friend]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه بده دوستم را معرفی کنم.",
+      "use": "Let me + فعل ساده برای پیشنهاد انجام کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me introduce my friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده دوستم را معرفی کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me introduce my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده همکارم را معرفی کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me introduce my father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده پدرم را معرفی کنم."
+        }
+      ],
+      "swap": "friend / colleague / father",
+      "mistake": {
+        "wrong": "Let me to introduce my friend.",
+        "right": "Let me introduce my friend.",
+        "note": "بعد از let me فعل ساده بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کن خودت کاری را انجام بدهی",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Let me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[the task]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه بده من ... را انجام بدهم.",
+      "use": "let me + فعل پایه؛ برای پیشنهاد یا درخواست اجازه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me lock the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده در را قفل کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me serve dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده شام را سرو کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me set the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده میز را بچینم."
+        }
+      ],
+      "swap": "lock / serve / set / change / do",
+      "mistake": {
+        "wrong": "Let me locking the door.",
+        "right": "Let me lock the door.",
+        "note": "بعد از let me از شکل سادهٔ فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای فکرکردن یا حرف‌زدن وقت بخواه",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Let me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[think about it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه بده درباره‌اش فکر کنم.",
+      "use": "Let me می‌تواند برای گرفتن نوبت یا مکث کوتاه به کار برود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me think about it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده درباره‌اش فکر کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me have my say.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده حرفم را بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me get my breath.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده نفسی تازه کنم."
+        }
+      ],
+      "swap": "think about it / have my say / get my breath",
+      "mistake": {
+        "wrong": "Let me to think about it.",
+        "right": "Let me think about it.",
+        "note": "بعد از let me to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کار روزمره‌ات را پیشنهاد بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Let me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have a shower / change clothes]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه بده دوش بگیرم / لباسم را عوض کنم.",
+      "use": "برای کارهای روزمره از let me + فعل پایه استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me have a shower.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده دوش بگیرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me change my clothes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده لباسم را عوض کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me do it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده خودم انجامش بدهم."
+        }
+      ],
+      "swap": "have a shower / change clothes / do it",
+      "mistake": {
+        "wrong": "Let me have shower.",
+        "right": "Let me have a shower.",
+        "note": "در انگلیسی بریتانیایی می‌گوییم have a shower."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دوست را با واژهٔ مناسب معرفی کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Let me introduce my ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[friend / colleague / buddy]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه بده دوستم / همکارم را معرفی کنم.",
+      "use": "buddy و pal دوستانه و خودمانی؛ colleague همکار است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me introduce my pal.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده رفیقم را معرفی کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me introduce my buddy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده دوستم را معرفی کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Let me introduce my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه بده همکارم را معرفی کنم."
+        }
+      ],
+      "swap": "pal/buddy خودمانی؛ colleague کاری.",
+      "mistake": {
+        "wrong": "Let me introduce my colleague friend.",
+        "right": "Let me introduce my colleague.",
+        "note": "برای همکار، colleague به‌تنهایی کافی است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "آدم‌های دوروبر",
+      "subtitle": "واژهٔ مناسب برای معرفی فرد را انتخاب کن.",
+      "cards": [
+        {
+          "en": "friend",
+          "fa": "دوست",
+          "tile": 1
+        },
+        {
+          "en": "pal",
+          "fa": "رفیق",
+          "tile": 1
+        },
+        {
+          "en": "buddy",
+          "fa": "دوست صمیمی",
+          "tile": 1
+        },
+        {
+          "en": "bosom friend",
+          "fa": "دوست بسیار صمیمی",
+          "tile": 1
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 3
+        },
+        {
+          "en": "father",
+          "fa": "پدر",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزانه",
+      "subtitle": "برای پیشنهاد کمک یا انجام‌دادن کارها.",
+      "cards": [
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 5
+        },
+        {
+          "en": "have a shower",
+          "fa": "دوش گرفتن",
+          "tile": 6
+        },
+        {
+          "en": "serve dinner",
+          "fa": "شام سرو کردن",
+          "tile": 7
+        },
+        {
+          "en": "set the table",
+          "fa": "میز را چیدن",
+          "tile": 11
+        },
+        {
+          "en": "change clothes",
+          "fa": "لباس عوض کردن",
+          "tile": 12
+        },
+        {
+          "en": "do it",
+          "fa": "انجامش دادن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های Let me",
+      "subtitle": "بعد از let me فعل ساده می‌آید.",
+      "cards": [
+        {
+          "en": "Let me introduce…",
+          "fa": "اجازه بده معرفی کنم…",
+          "tile": 0
+        },
+        {
+          "en": "Let me lock the door.",
+          "fa": "اجازه بده در را قفل کنم.",
+          "tile": 5
+        },
+        {
+          "en": "Let me serve dinner.",
+          "fa": "اجازه بده شام سرو کنم.",
+          "tile": 7
+        },
+        {
+          "en": "Let me think about it.",
+          "fa": "اجازه بده فکر کنم.",
+          "tile": 8
+        },
+        {
+          "en": "Let me have my say.",
+          "fa": "اجازه بده حرفم را بزنم.",
+          "tile": 9
+        },
+        {
+          "en": "Let me get my breath.",
+          "fa": "اجازه بده نفسی تازه کنم.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "سه کاربرد برای Let me",
+      "subtitle": "پیشنهاد، معرفی، یا گرفتن فرصت کوتاه.",
+      "comparisons": [
+        {
+          "title": "پیشنهاد انجام کار",
+          "left": {
+            "en": "Let me lock the door.",
+            "fa": "اجازه بده در را قفل کنم.",
+            "tile": 5
+          },
+          "right": {
+            "en": "Let me set the table.",
+            "fa": "اجازه بده میز را بچینم.",
+            "tile": 11
+          },
+          "rule": "let me + فعل ساده"
+        },
+        {
+          "title": "مکث یا نوبت",
+          "left": {
+            "en": "Let me think about it.",
+            "fa": "اجازه بده فکر کنم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "Let me have my say.",
+            "fa": "اجازه بده حرفم را بزنم.",
+            "tile": 9
+          },
+          "rule": "همان ساختار؛ معنی از فعل می‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آشنایی با همکار",
+      "subtitle": "دوست و همکار را معرفی کن و گفت‌وگو را ادامه بده.",
+      "cards": [
+        {
+          "en": "Let me introduce my colleague.",
+          "fa": "اجازه بده همکارم را معرفی کنم.",
+          "tile": 3
+        },
+        {
+          "en": "This is my friend.",
+          "fa": "این دوست من است.",
+          "tile": 1
+        },
+        {
+          "en": "Let me introduce my father.",
+          "fa": "اجازه بده پدرم را معرفی کنم.",
+          "tile": 2
+        },
+        {
+          "en": "What about you?",
+          "fa": "تو چطور؟",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "آماده‌کردن شام",
+      "subtitle": "پیشنهاد بده کارها را خودت انجام بدهی.",
+      "cards": [
+        {
+          "en": "Let me set the table.",
+          "fa": "اجازه بده میز را بچینم.",
+          "tile": 11
+        },
+        {
+          "en": "Let me serve dinner.",
+          "fa": "اجازه بده شام را سرو کنم.",
+          "tile": 7
+        },
+        {
+          "en": "Let me change my clothes.",
+          "fa": "اجازه بده لباسم را عوض کنم.",
+          "tile": 12
+        },
+        {
+          "en": "Let me think about it.",
+          "fa": "اجازه بده درباره‌اش فکر کنم.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · Let me",
+      "formulas": [
+        [
+          {
+            "text": "Let me ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[base verb]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[the task]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Let me introduce ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[my friend]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Let me ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[think about it]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "friend",
+        "colleague",
+        "lock",
+        "serve",
+        "set the table",
+        "have my say"
+      ],
+      "exercises": [
+        {
+          "prompt": "Let me ___ the door.",
+          "answer": "lock",
+          "fa": "اجازه بده در را قفل کنم."
+        },
+        {
+          "prompt": "Let me ___ my friend.",
+          "answer": "introduce",
+          "fa": "اجازه بده دوستم را معرفی کنم."
+        },
+        {
+          "prompt": "Let me ___ about it.",
+          "answer": "think",
+          "fa": "اجازه بده درباره‌اش فکر کنم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اجازه بده همکارم را معرفی کنم.",
+          "answer": "Let me introduce my colleague."
+        },
+        {
+          "fa": "اجازه بده دوش بگیرم.",
+          "answer": "Let me have a shower."
+        },
+        {
+          "fa": "اجازه بده میز را بچینم.",
+          "answer": "Let me set the table."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اجازه بده درباره‌اش فکر کنم.",
+          "answer": "Let me think about it."
+        },
+        {
+          "fa": "اجازه بده حرفم را بزنم.",
+          "answer": "Let me have my say."
+        },
+        {
+          "fa": "اجازه بده نفسی تازه کنم.",
+          "answer": "Let me get my breath."
+        }
+      ]
+    }
+  ]
+}
