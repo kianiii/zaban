@@ -1,0 +1,655 @@
+{
+  "lessonId": 64,
+  "title": "حال کامل · همین الان، قبلاً، هیچ‌وقت",
+  "atlas": {
+    "path": "/infographics/64-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "کاری را به‌تازگی انجام داده‌ام",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has just ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همین الان ... کرده‌ام.",
+      "use": "just پیش از قسمت سوم می‌آید و انجام تازه را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have just eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان شام خورده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother has just called.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم همین الان تماس گرفته است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have just changed my clothes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان لباسم را عوض کرده‌ام."
+        }
+      ],
+      "swap": "have/has + just + قسمت سوم",
+      "mistake": {
+        "wrong": "I just have eaten dinner.",
+        "right": "I have just eaten dinner.",
+        "note": "just بین have/has و قسمت سوم قرار می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری را زودتر انجام داده‌ام",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has already ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قبلاً / از قبل ... کرده‌ام.",
+      "use": "already پیش از قسمت سوم می‌آید؛ کار پیش‌تر انجام شده است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have already locked the door.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از قبل در را قفل کرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father has already eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم قبلاً شام خورده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has already bought a gift.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او از قبل هدیه خریده است."
+        }
+      ],
+      "swap": "already میان have/has و قسمت سوم می‌آید.",
+      "mistake": {
+        "wrong": "She already has bought a gift.",
+        "right": "She has already bought a gift.",
+        "note": "جایگاه رایج already پس از have/has است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری را هیچ‌وقت انجام نداده‌ام",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has never ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هیچ‌وقت ... نکرده‌ام.",
+      "use": "never پیش از قسمت سوم می‌آید و جمله خودش منفی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have never seen this film.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این فیلم را هیچ‌وقت ندیده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My mother has never changed her house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرم هیچ‌وقت خانه‌اش را عوض نکرده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has never memorized the conversation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هیچ‌وقت گفت‌وگو را حفظ نکرده است."
+        }
+      ],
+      "swap": "never + قسمت سوم؛ don’t اضافه نکن.",
+      "mistake": {
+        "wrong": "I haven’t never seen it.",
+        "right": "I have never seen it.",
+        "note": "never با منفی‌ساز دیگری نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از انجام شدن کار سؤال کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Have / Has ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[already]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... کرده‌ای؟",
+      "use": "در پرسش حال کامل، have/has را اول بیاور؛ already هم می‌تواند بیاید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Have you locked the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در را قفل کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your father already eaten?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت شامش را خورده است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Have you ever seen this film?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا حالا این فیلم را دیده‌ای؟"
+        }
+      ],
+      "swap": "Have/has + subject + (already) + past participle.",
+      "mistake": {
+        "wrong": "Did you already eaten?",
+        "right": "Have you already eaten?",
+        "note": "در حال کامل قسمت سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ زمان مشخص گذشته بپرس",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "When / How long ago did ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[base verb]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه زمانی / چه مدت پیش ... کرد؟",
+      "use": "با زمان مشخصی مثل yesterday از گذشتهٔ ساده و did استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When did you change your house?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه زمانی خانه‌ات را عوض کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long ago did you call her?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت پیش به او زنگ زدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you memorize it last week?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هفتهٔ پیش آن را حفظ کردی؟"
+        }
+      ],
+      "swap": "did + فاعل + شکل سادهٔ فعل.",
+      "mistake": {
+        "wrong": "When did you changed your house?",
+        "right": "When did you change your house?",
+        "note": "پس از did شکل سادهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزانه",
+      "subtitle": "افعالی که با just، already یا never به کار می‌روند.",
+      "cards": [
+        {
+          "en": "lock the door",
+          "fa": "در را قفل کردن",
+          "tile": 0
+        },
+        {
+          "en": "take the key",
+          "fa": "کلید را برداشتن",
+          "tile": 1
+        },
+        {
+          "en": "eat dinner",
+          "fa": "شام خوردن",
+          "tile": 2
+        },
+        {
+          "en": "change clothes",
+          "fa": "لباس عوض کردن",
+          "tile": 3
+        },
+        {
+          "en": "see a doctor",
+          "fa": "به دکتر مراجعه کردن",
+          "tile": 4
+        },
+        {
+          "en": "call my mother",
+          "fa": "به مادرم زنگ زدن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خاطره و خرید",
+      "subtitle": "فیلم، هدیه، خانه و گفت‌وگو.",
+      "cards": [
+        {
+          "en": "see a film",
+          "fa": "فیلم دیدن",
+          "tile": 5
+        },
+        {
+          "en": "buy a gift",
+          "fa": "هدیه خریدن",
+          "tile": 14
+        },
+        {
+          "en": "find something",
+          "fa": "چیزی پیدا کردن",
+          "tile": 7
+        },
+        {
+          "en": "memorize a conversation",
+          "fa": "گفت‌وگو را حفظ کردن",
+          "tile": 8
+        },
+        {
+          "en": "change your house",
+          "fa": "خانه را عوض کردن",
+          "tile": 10
+        },
+        {
+          "en": "oversleep",
+          "fa": "بیش از حد خواب ماندن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نشانه‌های حال کامل",
+      "subtitle": "جایگاه هر کلمه را پیش از قسمت سوم ببین.",
+      "cards": [
+        {
+          "en": "have just eaten",
+          "fa": "همین الان خورده‌ام",
+          "tile": 2
+        },
+        {
+          "en": "has already called",
+          "fa": "از قبل تماس گرفته",
+          "tile": 12
+        },
+        {
+          "en": "have never seen",
+          "fa": "هیچ‌وقت ندیده‌ام",
+          "tile": 5
+        },
+        {
+          "en": "has just arrived",
+          "fa": "همین الان رسیده",
+          "tile": 10
+        },
+        {
+          "en": "have already asked",
+          "fa": "از قبل پرسیده‌ام",
+          "tile": 19
+        },
+        {
+          "en": "has never memorized",
+          "fa": "هیچ‌وقت حفظ نکرده",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "سه نشانه، سه معنی",
+      "subtitle": "جای کلمه ثابت است؛ معنی زمان تغییر می‌کند.",
+      "comparisons": [
+        {
+          "title": "تازه انجام شده",
+          "left": {
+            "en": "I have just eaten.",
+            "fa": "همین الان خورده‌ام.",
+            "tile": 2
+          },
+          "right": {
+            "en": "She has just called.",
+            "fa": "او همین الان تماس گرفته.",
+            "tile": 12
+          },
+          "rule": "just = همین الان"
+        },
+        {
+          "title": "زودتر انجام شده یا هرگز",
+          "left": {
+            "en": "I have already locked it.",
+            "fa": "از قبل قفلش کرده‌ام.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I have never seen it.",
+            "fa": "هیچ‌وقت ندیده‌ام.",
+            "tile": 5
+          },
+          "rule": "already = قبلاً؛ never = هیچ‌وقت"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در و کلید",
+      "subtitle": "پاسخ‌ها را با already و just بساز.",
+      "cards": [
+        {
+          "en": "Have you locked the door?",
+          "fa": "در را قفل کرده‌ای؟",
+          "tile": 0
+        },
+        {
+          "en": "I have already locked it.",
+          "fa": "از قبل قفلش کرده‌ام.",
+          "tile": 0
+        },
+        {
+          "en": "I haven’t taken the key.",
+          "fa": "کلید را برنداشته‌ام.",
+          "tile": 1
+        },
+        {
+          "en": "My father has just eaten dinner.",
+          "fa": "پدرم همین الان شام خورده.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "فیلم و گفت‌وگو",
+      "subtitle": "تجربهٔ قبلی را با never و زمان مشخص را با گذشته ساده بگو.",
+      "cards": [
+        {
+          "en": "Have you seen this film?",
+          "fa": "این فیلم را دیده‌ای؟",
+          "tile": 5
+        },
+        {
+          "en": "I have never seen it.",
+          "fa": "هیچ‌وقت ندیده‌ام.",
+          "tile": 5
+        },
+        {
+          "en": "Did you memorize it last week?",
+          "fa": "هفتهٔ پیش حفظش کردی؟",
+          "tile": 8
+        },
+        {
+          "en": "I have just memorized the conversation.",
+          "fa": "همین الان گفت‌وگو را حفظ کرده‌ام.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · just، already، never",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has just ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has already ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has never ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "just",
+        "already",
+        "never",
+        "locked",
+        "eaten",
+        "seen"
+      ],
+      "exercises": [
+        {
+          "prompt": "I have ___ eaten dinner. (همین الان)",
+          "answer": "just",
+          "fa": "همین الان شام خورده‌ام."
+        },
+        {
+          "prompt": "She has ___ locked the door. (از قبل)",
+          "answer": "already",
+          "fa": "او از قبل در را قفل کرده است."
+        },
+        {
+          "prompt": "I have ___ seen this film. (هیچ‌وقت)",
+          "answer": "never",
+          "fa": "این فیلم را هیچ‌وقت ندیده‌ام."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "همین الان شام خورده‌ام.",
+          "answer": "I have just eaten dinner."
+        },
+        {
+          "fa": "از قبل در را قفل کرده‌ام.",
+          "answer": "I have already locked the door."
+        },
+        {
+          "fa": "این فیلم را هیچ‌وقت ندیده‌ام.",
+          "answer": "I have never seen this film."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کلیدم را کجا گذاشته‌ای؟",
+          "answer": "Where have you put my key?"
+        },
+        {
+          "fa": "چه مدت پیش به مادرت زنگ زدی؟",
+          "answer": "How long ago did you call your mother?"
+        },
+        {
+          "fa": "مادرم همین الان تماس گرفته است.",
+          "answer": "My mother has just called."
+        }
+      ]
+    }
+  ]
+}
