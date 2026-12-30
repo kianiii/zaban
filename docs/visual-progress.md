@@ -155,3 +155,4 @@
 | ۱۴۹ | امید و پیگیری · keep you posted / look forward to | [پیش‌نمایش](previews/overview-149.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-149.png) |
 | ۱۵۰ | دعوت، برنامه و احتمال · in two minds / any chance | [پیش‌نمایش](previews/overview-150.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-150.png) |
 | ۱۵۱ | احتمال و اطلاع‌رسانی · any chance / let me know | [پیش‌نمایش](previews/overview-151.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-151.png) |
+| ۱۵۲ | شرط و دعوت · if you can / any chance | [پیش‌نمایش](previews/overview-152.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-152.png) |

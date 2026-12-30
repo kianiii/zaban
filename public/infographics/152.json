@@ -1,0 +1,786 @@
+{
+  "lessonId": 152,
+  "title": "شرط و دعوت · if you can / any chance",
+  "atlas": {
+    "path": "/infographics/152-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "شرط واقعی آینده: If + حال ساده",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "If you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[can come]",
+          "tone": "variable"
+        },
+        {
+          "text": ", I’ll be happy.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر بتوانی بیایی، خوشحال می‌شوم.",
+      "use": "در شرط آینده، پس از if حال ساده و در نتیجه معمولاً will می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you can come, I’ll be happy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بتوانی بیایی، خوشحال می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If I finish work, I’ll join you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر کارم تمام شود، به شما ملحق می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we plan ahead, the party will go well.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر از قبل برنامه‌ریزی کنیم، مهمانی خوب پیش می‌رود."
+        }
+      ],
+      "swap": "If + present, will + base verb.",
+      "mistake": {
+        "wrong": "If you will come, I’ll be happy.",
+        "right": "If you come, I’ll be happy.",
+        "note": "در بند if برای آینده از will استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط با can: امکان را بسنج",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "If you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[can get out of work]",
+          "tone": "variable"
+        },
+        {
+          "text": "…",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر بتوانی از کار خلاص شوی…",
+      "use": "can در بند if برای توانایی یا امکان می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you can get out of work, come over.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بتوانی از کار خلاص شوی، بیا."
+        },
+        {
+          "parts": [
+            {
+              "text": "If she can change the date, let me know.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بتواند تاریخ را عوض کند، خبرم کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "If we can meet Monday, I’ll arrange it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر بتوانیم دوشنبه دیدار کنیم، ترتیبش را می‌دهم."
+        }
+      ],
+      "swap": "If + can + verb, request / result.",
+      "mistake": {
+        "wrong": "If you will can come…",
+        "right": "If you can come…",
+        "note": "can را با will ترکیب نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فرصت را با any chance بپرس",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Is there any chance you can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[get out of this responsibility]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "احتمالش هست بتوانی از این مسئولیت خلاص شوی؟",
+      "use": "Is there any chance + جملهٔ خبری برای پرسش مؤدبانه دربارهٔ امکان.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there any chance you can come?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمالش هست بیایی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any chance we can move it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امکانش هست جابه‌جایش کنیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there any chance she can help?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "احتمال دارد او کمک کند؟"
+        }
+      ],
+      "swap": "Is there any chance + subject + can + verb?",
+      "mistake": {
+        "wrong": "Is there chance you can come?",
+        "right": "Is there any chance you can come?",
+        "note": "any را در پرسش بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بهترین راه را پیشنهاد بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "The best thing to do is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make an appointment]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهترین کار این است که وقت بگیری.",
+      "use": "the best thing to do + is + فعل پایه یا to + فعل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The best thing to do is make an appointment.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین کار وقت‌گرفتن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The best way is to ask him directly.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین راه این است که مستقیم از او بپرسی."
+        },
+        {
+          "parts": [
+            {
+              "text": "The only thing to do is check first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنها کار بررسی‌کردن است."
+        }
+      ],
+      "swap": "The best thing to do is + verb.",
+      "mistake": {
+        "wrong": "The best thing do is ask.",
+        "right": "The best thing to do is ask.",
+        "note": "to do پس از thing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حیف است: It’s a shame…",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It’s a shame you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[missed the party]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حیف شد که مهمانی را از دست دادی.",
+      "use": "It’s a shame + جمله برای تأسف از وضعیت یا رخداد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s a shame you missed the party.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حیف شد مهمانی را از دست دادی."
+        },
+        {
+          "parts": [
+            {
+              "text": "It was a shame they sold the house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حیف شد خانه را فروختند."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s a shame you can’t come.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حیف است نمی‌توانی بیایی."
+        }
+      ],
+      "swap": "It’s / was a shame + clause.",
+      "mistake": {
+        "wrong": "It’s a shame for you to missed it.",
+        "right": "It’s a shame you missed it.",
+        "note": "پس از shame می‌توانی جملهٔ کامل بیاوری."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با برنامهٔ قبلی کارها را جبران کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I have to stay late and ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[catch up on work]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید تا دیر وقت بمانم و کارهای عقب‌افتاده را جبران کنم.",
+      "use": "catch up on + کار/درس یعنی رسیدن به کارهای عقب‌افتاده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have to catch up on work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید کارهای عقب‌افتاده را جبران کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She’s catching up on her emails.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او ایمیل‌های عقب‌افتاده را جواب می‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We need to catch up on the project.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به پروژه برسیم."
+        }
+      ],
+      "swap": "catch up on + task.",
+      "mistake": {
+        "wrong": "catch up my work",
+        "right": "catch up on my work",
+        "note": "پس از catch up حرف اضافهٔ on بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شرط و احتمال",
+      "subtitle": "واژه‌ها و عبارت‌های تعیین امکان.",
+      "cards": [
+        {
+          "en": "if you can",
+          "fa": "اگر بتوانی",
+          "tile": 0
+        },
+        {
+          "en": "any chance",
+          "fa": "احتمالی هست",
+          "tile": 2
+        },
+        {
+          "en": "get out of work",
+          "fa": "از کار خلاص شدن",
+          "tile": 1
+        },
+        {
+          "en": "responsibility",
+          "fa": "مسئولیت",
+          "tile": 6
+        },
+        {
+          "en": "exact date",
+          "fa": "تاریخ دقیق",
+          "tile": 7
+        },
+        {
+          "en": "let me know",
+          "fa": "به من خبر بده",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مهمانی و دیدار",
+      "subtitle": "ترکیب‌های دورهمی و دعوت.",
+      "cards": [
+        {
+          "en": "organize a party",
+          "fa": "مهمانی ترتیب دادن",
+          "tile": 9
+        },
+        {
+          "en": "on the occasion of",
+          "fa": "به مناسبت",
+          "tile": 10
+        },
+        {
+          "en": "graduation",
+          "fa": "فارغ‌التحصیلی",
+          "tile": 11
+        },
+        {
+          "en": "father’s arrival",
+          "fa": "رسیدن پدر",
+          "tile": 12
+        },
+        {
+          "en": "miss the party",
+          "fa": "مهمانی را از دست دادن",
+          "tile": 4
+        },
+        {
+          "en": "long to see you",
+          "fa": "دلم برایت تنگ شده",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و برنامه",
+      "subtitle": "عبارت‌های کاری و قرار.",
+      "cards": [
+        {
+          "en": "catch up on work",
+          "fa": "کارهای عقب‌افتاده را جبران کردن",
+          "tile": 5
+        },
+        {
+          "en": "get out of a date",
+          "fa": "از قرار خلاص شدن",
+          "tile": 14
+        },
+        {
+          "en": "make an appointment",
+          "fa": "وقت گرفتن",
+          "tile": 15
+        },
+        {
+          "en": "authorize",
+          "fa": "اجازه دادن",
+          "tile": 16
+        },
+        {
+          "en": "make plans",
+          "fa": "برنامه چیدن",
+          "tile": 17
+        },
+        {
+          "en": "just my luck",
+          "fa": "بخشکی شانس",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دعوت و پاسخ",
+      "subtitle": "شرط، دعوت و دلیل را در یک مکالمه بیاور.",
+      "cards": [
+        {
+          "en": "party next week",
+          "fa": "مهمانی هفتهٔ بعد",
+          "tile": 9
+        },
+        {
+          "en": "if you can come",
+          "fa": "اگر بتوانی بیایی",
+          "tile": 0
+        },
+        {
+          "en": "I’m supposed to work late.",
+          "fa": "قرار است دیر کار کنم.",
+          "tile": 19
+        },
+        {
+          "en": "get out of it?",
+          "fa": "از آن خلاص شوی؟",
+          "tile": 2
+        },
+        {
+          "en": "check and reply",
+          "fa": "بررسی و پاسخ می‌دهم",
+          "tile": 8
+        },
+        {
+          "en": "It won’t be much fun without you.",
+          "fa": "بدون تو صفایی ندارد.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست رسمی",
+      "subtitle": "تاریخ را با عبارت محترمانه جویا شو.",
+      "cards": [
+        {
+          "en": "I’d be grateful if…",
+          "fa": "ممنون می‌شوم اگر…",
+          "tile": 21
+        },
+        {
+          "en": "you could let me know",
+          "fa": "به من اطلاع دهید",
+          "tile": 8
+        },
+        {
+          "en": "the exact date",
+          "fa": "تاریخ دقیق",
+          "tile": 7
+        },
+        {
+          "en": "of the party",
+          "fa": "مهمانی",
+          "tile": 9
+        },
+        {
+          "en": "I’ll check it.",
+          "fa": "بررسی می‌کنم.",
+          "tile": 22
+        },
+        {
+          "en": "I’ll get back to you.",
+          "fa": "به تو خبر می‌دهم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "If + حال ساده یا will؟",
+      "subtitle": "در شرط واقعی آینده، بند if حال ساده دارد؛ نتیجه می‌تواند will داشته باشد.",
+      "comparisons": [
+        {
+          "title": "بند شرط",
+          "left": {
+            "en": "If you can come…",
+            "fa": "اگر بتوانی بیایی…",
+            "tile": 0
+          },
+          "right": {
+            "en": "If I finish work…",
+            "fa": "اگر کارم تمام شود…",
+            "tile": 24
+          },
+          "rule": "if + present simple / can."
+        },
+        {
+          "title": "نتیجه",
+          "left": {
+            "en": "…I’ll be happy.",
+            "fa": "…خوشحال می‌شوم.",
+            "tile": 25
+          },
+          "right": {
+            "en": "…we’ll start at seven.",
+            "fa": "…ساعت هفت شروع می‌کنیم.",
+            "tile": 26
+          },
+          "rule": "main clause + will + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "chance یا responsibility؟",
+      "subtitle": "chance امکان را می‌سنجد؛ responsibility تعهد یا وظیفه را نام می‌برد.",
+      "comparisons": [
+        {
+          "title": "امکان",
+          "left": {
+            "en": "Is there any chance you can come?",
+            "fa": "احتمالش هست بیایی؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "There’s a chance of rain.",
+            "fa": "احتمال باران هست.",
+            "tile": 2
+          },
+          "rule": "chance of + noun/-ing; chance + clause."
+        },
+        {
+          "title": "تعهد",
+          "left": {
+            "en": "It’s my responsibility.",
+            "fa": "مسئولیت من است.",
+            "tile": 6
+          },
+          "right": {
+            "en": "I can’t get out of this responsibility.",
+            "fa": "نمی‌توانم از این مسئولیت خلاص شوم.",
+            "tile": 6
+          },
+          "rule": "responsibility = وظیفه/تعهد."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دعوت و اضافه‌کاری",
+      "subtitle": "دوستی برای مهمانی دعوت می‌کند؛ مهمان قرار است دیر کار کند.",
+      "cards": [
+        {
+          "en": "I’m organizing a party next week.",
+          "fa": "هفتهٔ بعد مهمانی ترتیب می‌دهم.",
+          "tile": 9
+        },
+        {
+          "en": "I’m supposed to work overtime.",
+          "fa": "قرار است اضافه‌کاری کنم.",
+          "tile": 19
+        },
+        {
+          "en": "Is there any chance you can get out of work?",
+          "fa": "امکانش هست از کار خلاص شوی؟",
+          "tile": 2
+        },
+        {
+          "en": "I’ll check and let you know.",
+          "fa": "بررسی می‌کنم و خبرت می‌دهم.",
+          "tile": 8
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تاریخ مهمانی",
+      "subtitle": "مهمان می‌خواهد تاریخ دقیق را بداند.",
+      "cards": [
+        {
+          "en": "I’d be grateful if you could let me know the exact date.",
+          "fa": "سپاسگزار می‌شوم تاریخ دقیق را بگویی.",
+          "tile": 21
+        },
+        {
+          "en": "I’ll check my calendar.",
+          "fa": "تقویمم را بررسی می‌کنم.",
+          "tile": 27
+        },
+        {
+          "en": "If I can move it, I’ll tell you.",
+          "fa": "اگر بتوانم جابه‌جایش کنم، خبرت می‌دهم.",
+          "tile": 0
+        },
+        {
+          "en": "Thanks. I’ll do my best to come.",
+          "fa": "ممنون. سعی می‌کنم بیایم.",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · شرط و دعوت",
+      "formulas": [
+        [
+          {
+            "text": "If you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[can come]",
+            "tone": "variable"
+          },
+          {
+            "text": "…",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is there any chance you can ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[get out of work]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "The best thing to do is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[check first]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’ll check and ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let you know]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "if you can",
+        "any chance",
+        "responsibility",
+        "catch up on",
+        "exact date",
+        "a shame"
+      ],
+      "exercises": [
+        {
+          "prompt": "If you ___ come, let me know.",
+          "answer": "can",
+          "fa": "اگر می‌توانی بیایی، خبرم کن."
+        },
+        {
+          "prompt": "I need to catch up ___ work.",
+          "answer": "on",
+          "fa": "باید به کارهایم برسم."
+        },
+        {
+          "prompt": "I’ll check and let you ___.",
+          "answer": "know",
+          "fa": "بررسی می‌کنم و خبرت می‌دهم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "احتمالش هست بتوانی از اضافه‌کاری خلاص شوی؟",
+          "answer": "Is there any chance you can get out of working overtime?"
+        },
+        {
+          "fa": "بهترین کار این است که وقت بگیری.",
+          "answer": "The best thing to do is make an appointment."
+        },
+        {
+          "fa": "بررسی می‌کنم و خبرت می‌دهم.",
+          "answer": "I’ll check and let you know."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حیف شد که مهمانی را از دست دادی.",
+          "answer": "It’s a shame you missed the party."
+        },
+        {
+          "fa": "باید کارهای عقب‌افتاده را جبران کنم.",
+          "answer": "I have to catch up on work."
+        },
+        {
+          "fa": "سپاسگزار می‌شوم اگر تاریخ دقیق را بگویی.",
+          "answer": "I’d be grateful if you could let me know the exact date."
+        }
+      ]
+    }
+  ]
+}
