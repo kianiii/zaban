@@ -1,0 +1,737 @@
+{
+  "lessonId": 36,
+  "title": "مرور · برنامه و درخواست",
+  "atlas": {
+    "path": "/infographics/36-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای کاری پیشنهاد بده",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What can I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do for you]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / What shall [we do]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه کمکی از دستم برمی‌آید؟ / چه کار کنیم؟",
+      "use": "can I برای پیشنهاد کمک؛ shall we برای تصمیم گروهی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What can I do for you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کمکی از دستم برمی‌آید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What shall we order?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه سفارش بدهیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What shall I eat?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه بخورم؟"
+        }
+      ],
+      "swap": "can I کمک؛ shall I/we تصمیم یا پیشنهاد.",
+      "mistake": {
+        "wrong": "What we shall order?",
+        "right": "What shall we order?",
+        "note": "در سؤال، shall پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برنامهٔ بازگشت را بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "When ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] coming back?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کی برمی‌گردد؟",
+      "use": "حال استمراری با زمان آینده برای برنامهٔ قطعی به‌کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When is your mother coming back?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت کی برمی‌گردد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you coming back for dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای شام برمی‌گردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I am coming home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم به خانه می‌آیم."
+        }
+      ],
+      "swap": "coming back = برگشتن.",
+      "mistake": {
+        "wrong": "When your mother is coming back?",
+        "right": "When is your mother coming back?",
+        "note": "be در سؤال پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پول یا وسیله را قرض بگیر",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "May I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[borrow]",
+          "tone": "variable"
+        },
+        {
+          "text": " [something]? I’m [paying it back].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم ... قرض بگیرم؟ آن را پس می‌دهم.",
+      "use": "borrow چیزی را موقت گرفتن؛ pay back بدهی را پس دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "May I borrow some money?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم مقداری پول قرض بگیرم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m paying your money back very soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پولت را خیلی زود پس می‌دهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Has your brother got your number?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت شماره‌ات را دارد؟"
+        }
+      ],
+      "swap": "borrow از کسی؛ pay back به کسی.",
+      "mistake": {
+        "wrong": "I’m returning your money back.",
+        "right": "I’m paying your money back.",
+        "note": "pay back خودش معنی پس دادن دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای رسیدن به مقصد درخواست کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Could you take me to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a place]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است مرا به ... ببرید؟",
+      "use": "Could you برای درخواست مودبانه؛ take someone to + مقصد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you take me to the hotel?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است مرا به هتل ببرید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you taking me home?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری مرا به خانه می‌رسانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I am taking you home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم تو را به خانه می‌رسانم."
+        }
+      ],
+      "swap": "take + شخص + to + مقصد.",
+      "mistake": {
+        "wrong": "Could you take me the hotel?",
+        "right": "Could you take me to the hotel?",
+        "note": "برای مقصد، to لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مشغله و زمان پاسخ را بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[fully tied up]",
+          "tone": "variable"
+        },
+        {
+          "text": "; I’m [answering] [later].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاملاً سرم شلوغ است؛ بعداً پاسخ می‌دهم.",
+      "use": "tied up یعنی گرفتار؛ later/after the meeting زمان انجام برنامه را مشخص می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m fully tied up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سرم خیلی شلوغ است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you postpone the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است جلسه را عقب بیندازی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m answering you after the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از جلسه جوابت را می‌دهم."
+        }
+      ],
+      "swap": "postpone the meeting؛ answer someone.",
+      "mistake": {
+        "wrong": "I am fully tide up.",
+        "right": "I am fully tied up.",
+        "note": "املای درست tied است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "غذا سفارش بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "What shall ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[we]",
+          "tone": "variable"
+        },
+        {
+          "text": " [order]? / I’d like [a dish].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه سفارش بدهیم؟ / ... می‌خواهم.",
+      "use": "برای انتخاب غذا، What shall we order?؛ برای سفارش I’d like + غذا.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What shall we order?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه سفارش بدهیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I would like to order a steak.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم استیک سفارش بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you cook something for dinner?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است برای شام چیزی بپزی؟"
+        }
+      ],
+      "swap": "order a steak؛ order something for someone.",
+      "mistake": {
+        "wrong": "I like to order a steak.",
+        "right": "I’d like to order a steak.",
+        "note": "I’d like درخواست مودبانه است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خدمت، قرار و پول",
+      "subtitle": "عبارت‌های مرور را با موقعیتشان به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "at your service",
+          "fa": "در خدمتم",
+          "tile": 6
+        },
+        {
+          "en": "guest",
+          "fa": "مهمان",
+          "tile": 7
+        },
+        {
+          "en": "pay back",
+          "fa": "پس دادن پول",
+          "tile": 8
+        },
+        {
+          "en": "postpone a meeting",
+          "fa": "جلسه را عقب انداختن",
+          "tile": 9
+        },
+        {
+          "en": "tied up",
+          "fa": "گرفتار",
+          "tile": 10
+        },
+        {
+          "en": "on a diet",
+          "fa": "رژیم داشتن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "شام و سفارش",
+      "subtitle": "چند واژهٔ غذا و رستوران.",
+      "cards": [
+        {
+          "en": "eat dinner out",
+          "fa": "بیرون شام خوردن",
+          "tile": 12
+        },
+        {
+          "en": "order a steak",
+          "fa": "استیک سفارش دادن",
+          "tile": 13
+        },
+        {
+          "en": "sandwich",
+          "fa": "ساندویچ",
+          "tile": 14
+        },
+        {
+          "en": "leftovers",
+          "fa": "غذای باقی‌مانده",
+          "tile": 15
+        },
+        {
+          "en": "car park",
+          "fa": "جای پارک",
+          "tile": 16
+        },
+        {
+          "en": "key",
+          "fa": "کلید",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "برنامه‌های امشب",
+      "subtitle": "زمان جاری یا آینده را با برنامهٔ قطعی بیان کن.",
+      "cards": [
+        {
+          "en": "coming back for dinner",
+          "fa": "برای شام برگشتن",
+          "tile": 1
+        },
+        {
+          "en": "taking you home",
+          "fa": "تو را به خانه رساندن",
+          "tile": 3
+        },
+        {
+          "en": "ordering something for you",
+          "fa": "چیزی برایت سفارش دادن",
+          "tile": 5
+        },
+        {
+          "en": "answering after the meeting",
+          "fa": "بعد از جلسه جواب دادن",
+          "tile": 4
+        },
+        {
+          "en": "calling you tonight",
+          "fa": "امشب به تو زنگ زدن",
+          "tile": 18
+        },
+        {
+          "en": "buying sandwiches on the way",
+          "fa": "در راه ساندویچ خریدن",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · کمک و تصمیم",
+      "subtitle": "قالب را از منظور جمله تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "کمک و تصمیم",
+          "left": {
+            "en": "What can I do for you?",
+            "fa": "چه کمکی می‌توانم بکنم؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "What shall we order?",
+            "fa": "چه سفارش بدهیم؟",
+            "tile": 5
+          },
+          "rule": "can I برای توانایی کمک؛ shall we برای تصمیم مشترک."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قرض و پس دادن",
+      "subtitle": "قالب را از منظور جمله تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "قرض و پس دادن",
+          "left": {
+            "en": "May I borrow some money?",
+            "fa": "می‌توانم پول قرض بگیرم؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "I’m paying your money back.",
+            "fa": "پولت را پس می‌دهم.",
+            "tile": 8
+          },
+          "rule": "borrow دریافت موقت؛ pay back بازپرداخت."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · رسیدن و رفتن",
+      "subtitle": "قالب را از منظور جمله تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "رسیدن و رفتن",
+          "left": {
+            "en": "Could you take me to the hotel?",
+            "fa": "ممکن است مرا به هتل برسانید؟",
+            "tile": 3
+          },
+          "right": {
+            "en": "I am taking you home.",
+            "fa": "دارم تو را به خانه می‌رسانم.",
+            "tile": 3
+          },
+          "rule": "take + شخص + to + مقصد."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمان و شام",
+      "subtitle": "با پیشنهاد کمک، خرید غذا و زمان رسیدن برنامه را هماهنگ کن.",
+      "cards": [
+        {
+          "en": "Are you coming back for dinner?",
+          "fa": "برای شام برمی‌گردی؟",
+          "tile": 1
+        },
+        {
+          "en": "I have got some guests.",
+          "fa": "چند مهمان دارم.",
+          "tile": 7
+        },
+        {
+          "en": "I am buying some sandwiches on the way.",
+          "fa": "سر راهم چند ساندویچ می‌خرم.",
+          "tile": 14
+        },
+        {
+          "en": "Could you cook something for dinner?",
+          "fa": "ممکن است برای شام چیزی بپزی؟",
+          "tile": 5
+        },
+        {
+          "en": "What shall we eat?",
+          "fa": "چه بخوریم؟",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تاکسی و جای پارک",
+      "subtitle": "در راه خانه، درخواست و پیشنهاد را مرور کن.",
+      "cards": [
+        {
+          "en": "Could you take me to the hotel?",
+          "fa": "ممکن است مرا به هتل برسانید؟",
+          "tile": 3
+        },
+        {
+          "en": "Where shall I park?",
+          "fa": "کجا پارک کنم؟",
+          "tile": 16
+        },
+        {
+          "en": "There aren’t any car parks here.",
+          "fa": "اینجا جای پارکی نیست.",
+          "tile": 16
+        },
+        {
+          "en": "I am parking the car, don’t worry.",
+          "fa": "دارم ماشین را پارک می‌کنم، نگران نباش.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جلسه و پاسخ",
+      "subtitle": "وقتی سرت شلوغ است، زمان انجام کار را روشن کن.",
+      "cards": [
+        {
+          "en": "I’m fully tied up.",
+          "fa": "سرم خیلی شلوغ است.",
+          "tile": 10
+        },
+        {
+          "en": "Could you postpone the meeting?",
+          "fa": "ممکن است جلسه را عقب بیندازی؟",
+          "tile": 9
+        },
+        {
+          "en": "I’m answering you after the meeting.",
+          "fa": "بعد از جلسه جوابت را می‌دهم.",
+          "tile": 4
+        },
+        {
+          "en": "Have you got anything to say?",
+          "fa": "چیزی برای گفتن داری؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · برنامه و درخواست",
+      "formulas": [
+        [
+          {
+            "text": "What can I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do for you]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "When ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] coming back?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could you take me to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a place]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What shall ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[we]",
+            "tone": "variable"
+          },
+          {
+            "text": " [order]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "at your service",
+        "pay back",
+        "tied up",
+        "postpone",
+        "order",
+        "coming back"
+      ],
+      "exercises": [
+        {
+          "prompt": "What ___ we order?",
+          "answer": "shall",
+          "fa": "چه سفارش بدهیم؟"
+        },
+        {
+          "prompt": "Could you take me ___ the hotel?",
+          "answer": "to",
+          "fa": "ممکن است مرا به هتل برسانید؟"
+        },
+        {
+          "prompt": "I am paying your money ___.",
+          "answer": "back",
+          "fa": "پولت را پس می‌دهم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در خدمتم؛ چه کمکی می‌توانم بکنم؟",
+          "answer": "I am at your service. What can I do for you?"
+        },
+        {
+          "fa": "برای شام برمی‌گردی؟ مهمان دارم.",
+          "answer": "Are you coming back for dinner? I have got some guests."
+        },
+        {
+          "fa": "ممکن است مرا به هتل برسانید؟",
+          "answer": "Could you take me to the hotel?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "سرم خیلی شلوغ است؛ ممکن است جلسه را عقب بیندازی؟",
+          "answer": "I am fully tied up. Could you postpone the meeting?"
+        },
+        {
+          "fa": "چه سفارش بدهیم؟",
+          "answer": "What shall we order?"
+        },
+        {
+          "fa": "بعد از جلسه جوابت را می‌دهم.",
+          "answer": "I am answering you after the meeting."
+        }
+      ]
+    }
+  ]
+}

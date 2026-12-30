@@ -39,3 +39,4 @@
 | ۳۳ | مرور · درخواست، مالکیت و پیشنهاد | [پیش‌نمایش](previews/overview-33.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-33.png) |
 | ۳۴ | دعوت و برنامه · آیندهٔ نزدیک | [پیش‌نمایش](previews/overview-34.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-34.png) |
 | ۳۵ | حال استمراری · لباس و حرکت | [پیش‌نمایش](previews/overview-35.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-35.png) |
+| ۳۶ | مرور · برنامه و درخواست | [پیش‌نمایش](previews/overview-36.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-36.png) |
