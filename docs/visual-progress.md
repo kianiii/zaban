@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | ۱ | احوالپرسی | [پیش‌نمایش](previews/overview-1.png) | [۱۷ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-1.png) |
 | ۲ | خبر گرفتن | [پیش‌نمایش](previews/overview-2.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-2.png) |
+| ۳ | اهل کجا هستی؟ و ملیت | [پیش‌نمایش](previews/overview-3.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-3.png) |
