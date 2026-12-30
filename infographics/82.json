@@ -1,0 +1,808 @@
+{
+  "lessonId": 82,
+  "title": "مجهول حال کامل · مقام و خبر",
+  "atlas": {
+    "path": "/infographics/82-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "نتیجهٔ فعلی را در مجهول حال کامل بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " have / has been ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... شده‌ام / ... شده است.",
+      "use": "فاعل جمله عمل را دریافت کرده و نتیجه تا الان مهم است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have been promoted.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ارتقا گرفته‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother has been made assistant manager.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم دستیار مدیر شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The salary has been increased.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حقوق افزایش یافته است."
+        }
+      ],
+      "swap": "have/has + been + p.p.",
+      "mistake": {
+        "wrong": "My brother has made assistant manager.",
+        "right": "My brother has been made assistant manager.",
+        "note": "برای مجهول been را اضافه کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اتفاق گذشته را با زمان مشخص بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[past participle]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[yesterday]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیروز ... شد.",
+      "use": "گذشتهٔ مجهول برای اتفاق تمام‌شده در زمان مشخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was promoted yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز ارتقا گرفتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father was imprisoned last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم دیشب زندانی شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My colleague was invited to the party.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همکارم به مهمانی دعوت شد."
+        }
+      ],
+      "swap": "was/were + past participle + time.",
+      "mistake": {
+        "wrong": "I have been promoted yesterday.",
+        "right": "I was promoted yesterday.",
+        "note": "با yesterday از گذشتهٔ ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو زمان مجهول را مقایسه کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[was promoted yesterday]",
+          "tone": "variable"
+        },
+        {
+          "text": " / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has been promoted]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیروز ارتقا گرفت / ارتقا گرفته است.",
+      "use": "زمان مشخص با past passive؛ نتیجهٔ اکنون با present perfect passive.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Janet was killed last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جانت دیشب کشته شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Janet has been killed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جانت کشته شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The door was locked yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در دیروز قفل شد."
+        }
+      ],
+      "swap": "yesterday/last night → was/were; حالا مهم است → has/have been.",
+      "mistake": {
+        "wrong": "The door has been locked last night.",
+        "right": "The door was locked last night.",
+        "note": "زمان مشخص را با گذشتهٔ ساده بگو."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تغییر شغل و مقام را در مجهول بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " has been made / promoted ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[position]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... به مقام ... رسیده است.",
+      "use": "made/promoted + جایگاه برای اعلام تغییر شغلی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have just been made assistant manager.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همین الان دستیار مدیر شده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "My husband has been made chairman.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شوهرم رئیس هیئت‌مدیره شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My son was awarded a prize.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پسرم جایزه گرفت."
+        }
+      ],
+      "swap": "be made + position; be awarded + award.",
+      "mistake": {
+        "wrong": "I have made assistant manager.",
+        "right": "I have been made assistant manager.",
+        "note": "در مجهول فاعل دریافت‌کنندهٔ عنوان است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو پیشنهادی به تو شده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I]",
+          "tone": "variable"
+        },
+        {
+          "text": " have been offered ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a good position]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک موقعیت خوب به من پیشنهاد شده است.",
+      "use": "offer کسی چیزی؛ مجهول می‌تواند شخص را به جایگاه اول بیاورد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have been offered a good position.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک موقعیت خوب به من پیشنهاد شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was offered a contract yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز قراردادی به من پیشنهاد شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother has been offered a job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به برادرم کاری پیشنهاد شده است."
+        }
+      ],
+      "swap": "I was offered X / X was offered to me.",
+      "mistake": {
+        "wrong": "I have offered a job.",
+        "right": "I have been offered a job.",
+        "note": "فاعل مجهول، پیشنهاد را دریافت می‌کند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "خبر خوش یا بد را معرفی کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I have got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[some good / bad news]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک خبر خوب / بد دارم.",
+      "use": "news غیرقابل‌شمارش است؛ پس از آن واکنش یا پرسش می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I have got some good news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک خبر خوب دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "On the contrary, I have some bad news.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برعکس، یک خبر بد دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to hear it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری آن را بشنوی؟"
+        }
+      ],
+      "swap": "good news / bad news؛ news بدون s در شمارش.",
+      "mistake": {
+        "wrong": "I have a good news.",
+        "right": "I have some good news.",
+        "note": "news معمولاً بدون a می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دزدی را با break into بگو",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "[My house]",
+          "tone": "variable"
+        },
+        {
+          "text": " was broken into ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[last night]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب به خانه‌ام دستبرد زدند.",
+      "use": "break into یعنی با زور وارد خانه/ساختمان شدن؛ مجهول: be broken into.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My house was broken into last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب به خانه‌ام دستبرد زدند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Someone broke into my house.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کسی به خانه‌ام وارد شد."
+        },
+        {
+          "parts": [
+            {
+              "text": "The office was broken into.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به اداره دستبرد زده شد."
+        }
+      ],
+      "swap": "break into + building; was/were broken into.",
+      "mistake": {
+        "wrong": "My house was broken last night.",
+        "right": "My house was broken into last night.",
+        "note": "into را در این فعل عبارتی حفظ کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ارتقا و جایگاه",
+      "subtitle": "نتیجه‌های مثبت در محل کار.",
+      "cards": [
+        {
+          "en": "be promoted",
+          "fa": "ارتقا گرفتن",
+          "tile": 3
+        },
+        {
+          "en": "assistant manager",
+          "fa": "دستیار مدیر",
+          "tile": 1
+        },
+        {
+          "en": "chairman",
+          "fa": "رئیس هیئت‌مدیره",
+          "tile": 1
+        },
+        {
+          "en": "be awarded a prize",
+          "fa": "جایزه گرفتن",
+          "tile": 2
+        },
+        {
+          "en": "salary increase",
+          "fa": "افزایش حقوق",
+          "tile": 4
+        },
+        {
+          "en": "transfer departments",
+          "fa": "بخش عوض کردن",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خبر و قانون",
+      "subtitle": "پیشنهاد، دستگیری و زندان.",
+      "cards": [
+        {
+          "en": "be offered a contract",
+          "fa": "قرارداد گرفتن",
+          "tile": 7
+        },
+        {
+          "en": "be invited to a festival",
+          "fa": "به جشنواره دعوت شدن",
+          "tile": 22
+        },
+        {
+          "en": "be arrested",
+          "fa": "دستگیر شدن",
+          "tile": 10
+        },
+        {
+          "en": "be imprisoned",
+          "fa": "زندانی شدن",
+          "tile": 19
+        },
+        {
+          "en": "break into a house",
+          "fa": "به خانه دستبرد زدن",
+          "tile": 6
+        },
+        {
+          "en": "good news",
+          "fa": "خبر خوب",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مجهول حال کامل",
+      "subtitle": "خبرهای نتیجه‌دار دربارهٔ فرد یا شیء.",
+      "cards": [
+        {
+          "en": "has been promoted",
+          "fa": "ارتقا گرفته",
+          "tile": 3
+        },
+        {
+          "en": "has been made manager",
+          "fa": "مدیر شده",
+          "tile": 1
+        },
+        {
+          "en": "has been transferred",
+          "fa": "منتقل شده",
+          "tile": 6
+        },
+        {
+          "en": "has been arrested",
+          "fa": "دستگیر شده",
+          "tile": 10
+        },
+        {
+          "en": "has been invited",
+          "fa": "دعوت شده",
+          "tile": 22
+        },
+        {
+          "en": "has been increased",
+          "fa": "افزایش یافته",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "واکنش به خبر",
+      "subtitle": "خبر را معرفی کن و بعد واکنش نشان بده.",
+      "cards": [
+        {
+          "en": "I have good news.",
+          "fa": "خبر خوبی دارم.",
+          "tile": 13
+        },
+        {
+          "en": "Would you like to hear it?",
+          "fa": "دوست داری بشنوی؟",
+          "tile": 21
+        },
+        {
+          "en": "I’m eager to hear that.",
+          "fa": "مشتاق شنیدنش هستم.",
+          "tile": 21
+        },
+        {
+          "en": "It sends shivers down my spine.",
+          "fa": "مو به تنم سیخ می‌شود.",
+          "tile": 14
+        },
+        {
+          "en": "Oh dear, what is it?",
+          "fa": "وای، چیست؟",
+          "tile": 14
+        },
+        {
+          "en": "I have some bad news.",
+          "fa": "خبر بدی دارم.",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مجهول: اتفاق یا نتیجه؟",
+      "subtitle": "زمان عبارت مشخص می‌کند was یا has been لازم است.",
+      "comparisons": [
+        {
+          "title": "اتفاق گذشته",
+          "left": {
+            "en": "I was promoted yesterday.",
+            "fa": "دیروز ارتقا گرفتم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "My father was imprisoned last night.",
+            "fa": "پدرم دیشب زندانی شد.",
+            "tile": 19
+          },
+          "rule": "was/were + p.p. + زمان مشخص"
+        },
+        {
+          "title": "نتیجهٔ اکنون",
+          "left": {
+            "en": "I have been promoted.",
+            "fa": "ارتقا گرفته‌ام.",
+            "tile": 3
+          },
+          "right": {
+            "en": "The salary has been increased.",
+            "fa": "حقوق افزایش یافته است.",
+            "tile": 4
+          },
+          "rule": "have/has been + p.p."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبر ارتقا",
+      "subtitle": "خبر تازه را در مجهول گزارش کن و پاسخ بده.",
+      "cards": [
+        {
+          "en": "I have some good news.",
+          "fa": "یک خبر خوب دارم.",
+          "tile": 13
+        },
+        {
+          "en": "I have just been made assistant manager.",
+          "fa": "همین الان دستیار مدیر شده‌ام.",
+          "tile": 1
+        },
+        {
+          "en": "I’m eager to hear that.",
+          "fa": "مشتاق شنیدنش هستم.",
+          "tile": 21
+        },
+        {
+          "en": "My husband has been made chairman.",
+          "fa": "شوهرم رئیس هیئت‌مدیره شده است.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "به خانه‌ام دستبرد زدند",
+      "subtitle": "گذشتهٔ ساده و مجهول را برای گزارش حادثه به کار ببر.",
+      "cards": [
+        {
+          "en": "Someone broke into my house.",
+          "fa": "کسی به خانه‌ام وارد شد.",
+          "tile": 6
+        },
+        {
+          "en": "My house was broken into last night.",
+          "fa": "دیشب به خانه‌ام دستبرد زدند.",
+          "tile": 6
+        },
+        {
+          "en": "The police have arrested someone.",
+          "fa": "پلیس کسی را دستگیر کرده است.",
+          "tile": 10
+        },
+        {
+          "en": "My father has been imprisoned.",
+          "fa": "پدرم زندانی شده است.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مجهول و خبر",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " have / has been ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[past participle]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[yesterday]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[I]",
+            "tone": "variable"
+          },
+          {
+            "text": " have been offered ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[a position]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "promoted",
+        "made manager",
+        "offered",
+        "arrested",
+        "imprisoned",
+        "broken into"
+      ],
+      "exercises": [
+        {
+          "prompt": "I have ___ promoted.",
+          "answer": "been",
+          "fa": "ارتقا گرفته‌ام."
+        },
+        {
+          "prompt": "My father was ___ last night.",
+          "answer": "imprisoned",
+          "fa": "پدرم دیشب زندانی شد."
+        },
+        {
+          "prompt": "The house was broken ___.",
+          "answer": "into",
+          "fa": "به خانه دستبرد زده شد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "همین الان دستیار مدیر شده‌ام.",
+          "answer": "I have just been made assistant manager."
+        },
+        {
+          "fa": "دیروز ارتقا گرفتم.",
+          "answer": "I was promoted yesterday."
+        },
+        {
+          "fa": "یک موقعیت خوب به من پیشنهاد شده است.",
+          "answer": "I have been offered a good position."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یک خبر خوب دارم.",
+          "answer": "I have got some good news."
+        },
+        {
+          "fa": "دیشب به خانه‌ام دستبرد زدند.",
+          "answer": "My house was broken into last night."
+        },
+        {
+          "fa": "حقوق افزایش یافته است.",
+          "answer": "The salary has been increased."
+        }
+      ]
+    }
+  ]
+}
