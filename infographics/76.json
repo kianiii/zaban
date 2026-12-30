@@ -1,0 +1,696 @@
+{
+  "lessonId": 76,
+  "title": "خداحافظی و برنامه · دیدار خوبی بود",
+  "atlas": {
+    "path": "/infographics/76-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "گفت‌وگو را با احوال‌پرسی کوتاه شروع کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What’s up? / How are ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه خبر؟ / حالت چطور است؟",
+      "use": "عبارت‌های دوستانه برای شروع گفت‌وگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What’s up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه خبر؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How are you doing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حالت چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you staying here on holiday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای تعطیلات اینجا مانده‌ای؟"
+        }
+      ],
+      "swap": "What’s up? غیررسمی؛ How are you? خنثی و رایج.",
+      "mistake": {
+        "wrong": "What up?",
+        "right": "What’s up?",
+        "note": "در نوشتار what’s دارای apostrophe است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای خداحافظی بگو دیدنت خوب بود",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "It has been nice ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[seeing / speaking with]",
+          "tone": "variable"
+        },
+        {
+          "text": " you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از دیدنت / صحبت‌کردن با تو خوشحال شدم.",
+      "use": "It’s been nice + فعل ing برای پایان دیدار یا گفتگو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It has been really nice seeing you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دیدنت واقعاً خوشحال شدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s been nice speaking with you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از صحبت با تو خوشحال شدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It was really good to see her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدنش واقعاً خوب بود."
+        }
+      ],
+      "swap": "nice seeing you / nice speaking with you.",
+      "mistake": {
+        "wrong": "It has been nice to see you.",
+        "right": "It has been nice seeing you.",
+        "note": "بعد از nice در این عبارت، فعل ing طبیعی است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای رفتن مؤدبانه بگو باید بروم",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I think I should be ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going]",
+          "tone": "variable"
+        },
+        {
+          "text": " now.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر کنم دیگر باید بروم.",
+      "use": "should be going عبارت مؤدبانه برای پایان دیدار و رفتن است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I think I should be going now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کنم دیگر باید بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should be calling Peter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به پیتر زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should be serving dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید شام را سرو کنم."
+        }
+      ],
+      "swap": "should be + verb-ing برای رفتن یا کار در حال انجام.",
+      "mistake": {
+        "wrong": "I should going now.",
+        "right": "I should be going now.",
+        "note": "بعد از should be فعل ing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای فعالیت تفریحی go + ing بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "go ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[walking / swimming / skating]",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "پیاده‌روی / شنا / اسکیت کردن.",
+      "use": "برای بعضی فعالیت‌های تفریحی از go + فعل ing استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "go walking",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیاده‌روی کردن"
+        },
+        {
+          "parts": [
+            {
+              "text": "go swimming",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنا کردن"
+        },
+        {
+          "parts": [
+            {
+              "text": "go skating",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اسکیت کردن"
+        }
+      ],
+      "swap": "go + walking/swimming/skating.",
+      "mistake": {
+        "wrong": "go to swimming",
+        "right": "go swimming",
+        "note": "در این عبارت to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای توصیه از should و برای گذشته از should have بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I should eat]",
+          "tone": "variable"
+        },
+        {
+          "text": " dinner. / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I should have eaten]",
+          "tone": "variable"
+        },
+        {
+          "text": " dinner.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید شام بخورم / باید شام می‌خوردم.",
+      "use": "should + فعل ساده برای توصیه؛ should have + قسمت سوم برای گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We should eat dinner together.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است با هم شام بخوریم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should have eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید شام می‌خوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should have done it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید انجامش می‌دادم."
+        }
+      ],
+      "swap": "اکنون: should + base؛ گذشته: should have + p.p.",
+      "mistake": {
+        "wrong": "I should have eat dinner.",
+        "right": "I should have eaten dinner.",
+        "note": "بعد از should have از قسمت سوم فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو دیدار روزت را ساخت",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It made my day ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[having a chat]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "گفت‌وگو روزم را ساخت / خیلی خوشحالم کرد.",
+      "use": "make my day برای چیزی که باعث خوشحالی زیادی شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It made my day having a chat with you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گفت‌وگو با تو روزم را ساخت."
+        },
+        {
+          "parts": [
+            {
+              "text": "It made my day going swimming together.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنا کردن با هم خیلی خوشحالم کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We had a good time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت خوبی داشتیم."
+        }
+      ],
+      "swap": "made my day = خیلی خوشحالم کرد.",
+      "mistake": {
+        "wrong": "It made my day to having a chat.",
+        "right": "It made my day having a chat.",
+        "note": "در این ساختار از فعل ing استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "فعالیت‌های با هم",
+      "subtitle": "کارهای ساده‌ای که می‌توانید با هم انجام دهید.",
+      "cards": [
+        {
+          "en": "go walking",
+          "fa": "پیاده‌روی کردن",
+          "tile": 7
+        },
+        {
+          "en": "go swimming",
+          "fa": "شنا کردن",
+          "tile": 8
+        },
+        {
+          "en": "go skating",
+          "fa": "اسکیت کردن",
+          "tile": 9
+        },
+        {
+          "en": "have a drink",
+          "fa": "نوشیدنی خوردن",
+          "tile": 11
+        },
+        {
+          "en": "have a chat",
+          "fa": "گپ زدن",
+          "tile": 12
+        },
+        {
+          "en": "have a good time",
+          "fa": "خوش گذراندن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پایان دیدار",
+      "subtitle": "عبارت‌های دوستانه هنگام رفتن.",
+      "cards": [
+        {
+          "en": "nice seeing you",
+          "fa": "از دیدنت خوشحال شدم",
+          "tile": 1
+        },
+        {
+          "en": "nice speaking with you",
+          "fa": "از صحبت خوشحال شدم",
+          "tile": 2
+        },
+        {
+          "en": "I should be going",
+          "fa": "باید کم‌کم بروم",
+          "tile": 4
+        },
+        {
+          "en": "take care",
+          "fa": "مراقب خودت باش",
+          "tile": 21
+        },
+        {
+          "en": "I’ve got your number",
+          "fa": "شماره‌ات را دارم",
+          "tile": 5
+        },
+        {
+          "en": "I’ll call you",
+          "fa": "بهت زنگ می‌زنم",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های خداحافظی",
+      "subtitle": "از دیدار خوب تشکر کن و بعد خداحافظی کن.",
+      "cards": [
+        {
+          "en": "It’s been nice seeing you.",
+          "fa": "از دیدنت خوشحال شدم.",
+          "tile": 1
+        },
+        {
+          "en": "nice talking",
+          "fa": "از صحبت خوشحال شدم",
+          "tile": 2
+        },
+        {
+          "en": "should be going",
+          "fa": "باید کم‌کم بروم",
+          "tile": 4
+        },
+        {
+          "en": "Take care!",
+          "fa": "مراقب خودت باش!",
+          "tile": 21
+        },
+        {
+          "en": "I’ll call you.",
+          "fa": "بهت زنگ می‌زنم.",
+          "tile": 16
+        },
+        {
+          "en": "We had a good time.",
+          "fa": "وقت خوبی داشتیم.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهاد برای ادامهٔ وقت",
+      "subtitle": "فعالیت مشترک را با go + ing پیشنهاد کن.",
+      "cards": [
+        {
+          "en": "go walking together",
+          "fa": "با هم پیاده‌روی کردن",
+          "tile": 7
+        },
+        {
+          "en": "go swimming together",
+          "fa": "با هم شنا کردن",
+          "tile": 8
+        },
+        {
+          "en": "have a chat together",
+          "fa": "با هم گپ زدن",
+          "tile": 12
+        },
+        {
+          "en": "have a drink together",
+          "fa": "با هم نوشیدنی خوردن",
+          "tile": 11
+        },
+        {
+          "en": "eat dinner together",
+          "fa": "با هم شام خوردن",
+          "tile": 6
+        },
+        {
+          "en": "It made my day.",
+          "fa": "خیلی خوشحالم کرد.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "پایان دیدار در سه گام",
+      "subtitle": "از خاطرهٔ خوب به خداحافظی برس.",
+      "comparisons": [
+        {
+          "title": "خاطره",
+          "left": {
+            "en": "We had a good time.",
+            "fa": "وقت خوبی داشتیم.",
+            "tile": 10
+          },
+          "right": {
+            "en": "It made my day.",
+            "fa": "خیلی خوشحالم کرد.",
+            "tile": 35
+          },
+          "rule": "به دیدار خوب اشاره کن."
+        },
+        {
+          "title": "خداحافظی",
+          "left": {
+            "en": "It’s been nice seeing you.",
+            "fa": "از دیدنت خوشحال شدم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "Take care!",
+            "fa": "مراقب خودت باش!",
+            "tile": 21
+          },
+          "rule": "بعد خداحافظی، قول تماس بده."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دوباره دیدنت خوشحال‌کننده بود",
+      "subtitle": "گفت‌وگو را با تشکر و خداحافظی ببند.",
+      "cards": [
+        {
+          "en": "It’s really nice seeing you.",
+          "fa": "از دیدنت واقعاً خوشحالم.",
+          "tile": 1
+        },
+        {
+          "en": "We had a good time.",
+          "fa": "وقت خوبی داشتیم.",
+          "tile": 10
+        },
+        {
+          "en": "I think I should be going now.",
+          "fa": "فکر کنم دیگر باید بروم.",
+          "tile": 4
+        },
+        {
+          "en": "Take care. I’ll call you.",
+          "fa": "مراقب خودت باش. بهت زنگ می‌زنم.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "یک برنامهٔ خوب",
+      "subtitle": "فعالیت مشترک و دلیل خوشحالی را تعریف کن.",
+      "cards": [
+        {
+          "en": "We went walking together.",
+          "fa": "با هم پیاده‌روی کردیم.",
+          "tile": 7
+        },
+        {
+          "en": "We had a drink and a chat.",
+          "fa": "نوشیدنی خوردیم و گپ زدیم.",
+          "tile": 11
+        },
+        {
+          "en": "It really made my day.",
+          "fa": "واقعاً روزم را ساخت.",
+          "tile": 35
+        },
+        {
+          "en": "nice talking",
+          "fa": "از صحبت خوشحال شدم",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · خداحافظی و فعالیت",
+      "formulas": [
+        [
+          {
+            "text": "It has been nice ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[seeing / speaking with]",
+            "tone": "variable"
+          },
+          {
+            "text": " you.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I should be ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[going]",
+            "tone": "variable"
+          },
+          {
+            "text": " now.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "go ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[walking / swimming / skating]",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "nice seeing you",
+        "should be going",
+        "go swimming",
+        "made my day",
+        "take care",
+        "should have eaten"
+      ],
+      "exercises": [
+        {
+          "prompt": "I should be ___ now.",
+          "answer": "going",
+          "fa": "فکر کنم دیگر باید بروم."
+        },
+        {
+          "prompt": "Let’s go ___.",
+          "answer": "swimming",
+          "fa": "بیا شنا کنیم."
+        },
+        {
+          "prompt": "It made my ___.",
+          "answer": "day",
+          "fa": "خیلی خوشحالم کرد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از صحبت با تو خوشحال شدم.",
+          "answer": "It has been nice speaking with you."
+        },
+        {
+          "fa": "فکر کنم دیگر باید بروم.",
+          "answer": "I think I should be going now."
+        },
+        {
+          "fa": "بیا با هم شنا کنیم.",
+          "answer": "Let’s go swimming together."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "وقت خوبی داشتیم.",
+          "answer": "We had a good time."
+        },
+        {
+          "fa": "باید شام می‌خوردم.",
+          "answer": "I should have eaten dinner."
+        },
+        {
+          "fa": "مراقب خودت باش، بهت زنگ می‌زنم.",
+          "answer": "Take care. I’ll call you."
+        }
+      ]
+    }
+  ]
+}
