@@ -1,0 +1,781 @@
+{
+  "lessonId": 107,
+  "title": "وعده و اطمینان · promise و will",
+  "atlas": {
+    "path": "/infographics/107-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با promise قول بده چه کار می‌کنی",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I promise I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[will turn off the lights]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قول می‌دهم چراغ‌ها را خاموش کنم.",
+      "use": "promise + جملهٔ that یا promise + to + فعل برای قول.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I promise I will turn off the lights.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم چراغ‌ها را خاموش کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise I won’t repeat my mistake.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم اشتباهم را تکرار نکنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise to help you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم کمکت کنم."
+        }
+      ],
+      "swap": "promise + (that) + clause / promise + to + verb.",
+      "mistake": {
+        "wrong": "I promise I to will help.",
+        "right": "I promise I will help.",
+        "note": "will و to را پیش از فعل با هم نیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به کسی اطمینان بده که روی تو حساب کند",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Don’t worry. You can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[rely on me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نگران نباش. می‌توانی روی من حساب کنی.",
+      "use": "rely/count on + person برای اعتماد و تکیه‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You can rely on me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی روی من حساب کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise I’ll stand by you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم هوایت را داشته باشم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll go to bat for you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای تو پا درمیانی می‌کنم."
+        }
+      ],
+      "swap": "rely on; stand by; go to bat for.",
+      "mistake": {
+        "wrong": "rely in me",
+        "right": "rely on me",
+        "note": "حرف اضافهٔ rely، on است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از promise someone that استفاده کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I promise ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[him that I will help]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به او قول می‌دهم که کمک کنم.",
+      "use": "برای گیرندهٔ قول، promise + person + that-clause به‌کار ببر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I promised him that I would help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به او قول دادم کمک کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise her I won’t forget.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به او قول می‌دهم فراموش نکنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promised my friend I would call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به دوستم قول دادم زنگ بزنم."
+        }
+      ],
+      "swap": "promise + person + (that) + clause.",
+      "mistake": {
+        "wrong": "I promise him to stand with you.",
+        "right": "I promise him that I will help you.",
+        "note": "برای بیان وعده به شخص، از that-clause استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قولِ منفی را با won’t بیان کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I promise I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[won’t repeat]",
+          "tone": "variable"
+        },
+        {
+          "text": " my mistake.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قول می‌دهم اشتباهم را تکرار نکنم.",
+      "use": "won’t برای تعهد یا تصمیم آیندهٔ منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I promise I won’t forget.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم فراموش نکنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise I won’t tell anyone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم به کسی نگویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise I won’t do it again.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم دوباره انجامش ندهم."
+        }
+      ],
+      "swap": "promise + subject + won’t + base verb.",
+      "mistake": {
+        "wrong": "I promise I don’t repeat it.",
+        "right": "I promise I won’t repeat it.",
+        "note": "برای قول دربارهٔ آینده از won’t استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو نگران نباش و خیالت راحت باشد",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Let me ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[put your mind at ease]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بگذار خیالت را راحت کنم.",
+      "use": "put someone’s mind at ease یعنی خیال کسی را راحت‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me put your mind at ease.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار خیالت را راحت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t worry; I can help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران نباش؛ می‌توانم کمک کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Be assured, I’ll keep my promise.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مطمئن باش به قولم عمل می‌کنم."
+        }
+      ],
+      "swap": "put someone’s mind at ease.",
+      "mistake": {
+        "wrong": "set your mind at it",
+        "right": "put your mind at ease",
+        "note": "عبارت طبیعی put your mind at ease است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سود، ضرر و پشیمانی را پیش‌بینی کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "You will ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make a profit]",
+          "tone": "variable"
+        },
+        {
+          "text": " / ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[regret it]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سود می‌کنی / پشیمان می‌شوی.",
+      "use": "will + فعل ساده برای قول یا پیش‌بینی آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You will make a profit.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سود می‌کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You will make a loss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ضرر می‌کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "You will regret it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پشیمان می‌شوی."
+        }
+      ],
+      "swap": "will + base verb; make a profit/loss.",
+      "mistake": {
+        "wrong": "You will regrets.",
+        "right": "You will regret it.",
+        "note": "بعد از will فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قول و اطمینان",
+      "subtitle": "قول بده، حمایت کن و به قولت عمل کن.",
+      "cards": [
+        {
+          "en": "promise",
+          "fa": "قول‌دادن",
+          "tile": 0
+        },
+        {
+          "en": "rely on me",
+          "fa": "روی من حساب‌کردن",
+          "tile": 1
+        },
+        {
+          "en": "stand by you",
+          "fa": "هوایت را داشتن",
+          "tile": 14
+        },
+        {
+          "en": "go to bat for you",
+          "fa": "برای تو پا درمیانی‌کردن",
+          "tile": 30
+        },
+        {
+          "en": "keep my promise",
+          "fa": "به قولم عمل‌کردن",
+          "tile": 35
+        },
+        {
+          "en": "keep it private",
+          "fa": "محرمانه نگه‌داشتن",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پیشرفت و نتیجه",
+      "subtitle": "نتیجهٔ آینده می‌تواند سود، ضرر یا پشیمانی باشد.",
+      "cards": [
+        {
+          "en": "make a profit",
+          "fa": "سودکردن",
+          "tile": 25
+        },
+        {
+          "en": "make a loss",
+          "fa": "ضررکردن",
+          "tile": 25
+        },
+        {
+          "en": "regret it",
+          "fa": "پشیمان‌شدن",
+          "tile": 33
+        },
+        {
+          "en": "face a problem",
+          "fa": "با مشکلی روبه‌روشدن",
+          "tile": 26
+        },
+        {
+          "en": "get back at someone",
+          "fa": "از کسی انتقام‌گرفتن",
+          "tile": 17
+        },
+        {
+          "en": "forgive me",
+          "fa": "من را ببخش",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اهمیت و ضرورت",
+      "subtitle": "لازم، مهم و ضروری را از هم بشناس.",
+      "cards": [
+        {
+          "en": "really important",
+          "fa": "واقعاً مهم",
+          "tile": 35
+        },
+        {
+          "en": "necessary",
+          "fa": "لازم",
+          "tile": 33
+        },
+        {
+          "en": "essential",
+          "fa": "ضروری",
+          "tile": 33
+        },
+        {
+          "en": "calm down",
+          "fa": "آرام‌شدن",
+          "tile": 18
+        },
+        {
+          "en": "turn off the lights",
+          "fa": "چراغ‌ها را خاموش‌کردن",
+          "tile": 4
+        },
+        {
+          "en": "don’t forget",
+          "fa": "یادت نرود",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قول‌دادن با will یا to",
+      "subtitle": "قول را با یک جملهٔ آینده یا مصدر کامل کن.",
+      "cards": [
+        {
+          "en": "I promise I will help.",
+          "fa": "قول می‌دهم کمک کنم.",
+          "tile": 0
+        },
+        {
+          "en": "won’t forget",
+          "fa": "قول می‌دهم فراموش نکنم.",
+          "tile": 3
+        },
+        {
+          "en": "I promise to help you.",
+          "fa": "قول می‌دهم کمکت کنم.",
+          "tile": 14
+        },
+        {
+          "en": "I promised him that I’d call.",
+          "fa": "قول دادم زنگ بزنم.",
+          "tile": 8
+        },
+        {
+          "en": "keep it private",
+          "fa": "قول می‌دهم محرمانه بماند.",
+          "tile": 26
+        },
+        {
+          "en": "I will keep my word.",
+          "fa": "به قولم عمل می‌کنم.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های حمایتی",
+      "subtitle": "وقتی کسی نگران است، به او اطمینان بده.",
+      "cards": [
+        {
+          "en": "Don’t worry.",
+          "fa": "نگران نباش.",
+          "tile": 18
+        },
+        {
+          "en": "You can rely on me.",
+          "fa": "روی من حساب کن.",
+          "tile": 1
+        },
+        {
+          "en": "I’ll stand by you.",
+          "fa": "هوایت را دارم.",
+          "tile": 14
+        },
+        {
+          "en": "I’ll go to bat for you.",
+          "fa": "برای تو پا درمیانی می‌کنم.",
+          "tile": 30
+        },
+        {
+          "en": "Let me put your mind at ease.",
+          "fa": "بگذار خیالت را راحت کنم.",
+          "tile": 35
+        },
+        {
+          "en": "I’ll keep it under my hat.",
+          "fa": "پیش خودم نگه می‌دارم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادت نرود و آرام شو",
+      "subtitle": "دستور کوتاه را با وعدهٔ آینده همراه کن.",
+      "cards": [
+        {
+          "en": "Don’t forget the lights.",
+          "fa": "چراغ‌ها یادت نرود.",
+          "tile": 4
+        },
+        {
+          "en": "I won’t forget.",
+          "fa": "فراموش نمی‌کنم.",
+          "tile": 33
+        },
+        {
+          "en": "It’s really important.",
+          "fa": "واقعاً مهم است.",
+          "tile": 35
+        },
+        {
+          "en": "Calm down.",
+          "fa": "آرام باش.",
+          "tile": 18
+        },
+        {
+          "en": "I’ve got it.",
+          "fa": "انجامش می‌دهم.",
+          "tile": 35
+        },
+        {
+          "en": "I promise I’ll do it.",
+          "fa": "قول می‌دهم انجامش بدهم.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "به چه کسی قول می‌دهی؟",
+      "subtitle": "گیرندهٔ قول را به ساختار درست وصل کن.",
+      "comparisons": [
+        {
+          "title": "قول دربارهٔ خودت",
+          "left": {
+            "en": "I promise I will call.",
+            "fa": "قول می‌دهم زنگ بزنم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I promise to call.",
+            "fa": "قول می‌دهم زنگ بزنم.",
+            "tile": 8
+          },
+          "rule": "promise + clause / to + verb"
+        },
+        {
+          "title": "قول به شخص دیگر",
+          "left": {
+            "en": "I promise him that I will call.",
+            "fa": "به او قول می‌دهم زنگ بزنم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "I promised her I would help.",
+            "fa": "به او قول دادم کمک کنم.",
+            "tile": 14
+          },
+          "rule": "promise + person + clause"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چراغ‌ها را خاموش می‌کنم",
+      "subtitle": "قول می‌دهی هنگام رفتن چراغ‌ها را خاموش کنی.",
+      "cards": [
+        {
+          "en": "Can I rely on you to turn off the lights?",
+          "fa": "می‌توانم رویت حساب کنم چراغ‌ها را خاموش کنی؟",
+          "tile": 4
+        },
+        {
+          "en": "Yes, I promise I will turn them off.",
+          "fa": "بله، قول می‌دهم خاموششان کنم.",
+          "tile": 0
+        },
+        {
+          "en": "You won’t forget? It’s really important.",
+          "fa": "یادت نمی‌رود؟ واقعاً مهم است.",
+          "tile": 33
+        },
+        {
+          "en": "Don’t worry. You can rely on me.",
+          "fa": "نگران نباش، روی من حساب کن.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قول می‌دهم محرمانه بماند",
+      "subtitle": "دوستت موضوع حساسی می‌گوید و از تو قول می‌گیرد.",
+      "cards": [
+        {
+          "en": "Can I count on you to keep this private?",
+          "fa": "می‌توانم رویت حساب کنم این را محرمانه نگه داری؟",
+          "tile": 26
+        },
+        {
+          "en": "I promise I won’t tell anyone.",
+          "fa": "قول می‌دهم به کسی نگویم.",
+          "tile": 3
+        },
+        {
+          "en": "Let me put your mind at ease.",
+          "fa": "بگذار خیالت را راحت کنم.",
+          "tile": 35
+        },
+        {
+          "en": "My lips are sealed.",
+          "fa": "به کسی نمی‌گویم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · قول و آینده",
+      "formulas": [
+        [
+          {
+            "text": "I promise I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[will turn it off]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I promise him ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[that I will help]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You will ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[make a profit]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "rely on",
+        "stand by",
+        "regret",
+        "essential",
+        "put your mind at ease"
+      ],
+      "exercises": [
+        {
+          "prompt": "I promise I ___ help.",
+          "answer": "will",
+          "fa": "قول می‌دهم کمک کنم."
+        },
+        {
+          "prompt": "I promised him ___ I would call.",
+          "answer": "that",
+          "fa": "به او قول دادم زنگ بزنم."
+        },
+        {
+          "prompt": "You will make a ___. (سود)",
+          "answer": "profit",
+          "fa": "سود می‌کنی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قول می‌دهم اشتباهم را تکرار نکنم.",
+          "answer": "I promise I won’t repeat my mistake."
+        },
+        {
+          "fa": "نگران نباش، روی من حساب کن.",
+          "answer": "Don’t worry, you can rely on me."
+        },
+        {
+          "fa": "بگذار خیالت را راحت کنم.",
+          "answer": "Let me put your mind at ease."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قول می‌دهم به کسی نگویم.",
+          "answer": "I promise I won’t tell anyone."
+        },
+        {
+          "fa": "سود می‌کنی.",
+          "answer": "You will make a profit."
+        },
+        {
+          "fa": "به او قول دادم که کمک می‌کنم.",
+          "answer": "I promised him that I would help."
+        }
+      ]
+    }
+  ]
+}
