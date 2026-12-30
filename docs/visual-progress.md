@@ -112,3 +112,4 @@
 | ۱۰۶ | اعتماد و رابطه · count on و feel like | [پیش‌نمایش](previews/overview-106.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-106.png) |
 | ۱۰۷ | وعده و اطمینان · promise و will | [پیش‌نمایش](previews/overview-107.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-107.png) |
 | ۱۰۸ | انتظار و تعهد · be supposed to و get around to | [پیش‌نمایش](previews/overview-108.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-108.png) |
+| ۱۰۹ | انتظار و تغییر · supposed to و getting | [پیش‌نمایش](previews/overview-109.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-109.png) |

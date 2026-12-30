@@ -1,0 +1,769 @@
+{
+  "lessonId": 109,
+  "title": "انتظار و تغییر · supposed to و getting",
+  "atlas": {
+    "path": "/infographics/109-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "آیندهٔ صفت را با will be یا going to be بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[will be]",
+          "tone": "variable"
+        },
+        {
+          "text": " tired later.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بعداً خسته می‌شوی.",
+      "use": "will be و be going to be حالت یا صفت آینده را بیان می‌کنند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You will be tired after the trip.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از سفر خسته می‌شوی."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s going to be cold tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب هوا سرد می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your car will be ready tomorrow.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماشینت فردا آماده می‌شود."
+        }
+      ],
+      "swap": "will be / am-is-are going to be + adjective.",
+      "mistake": {
+        "wrong": "You will tired tomorrow.",
+        "right": "You will be tired tomorrow.",
+        "note": "برای صفت آینده، be لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تغییر در حال رخ‌دادن را با getting بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[getting tired]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دارم خسته می‌شوم.",
+      "use": "be getting + adjective نشان می‌دهد حالت به‌تدریج تغییر می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m getting hungry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم گرسنه می‌شوم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The weather is getting cold.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هوا دارد سرد می‌شود."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’re getting old.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داری پیر می‌شوی."
+        }
+      ],
+      "swap": "am/is/are getting + adjective.",
+      "mistake": {
+        "wrong": "I am getting to tired.",
+        "right": "I am getting tired.",
+        "note": "بعد از getting صفت بیاید؛ to لازم نیست."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از was supposed to برای انتظار گذشته بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[was supposed to save]",
+          "tone": "variable"
+        },
+        {
+          "text": " you a seat.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار بود برایت صندلی رزرو کنم.",
+      "use": "was/were supposed to برای برنامه یا وظیفه‌ای در گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was supposed to save you a seat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود برایت جا نگه دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We were supposed to attend the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود در جلسه شرکت کنیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "What were you supposed to do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود چه‌کار کنی؟"
+        }
+      ],
+      "swap": "was/were supposed to + base verb.",
+      "mistake": {
+        "wrong": "I was supposed save a seat.",
+        "right": "I was supposed to save a seat.",
+        "note": "پس از supposed، to را بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با What makes you say that دلیل بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[What makes you say that]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی باعث می‌شود این را بگویی؟",
+      "use": "این سؤال دربارهٔ دلیل یا شاهدِ حرف طرف مقابل است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What makes you say that?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رو چه حسابی این را می‌گویی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What makes you trust him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث می‌شود به او اعتماد کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why do you think I’m annoyed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا فکر می‌کنی ناراحتم؟"
+        }
+      ],
+      "swap": "What makes you + base verb?",
+      "mistake": {
+        "wrong": "What make you say that?",
+        "right": "What makes you say that?",
+        "note": "make با فاعل مفرد s می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "توانایی را با can، could یا be able to بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[wasn’t able to]",
+          "tone": "variable"
+        },
+        {
+          "text": " come.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نتوانستم بیایم.",
+      "use": "be able to در زمان‌های گوناگون؛ can/could برای توانایی اکنون یا گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can solve it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم حلش کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I could come yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز می‌توانستم بیایم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wasn’t able to finish it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نتوانستم تمامش کنم."
+        }
+      ],
+      "swap": "can; could; am/was able to.",
+      "mistake": {
+        "wrong": "I didn’t could come.",
+        "right": "I couldn’t come.",
+        "note": "could را با فعل کمکی did ترکیب نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای تلاش سخت از at pains استفاده کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[at pains to find]",
+          "tone": "variable"
+        },
+        {
+          "text": " you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "برای پیدا کردنت خیلی تلاش کردم.",
+      "use": "be at pains to یعنی برای انجام کاری خیلی تلاش یا دقت‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was at pains to solve your problem.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای حل مشکلت خیلی تلاش کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She was at pains to explain it clearly.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او برای توضیح روشنش خیلی تلاش کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We were at pains to find him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای پیداکردنش خیلی تلاش کردیم."
+        }
+      ],
+      "swap": "be at pains to + base verb.",
+      "mistake": {
+        "wrong": "I was pains to find you.",
+        "right": "I was at pains to find you.",
+        "note": "عبارت be at pains to را کامل حفظ کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حالت و تغییر",
+      "subtitle": "آینده یا تغییری که همین حالا رخ می‌دهد.",
+      "cards": [
+        {
+          "en": "will be tired",
+          "fa": "خسته خواهی شد",
+          "tile": 18
+        },
+        {
+          "en": "going to be cold",
+          "fa": "قرار است سرد شود",
+          "tile": 23
+        },
+        {
+          "en": "getting hungry",
+          "fa": "دارم گرسنه می‌شوم",
+          "tile": 18
+        },
+        {
+          "en": "getting old",
+          "fa": "داری پیر می‌شوی",
+          "tile": 2
+        },
+        {
+          "en": "car will be ready",
+          "fa": "ماشین آماده می‌شود",
+          "tile": 5
+        },
+        {
+          "en": "belong to Peter",
+          "fa": "مال پیتر بودن",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامهٔ گذشته",
+      "subtitle": "کاری که قرار بوده انجام شود.",
+      "cards": [
+        {
+          "en": "was supposed to save a seat",
+          "fa": "قرار بود جا نگه دارد",
+          "tile": 6
+        },
+        {
+          "en": "were supposed to attend",
+          "fa": "قرار بود شرکت کنند",
+          "tile": 9
+        },
+        {
+          "en": "supposed to lend money",
+          "fa": "قرار بود پول قرض دهد",
+          "tile": 25
+        },
+        {
+          "en": "supposed to invite her",
+          "fa": "قرار بود دعوتش کند",
+          "tile": 9
+        },
+        {
+          "en": "supposed to meet us",
+          "fa": "قرار بود ما را ببیند",
+          "tile": 35
+        },
+        {
+          "en": "wasn’t able to do it",
+          "fa": "نتوانستم انجامش بدهم",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "توانایی و کوشش",
+      "subtitle": "از توانستن تا تلاش بسیار.",
+      "cards": [
+        {
+          "en": "can solve it",
+          "fa": "می‌توانم حلش کنم",
+          "tile": 33
+        },
+        {
+          "en": "could come",
+          "fa": "می‌توانستم بیایم",
+          "tile": 23
+        },
+        {
+          "en": "be able to help",
+          "fa": "بتوانم کمک کنم",
+          "tile": 14
+        },
+        {
+          "en": "at pains to solve",
+          "fa": "خیلی تلاش برای حل",
+          "tile": 26
+        },
+        {
+          "en": "at pains to find",
+          "fa": "خیلی تلاش برای یافتن",
+          "tile": 33
+        },
+        {
+          "en": "not able to finish",
+          "fa": "نتوانستم تمام کنم",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "آینده: حالت یا تغییر؟",
+      "subtitle": "be + صفت، حالت آینده است؛ getting یعنی روند تغییر.",
+      "cards": [
+        {
+          "en": "will be annoyed",
+          "fa": "ناراحت خواهی شد",
+          "tile": 0
+        },
+        {
+          "en": "will be happy",
+          "fa": "خوشحال خواهی شد",
+          "tile": 35
+        },
+        {
+          "en": "will be grateful",
+          "fa": "سپاسگزار خواهی بود",
+          "tile": 35
+        },
+        {
+          "en": "is getting tired",
+          "fa": "دارد خسته می‌شود",
+          "tile": 18
+        },
+        {
+          "en": "is getting cold",
+          "fa": "دارد سرد می‌شود",
+          "tile": 23
+        },
+        {
+          "en": "is getting hungry",
+          "fa": "دارد گرسنه می‌شود",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "was/were supposed to",
+      "subtitle": "برنامه یا وظیفهٔ گذشته را با فاعل هماهنگ کن.",
+      "cards": [
+        {
+          "en": "I was supposed to save a seat",
+          "fa": "قرار بود جا نگه دارم",
+          "tile": 6
+        },
+        {
+          "en": "you were supposed to call",
+          "fa": "قرار بود زنگ بزنی",
+          "tile": 8
+        },
+        {
+          "en": "we were supposed to attend",
+          "fa": "قرار بود شرکت کنیم",
+          "tile": 9
+        },
+        {
+          "en": "What were you supposed to do?",
+          "fa": "قرار بود چه‌کار کنی؟",
+          "tile": 33
+        },
+        {
+          "en": "he was supposed to invite her",
+          "fa": "قرار بود دعوتش کند",
+          "tile": 9
+        },
+        {
+          "en": "I wasn’t supposed to go",
+          "fa": "قرار نبود بروم",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "توانایی و ناتوانی",
+      "subtitle": "وجه فعل را با زمان جمله هماهنگ کن.",
+      "cards": [
+        {
+          "en": "I can solve it.",
+          "fa": "می‌توانم حلش کنم.",
+          "tile": 33
+        },
+        {
+          "en": "I could come.",
+          "fa": "می‌توانستم بیایم.",
+          "tile": 23
+        },
+        {
+          "en": "I was able to finish.",
+          "fa": "توانستم تمام کنم.",
+          "tile": 17
+        },
+        {
+          "en": "I wasn’t able to come.",
+          "fa": "نتوانستم بیایم.",
+          "tile": 23
+        },
+        {
+          "en": "I’ll be able to help.",
+          "fa": "خواهم توانست کمک کنم.",
+          "tile": 14
+        },
+        {
+          "en": "I couldn’t do it.",
+          "fa": "نتوانستم انجامش بدهم.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "will be یا getting؟",
+      "subtitle": "یکی حالت آینده را می‌گوید، دیگری فرایند تغییر را.",
+      "comparisons": [
+        {
+          "title": "حالت آینده",
+          "left": {
+            "en": "You will be tired.",
+            "fa": "خسته خواهی شد.",
+            "tile": 18
+          },
+          "right": {
+            "en": "It will be cold.",
+            "fa": "هوا سرد خواهد شد.",
+            "tile": 23
+          },
+          "rule": "will be + adjective"
+        },
+        {
+          "title": "تغییر در جریان",
+          "left": {
+            "en": "I’m getting tired.",
+            "fa": "دارم خسته می‌شوم.",
+            "tile": 18
+          },
+          "right": {
+            "en": "The weather is getting cold.",
+            "fa": "هوا دارد سرد می‌شود.",
+            "tile": 23
+          },
+          "rule": "be getting + adjective"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "صندلی رزرو نشده",
+      "subtitle": "قرار بود برای دوستت صندلی نگه داری اما نتوانستی.",
+      "cards": [
+        {
+          "en": "You remember I was supposed to save you a seat?",
+          "fa": "یادت هست قرار بود برایت جا نگه دارم؟",
+          "tile": 6
+        },
+        {
+          "en": "I’m afraid I wasn’t able to do it.",
+          "fa": "متأسفم، نتوانستم انجامش بدهم.",
+          "tile": 33
+        },
+        {
+          "en": "What makes you say that?",
+          "fa": "چه چیزی باعث می‌شود این را بگویی؟",
+          "tile": 3
+        },
+        {
+          "en": "The usher didn’t let me.",
+          "fa": "مسئول اجازه نداد.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تغییر حال هوا",
+      "subtitle": "هوا سرد می‌شود و ماشین هم به‌زودی آماده خواهد بود.",
+      "cards": [
+        {
+          "en": "The weather is getting cold.",
+          "fa": "هوا دارد سرد می‌شود.",
+          "tile": 23
+        },
+        {
+          "en": "I’m getting tired, too.",
+          "fa": "من هم دارم خسته می‌شوم.",
+          "tile": 18
+        },
+        {
+          "en": "Your car will be ready tomorrow.",
+          "fa": "ماشینت فردا آماده می‌شود.",
+          "tile": 5
+        },
+        {
+          "en": "You’ll be grateful then.",
+          "fa": "آن موقع سپاسگزار می‌شوی.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · برنامه و توانایی",
+      "formulas": [
+        [
+          {
+            "text": "I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[was supposed to save]",
+            "tone": "variable"
+          },
+          {
+            "text": " a seat.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "The weather ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[is getting cold]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wasn’t able to]",
+            "tone": "variable"
+          },
+          {
+            "text": " come.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "supposed to",
+        "getting tired",
+        "what makes you say",
+        "able to",
+        "at pains"
+      ],
+      "exercises": [
+        {
+          "prompt": "I was supposed ___ call.",
+          "answer": "to",
+          "fa": "قرار بود زنگ بزنم."
+        },
+        {
+          "prompt": "The weather is ___ cold.",
+          "answer": "getting",
+          "fa": "هوا دارد سرد می‌شود."
+        },
+        {
+          "prompt": "I wasn’t ___ to come.",
+          "answer": "able",
+          "fa": "نتوانستم بیایم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قرار بود برایت صندلی رزرو کنم.",
+          "answer": "I was supposed to save you a seat."
+        },
+        {
+          "fa": "دارم گرسنه می‌شوم.",
+          "answer": "I’m getting hungry."
+        },
+        {
+          "fa": "چه چیزی باعث می‌شود این را بگویی؟",
+          "answer": "What makes you say that?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نتوانستم انجامش بدهم.",
+          "answer": "I wasn’t able to do it."
+        },
+        {
+          "fa": "ماشینت فردا آماده می‌شود.",
+          "answer": "Your car will be ready tomorrow."
+        },
+        {
+          "fa": "برای پیدا کردنت خیلی تلاش کردم.",
+          "answer": "I was at pains to find you."
+        }
+      ]
+    }
+  ]
+}
