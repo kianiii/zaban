@@ -61,58 +61,58 @@
     },
     {
       "kind": "pattern",
-      "title": "since + دلیل و پیشنهاد",
+      "title": "Since + دلیل و مجهول",
       "tile": "1",
       "formula": [
         {
-          "text": "Since the dishes ",
+          "text": "Since the dog ",
           "tone": "fixed"
         },
         {
-          "text": "[aren’t clean]",
+          "text": "[hasn't been fed]",
           "tone": "variable"
         },
         {
-          "text": ", we should wash them.",
+          "text": ", one of us should feed him.",
           "tone": "fixed"
         }
       ],
-      "meaning": "چون ظرف‌ها تمیز نیستند، باید بشوییمشان.",
-      "use": "Since + دلیل؛ سپس یک پیشنهاد یا نتیجه.",
+      "meaning": "چون به سگ غذا نداده‌اند، یکی‌مان باید به او غذا بدهد.",
+      "use": "Since + دلیل، سپس نتیجه یا پیشنهاد.",
       "examples": [
         {
           "parts": [
             {
-              "text": "Since the dog is hungry, feed him.",
+              "text": "Since the dishes weren't washed, let's wash them.",
               "tone": "fixed"
             }
           ],
-          "fa": "چون سگ گرسنه است، به او غذا بده."
+          "fa": "چون ظرف‌ها شسته نشده‌اند، بیایید بشوییمشان."
         },
         {
           "parts": [
             {
-              "text": "Since the party is canceled, call the guests.",
+              "text": "Since the car has been fixed, we can go.",
               "tone": "fixed"
             }
           ],
-          "fa": "چون مهمانی لغو شده، به مهمان‌ها زنگ بزن."
+          "fa": "چون ماشین تعمیر شده، می‌توانیم برویم."
         },
         {
           "parts": [
             {
-              "text": "Since the garbage is still here, take it out.",
+              "text": "Since the room is clean, let's sit.",
               "tone": "fixed"
             }
           ],
-          "fa": "چون زباله هنوز اینجاست، بیرون ببرش."
+          "fa": "چون اتاق تمیز است، بیایید بنشینیم."
         }
       ],
       "swap": "Since + reason, result.",
       "mistake": {
-        "wrong": "Since dishes aren’t clean.",
-        "right": "Since the dishes aren’t clean, wash them.",
-        "note": "دلیل را به نتیجه وصل کن."
+        "wrong": "Since dishes haven't washed…",
+        "right": "Since the dishes haven't been washed…",
+        "note": "مجهول حال کامل به been نیاز دارد."
       }
     },
     {
@@ -397,7 +397,7 @@
           "tile": 4
         },
         {
-          "en": "buy dinner items",
+          "en": "buy dinner supplies",
           "fa": "همه‌چیز را برای شام خریدن",
           "tile": 17
         },
@@ -471,7 +471,7 @@
           "tile": 2
         },
         {
-          "en": "call dentist",
+          "en": "call the dentist",
           "fa": "یادت باشد به دندان‌پزشک زنگ بزنی",
           "tile": 3
         },
@@ -493,22 +493,22 @@
       "subtitle": "دلیل را با since بگو و یک اقدام پیشنهاد کن.",
       "cards": [
         {
-          "en": "Since dog isn’t fed…",
-          "fa": "چون به سگ غذا نداده‌اند…",
+          "en": "Since he's hungry…",
+          "fa": "چون سگ گرسنه است…",
           "tile": 26
         },
         {
-          "en": "Since dishes are dirty…",
+          "en": "Since the dishes are dirty…",
           "fa": "چون ظرف‌ها کثیف‌اند…",
           "tile": 1
         },
         {
-          "en": "Since guests arrive…",
+          "en": "Since guests are arriving…",
           "fa": "چون مهمان‌ها می‌رسند…",
           "tile": 4
         },
         {
-          "en": "Since petrol is low…",
+          "en": "Since I’m short of petrol…",
           "fa": "چون بنزینم کم است…",
           "tile": 18
         },
