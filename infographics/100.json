@@ -1,0 +1,769 @@
+{
+  "lessonId": 100,
+  "title": "اجازه و پاسخ · Do you mind if I…?",
+  "atlas": {
+    "path": "/infographics/100-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "اجازه بگیر و کاری را با حال ساده بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Is it okay if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[park here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد اینجا پارک کنم؟",
+      "use": "Is it okay if I…? برای اجازه؛ بعد از if فاعل و فعل حال ساده می‌آیند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is it okay if I lock the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد در را قفل کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it okay if I come with you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد با تو بیایم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it okay if I try it on?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد پروش کنم؟"
+        }
+      ],
+      "swap": "Is it okay if I + present simple?",
+      "mistake": {
+        "wrong": "Is it okay if I will park here?",
+        "right": "Is it okay if I park here?",
+        "note": "بعد از if از will استفاده نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با Do you mind if I اجازه بخواه",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[smoke here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد اینجا سیگار بکشم؟",
+      "use": "Do you mind if I…? معمولاً از نظر لحن مؤدبانه‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I sit here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا بنشینم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I take a glass of water?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد یک لیوان آب بردارم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I postpone the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد جلسه را عقب بیندازم؟"
+        }
+      ],
+      "swap": "Do you mind if I + present simple?",
+      "mistake": {
+        "wrong": "Do you mind if I smoking?",
+        "right": "Do you mind if I smoke?",
+        "note": "بعد از if جملهٔ حال ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با Would you mind if اجازهٔ مؤدبانه‌تر بخواه",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Would you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[left early]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد زودتر بروم؟",
+      "use": "بعد از Would you mind if، گذشتهٔ ساده برای اجازهٔ اکنون مؤدبانه‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you mind if I left early?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد زودتر بروم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind if I gave him an advance?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد به او مساعده بدهم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind if I stayed here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا بمانم؟"
+        }
+      ],
+      "swap": "Would you mind if + past simple?",
+      "mistake": {
+        "wrong": "Would you mind if I leave early?",
+        "right": "Would you mind if I left early?",
+        "note": "گذشته در این سؤال فاصلهٔ مؤدبانه می‌سازد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پاسخ به mind را درست تفسیر کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Would you mind if I left? — ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[No, not at all]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد بروم؟ — نه، اصلاً.",
+      "use": "No, not at all یعنی مخالفتی ندارم؛ درخواست را می‌پذیرم.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Would you mind if I sat here? — No, not at all.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا بنشینم؟ — نه، اصلاً."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I open it? — No, of course not.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد بازش کنم؟ — نه، البته که نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it okay if I leave? — Yes, of course.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد بروم؟ — بله، حتماً."
+        }
+      ],
+      "swap": "mind? — No, not at all = اشکالی ندارد.",
+      "mistake": {
+        "wrong": "Would you mind? — Yes, not at all.",
+        "right": "Would you mind? — No, not at all.",
+        "note": "در پاسخ، no یعنی مخالفت نمی‌کنم."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو کاری را انجام نمی‌دهی اگر نخواهند",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "If you want me not to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[smoke]",
+          "tone": "variable"
+        },
+        {
+          "text": ", I won’t.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر نمی‌خواهی سیگار بکشم، نمی‌کشم.",
+      "use": "want + person + not to + verb برای خواستهٔ منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If you want me not to go, I won’t.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر نمی‌خواهی بروم، نمی‌روم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you want me not to park here, I won’t.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر نمی‌خواهی اینجا پارک کنم، نمی‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you want me not to give you tablets, I won’t.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر نمی‌خواهی قرص بدهم، نمی‌دهم."
+        }
+      ],
+      "swap": "want + object + not to + verb.",
+      "mistake": {
+        "wrong": "If you want me don’t smoke…",
+        "right": "If you want me not to smoke…",
+        "note": "منفی‌ساز not پیش از to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای درخواست منع مؤدبانه بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Do you mind if I ask you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[not to smoke here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد ازت بخواهم اینجا سیگار نکشی؟",
+      "use": "ask + person + not to + verb برای درخواست انجام‌ندادن کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask you not to smoke?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد ازت بخواهم سیگار نکشی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I ask you not to park here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم ازت بخواهم اینجا پارک نکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you mind not opening the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است در را باز نکنی؟"
+        }
+      ],
+      "swap": "ask + person + not to + verb.",
+      "mistake": {
+        "wrong": "ask you don’t smoke",
+        "right": "ask you not to smoke",
+        "note": "بعد از ask you از not to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزمره",
+      "subtitle": "برای کارهای کوچک اجازه بگیر.",
+      "cards": [
+        {
+          "en": "lock the door",
+          "fa": "در را قفل‌کردن",
+          "tile": 17
+        },
+        {
+          "en": "try on a T-shirt",
+          "fa": "تی‌شرت را پروکردن",
+          "tile": 2
+        },
+        {
+          "en": "park here",
+          "fa": "اینجا پارک‌کردن",
+          "tile": 5
+        },
+        {
+          "en": "take a tablet",
+          "fa": "قرص خوردن",
+          "tile": 20
+        },
+        {
+          "en": "take a glass of water",
+          "fa": "لیوان آب برداشتن",
+          "tile": 19
+        },
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و برنامه",
+      "subtitle": "دربارهٔ برنامهٔ کاری اجازه یا نظر بخواه.",
+      "cards": [
+        {
+          "en": "postpone the meeting",
+          "fa": "جلسه را عقب‌انداختن",
+          "tile": 27
+        },
+        {
+          "en": "leave class",
+          "fa": "از کلاس بیرون‌رفتن",
+          "tile": 28
+        },
+        {
+          "en": "get two days off",
+          "fa": "دو روز مرخصی گرفتن",
+          "tile": 24
+        },
+        {
+          "en": "an advance",
+          "fa": "مساعده",
+          "tile": 25
+        },
+        {
+          "en": "cancel the meeting",
+          "fa": "جلسه را لغوکردن",
+          "tile": 9
+        },
+        {
+          "en": "put my box here",
+          "fa": "جعبه‌ام را اینجا گذاشتن",
+          "tile": 47
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پاسخ و واکنش",
+      "subtitle": "مخالفت، موافقت یا بی‌تفاوتی را روشن کن.",
+      "cards": [
+        {
+          "en": "Yes, of course.",
+          "fa": "بله، حتماً.",
+          "tile": 35
+        },
+        {
+          "en": "No, not at all.",
+          "fa": "نه، اصلاً.",
+          "tile": 35
+        },
+        {
+          "en": "It doesn’t matter to me.",
+          "fa": "برایم مهم نیست.",
+          "tile": 33
+        },
+        {
+          "en": "I’m worn out.",
+          "fa": "از پا افتاده‌ام.",
+          "tile": 18
+        },
+        {
+          "en": "I’m allergic to smoke.",
+          "fa": "به دود حساسیت دارم.",
+          "tile": 13
+        },
+        {
+          "en": "I mean…",
+          "fa": "منظورم این است…",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اجازهٔ معمولی و مؤدبانه",
+      "subtitle": "بعد از if، شخص و فعل را بیاور.",
+      "cards": [
+        {
+          "en": "Is it okay if I lock it?",
+          "fa": "اشکالی دارد قفلش کنم؟",
+          "tile": 17
+        },
+        {
+          "en": "Is it okay if I come?",
+          "fa": "اشکالی دارد بیایم؟",
+          "tile": 23
+        },
+        {
+          "en": "Do you mind if I sit?",
+          "fa": "اشکالی دارد بنشینم؟",
+          "tile": 6
+        },
+        {
+          "en": "Do you mind if I smoke?",
+          "fa": "اشکالی دارد سیگار بکشم؟",
+          "tile": 13
+        },
+        {
+          "en": "Do you mind if I leave?",
+          "fa": "اشکالی دارد بروم؟",
+          "tile": 28
+        },
+        {
+          "en": "Do you mind if I take it?",
+          "fa": "اشکالی دارد بردارمش؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "Would you mind if…?",
+      "subtitle": "گذشتهٔ ساده این درخواست را مؤدبانه‌تر می‌کند.",
+      "cards": [
+        {
+          "en": "if I left early",
+          "fa": "اگر زودتر بروم",
+          "tile": 28
+        },
+        {
+          "en": "if I stayed here",
+          "fa": "اگر اینجا بمانم",
+          "tile": 7
+        },
+        {
+          "en": "if I gave him an advance",
+          "fa": "اگر مساعده بدهم",
+          "tile": 25
+        },
+        {
+          "en": "if I locked the door",
+          "fa": "اگر در را قفل کنم",
+          "tile": 17
+        },
+        {
+          "en": "if I took a day off",
+          "fa": "اگر یک روز مرخصی بگیرم",
+          "tile": 24
+        },
+        {
+          "en": "if I went home",
+          "fa": "اگر به خانه بروم",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پاسخ‌های روشن",
+      "subtitle": "نه، اصلاً یعنی اجازه می‌دهی.",
+      "cards": [
+        {
+          "en": "No, not at all.",
+          "fa": "نه، اصلاً.",
+          "tile": 35
+        },
+        {
+          "en": "No, of course not.",
+          "fa": "نه، البته که نه.",
+          "tile": 35
+        },
+        {
+          "en": "Yes, of course.",
+          "fa": "بله، حتماً.",
+          "tile": 35
+        },
+        {
+          "en": "It doesn’t matter to me.",
+          "fa": "برایم فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "up to you",
+          "fa": "کاملاً به خودت بستگی دارد.",
+          "tile": 35
+        },
+        {
+          "en": "I mean, it’s okay.",
+          "fa": "منظورم این است که اشکالی ندارد.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Do you mind یا Is it okay؟",
+      "subtitle": "دو راه برای اجازه‌خواستن را با پاسخ درست همراه کن.",
+      "comparisons": [
+        {
+          "title": "Is it okay if…?",
+          "left": {
+            "en": "Is it okay if I leave?",
+            "fa": "اشکالی دارد بروم؟",
+            "tile": 28
+          },
+          "right": {
+            "en": "Yes, of course.",
+            "fa": "بله، حتماً.",
+            "tile": 35
+          },
+          "rule": "موافقت: yes, of course."
+        },
+        {
+          "title": "Do you mind if…?",
+          "left": {
+            "en": "Do you mind if I sit?",
+            "fa": "اشکالی دارد بنشینم؟",
+            "tile": 6
+          },
+          "right": {
+            "en": "No, not at all.",
+            "fa": "نه، اصلاً.",
+            "tile": 35
+          },
+          "rule": "مخالفتی نیست: no, not at all."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "زودتر رفتن",
+      "subtitle": "می‌خواهی زودتر خانه بروی و اجازه می‌گیری.",
+      "cards": [
+        {
+          "en": "Would you mind if I went home early?",
+          "fa": "اشکالی دارد زودتر بروم خانه؟",
+          "tile": 28
+        },
+        {
+          "en": "No, not at all.",
+          "fa": "نه، اصلاً.",
+          "tile": 35
+        },
+        {
+          "en": "Are you sure? I can stay if you want.",
+          "fa": "مطمئنی؟ اگر بخواهی می‌مانم.",
+          "tile": 7
+        },
+        {
+          "en": "It doesn’t matter to me. It’s up to you.",
+          "fa": "برایم فرقی نمی‌کند؛ به خودت بستگی دارد.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "حساسیت به سیگار",
+      "subtitle": "از کسی خواهش می‌کنی در اینجا سیگار نکشد.",
+      "cards": [
+        {
+          "en": "I’m allergic to smoke.",
+          "fa": "به دود حساسیت دارم.",
+          "tile": 13
+        },
+        {
+          "en": "Do you mind if I ask you not to smoke here?",
+          "fa": "اشکالی دارد ازت بخواهم اینجا نکشی؟",
+          "tile": 13
+        },
+        {
+          "en": "No, not at all. I won’t smoke.",
+          "fa": "نه، اصلاً. نمی‌کشم.",
+          "tile": 35
+        },
+        {
+          "en": "Thanks for understanding.",
+          "fa": "ممنون که درک می‌کنی.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اجازه و پاسخ",
+      "formulas": [
+        [
+          {
+            "text": "Is it okay if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[park here]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Would you mind if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[left early]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "ask you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[not to smoke]",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "not at all",
+        "postpone",
+        "advance",
+        "allergic",
+        "worn out"
+      ],
+      "exercises": [
+        {
+          "prompt": "Would you mind if I ___ early? (leave)",
+          "answer": "left",
+          "fa": "اشکالی دارد زودتر بروم؟"
+        },
+        {
+          "prompt": "Do you mind if I ___ here? (sit)",
+          "answer": "sit",
+          "fa": "اشکالی دارد اینجا بنشینم؟"
+        },
+        {
+          "prompt": "No, not ___.",
+          "answer": "at all",
+          "fa": "نه، اصلاً."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اشکالی دارد زودتر بروم خانه؟",
+          "answer": "Would you mind if I went home early?"
+        },
+        {
+          "fa": "اشکالی دارد اینجا پارک کنم؟",
+          "answer": "Do you mind if I park here?"
+        },
+        {
+          "fa": "نه، اصلاً.",
+          "answer": "No, not at all."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر نمی‌خواهی سیگار بکشم، نمی‌کشم.",
+          "answer": "If you want me not to smoke, I won’t."
+        },
+        {
+          "fa": "می‌توانم ازت بخواهم اینجا پارک نکنی؟",
+          "answer": "Can I ask you not to park here?"
+        },
+        {
+          "fa": "برایم فرقی نمی‌کند.",
+          "answer": "It doesn’t matter to me."
+        }
+      ]
+    }
+  ]
+}
