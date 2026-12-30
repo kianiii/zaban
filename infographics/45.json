@@ -1,0 +1,628 @@
+{
+  "lessonId": 45,
+  "title": "مرور · عادت و بسامد",
+  "atlas": {
+    "path": "/infographics/45-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "عادت تکراری را با حال ساده بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " often / never [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اغلب / هرگز ...",
+      "use": "حال ساده با قید بسامد برای عادت؛ never خودش منفی است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He often sets the clock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اغلب ساعت را کوک می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "He never oversleeps.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هرگز خواب نمی‌ماند."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you often watch horror films?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اغلب فیلم ترسناک تماشا می‌کنی؟"
+        }
+      ],
+      "swap": "often پیش از فعل؛ never معنی منفی می‌دهد.",
+      "mistake": {
+        "wrong": "He doesn’t never oversleep.",
+        "right": "He never oversleeps.",
+        "note": "never را با don’t ترکیب نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قصد آینده را از عادت جدا کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Simple present: often]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [be gonna: plan].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اغلب ... می‌کند / قصد دارد ...",
+      "use": "حال ساده برای عادت؛ be gonna برای قصد مشخص آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He works in the staff department.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او در بخش کارگزینی کار می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is gonna resign.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارد استعفا بدهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My brother occasionally smokes; he is gonna give up smoking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرم گاهی سیگار می‌کشد؛ قصد دارد ترک کند."
+        }
+      ],
+      "swap": "often/occasionally عادت؛ gonna برنامه.",
+      "mistake": {
+        "wrong": "He gonna resign.",
+        "right": "He is gonna resign.",
+        "note": "be را پیش از gonna بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال چند وقت یک‌بار بساز",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How often do / does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [verb]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "هر چند وقت یک‌بار ...؟",
+      "use": "How often با do/does دربارهٔ بسامد می‌پرسد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How often do you take your son to a doctor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر چند وقت پسرت را دکتر می‌بری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How often do you change your car oil?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر چند وقت روغن ماشین را عوض می‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How often do you go abroad?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر چند وقت به خارج می‌روی؟"
+        }
+      ],
+      "swap": "does با he/she/it؛ پس از آن فعل پایه.",
+      "mistake": {
+        "wrong": "How often does he goes?",
+        "right": "How often does he go?",
+        "note": "پس از does، s فعل حذف می‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بین دو گزینه انتخاب بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Do you often ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[A]",
+          "tone": "variable"
+        },
+        {
+          "text": " or [B]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اغلب ... یا ...؟",
+      "use": "or دو انتخاب را به هم وصل می‌کند؛ در سؤال بله/خیر do/does می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you often watch horror films or comedies?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اغلب فیلم ترسناک می‌بینی یا کمدی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you drink cola or water with your meal?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با غذا نوشابه می‌خوری یا آب؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Does he read a newspaper or watch TV?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روزنامه می‌خواند یا تلویزیون می‌بیند؟"
+        }
+      ],
+      "swap": "or بین گزینه‌ها؛ do/does با فاعل هماهنگ.",
+      "mistake": {
+        "wrong": "Does he reads or watches TV?",
+        "right": "Does he read or watch TV?",
+        "note": "بعد از does هر دو فعل پایه‌اند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بازار کساد یا وضعیت را توصیف کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "The market ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[is dull]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / [is on ice].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بازار کساد است.",
+      "use": "dull و on ice در این درس دربارهٔ فعالیت کم یا رکود بازار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The market is dull.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بازار کساد است."
+        },
+        {
+          "parts": [
+            {
+              "text": "My husband works for a foreign company.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شوهرم برای شرکت خارجی کار می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "His boss is gonna fire him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیسی قصد دارد اخراجش کند."
+        }
+      ],
+      "swap": "is dull وضعیت؛ works عادت/شغل؛ gonna fire قصد.",
+      "mistake": {
+        "wrong": "The market dull.",
+        "right": "The market is dull.",
+        "note": "dull صفت است و به be نیاز دارد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "عادت و کار",
+      "subtitle": "کار و اوقات فراغت را با عبارت مناسب بگو.",
+      "cards": [
+        {
+          "en": "staff department",
+          "fa": "بخش کارگزینی",
+          "tile": 5
+        },
+        {
+          "en": "set the clock",
+          "fa": "ساعت را کوک کردن",
+          "tile": 6
+        },
+        {
+          "en": "oversleep",
+          "fa": "خواب ماندن",
+          "tile": 7
+        },
+        {
+          "en": "market is dull",
+          "fa": "بازار کساد است",
+          "tile": 8
+        },
+        {
+          "en": "give up smoking",
+          "fa": "سیگار را ترک کردن",
+          "tile": 9
+        },
+        {
+          "en": "free time",
+          "fa": "اوقات فراغت",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزمره",
+      "subtitle": "عبارت‌های خوردن، نوشیدن و نگهداری.",
+      "cards": [
+        {
+          "en": "eat yogurt",
+          "fa": "ماست خوردن",
+          "tile": 11
+        },
+        {
+          "en": "drink water",
+          "fa": "آب نوشیدن",
+          "tile": 12
+        },
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 13
+        },
+        {
+          "en": "change the car oil",
+          "fa": "روغن ماشین عوض کردن",
+          "tile": 14
+        },
+        {
+          "en": "read a newspaper",
+          "fa": "روزنامه خواندن",
+          "tile": 15
+        },
+        {
+          "en": "watch TV",
+          "fa": "تلویزیون دیدن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عادت یا تصمیم؟",
+      "subtitle": "حال ساده را با قصد آینده مقایسه کن.",
+      "cards": [
+        {
+          "en": "often reads a newspaper",
+          "fa": "اغلب روزنامه می‌خواند",
+          "tile": 15
+        },
+        {
+          "en": "quit smoking",
+          "fa": "قصد دارد سیگار را ترک کند",
+          "tile": 9
+        },
+        {
+          "en": "occasionally smokes",
+          "fa": "گاهی سیگار می‌کشد",
+          "tile": 17
+        },
+        {
+          "en": "is gonna get ready",
+          "fa": "قصد دارد آماده شود",
+          "tile": 18
+        },
+        {
+          "en": "often eats for dinner",
+          "fa": "اغلب شام می‌خورد",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · عادت",
+      "subtitle": "قید بسامد و عبارت آینده را تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "عادت",
+          "left": {
+            "en": "He often sets the clock.",
+            "fa": "اغلب ساعت را کوک می‌کند.",
+            "tile": 6
+          },
+          "right": {
+            "en": "He never oversleeps.",
+            "fa": "هرگز خواب نمی‌ماند.",
+            "tile": 7
+          },
+          "rule": "often و never دربارهٔ عادت‌اند."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قصد",
+      "subtitle": "قید بسامد و عبارت آینده را تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "قصد",
+          "left": {
+            "en": "He is gonna resign.",
+            "fa": "قصد دارد استعفا بدهد.",
+            "tile": 20
+          },
+          "right": {
+            "en": "He is gonna give up smoking.",
+            "fa": "قصد دارد سیگار را ترک کند.",
+            "tile": 9
+          },
+          "rule": "be gonna + فعل برای قصد آینده."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · انتخاب",
+      "subtitle": "قید بسامد و عبارت آینده را تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "انتخاب",
+          "left": {
+            "en": "Do you drink cola or water?",
+            "fa": "نوشابه می‌خوری یا آب؟",
+            "tile": 12
+          },
+          "right": {
+            "en": "Do you read or watch TV?",
+            "fa": "می‌خوانی یا تلویزیون می‌بینی؟",
+            "tile": 16
+          },
+          "rule": "or دو گزینه را وصل می‌کند."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کار و اوقات فراغت",
+      "subtitle": "دربارهٔ شغل، بازار و کارهای معمول بپرس.",
+      "cards": [
+        {
+          "en": "What company do you work for?",
+          "fa": "برای چه شرکتی کار می‌کنی؟",
+          "tile": 21
+        },
+        {
+          "en": "The market is dull.",
+          "fa": "بازار کساد است.",
+          "tile": 8
+        },
+        {
+          "en": "His boss is gonna fire him.",
+          "fa": "رئیسی قصد دارد اخراجش کند.",
+          "tile": 22
+        },
+        {
+          "en": "What do you often do in your free time?",
+          "fa": "اغلب در وقت آزادت چه می‌کنی؟",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عادت‌های خانه و بیرون",
+      "subtitle": "بسامد چند کار روزانه را مقایسه کن.",
+      "cards": [
+        {
+          "en": "Do you ever eat out?",
+          "fa": "اصلاً بیرون غذا می‌خوری؟",
+          "tile": 13
+        },
+        {
+          "en": "Do you ever consult anyone?",
+          "fa": "اصلاً با کسی مشورت می‌کنی؟",
+          "tile": 23
+        },
+        {
+          "en": "I occasionally smoke.",
+          "fa": "گاهی سیگار می‌کشم.",
+          "tile": 17
+        },
+        {
+          "en": "I’m gonna give up smoking.",
+          "fa": "قصد دارم سیگار را ترک کنم.",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · حال ساده و قصد",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " often / never [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How often do / does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [verb]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [A] or [B]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " is / are gonna [verb].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "often",
+        "never",
+        "occasionally",
+        "staff department",
+        "oversleep",
+        "give up smoking"
+      ],
+      "exercises": [
+        {
+          "prompt": "How often ___ your brother call?",
+          "answer": "does",
+          "fa": "برادرت هر چند وقت زنگ می‌زند؟"
+        },
+        {
+          "prompt": "He ___ oversleeps.",
+          "answer": "never",
+          "fa": "او هرگز خواب نمی‌ماند."
+        },
+        {
+          "prompt": "She is gonna ___ smoking.",
+          "answer": "give up",
+          "fa": "قصد دارد سیگار را ترک کند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هر چند وقت پسرت را دکتر می‌بری؟",
+          "answer": "How often do you take your son to a doctor?"
+        },
+        {
+          "fa": "او هرگز خواب نمی‌ماند.",
+          "answer": "He never oversleeps."
+        },
+        {
+          "fa": "اغلب فیلم ترسناک می‌بینی یا کمدی؟",
+          "answer": "Do you often watch horror films or comedies?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "بازار کساد است؛ رئیسی قصد دارد اخراجش کند.",
+          "answer": "The market is dull; his boss is gonna fire him."
+        },
+        {
+          "fa": "برادرم گاهی سیگار می‌کشد؛ قصد دارد ترک کند.",
+          "answer": "My brother occasionally smokes; he is gonna give up smoking."
+        },
+        {
+          "fa": "در اوقات فراغتت اغلب چه کار می‌کنی؟",
+          "answer": "What do you often do in your free time?"
+        }
+      ]
+    }
+  ]
+}
