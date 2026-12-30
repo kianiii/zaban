@@ -1,0 +1,864 @@
+{
+  "lessonId": 89,
+  "title": "توصیف ظاهر · شناختن و تمایز",
+  "atlas": {
+    "path": "/infographics/89-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "قد و هیکل را توصیف کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "He is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[about my height]",
+          "tone": "variable"
+        },
+        {
+          "text": " and ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[slim]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تقریباً هم‌قد من و لاغراندام است.",
+      "use": "برای توصیف کلی، height و build را با صفت بیان کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is about your height.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تقریباً هم‌قد توست."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is tall and rather thin.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قدبلند و نسبتاً لاغر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is average height and rather heavy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قد متوسط و نسبتاً درشت‌اندام است."
+        }
+      ],
+      "swap": "tall/short/average height; slim/thin/heavy.",
+      "mistake": {
+        "wrong": "He is a dwarf.",
+        "right": "He is very short.",
+        "note": "برای توصیف محترمانه از صفت short استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدل مو را توصیف کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "He has got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[curly / straight / wavy]",
+          "tone": "variable"
+        },
+        {
+          "text": " hair.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "موهای فر / صاف / موج‌دار دارد.",
+      "use": "has got + نوع یا رنگ مو.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He has got curly hair.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موهای فرفری دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has got blond straight hair.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موهای صاف بلوند دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has got dark wavy hair.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موهای تیرهٔ موج‌دار دارد."
+        }
+      ],
+      "swap": "curly/straight/wavy hair; blond/dark hair.",
+      "mistake": {
+        "wrong": "He has curly hairs.",
+        "right": "He has curly hair.",
+        "note": "hair در توصیف کلی غیرقابل‌شمارش است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدل مو یا موی صورت را نام ببر",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "He has got ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[a beard / a ponytail]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ریش / دم‌اسبی دارد.",
+      "use": "از اسم‌های دقیق برای مدل مو و موی صورت استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He has got a mustache.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سبیل دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He has got a beard and stubble.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ریش و ته‌ریش دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has got her hair in a bun.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موهایش را گوجه‌ای بسته است."
+        }
+      ],
+      "swap": "beard/mustache/stubble; bun/bob/ponytail.",
+      "mistake": {
+        "wrong": "He has got beard.",
+        "right": "He has got a beard.",
+        "note": "اسم مفرد قابل‌شمارش با a می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش کن کسی را می‌شناسی یا نه",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Do you think you can ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[recognize him]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر می‌کنی بتوانی او را بشناسی؟",
+      "use": "recognize یعنی تشخیص‌دادن کسی یا چیزی که دیده‌ای.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you think you can recognize him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کنی بتوانی او را بشناسی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I think I can recognize her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر می‌کنم بتوانم او را بشناسم."
+        },
+        {
+          "parts": [
+            {
+              "text": "His face is badly burned; I can’t recognize him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "صورتش بد سوخته؛ نمی‌توانم بشناسمش."
+        }
+      ],
+      "swap": "recognize a person/face.",
+      "mistake": {
+        "wrong": "I can recognize to him.",
+        "right": "I can recognize him.",
+        "note": "recognize مفعول مستقیم می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو چیز را از هم تشخیص بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Can you distinguish]",
+          "tone": "variable"
+        },
+        {
+          "text": " ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[good]",
+          "tone": "variable"
+        },
+        {
+          "text": " from ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[bad]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانی خوب را از بد تشخیص بدهی؟",
+      "use": "distinguish A from B برای تمایز دو چیز.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can you distinguish good from bad?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی خوب را از بد تشخیص بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "He can’t distinguish English from French.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او انگلیسی را از فرانسوی تشخیص نمی‌دهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you distinguish the twins?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی دوقلوها را از هم تشخیص بدهی؟"
+        }
+      ],
+      "swap": "distinguish A from B.",
+      "mistake": {
+        "wrong": "distinguish good and bad apart",
+        "right": "distinguish good from bad",
+        "note": "ساخت رایج با from است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چه برسد به کاری سخت‌تر",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I can’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[earn money]",
+          "tone": "variable"
+        },
+        {
+          "text": ", let alone ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[run a company]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پول درآوردن از من برنمی‌آید، چه برسد به ادارهٔ شرکت.",
+      "use": "let alone برای کاری سخت‌تر یا نامحتمل‌تر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t earn money, let alone run a company.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پول درآوردن از من برنمی‌آید، چه برسد به ادارهٔ شرکت."
+        },
+        {
+          "parts": [
+            {
+              "text": "He can’t distinguish good from bad, let alone get married.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوب را از بد تشخیص نمی‌دهد، چه برسد به ازدواج."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t cook, let alone run a restaurant.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آشپزی بلد نیستم، چه برسد به ادارهٔ رستوران."
+        }
+      ],
+      "swap": "cannot do A, let alone B.",
+      "mistake": {
+        "wrong": "I can’t do it, let alone to run a company.",
+        "right": "I can’t do it, let alone run a company.",
+        "note": "پس از let alone شکل پایهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تشخیص پزشکی را با مجهول بیان کن",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "[The disease]",
+          "tone": "variable"
+        },
+        {
+          "text": " has been diagnosed as ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[cancer]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بیماری سرطان تشخیص داده شده است.",
+      "use": "diagnose something as + condition؛ مجهول: be diagnosed as.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The disease has been diagnosed as cancer.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیماری سرطان تشخیص داده شده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The doctor diagnosed the illness.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پزشک بیماری را تشخیص داد."
+        },
+        {
+          "parts": [
+            {
+              "text": "His condition was diagnosed last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وضعیتش هفتهٔ پیش تشخیص داده شد."
+        }
+      ],
+      "swap": "diagnose a disease; diagnosed as + condition.",
+      "mistake": {
+        "wrong": "The disease has diagnosed cancer.",
+        "right": "The disease has been diagnosed as cancer.",
+        "note": "در مجهول از been و as استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از مهربانی کسی تشکر کن",
+      "tile": "7",
+      "formula": [
+        {
+          "text": "It’s kind of you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to lend me the money]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "لطف کردی که پول را به من قرض دادی.",
+      "use": "It’s kind of you + to + فعل برای تشکر از لطف.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s kind of you to lend me the money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطف کردی پول را به من قرض دادی."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s nice of you to help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطف کردی کمک کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks very much for helping.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی ممنون که کمک کردی."
+        }
+      ],
+      "swap": "kind/nice of you + to + verb.",
+      "mistake": {
+        "wrong": "It’s kind for you to help.",
+        "right": "It’s kind of you to help.",
+        "note": "عبارت رایج kind of you است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قد و هیکل",
+      "subtitle": "صفت‌ها را با احترام و دقت انتخاب کن.",
+      "cards": [
+        {
+          "en": "tall",
+          "fa": "قدبلند",
+          "tile": 2
+        },
+        {
+          "en": "short",
+          "fa": "قدکوتاه",
+          "tile": 3
+        },
+        {
+          "en": "average height",
+          "fa": "قد متوسط",
+          "tile": 2
+        },
+        {
+          "en": "heavy-set",
+          "fa": "درشت‌اندام",
+          "tile": 4
+        },
+        {
+          "en": "slim",
+          "fa": "خوش‌اندام / باریک",
+          "tile": 5
+        },
+        {
+          "en": "thin",
+          "fa": "لاغر",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مو و چهره",
+      "subtitle": "مدل مو و موی صورت را توصیف کن.",
+      "cards": [
+        {
+          "en": "curly hair",
+          "fa": "موی فرفری",
+          "tile": 7
+        },
+        {
+          "en": "straight hair",
+          "fa": "موی صاف",
+          "tile": 8
+        },
+        {
+          "en": "wavy hair",
+          "fa": "موی موج‌دار",
+          "tile": 1
+        },
+        {
+          "en": "a bald head",
+          "fa": "سر طاس",
+          "tile": 9
+        },
+        {
+          "en": "a mustache",
+          "fa": "سبیل",
+          "tile": 11
+        },
+        {
+          "en": "a goatee",
+          "fa": "ریش بزی",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "توصیف سریع",
+      "subtitle": "چند ویژگی را برای شناسایی فرد کنار هم بگذار.",
+      "cards": [
+        {
+          "en": "about your height",
+          "fa": "تقریباً هم‌قد تو",
+          "tile": 0
+        },
+        {
+          "en": "blond straight hair",
+          "fa": "موی صاف بلوند",
+          "tile": 8
+        },
+        {
+          "en": "dark wavy hair",
+          "fa": "موی تیره و موج‌دار",
+          "tile": 1
+        },
+        {
+          "en": "a short bob",
+          "fa": "مدل موی باب کوتاه",
+          "tile": 14
+        },
+        {
+          "en": "a ponytail",
+          "fa": "دم‌اسبی",
+          "tile": 14
+        },
+        {
+          "en": "a little bald",
+          "fa": "کمی طاس",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "تشخیص و تشکر",
+      "subtitle": "برای شناسایی، تمایز و پاسخ مهربانانه.",
+      "cards": [
+        {
+          "en": "recognize his face",
+          "fa": "چهره‌اش را شناختن",
+          "tile": 15
+        },
+        {
+          "en": "distinguish A from B",
+          "fa": "A را از B تشخیص دادن",
+          "tile": 4
+        },
+        {
+          "en": "let alone",
+          "fa": "چه برسد به",
+          "tile": 5
+        },
+        {
+          "en": "It’s kind of you.",
+          "fa": "لطف کردی.",
+          "tile": 7
+        },
+        {
+          "en": "No mention of it.",
+          "fa": "قابلی نداشت.",
+          "tile": 25
+        },
+        {
+          "en": "I can’t recognize him.",
+          "fa": "نمی‌توانم بشناسمش.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ویژگی‌ها به شناسایی کمک می‌کنند",
+      "subtitle": "از نشانه‌های کلی به جزئی برو.",
+      "comparisons": [
+        {
+          "title": "اندام",
+          "left": {
+            "en": "He is about your height.",
+            "fa": "تقریباً هم‌قد توست.",
+            "tile": 0
+          },
+          "right": {
+            "en": "He is rather slim.",
+            "fa": "نسبتاً باریک‌اندام است.",
+            "tile": 5
+          },
+          "rule": "قد و هیکل"
+        },
+        {
+          "title": "مو و چهره",
+          "left": {
+            "en": "He has curly hair.",
+            "fa": "موهای فرفری دارد.",
+            "tile": 7
+          },
+          "right": {
+            "en": "He has a beard.",
+            "fa": "ریش دارد.",
+            "tile": 11
+          },
+          "rule": "مدل مو و موی صورت"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دنبال همکارت می‌گردم",
+      "subtitle": "با چند ویژگی ظاهری، او را شناسایی کن.",
+      "cards": [
+        {
+          "en": "He is about your height.",
+          "fa": "تقریباً هم‌قد توست.",
+          "tile": 0
+        },
+        {
+          "en": "He has dark wavy hair.",
+          "fa": "موهای تیره و موج‌دار دارد.",
+          "tile": 1
+        },
+        {
+          "en": "He has a mustache.",
+          "fa": "سبیل دارد.",
+          "tile": 11
+        },
+        {
+          "en": "Do you think you can recognize him?",
+          "fa": "فکر می‌کنی می‌توانی بشناسیش؟",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "از هم تشخیص‌دادن",
+      "subtitle": "ویژگی‌ها و توانایی‌ها را با عبارت مناسب بگو.",
+      "cards": [
+        {
+          "en": "He can’t distinguish English from French.",
+          "fa": "او انگلیسی را از فرانسوی تشخیص نمی‌دهد.",
+          "tile": 4
+        },
+        {
+          "en": "I can’t earn money.",
+          "fa": "نمی‌توانم پول دربیاورم.",
+          "tile": 22
+        },
+        {
+          "en": "I can’t run the company, let alone lead it.",
+          "fa": "نمی‌توانم شرکت را اداره کنم، چه برسد به رهبری آن.",
+          "tile": 23
+        },
+        {
+          "en": "It’s kind of you to help.",
+          "fa": "لطف کردی که کمک کردی.",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · ظاهر و تمایز",
+      "formulas": [
+        [
+          {
+            "text": "He has got ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[curly / wavy]",
+            "tone": "variable"
+          },
+          {
+            "text": " hair.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Can you distinguish]",
+            "tone": "variable"
+          },
+          {
+            "text": " ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[good]",
+            "tone": "variable"
+          },
+          {
+            "text": " from ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[bad]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I can’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do A]",
+            "tone": "variable"
+          },
+          {
+            "text": ", let alone ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do B]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "average height",
+        "slim",
+        "curly hair",
+        "recognize",
+        "distinguish from",
+        "diagnosed as"
+      ],
+      "exercises": [
+        {
+          "prompt": "He has ___ beard.",
+          "answer": "a",
+          "fa": "او ریش دارد."
+        },
+        {
+          "prompt": "Can you distinguish good ___ bad?",
+          "answer": "from",
+          "fa": "می‌توانی خوب را از بد تشخیص بدهی؟"
+        },
+        {
+          "prompt": "The illness has been diagnosed ___ cancer.",
+          "answer": "as",
+          "fa": "بیماری سرطان تشخیص داده شده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "او تقریباً هم‌قد توست.",
+          "answer": "He is about your height."
+        },
+        {
+          "fa": "موهای فرفری دارد.",
+          "answer": "He has got curly hair."
+        },
+        {
+          "fa": "فکر می‌کنی بتوانی او را بشناسی؟",
+          "answer": "Do you think you can recognize him?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانی خوب را از بد تشخیص بدهی؟",
+          "answer": "Can you distinguish good from bad?"
+        },
+        {
+          "fa": "بیماری سرطان تشخیص داده شده است.",
+          "answer": "The disease has been diagnosed as cancer."
+        },
+        {
+          "fa": "لطف کردی که به من قرض دادی.",
+          "answer": "It’s kind of you to lend me the money."
+        }
+      ]
+    }
+  ]
+}
