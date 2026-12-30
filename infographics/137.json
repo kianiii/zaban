@@ -1,0 +1,786 @@
+{
+  "lessonId": 137,
+  "title": "اجازه، هماهنگی و علت · check with / What made you?",
+  "atlas": {
+    "path": "/infographics/137-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "اجازه‌گرفتن با be allowed to",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Are you allowed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take pictures in museums]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اجازه دارید در موزه‌ها عکس بگیرید؟",
+      "use": "be allowed to + فعل پایه؛ برای پرسش، am/is/are را پیش از فاعل بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you allowed to take pictures here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه داری اینجا عکس بگیری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are we allowed to feed the animals?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه داریم به حیوان‌ها غذا بدهیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "We aren’t allowed to meet without approval.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بدون هماهنگی اجازهٔ جلسه نداریم."
+        }
+      ],
+      "swap": "subject + be allowed to + verb.",
+      "mistake": {
+        "wrong": "Are you allowed take pictures?",
+        "right": "Are you allowed to take pictures?",
+        "note": "پس از allowed در این ساختار to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "نظر منفی را نرم بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I don’t think you’re allowed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[hold the meeting alone]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر نمی‌کنم اجازه داشته باشی جلسه را تنها برگزار کنی.",
+      "use": "I don’t think + جمله؛ برای بیان محترمانهٔ نظر منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t think you’re allowed to hold the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم اجازه داشته باشی جلسه را برگزار کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t think she allows parties here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم او اینجا اجازهٔ مهمانی بدهد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t think we can negotiate alone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر نمی‌کنم بتوانیم تنها مذاکره کنیم."
+        }
+      ],
+      "swap": "I don’t think + subject + verb.",
+      "mistake": {
+        "wrong": "I think you don’t allowed.",
+        "right": "I don’t think you’re allowed.",
+        "note": "I don’t think را ابتدای نظر منفی بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اجازه‌دادن به شخص: allow + object + to",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Does your father allow you to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stay out late]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پدرت اجازه می‌دهد تا دیروقت بیرون بمانی؟",
+      "use": "allow + شخص + to + فعل؛ در سؤال با does، فعل allow پایه می‌ماند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Does your father allow you to stay out late?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت اجازه می‌دهد تا دیر بیرون بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "She allowed me to hold the meeting.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او اجازه داد جلسه را برگزار کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They don’t allow us to enter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازه نمی‌دهند وارد شویم."
+        }
+      ],
+      "swap": "allow + someone + to + verb.",
+      "mistake": {
+        "wrong": "Does she allows you to leave?",
+        "right": "Does she allow you to leave?",
+        "note": "پس از does، allow بدون s می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیش از اقدام با کسی چک کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You’d better check ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with your father]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است با پدرت چک کنی.",
+      "use": "had better + فعل پایه برای توصیهٔ مستقیم؛ check with someone یعنی با کسی هماهنگ/بررسی کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You’d better check with your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است با پدرت چک کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Check with the manager first.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اول با مدیر هماهنگ کن."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’d better ask your teacher.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است از معلمت بپرسی."
+        }
+      ],
+      "swap": "had better + base verb; check with + person.",
+      "mistake": {
+        "wrong": "You’d better to check with her.",
+        "right": "You’d better check with her.",
+        "note": "پس از had better فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کمک: anything else",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Is there anything else I can help you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[with]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کار دیگری هست که بتوانم در آن کمکت کنم؟",
+      "use": "anything else یعنی چیز دیگری؛ help someone with something.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is there anything else I can help you with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کار دیگری هست که بتوانم در آن کمکت کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I help you with the paperwork?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم در کارهای اداری کمکت کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is there anything I can do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاری از دستم برمی‌آید؟"
+        }
+      ],
+      "swap": "help someone with + thing.",
+      "mistake": {
+        "wrong": "What else can I help you?",
+        "right": "Is there anything else I can help you with?",
+        "note": "برای اشاره به کار/موضوع، with بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "علت نتیجه را بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Whatever made you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[stay hungry]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی باعث شد گرسنه بمانی؟",
+      "use": "What made you…? و Whatever made you…? علت تصمیم/نتیجه را می‌پرسند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Whatever made you stay hungry?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد گرسنه بمانی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What made you change your plan?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد برنامه‌ات را عوض کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What made them postpone the meeting?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد جلسه را عقب بیندازند؟"
+        }
+      ],
+      "swap": "What / Whatever made + object + base verb?",
+      "mistake": {
+        "wrong": "What made you to leave?",
+        "right": "What made you leave?",
+        "note": "بعد از made + مفعول، فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "هماهنگی و جلسه",
+      "subtitle": "واژه‌های برنامه‌ریزی و تصمیم.",
+      "cards": [
+        {
+          "en": "check with someone",
+          "fa": "با کسی هماهنگ کردن",
+          "tile": 6
+        },
+        {
+          "en": "hold a meeting",
+          "fa": "جلسه برگزار کردن",
+          "tile": 7
+        },
+        {
+          "en": "chairman",
+          "fa": "رئیس هیئت‌مدیره",
+          "tile": 8
+        },
+        {
+          "en": "approval",
+          "fa": "تأیید / هماهنگی",
+          "tile": 9
+        },
+        {
+          "en": "negotiate",
+          "fa": "مذاکره کردن",
+          "tile": 10
+        },
+        {
+          "en": "postpone",
+          "fa": "عقب انداختن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اجازه و کمک",
+      "subtitle": "عبارت‌های پرکاربرد در پرسش‌های روزمره.",
+      "cards": [
+        {
+          "en": "be allowed to",
+          "fa": "اجازه داشتن",
+          "tile": 0
+        },
+        {
+          "en": "allow someone to",
+          "fa": "به کسی اجازه دادن",
+          "tile": 2
+        },
+        {
+          "en": "anything else",
+          "fa": "چیز دیگری",
+          "tile": 4
+        },
+        {
+          "en": "help with",
+          "fa": "در چیزی کمک کردن",
+          "tile": 4
+        },
+        {
+          "en": "check first",
+          "fa": "اول بررسی کردن",
+          "tile": 3
+        },
+        {
+          "en": "stay out late",
+          "fa": "تا دیروقت بیرون ماندن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دیدار و تصمیم",
+      "subtitle": "ترکیب‌های رایج برای علت و نتیجه.",
+      "cards": [
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 13
+        },
+        {
+          "en": "stay hungry",
+          "fa": "گرسنه ماندن",
+          "tile": 14
+        },
+        {
+          "en": "change your plan",
+          "fa": "برنامه را عوض کردن",
+          "tile": 15
+        },
+        {
+          "en": "feed the animals",
+          "fa": "به حیوان‌ها غذا دادن",
+          "tile": 16
+        },
+        {
+          "en": "tease the animals",
+          "fa": "حیوان‌ها را اذیت کردن",
+          "tile": 17
+        },
+        {
+          "en": "jump the queue",
+          "fa": "از صف جلو زدن",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیش از انجام کار",
+      "subtitle": "از اجازه و هماهنگی مطمئن شو.",
+      "cards": [
+        {
+          "en": "allowed to?",
+          "fa": "اجازه هست؟",
+          "tile": 0
+        },
+        {
+          "en": "You’d better check first.",
+          "fa": "بهتر است اول بررسی کنی.",
+          "tile": 3
+        },
+        {
+          "en": "Check with the manager.",
+          "fa": "با مدیر هماهنگ کن.",
+          "tile": 6
+        },
+        {
+          "en": "There’s a written rule.",
+          "fa": "قانون مکتوبی هست.",
+          "tile": 19
+        },
+        {
+          "en": "I don’t think it’s allowed.",
+          "fa": "فکر نمی‌کنم مجاز باشد.",
+          "tile": 1
+        },
+        {
+          "en": "Thanks for reminding me.",
+          "fa": "ممنون که یادآوری کردی.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهاد و پی‌گیری",
+      "subtitle": "پرسش کوتاه و پاسخ طبیعی بساز.",
+      "cards": [
+        {
+          "en": "Is there anything else?",
+          "fa": "چیز دیگری هست؟",
+          "tile": 4
+        },
+        {
+          "en": "Can I help you with it?",
+          "fa": "می‌توانم در آن کمکت کنم؟",
+          "tile": 4
+        },
+        {
+          "en": "What made you?",
+          "fa": "چه چیزی باعث شد؟",
+          "tile": 5
+        },
+        {
+          "en": "eat out",
+          "fa": "بیرون غذا خوردن",
+          "tile": 13
+        },
+        {
+          "en": "Then what happened?",
+          "fa": "بعد چه شد؟",
+          "tile": 21
+        },
+        {
+          "en": "I stayed hungry.",
+          "fa": "گرسنه ماندم.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "allow یا be allowed؟",
+      "subtitle": "اولی اجازه‌دهنده را می‌گوید؛ دومی کسی را که اجازه دارد.",
+      "comparisons": [
+        {
+          "title": "اجازه‌دهنده",
+          "left": {
+            "en": "My father allows me to stay out.",
+            "fa": "پدرم اجازه می‌دهد بیرون بمانم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "They allow us to enter.",
+            "fa": "به ما اجازهٔ ورود می‌دهند.",
+            "tile": 2
+          },
+          "rule": "allow + person + to + verb."
+        },
+        {
+          "title": "دارندهٔ اجازه",
+          "left": {
+            "en": "I’m allowed to stay out.",
+            "fa": "اجازه دارم بیرون بمانم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "We’re allowed to enter.",
+            "fa": "اجازهٔ ورود داریم.",
+            "tile": 0
+          },
+          "rule": "subject + be allowed to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "What made you یا Why did you؟",
+      "subtitle": "هر دو علت را می‌پرسند؛ made بر چیزی که نتیجه را برانگیخت تأکید دارد.",
+      "comparisons": [
+        {
+          "title": "پرسش مستقیم علت",
+          "left": {
+            "en": "Why did you stay hungry?",
+            "fa": "چرا گرسنه ماندی؟",
+            "tile": 14
+          },
+          "right": {
+            "en": "Why did they postpone it?",
+            "fa": "چرا عقبش انداختند؟",
+            "tile": 11
+          },
+          "rule": "Why did + فاعل + فعل پایه؟"
+        },
+        {
+          "title": "علت ایجادکننده",
+          "left": {
+            "en": "What made you stay hungry?",
+            "fa": "چه چیزی باعث شد گرسنه بمانی؟",
+            "tile": 5
+          },
+          "right": {
+            "en": "Whatever made you change plans?",
+            "fa": "چه چیزی باعث شد برنامه را عوض کنی؟",
+            "tile": 5
+          },
+          "rule": "made + مفعول + فعل پایه؛ بدون to."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "موزه و مجوز",
+      "subtitle": "بازدیدکنندگان دربارهٔ غذا دادن به حیوان‌ها سؤال می‌کنند.",
+      "cards": [
+        {
+          "en": "Are we allowed to feed the animals?",
+          "fa": "اجازه داریم به حیوان‌ها غذا بدهیم؟",
+          "tile": 0
+        },
+        {
+          "en": "I don’t think so. You’d better check with the guide.",
+          "fa": "فکر نمی‌کنم. بهتر است با راهنما هماهنگ کنی.",
+          "tile": 3
+        },
+        {
+          "en": "Is there anything else I should know?",
+          "fa": "چیز دیگری هست که باید بدانم؟",
+          "tile": 4
+        },
+        {
+          "en": "Yes, please don’t tease the animals.",
+          "fa": "بله، لطفاً حیوان‌ها را اذیت نکن.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام چه شد؟",
+      "subtitle": "دوستان دربارهٔ برنامهٔ شام و گرسنه‌ماندن صحبت می‌کنند.",
+      "cards": [
+        {
+          "en": "Didn’t you say you were going to eat out?",
+          "fa": "مگر نگفتی می‌خواهی بیرون غذا بخوری؟",
+          "tile": 13
+        },
+        {
+          "en": "Yes, but the meeting ran late.",
+          "fa": "بله، اما جلسه طول کشید.",
+          "tile": 7
+        },
+        {
+          "en": "Whatever made you stay hungry?",
+          "fa": "چه چیزی باعث شد گرسنه بمانی؟",
+          "tile": 5
+        },
+        {
+          "en": "I had no time. I should have checked the schedule.",
+          "fa": "وقت نداشتم؛ باید برنامه را بررسی می‌کردم.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اجازه و هماهنگی",
+      "formulas": [
+        [
+          {
+            "text": "Are you allowed to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[take pictures]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Does your father allow you to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[stay out late]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You’d better check ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with your manager]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is there anything else I can help you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[with]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "allowed to",
+        "allow someone to",
+        "check with",
+        "hold a meeting",
+        "anything else",
+        "whatever made you"
+      ],
+      "exercises": [
+        {
+          "prompt": "Does she ___ you to go?",
+          "answer": "allow",
+          "fa": "او اجازه می‌دهد بروی؟"
+        },
+        {
+          "prompt": "You’d better ___ with your teacher.",
+          "answer": "check",
+          "fa": "بهتر است با معلمت چک کنی."
+        },
+        {
+          "prompt": "What made you ___ hungry?",
+          "answer": "stay",
+          "fa": "چه چیزی باعث شد گرسنه بمانی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اجازه دارید در موزه عکس بگیرید؟",
+          "answer": "Are you allowed to take pictures in museums?"
+        },
+        {
+          "fa": "بهتر است با پدرت چک کنی.",
+          "answer": "You’d better check with your father."
+        },
+        {
+          "fa": "کاری دیگر از دستم برمی‌آید؟",
+          "answer": "Is there anything else I can help you with?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرت اجازه می‌دهد تا دیروقت بیرون بمانی؟",
+          "answer": "Does your father allow you to stay out late?"
+        },
+        {
+          "fa": "چه چیزی باعث شد گرسنه بمانی؟",
+          "answer": "Whatever made you stay hungry?"
+        },
+        {
+          "fa": "فکر نمی‌کنم اجازه داشته باشی جلسه را برگزار کنی.",
+          "answer": "I don’t think you’re allowed to hold the meeting."
+        }
+      ]
+    }
+  ]
+}
