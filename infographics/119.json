@@ -1,0 +1,772 @@
+{
+  "lessonId": 119,
+  "title": "خاطره، قول و ناامیدی · remember doing",
+  "atlas": {
+    "path": "/infographics/119-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "خاطره را با remember + ing بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[putting the money on the table]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادم می‌آید پول را روی میز گذاشتم.",
+      "use": "remember doing برای یادآوری کاری است که انجام شده؛ remember to do برای یادآوری وظیفه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I remember putting the money on the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید پول را روی میز گذاشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember speaking with your boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید با رئیست صحبت کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember calling the ambulance.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید به آمبولانس زنگ زدم."
+        }
+      ],
+      "swap": "remember + verb-ing = یادآوری خاطره.",
+      "mistake": {
+        "wrong": "I remember to put the money there yesterday.",
+        "right": "I remember putting the money there yesterday.",
+        "note": "برای خاطرهٔ گذشته، فعل ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وظیفه را با be supposed to بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "You were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[supposed to put in a good word]",
+          "tone": "variable"
+        },
+        {
+          "text": " for me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار بود پیش رئیست از من تعریف کنی.",
+      "use": "be supposed to + فعل ساده برای وظیفه یا انتظاری که از قبل بوده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You were supposed to call me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود به من زنگ بزنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was supposed to speak with your boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار بود با رئیست صحبت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is supposed to be up and about.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است سرپا باشد."
+        }
+      ],
+      "swap": "be supposed to + base verb.",
+      "mistake": {
+        "wrong": "You were supposed speaking with him.",
+        "right": "You were supposed to speak with him.",
+        "note": "بعد از supposed از to + فعل ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیش کسی از دیگری تعریف کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Put in a good word ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for me]",
+          "tone": "variable"
+        },
+        {
+          "text": " to your boss.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پیش رئیست از من تعریف کن.",
+      "use": "put in a good word for someone یعنی پیش دیگری از کسی حمایت یا تعریف کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you put in a good word for me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است پیش او از من تعریف کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "She put in a good word for her colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او پیش رئیس از همکارش تعریف کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I put in a good word for you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیش او از تو تعریف کردم."
+        }
+      ],
+      "swap": "put in a good word for + person.",
+      "mistake": {
+        "wrong": "Put a good word me.",
+        "right": "Put in a good word for me.",
+        "note": "in و for بخشی از این ترکیب‌اند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از let someone down برای ناامیدکردن بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You have ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let me down]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ناامیدم کردی.",
+      "use": "let someone down یعنی به قول یا انتظار کسی عمل نکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You have let me down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ناامیدم کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t want to let my family down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم خانواده‌ام را ناامید کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He let his friend down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او دوستش را ناامید کرد."
+        }
+      ],
+      "swap": "let + person + down.",
+      "mistake": {
+        "wrong": "You let down me.",
+        "right": "You let me down.",
+        "note": "ضمیر مفعولی میان let و down می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای حدس دربارهٔ گذشته از must have بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[must have made a mistake]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً اشتباه کرده‌ای.",
+      "use": "must have + شکل سوم فعل برای حدس قوی دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You must have made a mistake.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً اشتباه کرده‌ای."
+        },
+        {
+          "parts": [
+            {
+              "text": "She must have put the money on the table.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً پول را روی میز گذاشته."
+        },
+        {
+          "parts": [
+            {
+              "text": "He must have forgotten his promise.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً قولش را فراموش کرده."
+        }
+      ],
+      "swap": "must have + past participle.",
+      "mistake": {
+        "wrong": "You must made a mistake.",
+        "right": "You must have made a mistake.",
+        "note": "پس از must، have لازم است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای نفس‌دادن از اصطلاح درست استفاده کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Let me give you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[mouth-to-mouth]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بگذار تنفس دهان‌به‌دهان بدهم.",
+      "use": "عبارت natural: give someone mouth-to-mouth؛ breath of life یعنی جان تازه، نه احیای تنفسی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Let me give him mouth-to-mouth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگذار تنفس دهان‌به‌دهان بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Call an ambulance now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "الان به آمبولانس زنگ بزن."
+        },
+        {
+          "parts": [
+            {
+              "text": "She needs first aid.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به کمک‌های اولیه نیاز دارد."
+        }
+      ],
+      "swap": "give someone mouth-to-mouth.",
+      "mistake": {
+        "wrong": "Let me give you a breath of life.",
+        "right": "Let me give you mouth-to-mouth.",
+        "note": "برای کمک تنفسی از mouth-to-mouth استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قول و رابطه",
+      "subtitle": "حمایت، تعریف و ناامیدکردن.",
+      "cards": [
+        {
+          "en": "put in a good word",
+          "fa": "پیش کسی تعریف کردن",
+          "tile": 6
+        },
+        {
+          "en": "let someone down",
+          "fa": "کسی را ناامید کردن",
+          "tile": 7
+        },
+        {
+          "en": "keep a promise",
+          "fa": "به قول عمل کردن",
+          "tile": 8
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه کردن",
+          "tile": 9
+        },
+        {
+          "en": "remember doing",
+          "fa": "یادآوری کار انجام‌شده",
+          "tile": 0
+        },
+        {
+          "en": "be supposed to",
+          "fa": "قرار / وظیفه داشتن",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "آسیب و کمک‌های اولیه",
+      "subtitle": "از درد قفسهٔ سینه تا کمک فوری.",
+      "cards": [
+        {
+          "en": "chest pain",
+          "fa": "درد قفسهٔ سینه",
+          "tile": 10
+        },
+        {
+          "en": "first aid",
+          "fa": "کمک‌های اولیه",
+          "tile": 11
+        },
+        {
+          "en": "ambulance",
+          "fa": "آمبولانس",
+          "tile": 12
+        },
+        {
+          "en": "mouth-to-mouth",
+          "fa": "تنفس دهان‌به‌دهان",
+          "tile": 13
+        },
+        {
+          "en": "break a leg",
+          "fa": "پا را شکستن",
+          "tile": 14
+        },
+        {
+          "en": "sprain an ankle",
+          "fa": "مچ پا را پیچاندن",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حال بیمار",
+      "subtitle": "از بدترشدن تا دوباره سرپا شدن.",
+      "cards": [
+        {
+          "en": "death warmed up",
+          "fa": "خیلی رنگ‌پریده و ناخوش",
+          "tile": 16
+        },
+        {
+          "en": "go downhill",
+          "fa": "رو به بدترشدن رفتن",
+          "tile": 17
+        },
+        {
+          "en": "up and about",
+          "fa": "سرپا و فعال",
+          "tile": 18
+        },
+        {
+          "en": "have an operation",
+          "fa": "عمل جراحی کردن",
+          "tile": 19
+        },
+        {
+          "en": "on the table",
+          "fa": "روی میز",
+          "tile": 20
+        },
+        {
+          "en": "be worried about",
+          "fa": "نگران بودن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قول و انتظار",
+      "subtitle": "بگو چه کاری قرار بوده انجام شود.",
+      "cards": [
+        {
+          "en": "You were supposed to call.",
+          "fa": "قرار بود زنگ بزنی.",
+          "tile": 1
+        },
+        {
+          "en": "put in a good word for me",
+          "fa": "پیش او از من تعریف کن",
+          "tile": 6
+        },
+        {
+          "en": "You have let me down.",
+          "fa": "ناامیدم کردی.",
+          "tile": 7
+        },
+        {
+          "en": "remember speaking",
+          "fa": "یادم هست صحبت کردم",
+          "tile": 0
+        },
+        {
+          "en": "I haven’t done anything wrong.",
+          "fa": "کار اشتباهی نکرده‌ام.",
+          "tile": 22
+        },
+        {
+          "en": "What makes you say that?",
+          "fa": "چرا این را می‌گویی؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "نگرانی و مراقبت",
+      "subtitle": "عبارت‌های مکالمه برای بیمار و همراه.",
+      "cards": [
+        {
+          "en": "Is your mother all right?",
+          "fa": "مادرت حالش خوب است؟",
+          "tile": 24
+        },
+        {
+          "en": "She is going downhill.",
+          "fa": "حال او بدتر می‌شود.",
+          "tile": 17
+        },
+        {
+          "en": "She is up and about.",
+          "fa": "او سرپا است.",
+          "tile": 18
+        },
+        {
+          "en": "call an ambulance",
+          "fa": "به آمبولانس زنگ زدن",
+          "tile": 12
+        },
+        {
+          "en": "help you up",
+          "fa": "کمکت کنم بلند شوی",
+          "tile": 25
+        },
+        {
+          "en": "mouth-to-mouth",
+          "fa": "تنفس دهان‌به‌دهان",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "remember doing یا supposed to do؟",
+      "subtitle": "خاطرهٔ انجام‌شده را از وظیفهٔ انجام‌نشده جدا کن.",
+      "comparisons": [
+        {
+          "title": "خاطره",
+          "left": {
+            "en": "I remember speaking with him.",
+            "fa": "یادم می‌آید با او صحبت کردم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I remember putting the money down.",
+            "fa": "یادم می‌آید پول را گذاشتم.",
+            "tile": 20
+          },
+          "rule": "remember doing = یادآوری کاری که انجام شده."
+        },
+        {
+          "title": "وظیفه",
+          "left": {
+            "en": "I was supposed to call.",
+            "fa": "قرار بود زنگ بزنم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "You were supposed to help.",
+            "fa": "قرار بود کمک کنی.",
+            "tile": 25
+          },
+          "rule": "be supposed to do = قرار/وظیفه."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "حمایت یا ناامیدکردن؟",
+      "subtitle": "دو عبارت با رفتار و رابطهٔ کاری را مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "حمایت از کسی",
+          "left": {
+            "en": "Put in a good word for me.",
+            "fa": "پیش او از من تعریف کن.",
+            "tile": 6
+          },
+          "right": {
+            "en": "I put in a good word for her.",
+            "fa": "پیش او از او تعریف کردم.",
+            "tile": 6
+          },
+          "rule": "put in a good word for someone."
+        },
+        {
+          "title": "عمل‌نکردن به انتظار",
+          "left": {
+            "en": "You have let me down.",
+            "fa": "ناامیدم کردی.",
+            "tile": 7
+          },
+          "right": {
+            "en": "I don’t want to let you down.",
+            "fa": "نمی‌خواهم ناامیدت کنم.",
+            "tile": 7
+          },
+          "rule": "ضمیر مفعولی بین let و down می‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قولی که فراموش شد",
+      "subtitle": "یک نفر فکر می‌کند پول روی میز گذاشته و از قولی یاد می‌کند.",
+      "cards": [
+        {
+          "en": "You must have made a mistake. I remember putting the money on the table.",
+          "fa": "حتماً اشتباه کرده‌ای. یادم می‌آید پول را روی میز گذاشتم.",
+          "tile": 20
+        },
+        {
+          "en": "I thought you were supposed to put in a good word for me.",
+          "fa": "فکر کردم قرار بود پیش رئیست از من تعریف کنی.",
+          "tile": 6
+        },
+        {
+          "en": "I did speak with him, but I’m sorry I let you down.",
+          "fa": "با او صحبت کردم، اما متأسفم که ناامیدت کردم.",
+          "tile": 7
+        },
+        {
+          "en": "I remember speaking with your boss.",
+          "fa": "یادم می‌آید با رئیست صحبت کردم.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بعد از تصادف",
+      "subtitle": "به آسیب‌دیده کمک فوری پیشنهاد می‌شود و از وضعیت مادر خبر می‌گیرند.",
+      "cards": [
+        {
+          "en": "You have chest pain. Let me call an ambulance.",
+          "fa": "درد قفسهٔ سینه داری. بگذار آمبولانس خبر کنم.",
+          "tile": 10
+        },
+        {
+          "en": "Your mother was bedridden, but she is up and about now.",
+          "fa": "مادرت بستری بود، اما حالا سرپا است.",
+          "tile": 18
+        },
+        {
+          "en": "She has been going downhill day by day.",
+          "fa": "او روزبه‌روز بدتر شده است.",
+          "tile": 17
+        },
+        {
+          "en": "I’m worried about her. I have done my best.",
+          "fa": "نگرانشم. نهایت تلاشم را کرده‌ام.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · خاطره و قول",
+      "formulas": [
+        [
+          {
+            "text": "I remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[putting the money down]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You were supposed ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to call]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You have ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let me down]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "must have",
+        "put in a good word",
+        "let down",
+        "mouth-to-mouth",
+        "go downhill",
+        "up and about"
+      ],
+      "exercises": [
+        {
+          "prompt": "I remember ___ with your boss.",
+          "answer": "speaking",
+          "fa": "یادم می‌آید با رئیست صحبت کردم."
+        },
+        {
+          "prompt": "You were supposed ___ call me.",
+          "answer": "to",
+          "fa": "قرار بود به من زنگ بزنی."
+        },
+        {
+          "prompt": "You must ___ made a mistake.",
+          "answer": "have",
+          "fa": "حتماً اشتباه کرده‌ای."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یادم می‌آید پول را روی میز گذاشتم.",
+          "answer": "I remember putting the money on the table."
+        },
+        {
+          "fa": "قرار بود پیش رئیست از من تعریف کنی.",
+          "answer": "You were supposed to put in a good word for me to your boss."
+        },
+        {
+          "fa": "ناامیدم کردی.",
+          "answer": "You have let me down."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حتماً اشتباه کرده‌ای.",
+          "answer": "You must have made a mistake."
+        },
+        {
+          "fa": "بگذار تنفس دهان‌به‌دهان بدهم.",
+          "answer": "Let me give you mouth-to-mouth."
+        },
+        {
+          "fa": "او روزبه‌روز بدتر می‌شود.",
+          "answer": "She is going downhill day by day."
+        }
+      ]
+    }
+  ]
+}
