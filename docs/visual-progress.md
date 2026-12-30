@@ -164,3 +164,4 @@
 | ۱۵۸ | پشیمانی و احتمال · regrets / chances / third conditional | [پیش‌نمایش](previews/overview-158.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-158.png) |
 | ۱۵۹ | آرزو و امید · wish / hope / it’s a shame | [پیش‌نمایش](previews/overview-159.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-159.png) |
 | ۱۶۰ | درخواست و تضاد · was hoping / lend / despite | [پیش‌نمایش](previews/overview-160.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-160.png) |
+| ۱۶۱ | wish و درخواست مؤدبانه · remember doing / could I possibly | [پیش‌نمایش](previews/overview-161.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-161.png) |

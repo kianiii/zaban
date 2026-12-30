@@ -1,0 +1,708 @@
+{
+  "lessonId": 161,
+  "title": "آرزو، درخواست مؤدبانه و یادآوری · wish / could I possibly / remember",
+  "atlas": {
+    "path": "/infographics/161-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "آرزوی خلاف واقع: wish + were",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I wish you were here last night.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش دیشب اینجا بودی.",
+      "use": "برای وضعیت غیرواقعی: wish + فاعل + were / گذشتهٔ ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish you were my teacher.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش معلمم بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish the instructions were in English.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش دستورالعمل‌ها انگلیسی بودند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish you were thinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش کمی لاغرتر بودی."
+        }
+      ],
+      "swap": "I wish + subject + were…",
+      "mistake": {
+        "wrong": "I wish you are here.",
+        "right": "I wish you were here.",
+        "note": "بعد از wish برای آرزوی خلاف واقع از were استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "آرزو برای تغییر: wish + would",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I wish the weather wouldn’t be rainy tomorrow.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش فردا هوا بارانی نبود.",
+      "use": "wish + would برای امید به تغییر یا رفتار آینده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish your father would come with us.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش پدرت هم با ما می‌آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish it would stop raining.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش باران بند می‌آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish he would call me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش به من زنگ می‌زد."
+        }
+      ],
+      "swap": "I wish + subject + would + verb.",
+      "mistake": {
+        "wrong": "I wish the weather won’t be rainy.",
+        "right": "I wish the weather wouldn’t be rainy.",
+        "note": "would را برای خواسته یا تغییر به کار ببر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست مؤدبانه: Could I possibly…?",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Could I possibly ask you to discuss this?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است از تو بخواهم درباره‌اش گفت‌وگو کنی؟",
+      "use": "Could I possibly ask you to + فعل ساده؟ درخواست رسمی و مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could I possibly ask you to follow this up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است پیگیری‌اش کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I possibly ask you to help me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است کمکم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I possibly ask you to call?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است زنگ بزنی؟"
+        }
+      ],
+      "swap": "Could I possibly ask you to + verb?",
+      "mistake": {
+        "wrong": "Could I possibly ask you discuss it?",
+        "right": "Could I possibly ask you to discuss it?",
+        "note": "بعد از ask you to، فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد کمک: do me a favor",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Could you do me a favor?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌شود لطفی در حقم بکنی؟",
+      "use": "برای درخواست لطف: Could you do me a favor?",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you do me a favor and call him?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود لطفی کنی و به او زنگ بزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I ask you a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم از تو خواهشی بکنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you help me with this?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌شود در این کار کمکم کنی؟"
+        }
+      ],
+      "swap": "Could you do me a favor?",
+      "mistake": {
+        "wrong": "Could you make me a favor?",
+        "right": "Could you do me a favor?",
+        "note": "در این عبارت از do استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یادآوری تجربه: remember doing",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I remember eating dinner here last year.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادم می‌آید پارسال اینجا شام خوردم.",
+      "use": "remember + فعل ing برای یادآوری تجربه‌ای که قبلاً رخ داده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I remember meeting her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید با او ملاقات کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you remember visiting this place?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت می‌آید از اینجا دیدن کردیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember seeing that film.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید آن فیلم را دیدم."
+        }
+      ],
+      "swap": "remember + verb-ing = یادآوری گذشته.",
+      "mistake": {
+        "wrong": "I remember to eat here last year.",
+        "right": "I remember eating here last year.",
+        "note": "remember doing با remember to do فرق دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از بحث خارج است: out of the question",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "It seems that’s out of the question.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "انگار اصلاً ممکن نیست.",
+      "use": "out of the question یعنی غیرممکن یا پذیرفتنی نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "A trip tonight is out of the question.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سفر امشب ممکن نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s out of the question to speak with him now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حالا حرف‌زدن با او ممکن نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "That request is out of the question.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن درخواست پذیرفتنی نیست."
+        }
+      ],
+      "swap": "be out of the question.",
+      "mistake": {
+        "wrong": "It seems out of question.",
+        "right": "It seems out of the question.",
+        "note": "عبارت با the می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درخواست و پیگیری",
+      "subtitle": "درخواست رسمی و پیگیری موضوع.",
+      "cards": [
+        {
+          "en": "do me a favor",
+          "fa": "لطفی در حقم کردن",
+          "tile": 6
+        },
+        {
+          "en": "discuss a subject",
+          "fa": "دربارهٔ موضوع بحث کردن",
+          "tile": 7
+        },
+        {
+          "en": "follow this up",
+          "fa": "پیگیری‌کردن",
+          "tile": 8
+        },
+        {
+          "en": "ask someone to help",
+          "fa": "از کسی کمک خواستن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "آرزو و سفر",
+      "subtitle": "شرایط دلخواه و برنامه‌ها.",
+      "cards": [
+        {
+          "en": "be on a trip",
+          "fa": "در سفر بودن",
+          "tile": 10
+        },
+        {
+          "en": "be alone",
+          "fa": "تنها بودن",
+          "tile": 11
+        },
+        {
+          "en": "be stormy",
+          "fa": "طوفانی بودن",
+          "tile": 12
+        },
+        {
+          "en": "take the children on a trip",
+          "fa": "بچه‌ها را سفر بردن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "یادآوری و بحث",
+      "subtitle": "چیزی که به خاطر می‌آید یا ممکن نیست.",
+      "cards": [
+        {
+          "en": "remember eating",
+          "fa": "یادآوردنِ غذاخوردن",
+          "tile": 14
+        },
+        {
+          "en": "out of the question",
+          "fa": "غیرممکن",
+          "tile": 15
+        },
+        {
+          "en": "instruction",
+          "fa": "دستورالعمل",
+          "tile": 16
+        },
+        {
+          "en": "wish",
+          "fa": "آرزو",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست مؤدبانه",
+      "subtitle": "از کسی خواهشی کن یا موضوعی را پیگیری کن.",
+      "cards": [
+        {
+          "en": "Could you do me a favor?",
+          "fa": "می‌شود لطفی بکنی؟",
+          "tile": 3
+        },
+        {
+          "en": "Could I ask you…",
+          "fa": "ممکن است از تو بخواهم…",
+          "tile": 2
+        },
+        {
+          "en": "…discuss it?",
+          "fa": "…دربارهٔ این موضوع بحث کنی؟",
+          "tile": 7
+        },
+        {
+          "en": "Could you follow this up?",
+          "fa": "می‌شود پیگیری‌اش کنی؟",
+          "tile": 8
+        },
+        {
+          "en": "I’m afraid that’s out of the question.",
+          "fa": "متأسفانه ممکن نیست.",
+          "tile": 5
+        },
+        {
+          "en": "It seems we can’t discuss it.",
+          "fa": "انگار نمی‌توانیم بحث کنیم.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "آرزو و خاطره",
+      "subtitle": "wish را از یادآوری گذشته جدا کن.",
+      "cards": [
+        {
+          "en": "I wish you were here.",
+          "fa": "کاش اینجا بودی.",
+          "tile": 0
+        },
+        {
+          "en": "I wish it would stop raining.",
+          "fa": "کاش باران بند می‌آمد.",
+          "tile": 1
+        },
+        {
+          "en": "I remember eating…",
+          "fa": "یادم می‌آید اینجا غذا خوردم.",
+          "tile": 4
+        },
+        {
+          "en": "I wish you were my teacher.",
+          "fa": "کاش معلمم بودی.",
+          "tile": 0
+        },
+        {
+          "en": "I remember meeting her.",
+          "fa": "یادم می‌آید او را دیدم.",
+          "tile": 4
+        },
+        {
+          "en": "That’s out of the question.",
+          "fa": "این ممکن نیست.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "remember doing یا remember to do؟",
+      "subtitle": "تجربهٔ گذشته را از کاری که باید انجام شود جدا کن.",
+      "comparisons": [
+        {
+          "title": "تجربهٔ گذشته",
+          "left": {
+            "en": "I remember eating here.",
+            "fa": "یادم می‌آید اینجا غذا خوردم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I remember meeting her.",
+            "fa": "یادم می‌آید او را دیدم.",
+            "tile": 4
+          },
+          "rule": "remember + verb-ing = خاطرهٔ گذشته."
+        },
+        {
+          "title": "یادآوری کار لازم",
+          "left": {
+            "en": "Remember to call him.",
+            "fa": "یادت باشد به او زنگ بزنی.",
+            "tile": 20
+          },
+          "right": {
+            "en": "Remember to lock the door.",
+            "fa": "یادت باشد در را قفل کنی.",
+            "tile": 20
+          },
+          "rule": "remember + to + verb = کاری که باید انجام شود."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "wish were یا wish would؟",
+      "subtitle": "وضعیت خیالی را از تغییری که می‌خواهی جدا کن.",
+      "comparisons": [
+        {
+          "title": "وضعیت غیرواقعی",
+          "left": {
+            "en": "I wish you were here.",
+            "fa": "کاش اینجا بودی.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I wish I were thinner.",
+            "fa": "کاش لاغرتر بودم.",
+            "tile": 0
+          },
+          "rule": "wish + past / were."
+        },
+        {
+          "title": "تغییر یا رفتار",
+          "left": {
+            "en": "I wish it would stop raining.",
+            "fa": "کاش باران بند می‌آمد.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I wish he would come.",
+            "fa": "کاش می‌آمد.",
+            "tile": 1
+          },
+          "rule": "wish + would + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کاش اینجا بودی",
+      "subtitle": "آرزو و خاطره را در گفت‌وگوی سفر به کار ببر.",
+      "cards": [
+        {
+          "en": "I wish you were here last night.",
+          "fa": "کاش دیشب اینجا بودی.",
+          "tile": 0
+        },
+        {
+          "en": "We had a very good time.",
+          "fa": "خیلی خوش گذشت.",
+          "tile": 21
+        },
+        {
+          "en": "I remember eating here last year.",
+          "fa": "یادم می‌آید پارسال اینجا غذا خوردم.",
+          "tile": 4
+        },
+        {
+          "en": "I wish you would come next time.",
+          "fa": "کاش دفعهٔ بعد می‌آمدی.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست پیگیری",
+      "subtitle": "درخواست مؤدبانه مطرح می‌شود اما پاسخ قطعی نیست.",
+      "cards": [
+        {
+          "en": "Could I ask you a favor?",
+          "fa": "می‌توانم خواهشی بکنم؟",
+          "tile": 3
+        },
+        {
+          "en": "Could you follow this up?",
+          "fa": "می‌شود پیگیری‌اش کنی؟",
+          "tile": 8
+        },
+        {
+          "en": "It seems that’s out of the question.",
+          "fa": "انگار ممکن نیست.",
+          "tile": 5
+        },
+        {
+          "en": "I wish someone would help.",
+          "fa": "کاش کسی کمک می‌کرد.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · wish و درخواست",
+      "formulas": [
+        [
+          {
+            "text": "I wish you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were]",
+            "tone": "variable"
+          },
+          {
+            "text": " here.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I wish it ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would stop]",
+            "tone": "variable"
+          },
+          {
+            "text": " raining.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Could I possibly ask you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to follow this up]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[eating]",
+            "tone": "variable"
+          },
+          {
+            "text": " here.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "wish + were",
+        "wish + would",
+        "do me a favor",
+        "remember doing",
+        "out of the question",
+        "follow up"
+      ],
+      "exercises": [
+        {
+          "prompt": "I wish you ___ here.",
+          "answer": "were",
+          "fa": "کاش اینجا بودی."
+        },
+        {
+          "prompt": "Could I ask you ___ follow this up?",
+          "answer": "to",
+          "fa": "می‌توانم از تو بخواهم پیگیری کنی؟"
+        },
+        {
+          "prompt": "I remember ___ dinner here.",
+          "answer": "eating",
+          "fa": "یادم می‌آید اینجا شام خوردم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاش معلمم بودی.",
+          "answer": "I wish you were my teacher."
+        },
+        {
+          "fa": "ممکن است این موضوع را پیگیری کنی؟",
+          "answer": "Could I possibly ask you to follow this up?"
+        },
+        {
+          "fa": "یادم می‌آید پارسال اینجا شام خوردم.",
+          "answer": "I remember eating dinner here last year."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کاش فردا باران نبارد.",
+          "answer": "I wish it wouldn’t rain tomorrow."
+        },
+        {
+          "fa": "می‌شود لطفی در حقم بکنی؟",
+          "answer": "Could you do me a favor?"
+        },
+        {
+          "fa": "انگار این کار ممکن نیست.",
+          "answer": "It seems that’s out of the question."
+        }
+      ]
+    }
+  ]
+}
