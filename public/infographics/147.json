@@ -1,0 +1,786 @@
+{
+  "lessonId": 147,
+  "title": "دعوت و قرار · look forward to / bring forward",
+  "atlas": {
+    "path": "/infographics/147-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "دعوت دورهمی: invite someone round",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I’d like to invite you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[round for dinner]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم برای شام به خانه دعوتم کنی.",
+      "use": "invite someone round یعنی دعوت‌کردن کسی به خانه؛ round را در انگلیسی بریتانیایی می‌آورند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like to invite you round for dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم برای شام به خانه دعوتم کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "We invited our friends round.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوستانمان را به خانه دعوت کردیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Would you like to come round Saturday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوست داری شنبه به خانه بیایی؟"
+        }
+      ],
+      "swap": "invite + person + round (for dinner).",
+      "mistake": {
+        "wrong": "I invite you for my house.",
+        "right": "I’d like to invite you round.",
+        "note": "برای دعوت به خانه از round استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "آشتی و رابطه: on speaking terms",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I haven’t been on speaking terms with him ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[for a while]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدتی است با او قهرم.",
+      "use": "be on speaking terms with someone یعنی با کسی رابطهٔ گفت‌وگو داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I haven’t been on speaking terms with him for a while.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدتی است با او حرف نمی‌زنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They are back on speaking terms.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوباره با هم حرف می‌زنند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m not on speaking terms with her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "با او قهرم."
+        }
+      ],
+      "swap": "be on speaking terms with + person.",
+      "mistake": {
+        "wrong": "I am not on speaking term with her.",
+        "right": "I am not on speaking terms with her.",
+        "note": "terms معمولاً جمع است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "امیدوارم: I hope + جمله",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I hope you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[can join us]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم بتوانی به ما ملحق شوی.",
+      "use": "I hope + جمله برای بیان امید؛ جملهٔ بعدی ترتیب خبری دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you can join us.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم بتوانی به ما ملحق شوی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope she understands me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم او درکم کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I hope Manchester wins tonight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم منچستر امشب ببرد."
+        }
+      ],
+      "swap": "I hope + subject + verb.",
+      "mistake": {
+        "wrong": "I hope you will can join us.",
+        "right": "I hope you can join us.",
+        "note": "can را با will تکرار نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "چشم‌انتظار: look forward to",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "We’re looking forward to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your coming]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چشم‌انتظار آمدنت هستیم.",
+      "use": "look forward to + اسم یا فعل -ing؛ to حرف اضافه است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We’re looking forward to your coming.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چشم‌انتظار آمدنت هستیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I look forward to hearing from you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چشم‌انتظار خبرگرفتن از تو هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They look forward to receiving your reply.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چشم‌انتظار دریافت پاسختان هستند."
+        }
+      ],
+      "swap": "look forward to + noun / verb-ing.",
+      "mistake": {
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you.",
+        "note": "پس از to در این اصطلاح از -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان قرار را جلو یا عقب ببر",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Could I ask you to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[bring it forward to Monday]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم بخواهم آن را به دوشنبه جلو بیندازی؟",
+      "use": "bring forward = زودتر؛ postpone = دیرتر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could we bring it forward to Monday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانیم به دوشنبه جلو بیندازیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could we postpone it until Monday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانیم تا دوشنبه عقب بیندازیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How about seven o’clock?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ساعت هفت چطور است؟"
+        }
+      ],
+      "swap": "bring forward to an earlier date; postpone until/to a later date.",
+      "mistake": {
+        "wrong": "Postpone it on Monday.",
+        "right": "Postpone it until Monday.",
+        "note": "برای موعد آینده از until استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با قول، طرف را ناامید نکن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I hope you won’t ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[let me down]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "امیدوارم ناامیدم نکنی.",
+      "use": "let someone down یعنی کسی را ناامیدکردن یا بدقولی‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I hope you won’t let me down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امیدوارم ناامیدم نکنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Don’t let your friends down.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوستانت را ناامید نکن."
+        },
+        {
+          "parts": [
+            {
+              "text": "She kept her promise.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به قولش عمل کرد."
+        }
+      ],
+      "swap": "let + person + down.",
+      "mistake": {
+        "wrong": "I hope you won’t let down me.",
+        "right": "I hope you won’t let me down.",
+        "note": "ضمیر مفعولی بین let و down می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دعوت و قرار",
+      "subtitle": "واژگان دیدار و برنامه‌ریزی.",
+      "cards": [
+        {
+          "en": "invite round",
+          "fa": "به خانه دعوت کردن",
+          "tile": 0
+        },
+        {
+          "en": "this Saturday evening",
+          "fa": "شنبه‌شب",
+          "tile": 6
+        },
+        {
+          "en": "arrange a dinner",
+          "fa": "شام ترتیب دادن",
+          "tile": 7
+        },
+        {
+          "en": "bring forward",
+          "fa": "جلو انداختن",
+          "tile": 4
+        },
+        {
+          "en": "postpone",
+          "fa": "عقب انداختن",
+          "tile": 8
+        },
+        {
+          "en": "meet at seven",
+          "fa": "ساعت هفت دیدن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "امید و انتظار",
+      "subtitle": "ترکیب‌های رایج برای پاسخ و خبر.",
+      "cards": [
+        {
+          "en": "hope to join us",
+          "fa": "امیدوار بودن که ملحق شوی",
+          "tile": 2
+        },
+        {
+          "en": "look forward to",
+          "fa": "چشم‌انتظار بودن",
+          "tile": 3
+        },
+        {
+          "en": "receive a reply",
+          "fa": "پاسخ دریافت کردن",
+          "tile": 10
+        },
+        {
+          "en": "hear from someone",
+          "fa": "از کسی خبر داشتن",
+          "tile": 11
+        },
+        {
+          "en": "let someone down",
+          "fa": "کسی را ناامید کردن",
+          "tile": 5
+        },
+        {
+          "en": "for good",
+          "fa": "برای همیشه",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مصالحت و دیدار",
+      "subtitle": "برای رابطه و دورهمی از این‌ها استفاده کن.",
+      "cards": [
+        {
+          "en": "on speaking terms",
+          "fa": "با هم حرف‌زن",
+          "tile": 1
+        },
+        {
+          "en": "act as a go-between",
+          "fa": "واسطه‌گری کردن",
+          "tile": 13
+        },
+        {
+          "en": "old friends",
+          "fa": "دوستان قدیمی",
+          "tile": 14
+        },
+        {
+          "en": "retirement dinner",
+          "fa": "شام بازنشستگی",
+          "tile": 15
+        },
+        {
+          "en": "join us",
+          "fa": "به ما ملحق شدن",
+          "tile": 16
+        },
+        {
+          "en": "some other time",
+          "fa": "یک وقت دیگر",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دعوت و پاسخ",
+      "subtitle": "از پیشنهاد تا تأیید حضور.",
+      "cards": [
+        {
+          "en": "invite you round",
+          "fa": "دعوتت می‌کنیم",
+          "tile": 0
+        },
+        {
+          "en": "This Saturday evening?",
+          "fa": "شنبه‌شب؟",
+          "tile": 6
+        },
+        {
+          "en": "I hope you can join us.",
+          "fa": "امیدوارم بتوانی بیایی.",
+          "tile": 2
+        },
+        {
+          "en": "We’ll be happy to come.",
+          "fa": "خوشحال می‌شویم بیاییم.",
+          "tile": 18
+        },
+        {
+          "en": "What time shall we come?",
+          "fa": "چه ساعتی بیاییم؟",
+          "tile": 9
+        },
+        {
+          "en": "We’re looking forward to it.",
+          "fa": "چشم‌انتظارش هستیم.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قرار را تنظیم کن",
+      "subtitle": "تاریخ، ساعت و پیگیری را هماهنگ کن.",
+      "cards": [
+        {
+          "en": "Could we bring it forward?",
+          "fa": "می‌توانیم جلو بیندازیم؟",
+          "tile": 4
+        },
+        {
+          "en": "Could we postpone it?",
+          "fa": "می‌توانیم عقب بیندازیم؟",
+          "tile": 8
+        },
+        {
+          "en": "How about seven o’clock?",
+          "fa": "ساعت هفت چطور است؟",
+          "tile": 9
+        },
+        {
+          "en": "I look forward to hearing from you.",
+          "fa": "چشم‌انتظار خبرت هستم.",
+          "tile": 3
+        },
+        {
+          "en": "Please send your reply.",
+          "fa": "لطفاً پاسخت را بفرست.",
+          "tile": 10
+        },
+        {
+          "en": "I hope you won’t let me down.",
+          "fa": "امیدوارم ناامیدم نکنی.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "bring forward یا postpone؟",
+      "subtitle": "یکی زمان را زودتر می‌آورد؛ دیگری دیرتر می‌کند.",
+      "comparisons": [
+        {
+          "title": "زودتر",
+          "left": {
+            "en": "Bring the meeting forward to Monday.",
+            "fa": "جلسه را به دوشنبه جلو بینداز.",
+            "tile": 4
+          },
+          "right": {
+            "en": "Let’s meet earlier.",
+            "fa": "زودتر همدیگر را ببینیم.",
+            "tile": 19
+          },
+          "rule": "bring forward = زودتر."
+        },
+        {
+          "title": "دیرتر",
+          "left": {
+            "en": "Postpone the party until Friday.",
+            "fa": "مهمانی را تا جمعه عقب بینداز.",
+            "tile": 8
+          },
+          "right": {
+            "en": "Let’s meet later.",
+            "fa": "دیرتر همدیگر را ببینیم.",
+            "tile": 20
+          },
+          "rule": "postpone = دیرتر."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "hope یا look forward to؟",
+      "subtitle": "hope دربارهٔ نتیجهٔ دلخواه است؛ look forward to دربارهٔ انتظار خوشایند.",
+      "comparisons": [
+        {
+          "title": "امید",
+          "left": {
+            "en": "I hope you can come.",
+            "fa": "امیدوارم بتوانی بیایی.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I hope she answers.",
+            "fa": "امیدوارم جواب بدهد.",
+            "tile": 2
+          },
+          "rule": "hope + clause."
+        },
+        {
+          "title": "انتظار خوشایند",
+          "left": {
+            "en": "I look forward to seeing you.",
+            "fa": "چشم‌انتظار دیدنت هستم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "We look forward to your reply.",
+            "fa": "چشم‌انتظار پاسختان هستیم.",
+            "tile": 10
+          },
+          "rule": "look forward to + noun / -ing."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام این شنبه",
+      "subtitle": "دوستان پس از مدتی برای شام دور هم دعوت می‌شوند.",
+      "cards": [
+        {
+          "en": "I’d like to invite you and your wife round for dinner.",
+          "fa": "می‌خواهم تو و همسرت را برای شام دعوت کنم.",
+          "tile": 0
+        },
+        {
+          "en": "This Saturday evening?",
+          "fa": "شنبه‌شب؟",
+          "tile": 6
+        },
+        {
+          "en": "Yes. I hope you can join us.",
+          "fa": "بله. امیدوارم بتوانی بیایی.",
+          "tile": 2
+        },
+        {
+          "en": "Thank you. We’re looking forward to it.",
+          "fa": "ممنون. چشم‌انتظارش هستیم.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "زمان را جابه‌جا کنیم",
+      "subtitle": "مهمان‌ها دربارهٔ موعد شام و پاسخ هماهنگ می‌کنند.",
+      "cards": [
+        {
+          "en": "Could I ask you to make it later?",
+          "fa": "می‌توانم بخواهم دیرترش کنی؟",
+          "tile": 4
+        },
+        {
+          "en": "We could postpone it until Monday.",
+          "fa": "می‌توانیم تا دوشنبه عقب بیندازیم.",
+          "tile": 8
+        },
+        {
+          "en": "How about seven o’clock?",
+          "fa": "ساعت هفت چطور است؟",
+          "tile": 9
+        },
+        {
+          "en": "Great. I won’t let you down.",
+          "fa": "عالی. بدقولی نمی‌کنم.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · دعوت و قرار",
+      "formulas": [
+        [
+          {
+            "text": "I’d like to invite you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[round for dinner]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I hope you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[can join us]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "We look forward to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[hearing from you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I hope you won’t ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[let me down]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "invite round",
+        "on speaking terms",
+        "look forward to",
+        "bring forward",
+        "postpone",
+        "let down"
+      ],
+      "exercises": [
+        {
+          "prompt": "We look forward to ___ you.",
+          "answer": "seeing",
+          "fa": "چشم‌انتظار دیدنت هستیم."
+        },
+        {
+          "prompt": "Could we bring it ___?",
+          "answer": "forward",
+          "fa": "می‌توانیم جلو بیندازیم؟"
+        },
+        {
+          "prompt": "I hope you won’t let me ___.",
+          "answer": "down",
+          "fa": "امیدوارم ناامیدم نکنی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌خواهم تو را برای شام دعوت کنم.",
+          "answer": "I’d like to invite you round for dinner."
+        },
+        {
+          "fa": "امیدوارم بتوانی به ما ملحق شوی.",
+          "answer": "I hope you can join us."
+        },
+        {
+          "fa": "چشم‌انتظار خبرت هستم.",
+          "answer": "I look forward to hearing from you."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانیم قرار را به دوشنبه جلو بیندازیم؟",
+          "answer": "Could we bring it forward to Monday?"
+        },
+        {
+          "fa": "مدتی است با او حرف نمی‌زنم.",
+          "answer": "I haven’t been on speaking terms with him for a while."
+        },
+        {
+          "fa": "امیدوارم ناامیدم نکنی.",
+          "answer": "I hope you won’t let me down."
+        }
+      ]
+    }
+  ]
+}
