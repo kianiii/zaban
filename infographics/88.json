@@ -1,0 +1,772 @@
+{
+  "lessonId": 88,
+  "title": "درخواست کمک و سؤال درونی",
+  "atlas": {
+    "path": "/infographics/88-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست کمک را مؤدبانه مطرح کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Could you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do me a favor]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است لطفی در حقم بکنی؟",
+      "use": "Could you برای درخواست مودبانه؛ Can I برای اجازه یا درخواست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you do me a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لطفی در حقم بکنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can I ask you a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم از تو خواهشی بکنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you please help me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لطفاً کمکم کنی؟"
+        }
+      ],
+      "swap": "Could you + فعل ساده؛ لطفاً please اضافه می‌شود.",
+      "mistake": {
+        "wrong": "Could you to help me?",
+        "right": "Could you help me?",
+        "note": "بعد از could فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست کن چیزی را به کسی ببرد",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Could you take ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[these reports]",
+          "tone": "variable"
+        },
+        {
+          "text": " over to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Charles]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممکن است این گزارش‌ها را برای چارلز ببری؟",
+      "use": "take something over to someone یعنی چیزی را به محل کسی بردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could you take these reports over to Charles?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است این گزارش‌ها را برای چارلز ببری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Please take the files over to my boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "لطفاً پرونده‌ها را پیش رئیسم ببر."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you take this food over to my son?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است این غذا را برای پسرم ببری؟"
+        }
+      ],
+      "swap": "take + item + over to + person/place.",
+      "mistake": {
+        "wrong": "take over these reports to Charles",
+        "right": "take these reports over to Charles",
+        "note": "ضمیر مفعولی میان take و over می‌آید: take them over."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو سرت شلوغ است",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[fully tied up]",
+          "tone": "variable"
+        },
+        {
+          "text": " these days.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این روزها کاملاً سرم شلوغ است.",
+      "use": "tied up یعنی گرفتار یا مشغول بودن؛ می‌توانی بگویی چه کاری داری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m fully tied up these days.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این روزها کاملاً سرم شلوغ است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to work overtime.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید اضافه‌کاری کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m at your service.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در خدمتم."
+        }
+      ],
+      "swap": "tied up = busy؛ at your service = در خدمتم.",
+      "mistake": {
+        "wrong": "I am tied these days.",
+        "right": "I am tied up these days.",
+        "note": "عبارت کامل tied up است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو برنامه‌ات به‌خاطر اتفاقی عوض شد",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Something ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[important]",
+          "tone": "variable"
+        },
+        {
+          "text": " has come up.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یک اتفاق مهم پیش آمده است.",
+      "use": "something came up برای اتفاق ناگهانی که برنامه را تغییر می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Something important has come up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک اتفاق مهم پیش آمده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Something important came up, so I had to leave.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاق مهمی پیش آمد، برای همین مجبور شدم بروم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have to go out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید بیرون بروم."
+        }
+      ],
+      "swap": "has come up برای خبر تازه؛ came up برای گذشتهٔ مشخص.",
+      "mistake": {
+        "wrong": "Something has come up to me.",
+        "right": "Something has come up.",
+        "note": "در این اصطلاح بعد از up، to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "سؤال مستقیم را در جملهٔ دیگر جا بده",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Do you know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[who she is]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌دانی او کیست؟",
+      "use": "در embedded question ترتیب خبری است؛ فاعل پیش از فعل می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who is she?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او کیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know who she is?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی او کیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Can you tell me what your mother said?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌گویی مادرت چه گفت؟"
+        }
+      ],
+      "swap": "direct: Who is she? → embedded: who she is.",
+      "mistake": {
+        "wrong": "Do you know who is she?",
+        "right": "Do you know who she is?",
+        "note": "در سؤال درونی وارونگی را حذف کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در جمله بپرس کجا، چرا یا چه چیزی",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I don’t know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[where she goes]",
+          "tone": "variable"
+        },
+        {
+          "text": " or ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[why she left]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌دانم کجا می‌رود یا چرا رفت.",
+      "use": "واژهٔ پرسشی را نگه دار، اما ترتیب را خبری کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t know where she goes at night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانم شب‌ها کجا می‌رود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t remember what I bought.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم نیست چه خریدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you tell me why she locked the door?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌گویی چرا در را قفل کرد؟"
+        }
+      ],
+      "swap": "wh + subject + verb.",
+      "mistake": {
+        "wrong": "I don’t know where does she go.",
+        "right": "I don’t know where she goes.",
+        "note": "بعد از wh در جملهٔ درونی do/does را حذف کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ ظاهر کسی بپرس",
+      "tile": "6",
+      "formula": [
+        {
+          "text": "What does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your father]",
+          "tone": "variable"
+        },
+        {
+          "text": " look like?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پدرت چه شکلی است؟",
+      "use": "look like برای پرسیدن یا گفتن ظاهر یا شباهت.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What does your father look like?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت چه شکلی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I look like my brother.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "من شبیه برادرم هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Does your sister look like you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواهرت شبیه توست؟"
+        }
+      ],
+      "swap": "What does + person + look like?; look like + person.",
+      "mistake": {
+        "wrong": "What your father looks like?",
+        "right": "What does your father look like?",
+        "note": "برای سؤال حال ساده از does استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وسایل اداره",
+      "subtitle": "چیزهایی که ممکن است برای همکار یا مدیر ببری.",
+      "cards": [
+        {
+          "en": "reports",
+          "fa": "گزارش‌ها",
+          "tile": 1
+        },
+        {
+          "en": "letters",
+          "fa": "نامه‌ها",
+          "tile": 4
+        },
+        {
+          "en": "files",
+          "fa": "پرونده‌ها",
+          "tile": 4
+        },
+        {
+          "en": "boxes",
+          "fa": "جعبه‌ها",
+          "tile": 2
+        },
+        {
+          "en": "a check",
+          "fa": "یک چک",
+          "tile": 33
+        },
+        {
+          "en": "a screwdriver",
+          "fa": "پیچ‌گوشتی",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای روزانه",
+      "subtitle": "درخواست‌ها را با فعل دقیق بیان کن.",
+      "cards": [
+        {
+          "en": "wash the dishes",
+          "fa": "ظرف‌ها را شستن",
+          "tile": 9
+        },
+        {
+          "en": "iron the clothes",
+          "fa": "لباس‌ها را اتو کردن",
+          "tile": 10
+        },
+        {
+          "en": "type the letters",
+          "fa": "نامه‌ها را تایپ کردن",
+          "tile": 11
+        },
+        {
+          "en": "work overtime",
+          "fa": "اضافه‌کاری کردن",
+          "tile": 8
+        },
+        {
+          "en": "pick someone up",
+          "fa": "دنبال کسی رفتن",
+          "tile": 18
+        },
+        {
+          "en": "go on a mission",
+          "fa": "به مأموریت رفتن",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های کمک",
+      "subtitle": "درخواست را کوتاه و مودبانه بساز.",
+      "cards": [
+        {
+          "en": "Could you do me a favor?",
+          "fa": "لطفی در حقم می‌کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "Can I ask you a favor?",
+          "fa": "می‌توانم خواهشی بکنم؟",
+          "tile": 0
+        },
+        {
+          "en": "I’m at your service.",
+          "fa": "در خدمتم.",
+          "tile": 26
+        },
+        {
+          "en": "take these files over",
+          "fa": "این پرونده‌ها را ببر",
+          "tile": 4
+        },
+        {
+          "en": "take it over to Charles",
+          "fa": "آن را پیش چارلز ببر",
+          "tile": 1
+        },
+        {
+          "en": "I’m fully tied up.",
+          "fa": "کاملاً سرم شلوغ است.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "سؤال‌های غیرمستقیم",
+      "subtitle": "در جملهٔ درونی، فاعل پیش از فعل است.",
+      "cards": [
+        {
+          "en": "Do you know who she is?",
+          "fa": "می‌دانی او کیست؟",
+          "tile": 4
+        },
+        {
+          "en": "I don’t know where she goes.",
+          "fa": "نمی‌دانم کجا می‌رود.",
+          "tile": 5
+        },
+        {
+          "en": "Tell me what you bought.",
+          "fa": "بگو چه خریدی.",
+          "tile": 5
+        },
+        {
+          "en": "Do you know why he left?",
+          "fa": "می‌دانی چرا رفت؟",
+          "tile": 5
+        },
+        {
+          "en": "I know what you are doing.",
+          "fa": "می‌دانم چه کار می‌کنی.",
+          "tile": 5
+        },
+        {
+          "en": "It’s none of my business.",
+          "fa": "به من مربوط نیست.",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "سؤال مستقیم یا درون جمله؟",
+      "subtitle": "جای فعل کمکی را فقط در سؤال مستقیم عوض کن.",
+      "comparisons": [
+        {
+          "title": "سؤال مستقیم",
+          "left": {
+            "en": "Who is she?",
+            "fa": "او کیست؟",
+            "tile": 4
+          },
+          "right": {
+            "en": "What did you buy?",
+            "fa": "چه خریدی؟",
+            "tile": 32
+          },
+          "rule": "wh + auxiliary + subject"
+        },
+        {
+          "title": "سؤال در جمله",
+          "left": {
+            "en": "Do you know who she is?",
+            "fa": "می‌دانی او کیست؟",
+            "tile": 4
+          },
+          "right": {
+            "en": "I know what you bought.",
+            "fa": "می‌دانم چه خریدی.",
+            "tile": 5
+          },
+          "rule": "wh + subject + verb"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "درخواست تحویل گزارش",
+      "subtitle": "یک کار فوری داری و از همکارت کمک می‌خواهی.",
+      "cards": [
+        {
+          "en": "I’m fully tied up these days.",
+          "fa": "این روزها سرم خیلی شلوغ است.",
+          "tile": 2
+        },
+        {
+          "en": "Could you take these reports over to Charles?",
+          "fa": "ممکن است این گزارش‌ها را برای چارلز ببری؟",
+          "tile": 1
+        },
+        {
+          "en": "I’m at your service.",
+          "fa": "در خدمتم.",
+          "tile": 26
+        },
+        {
+          "en": "Something important has come up.",
+          "fa": "یک اتفاق مهم پیش آمده است.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "می‌دانی او کیست؟",
+      "subtitle": "پرسش مستقیم را داخل جمله بگذار و دربارهٔ ظاهر سؤال کن.",
+      "cards": [
+        {
+          "en": "Who is she?",
+          "fa": "او کیست؟",
+          "tile": 4
+        },
+        {
+          "en": "Do you know who she is?",
+          "fa": "می‌دانی او کیست؟",
+          "tile": 4
+        },
+        {
+          "en": "What does she look like?",
+          "fa": "او چه شکلی است؟",
+          "tile": 6
+        },
+        {
+          "en": "She looks like her mother.",
+          "fa": "او شبیه مادرش است.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · کمک و سؤال درونی",
+      "formulas": [
+        [
+          {
+            "text": "Could you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[do me a favor]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do you know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[who she is]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I don’t know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[where she goes]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "take it over",
+        "tied up",
+        "come up",
+        "who she is",
+        "where she goes",
+        "look like"
+      ],
+      "exercises": [
+        {
+          "prompt": "Do you know who ___ is?",
+          "answer": "she",
+          "fa": "می‌دانی او کیست؟"
+        },
+        {
+          "prompt": "Could you take these reports ___ to Charles?",
+          "answer": "over",
+          "fa": "ممکن است این گزارش‌ها را برای چارلز ببری؟"
+        },
+        {
+          "prompt": "Something important has come ___.",
+          "answer": "up",
+          "fa": "یک اتفاق مهم پیش آمده است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممکن است این پرونده‌ها را برای رئیسم ببری؟",
+          "answer": "Could you take these files over to my boss?"
+        },
+        {
+          "fa": "اتفاق مهمی پیش آمد، پس مجبور شدم بروم.",
+          "answer": "Something important came up, so I had to leave."
+        },
+        {
+          "fa": "می‌دانی مادرت کجا می‌رود؟",
+          "answer": "Do you know where your mother goes?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرت چه شکلی است؟",
+          "answer": "What does your father look like?"
+        },
+        {
+          "fa": "این روزها کاملاً سرم شلوغ است.",
+          "answer": "I am fully tied up these days."
+        },
+        {
+          "fa": "می‌دانم چه خریدی.",
+          "answer": "I know what you bought."
+        }
+      ]
+    }
+  ]
+}
