@@ -1,0 +1,789 @@
+{
+  "lessonId": 95,
+  "title": "گذشته و خواسته · زمان و عبارت‌های روزمره",
+  "atlas": {
+    "path": "/infographics/95-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ مشخص را با گذشتهٔ ساده بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[called]",
+          "tone": "variable"
+        },
+        {
+          "text": " him last night.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب به او زنگ زدم.",
+      "use": "زمان گذشتهٔ مشخص مثل last night با گذشتهٔ ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father arrived yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم دیروز رسید."
+        },
+        {
+          "parts": [
+            {
+              "text": "I spoke with him last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب با او صحبت کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I locked the door before bed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پیش از خواب در را قفل کردم."
+        }
+      ],
+      "swap": "last night/yesterday → past simple.",
+      "mistake": {
+        "wrong": "I have called him last night.",
+        "right": "I called him last night.",
+        "note": "حال کامل را با زمان گذشتهٔ تمام‌شده به‌کار نبر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تجربه یا نتیجهٔ اکنون را با حال کامل بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "My father ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has arrived]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پدرم رسیده است.",
+      "use": "حال کامل وقتی به کار می‌رود که تجربه یا نتیجه تا اکنون اهمیت دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father has arrived.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم رسیده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have never seen this film.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این فیلم را هیچ‌وقت ندیده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "He hasn’t come yet.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هنوز نیامده است."
+        }
+      ],
+      "swap": "have/has + past participle; زمان تمام‌شده لازم نیست.",
+      "mistake": {
+        "wrong": "He didn’t come yet.",
+        "right": "He hasn’t come yet.",
+        "note": "برای نتیجهٔ اکنون از حال کامل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "گذشتهٔ ساده و حال کامل را مقایسه کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[saw]",
+          "tone": "variable"
+        },
+        {
+          "text": " it last night. / I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have seen]",
+          "tone": "variable"
+        },
+        {
+          "text": " it before.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیشب دیدمش. / قبلاً دیده‌ام.",
+      "use": "گذشتهٔ ساده با زمان مشخص؛ حال کامل برای تجربه یا نتیجهٔ مرتبط با اکنون.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where did you find it last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب کجا پیدایش کردی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where have you found it?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا پیدایش کرده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I have worked here for years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سال‌ها اینجا کار کرده‌ام."
+        }
+      ],
+      "swap": "past simple = زمان مشخص؛ present perfect = تجربه/نتیجه.",
+      "mistake": {
+        "wrong": "I have bought it last year.",
+        "right": "I bought it last year.",
+        "note": "last year با گذشتهٔ ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "would + فعل ساده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "He ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would stay]",
+          "tone": "variable"
+        },
+        {
+          "text": " / I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[would want]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌ماند / می‌خواستم.",
+      "use": "would + فعل ساده؛ بافت، عادت یا خواستهٔ فرضی را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He wouldn’t come home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به خانه نمی‌آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father wouldn’t let me stay.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم نمی‌گذاشت بمانم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wouldn’t want it larger.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بزرگ‌ترش نمی‌خواستم."
+        }
+      ],
+      "swap": "would + base verb.",
+      "mistake": {
+        "wrong": "He would to stay.",
+        "right": "He would stay.",
+        "note": "پس از would فعل ساده."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چیزی دقیقاً همان چیزی است که می‌خواستی",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[just what I had in mind]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دقیقاً همان چیزی است که در ذهنم داشتم.",
+      "use": "just what I wanted / had in mind برای تأیید انتخاب مناسب.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s just what I wanted.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیقاً همان چیزی است که می‌خواستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s just what I had in mind.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیقاً همان چیزی است که در ذهنم داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "That’s just what the doctor ordered.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیقاً همان چیزی است که لازم داشتم."
+        }
+      ],
+      "swap": "just what + clause = دقیقاً همان چیزی که…",
+      "mistake": {
+        "wrong": "It is just that what I want.",
+        "right": "It is just what I want.",
+        "note": "در این ساختار that را اضافه نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "رضایت یا موافقت را طبیعی بیان کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[satisfied with]",
+          "tone": "variable"
+        },
+        {
+          "text": " my life.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از زندگی‌ام راضی هستم.",
+      "use": "be satisfied with یعنی از چیزی راضی بودن؛ عبارت‌های idiom نظر و موافقت را تقویت می‌کنند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you satisfied with your life?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از زندگی‌ات راضی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You have taken the words out of my mouth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حرف دلم را زدی."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s on the tip of my tongue.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نوک زبانم است."
+        }
+      ],
+      "swap": "satisfied with + noun; on the tip of my tongue.",
+      "mistake": {
+        "wrong": "I am satisfied of my life.",
+        "right": "I am satisfied with my life.",
+        "note": "بعد از satisfied حرف اضافهٔ with می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "گذشته و نتیجه",
+      "subtitle": "زمان مشخص را از نتیجهٔ اکنون جدا کن.",
+      "cards": [
+        {
+          "en": "arrived yesterday",
+          "fa": "دیروز رسید",
+          "tile": 3
+        },
+        {
+          "en": "has arrived",
+          "fa": "رسیده است",
+          "tile": 3
+        },
+        {
+          "en": "called last night",
+          "fa": "دیشب زنگ زد",
+          "tile": 8
+        },
+        {
+          "en": "has worked here",
+          "fa": "اینجا کار کرده",
+          "tile": 12
+        },
+        {
+          "en": "didn’t come",
+          "fa": "نیامد",
+          "tile": 15
+        },
+        {
+          "en": "hasn’t come yet",
+          "fa": "هنوز نیامده",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خواسته و عادت",
+      "subtitle": "would با فعل ساده می‌آید و معنی را بافت روشن می‌کند.",
+      "cards": [
+        {
+          "en": "would stay here",
+          "fa": "اینجا می‌ماند",
+          "tile": 20
+        },
+        {
+          "en": "wouldn’t come home",
+          "fa": "به خانه نمی‌آمد",
+          "tile": 23
+        },
+        {
+          "en": "wouldn’t let me stay",
+          "fa": "نمی‌گذاشت بمانم",
+          "tile": 14
+        },
+        {
+          "en": "would want it smaller",
+          "fa": "کوچک‌ترش می‌خواستم",
+          "tile": 16
+        },
+        {
+          "en": "wouldn’t lock the door",
+          "fa": "در را قفل نمی‌کرد",
+          "tile": 17
+        },
+        {
+          "en": "had it in mind",
+          "fa": "در ذهن داشتم",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رضایت و تعریف",
+      "subtitle": "عبارت‌هایی برای تأیید و واکنش طبیعی.",
+      "cards": [
+        {
+          "en": "satisfied with it",
+          "fa": "از آن راضی",
+          "tile": 35
+        },
+        {
+          "en": "exactly",
+          "fa": "دقیقاً",
+          "tile": 25
+        },
+        {
+          "en": "just what I wanted",
+          "fa": "دقیقاً همان را می‌خواستم",
+          "tile": 33
+        },
+        {
+          "en": "fabulous",
+          "fa": "معرکه",
+          "tile": 24
+        },
+        {
+          "en": "wise",
+          "fa": "عاقل",
+          "tile": 34
+        },
+        {
+          "en": "well done",
+          "fa": "آفرین",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "گذشتهٔ ساده یا حال کامل",
+      "subtitle": "به زمان اشاره‌شده و ارتباط با اکنون توجه کن.",
+      "cards": [
+        {
+          "en": "I called him last night.",
+          "fa": "دیشب زنگ زدم.",
+          "tile": 8
+        },
+        {
+          "en": "I have called him.",
+          "fa": "به او زنگ زده‌ام.",
+          "tile": 8
+        },
+        {
+          "en": "He didn’t come home.",
+          "fa": "به خانه نیامد.",
+          "tile": 23
+        },
+        {
+          "en": "He hasn’t come home.",
+          "fa": "به خانه نیامده.",
+          "tile": 23
+        },
+        {
+          "en": "I found it last night.",
+          "fa": "دیشب پیدایش کردم.",
+          "tile": 33
+        },
+        {
+          "en": "I have found it.",
+          "fa": "پیدایش کرده‌ام.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دقیقاً چیزی که می‌خواستم",
+      "subtitle": "با just what یک انتخاب دلخواه را تأیید کن.",
+      "cards": [
+        {
+          "en": "just what I wanted",
+          "fa": "دقیقاً همان را می‌خواستم",
+          "tile": 33
+        },
+        {
+          "en": "just what I had in mind",
+          "fa": "دقیقاً در ذهنم بود",
+          "tile": 33
+        },
+        {
+          "en": "just what I was looking for",
+          "fa": "دقیقاً دنبالش بودم",
+          "tile": 20
+        },
+        {
+          "en": "just what I saw",
+          "fa": "دقیقاً همان را دیدم",
+          "tile": 18
+        },
+        {
+          "en": "doctor ordered",
+          "fa": "دقیقاً همان چیزی که لازم بود",
+          "tile": 14
+        },
+        {
+          "en": "want it smaller",
+          "fa": "کوچک‌تر از این نمی‌خواستم",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های مکالمه",
+      "subtitle": "موافقت، رضایت و پیدا کردن واژه را بیان کن.",
+      "cards": [
+        {
+          "en": "I’m satisfied with my life.",
+          "fa": "از زندگی‌ام راضی‌ام.",
+          "tile": 35
+        },
+        {
+          "en": "You mean to say…",
+          "fa": "یعنی می‌خواهی بگویی…",
+          "tile": 21
+        },
+        {
+          "en": "You can say that again.",
+          "fa": "کاملاً موافقم.",
+          "tile": 35
+        },
+        {
+          "en": "I must hand it to you.",
+          "fa": "باید بهت آفرین بگویم.",
+          "tile": 24
+        },
+        {
+          "en": "on the tip of my tongue",
+          "fa": "نوک زبانم",
+          "tile": 26
+        },
+        {
+          "en": "words out of my mouth",
+          "fa": "حرف دلم را زدی",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کدام زمان مناسب است؟",
+      "subtitle": "زمان مشخص گذشته یا ارتباط تا اکنون را پیدا کن.",
+      "comparisons": [
+        {
+          "title": "گذشتهٔ مشخص",
+          "left": {
+            "en": "I saw it last night.",
+            "fa": "دیشب دیدمش.",
+            "tile": 18
+          },
+          "right": {
+            "en": "I told him yesterday.",
+            "fa": "دیروز به او گفتم.",
+            "tile": 13
+          },
+          "rule": "زمان تمام‌شده → past simple"
+        },
+        {
+          "title": "تجربه یا نتیجه",
+          "left": {
+            "en": "I have seen it before.",
+            "fa": "قبلاً دیده‌ام.",
+            "tile": 18
+          },
+          "right": {
+            "en": "I have told him.",
+            "fa": "به او گفته‌ام.",
+            "tile": 13
+          },
+          "rule": "ارتباط با اکنون → present perfect"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیدا کردن صندلی",
+      "subtitle": "صندلی دقیقاً با چیزی که در ذهن داشتی جور است.",
+      "cards": [
+        {
+          "en": "How do you like the chair?",
+          "fa": "صندلی چطور است؟",
+          "tile": 6
+        },
+        {
+          "en": "It’s just what I had in mind.",
+          "fa": "دقیقاً همان چیزی است که در ذهنم داشتم.",
+          "tile": 33
+        },
+        {
+          "en": "It’s comfortable enough.",
+          "fa": "به‌اندازهٔ کافی راحت است.",
+          "tile": 16
+        },
+        {
+          "en": "I’m satisfied with it.",
+          "fa": "از آن راضی‌ام.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دربارهٔ فیلم",
+      "subtitle": "زمان دیدن فیلم را با تجربهٔ کلی مقایسه می‌کنی.",
+      "cards": [
+        {
+          "en": "Have you seen the film?",
+          "fa": "فیلم را دیده‌ای؟",
+          "tile": 18
+        },
+        {
+          "en": "I saw it last night.",
+          "fa": "دیشب دیدمش.",
+          "tile": 18
+        },
+        {
+          "en": "How did you like it?",
+          "fa": "چطور بود؟",
+          "tile": 18
+        },
+        {
+          "en": "I have already seen it three times.",
+          "fa": "قبلاً سه بار دیده‌ام.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · زمان و خواسته",
+      "formulas": [
+        [
+          {
+            "text": "I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[called]",
+            "tone": "variable"
+          },
+          {
+            "text": " him last night.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[has arrived]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It’s just what I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[had in mind]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "already",
+        "never",
+        "satisfied with",
+        "tip of my tongue",
+        "just what I wanted"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ him last night. (دیشب)",
+          "answer": "called",
+          "fa": "دیشب به او زنگ زدم."
+        },
+        {
+          "prompt": "He ___ arrived. (نتیجهٔ اکنون)",
+          "answer": "has",
+          "fa": "او رسیده است."
+        },
+        {
+          "prompt": "I am satisfied ___ my life.",
+          "answer": "with",
+          "fa": "از زندگی‌ام راضی هستم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "پدرم دیروز رسید.",
+          "answer": "My father arrived yesterday."
+        },
+        {
+          "fa": "او هنوز نیامده است.",
+          "answer": "He hasn’t come yet."
+        },
+        {
+          "fa": "دقیقاً همان چیزی است که در ذهنم داشتم.",
+          "answer": "It’s just what I had in mind."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از زندگی‌ات راضی هستی؟",
+          "answer": "Are you satisfied with your life?"
+        },
+        {
+          "fa": "حرف دلم را زدی.",
+          "answer": "You have taken the words out of my mouth."
+        },
+        {
+          "fa": "نوک زبانم است.",
+          "answer": "It’s on the tip of my tongue."
+        }
+      ]
+    }
+  ]
+}
