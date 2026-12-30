@@ -1,0 +1,773 @@
+{
+  "lessonId": 114,
+  "title": "سؤال مؤدبانه و یادآوری · by any chance",
+  "atlas": {
+    "path": "/infographics/114-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با by any chance مؤدبانه بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Do you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[by any chance]",
+          "tone": "variable"
+        },
+        {
+          "text": " have my CD?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اتفاقاً سی‌دی‌ام را داری؟",
+      "use": "by any chance پس از فاعل می‌آید و سؤال را محتاطانه‌تر می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you by any chance have my CD?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاقاً سی‌دی‌ام را داری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you by any chance call the police?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممکن است لطفاً به پلیس زنگ بزنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you by any chance know where it is?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاقاً می‌دانی کجاست؟"
+        }
+      ],
+      "swap": "by any chance + سؤال.",
+      "mistake": {
+        "wrong": "Do by any chance you have my CD?",
+        "right": "Do you by any chance have my CD?",
+        "note": "عبارت را پس از فاعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از should have برای یادآوری گذشته بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[should have reminded]",
+          "tone": "variable"
+        },
+        {
+          "text": " me.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "باید به من یادآوری می‌کردی.",
+      "use": "should have + شکل سوم فعل برای انتقاد یا حسرت دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You should have reminded me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به من یادآوری می‌کردی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should have brought your CD.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید سی‌دی‌ات را می‌آوردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We should have called the police.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید به پلیس زنگ می‌زدیم."
+        }
+      ],
+      "swap": "should have + past participle.",
+      "mistake": {
+        "wrong": "You should have remind me.",
+        "right": "You should have reminded me.",
+        "note": "بعد از have شکل سوم فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یادت بود کاری را انجام بدهی؟",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Did you remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to wash the dishes]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادت بود ظرف‌ها را بشویی؟",
+      "use": "remember to do برای یادآوری کاری که باید انجام شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Did you remember to wake your mother up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت بود مادرت را بیدار کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Remember to put out the garbage.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت باشد زباله را بیرون بگذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you remember to fill up the tank?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادت بود باک را پر کنی؟"
+        }
+      ],
+      "swap": "remember to + base verb.",
+      "mistake": {
+        "wrong": "Did you remember washing the dishes? (reminder)",
+        "right": "Did you remember to wash the dishes?",
+        "note": "برای یادآوری وظیفه از to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به یاد بیاور که کاری را انجام داده‌ای",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I remember ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[changing the tire]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یادم می‌آید لاستیک را عوض کردم.",
+      "use": "remember doing برای به‌یادآوردن کاری که انجام شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I remember doing it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید انجامش دادم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember setting the clock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید ساعت را تنظیم کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I remember washing the dishes.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم می‌آید ظرف‌ها را شستم."
+        }
+      ],
+      "swap": "remember doing = یادآوری عمل گذشته.",
+      "mistake": {
+        "wrong": "I remember to do it yesterday.",
+        "right": "I remember doing it yesterday.",
+        "note": "برای خاطرهٔ گذشته، فعل ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حدس بزن چیزی را جا گذاشته‌ای",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[must have left]",
+          "tone": "variable"
+        },
+        {
+          "text": " it at home.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حتماً خانه جا گذاشته‌ام.",
+      "use": "must have + شکل سوم فعل برای حدس دربارهٔ گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I must have left my CD at home.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً سی‌دی‌ام را خانه جا گذاشته‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "You must have forgotten it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً فراموشش کرده‌ای."
+        },
+        {
+          "parts": [
+            {
+              "text": "She must have bought everything.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حتماً همه‌چیز را خریده است."
+        }
+      ],
+      "swap": "must have + past participle.",
+      "mistake": {
+        "wrong": "I must left it at home.",
+        "right": "I must have left it at home.",
+        "note": "must have را حذف نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از خودت ناراحت باش",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I could ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[kick myself]",
+          "tone": "variable"
+        },
+        {
+          "text": ". I clean forgot it.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خاک بر سرم، پاک یادم رفت.",
+      "use": "could kick myself برای سرزنش خود پس از اشتباه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I could kick myself; I forgot the CD.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خاک بر سرم؛ سی‌دی را فراموش کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I clean forgot to call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پاک یادم رفت زنگ بزنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I forgot all about the shopping.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خرید کاملاً از یادم رفت."
+        }
+      ],
+      "swap": "could kick myself = از خودم ناراحتم.",
+      "mistake": {
+        "wrong": "I can kick myself because forgot.",
+        "right": "I could kick myself; I forgot.",
+        "note": "عبارت ثابت could kick myself است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کارهای خانه",
+      "subtitle": "از ظرف‌ها تا زباله‌ها، کارها را فراموش نکن.",
+      "cards": [
+        {
+          "en": "wash the dishes",
+          "fa": "ظرف‌ها را شستن",
+          "tile": 1
+        },
+        {
+          "en": "clear the table",
+          "fa": "میز را جمع‌کردن",
+          "tile": 0
+        },
+        {
+          "en": "put out the garbage",
+          "fa": "زباله را بیرون‌گذاشتن",
+          "tile": 2
+        },
+        {
+          "en": "feed the dog",
+          "fa": "به سگ غذا دادن",
+          "tile": 26
+        },
+        {
+          "en": "set the clock",
+          "fa": "ساعت را تنظیم‌کردن",
+          "tile": 6
+        },
+        {
+          "en": "turn down the cooker",
+          "fa": "گاز را کم‌کردن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ماشین و خرید",
+      "subtitle": "کارهای ضروری را سر راه انجام بده.",
+      "cards": [
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پرکردن",
+          "tile": 18
+        },
+        {
+          "en": "change the tire",
+          "fa": "لاستیک را عوض‌کردن",
+          "tile": 4
+        },
+        {
+          "en": "the tire is flat",
+          "fa": "لاستیک پنچر است",
+          "tile": 4
+        },
+        {
+          "en": "dinner shopping",
+          "fa": "همه‌چیز را برای شام خریدن",
+          "tile": 17
+        },
+        {
+          "en": "short of petrol",
+          "fa": "بنزین کم",
+          "tile": 18
+        },
+        {
+          "en": "on the way",
+          "fa": "سر راه",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ترتیب و تدارک",
+      "subtitle": "برای مهمانی یا کار، هر چیزی را آماده کن.",
+      "cards": [
+        {
+          "en": "line everything up",
+          "fa": "همه‌چیز را مرتب‌کردن",
+          "tile": 13
+        },
+        {
+          "en": "adjust the channels",
+          "fa": "کانال‌ها را تنظیم‌کردن",
+          "tile": 5
+        },
+        {
+          "en": "load the truck",
+          "fa": "کامیون را بارزدن",
+          "tile": 6
+        },
+        {
+          "en": "quote a price",
+          "fa": "قیمت‌دادن",
+          "tile": 7
+        },
+        {
+          "en": "supply the party",
+          "fa": "برای مهمانی تدارک‌دیدن",
+          "tile": 13
+        },
+        {
+          "en": "call the guests",
+          "fa": "به مهمان‌ها زنگ‌زدن",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادت باشد کارها را انجام بدهی",
+      "subtitle": "remember to + فعل ساده برای یادآوری وظیفه.",
+      "cards": [
+        {
+          "en": "bring my CD",
+          "fa": "یادت باشد سی‌دی را بیاوری",
+          "tile": 10
+        },
+        {
+          "en": "remember to adjust it",
+          "fa": "یادت باشد تنظیمش کنی",
+          "tile": 5
+        },
+        {
+          "en": "call the police",
+          "fa": "یادت باشد به پلیس زنگ بزنی",
+          "tile": 12
+        },
+        {
+          "en": "put out trash",
+          "fa": "یادت باشد زباله را بیرون ببری",
+          "tile": 2
+        },
+        {
+          "en": "remember to buy it",
+          "fa": "یادت باشد بخری",
+          "tile": 17
+        },
+        {
+          "en": "remember to lock it",
+          "fa": "یادت باشد قفلش کنی",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادت هست انجامش دادی؟",
+      "subtitle": "remember + verb-ing برای به‌یادآوردن کار گذشته.",
+      "cards": [
+        {
+          "en": "put money down",
+          "fa": "یادت هست پول را گذاشتی",
+          "tile": 4
+        },
+        {
+          "en": "call the police",
+          "fa": "یادت هست زنگ زدی",
+          "tile": 12
+        },
+        {
+          "en": "wind up the window",
+          "fa": "یادت هست پنجره را بالا دادی",
+          "tile": 14
+        },
+        {
+          "en": "buy everything",
+          "fa": "یادت هست همه‌چیز را خریدی",
+          "tile": 17
+        },
+        {
+          "en": "adjust channels",
+          "fa": "یادت هست کانال‌ها را تنظیم کردی",
+          "tile": 5
+        },
+        {
+          "en": "bring the CD",
+          "fa": "یادت هست سی‌دی را آوردی",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "زمان و تلاش",
+      "subtitle": "از فوری‌بودن تا تلاش جدی.",
+      "cards": [
+        {
+          "en": "right now",
+          "fa": "همین الان",
+          "tile": 32
+        },
+        {
+          "en": "at present",
+          "fa": "در حال حاضر",
+          "tile": 6
+        },
+        {
+          "en": "right off the bat",
+          "fa": "بی‌درنگ",
+          "tile": 32
+        },
+        {
+          "en": "in dribs and drabs",
+          "fa": "کم‌کم",
+          "tile": 4
+        },
+        {
+          "en": "put my back into it",
+          "fa": "با تمام توان انجامش‌دادن",
+          "tile": 25
+        },
+        {
+          "en": "be short of time",
+          "fa": "وقت کم داشتن",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "remember to do یا remember doing؟",
+      "subtitle": "یادآوری وظیفه را از خاطرهٔ انجام‌شده جدا کن.",
+      "comparisons": [
+        {
+          "title": "وظیفهٔ باقی‌مانده",
+          "left": {
+            "en": "Remember to wash the dishes.",
+            "fa": "یادت باشد ظرف‌ها را بشویی.",
+            "tile": 1
+          },
+          "right": {
+            "en": "Remember to fill up the tank.",
+            "fa": "یادت باشد باک را پر کنی.",
+            "tile": 18
+          },
+          "rule": "to do = یادت باشد انجام بدهی"
+        },
+        {
+          "title": "خاطرهٔ انجام‌شده",
+          "left": {
+            "en": "I remember washing the dishes.",
+            "fa": "یادم می‌آید ظرف‌ها را شستم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I remember filling the tank.",
+            "fa": "یادم می‌آید باک را پر کردم.",
+            "tile": 18
+          },
+          "rule": "doing = یادآوری انجام‌دادن"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمان‌ها دارند می‌رسند",
+      "subtitle": "خانه به‌هم‌ریخته است و هنوز ظرف‌ها شسته نشده‌اند.",
+      "cards": [
+        {
+          "en": "The guests are arriving in dribs and drabs.",
+          "fa": "مهمان‌ها کم‌کم دارند می‌رسند.",
+          "tile": 4
+        },
+        {
+          "en": "Since the dishes haven’t been washed, we should do them.",
+          "fa": "چون ظرف‌ها شسته نشده، باید بشوییمشان.",
+          "tile": 1
+        },
+        {
+          "en": "Did you remember to put out the garbage?",
+          "fa": "یادت بود زباله را بیرون بگذاری؟",
+          "tile": 2
+        },
+        {
+          "en": "I’m doing it right now.",
+          "fa": "الان انجامش می‌دهم.",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "لاستیک پنچر",
+      "subtitle": "باید لاستیک را عوض کنی و یادآوری می‌شود که قبلاً قرار بود انجامش بدهی.",
+      "cards": [
+        {
+          "en": "Your car tire is flat.",
+          "fa": "لاستیک ماشینت پنچر است.",
+          "tile": 4
+        },
+        {
+          "en": "Did you remember to change it?",
+          "fa": "یادت بود عوضش کنی؟",
+          "tile": 4
+        },
+        {
+          "en": "I thought I had changed it.",
+          "fa": "فکر کردم عوضش کرده‌ام.",
+          "tile": 3
+        },
+        {
+          "en": "Since it hasn’t been changed, I’ll do it now.",
+          "fa": "چون عوض نشده، حالا انجامش می‌دهم.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · سؤال و یادآوری",
+      "formulas": [
+        [
+          {
+            "text": "Do you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[by any chance]",
+            "tone": "variable"
+          },
+          {
+            "text": " have my CD?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Did you remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to bring it]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I remember ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[putting it on the table]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "by any chance",
+        "should have",
+        "must have",
+        "clean forgot",
+        "kick myself"
+      ],
+      "exercises": [
+        {
+          "prompt": "Do you ___ any chance have it?",
+          "answer": "by",
+          "fa": "اتفاقاً آن را داری؟"
+        },
+        {
+          "prompt": "Did you remember ___ bring it?",
+          "answer": "to",
+          "fa": "یادت بود آن را بیاوری؟"
+        },
+        {
+          "prompt": "I ___ have left it at home.",
+          "answer": "must",
+          "fa": "حتماً خانه جا گذاشته‌ام."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اتفاقاً سی‌دی‌ام را داری؟",
+          "answer": "Do you by any chance have my CD?"
+        },
+        {
+          "fa": "یادم می‌آید پول را روی میز گذاشتم.",
+          "answer": "I remember putting the money on the table."
+        },
+        {
+          "fa": "باید به من یادآوری می‌کردی.",
+          "answer": "You should have reminded me."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "حتماً خانه جا گذاشته‌ام.",
+          "answer": "I must have left it at home."
+        },
+        {
+          "fa": "پاک یادم رفت.",
+          "answer": "I clean forgot it."
+        },
+        {
+          "fa": "یادت بود کانال‌ها را تنظیم کنی؟",
+          "answer": "Did you remember to adjust the channels?"
+        }
+      ]
+    }
+  ]
+}
