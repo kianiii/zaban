@@ -1,0 +1,772 @@
+{
+  "lessonId": 116,
+  "title": "برداشت، اطمینان و آینده · Somehow I thought",
+  "atlas": {
+    "path": "/infographics/116-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با Somehow برداشت قبلی را بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I thought you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[were brothers]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "یه‌جوری فکر کردم شما برادرید.",
+      "use": "Somehow برداشت را کمی نامطمئن نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Somehow, I thought you had eaten dinner.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یه‌جوری فکر کردم شام خورده بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Somehow, I thought you loved him.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردم دوستش داری."
+        },
+        {
+          "parts": [
+            {
+              "text": "Somehow, I thought the bank closed at two.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردم بانک ساعت دو می‌بندد."
+        }
+      ],
+      "swap": "Somehow, I thought + جمله.",
+      "mistake": {
+        "wrong": "Somehow I thought were you brothers.",
+        "right": "Somehow I thought you were brothers.",
+        "note": "پس از thought ترتیب خبری است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای اتفاق قدیمی‌تر از گذشتهٔ کامل استفاده کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I thought you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had been fired]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فکر کردم اخراج شده بودی.",
+      "use": "had + شکل سوم فعل برای رویدادی است که پیش از زمان گذشته رخ داده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I thought you had eaten already.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردم قبلاً غذا خورده بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "She said she had booked the dentist.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "گفت وقت دندان‌پزشکی گرفته بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "We thought the flight had been delayed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فکر کردیم پرواز تأخیر خورده بود."
+        }
+      ],
+      "swap": "had + past participle.",
+      "mistake": {
+        "wrong": "I thought you have been fired.",
+        "right": "I thought you had been fired.",
+        "note": "گذشتهٔ کامل را با had بساز."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای توصیهٔ قوی از had better بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "You ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[had better check]",
+          "tone": "variable"
+        },
+        {
+          "text": " with the control tower.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهتر است با برج مراقبت بررسی کنی.",
+      "use": "had better + فعل ساده برای توصیهٔ جدی یا پیامد احتمالی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You had better call the dentist.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است به دندان‌پزشک زنگ بزنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "We had better leave now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است الان برویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You had better check the flight time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهتر است ساعت پرواز را بررسی کنی."
+        }
+      ],
+      "swap": "subject + had better + base verb.",
+      "mistake": {
+        "wrong": "You had better to check.",
+        "right": "You had better check.",
+        "note": "بعد از better فعل ساده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "میزان اطمینان را دقیق بیان کن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am positive]",
+          "tone": "variable"
+        },
+        {
+          "text": " he arrives at 2:30.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "صددرصد مطمئنم ساعت ۲:۳۰ می‌رسد.",
+      "use": "I’m positive یعنی مطمئنم؛ I know for sure کمی تأکیدی‌تر است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m positive he is coming.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مطمئنم او می‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "I know for sure the bank closes at two.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قطعاً می‌دانم بانک دو می‌بندد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you positive about the appointment?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دربارهٔ وقت ملاقات کاملاً مطمئنی؟"
+        }
+      ],
+      "swap": "be positive / know for sure.",
+      "mistake": {
+        "wrong": "I positive he is coming.",
+        "right": "I am positive he is coming.",
+        "note": "positive صفت است و به فعل be نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قصد را با going to یا supposed to بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am going to call]",
+          "tone": "variable"
+        },
+        {
+          "text": " you at ten.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم ساعت ده بهت زنگ بزنم.",
+      "use": "going to قصد را می‌گوید؛ supposed to وظیفه یا برنامهٔ مورد انتظار را.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m going to speak with you at ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم ساعت ده با تو صحبت کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m supposed to fill the tank on the way.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار است سر راه باک را پر کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re going to put off the flight.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهیم پرواز را عقب بیندازیم."
+        }
+      ],
+      "swap": "be going to = قصد؛ be supposed to = انتظار/وظیفه.",
+      "mistake": {
+        "wrong": "I am supposed call you.",
+        "right": "I am supposed to call you.",
+        "note": "supposed to پیش از فعل به to نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قرار قطعی را با حال استمراری بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am calling]",
+          "tone": "variable"
+        },
+        {
+          "text": " you at ten.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ساعت ده بهت زنگ می‌زنم.",
+      "use": "حال استمراری برای برنامهٔ شخصی هماهنگ‌شده در آینده به کار می‌رود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m speaking with you at ten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ساعت ده با تو صحبت می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "The president is arriving earlier.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "رئیس‌جمهور زودتر می‌رسد."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is coming at four.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ساعت چهار می‌آید."
+        }
+      ],
+      "swap": "am/is/are + verb-ing + future time.",
+      "mistake": {
+        "wrong": "I call you at ten (arranged plan).",
+        "right": "I am calling you at ten.",
+        "note": "برای قرار شخصیِ هماهنگ‌شده حال استمراری روشن‌تر است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قرارها و سفر",
+      "subtitle": "وقت دندان‌پزشک، پرواز و باک ماشین.",
+      "cards": [
+        {
+          "en": "put off a flight",
+          "fa": "پرواز را عقب انداختن",
+          "tile": 6
+        },
+        {
+          "en": "set an appointment",
+          "fa": "وقت گرفتن",
+          "tile": 7
+        },
+        {
+          "en": "dentist",
+          "fa": "دندان‌پزشک",
+          "tile": 8
+        },
+        {
+          "en": "fill up the tank",
+          "fa": "باک را پر کردن",
+          "tile": 9
+        },
+        {
+          "en": "on the way",
+          "fa": "سر راه",
+          "tile": 10
+        },
+        {
+          "en": "control tower",
+          "fa": "برج مراقبت",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اطمینان و واکنش",
+      "subtitle": "برداشت، اطمینان و پرسش از طرف مقابل.",
+      "cards": [
+        {
+          "en": "somehow",
+          "fa": "یه‌جوری / به‌نوعی",
+          "tile": 12
+        },
+        {
+          "en": "be sure",
+          "fa": "مطمئن بودن",
+          "tile": 13
+        },
+        {
+          "en": "be positive",
+          "fa": "کاملاً مطمئن بودن",
+          "tile": 14
+        },
+        {
+          "en": "know for sure",
+          "fa": "قطعاً دانستن",
+          "tile": 15
+        },
+        {
+          "en": "Are you sure?",
+          "fa": "مطمئنی؟",
+          "tile": 16
+        },
+        {
+          "en": "I don’t think so.",
+          "fa": "فکر نمی‌کنم.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان‌بندی و برنامه",
+      "subtitle": "جدول زمان‌بندی را از قرار شخصی جدا کن.",
+      "cards": [
+        {
+          "en": "timetable",
+          "fa": "جدول زمان‌بندی",
+          "tile": 18
+        },
+        {
+          "en": "arrive earlier",
+          "fa": "زودتر رسیدن",
+          "tile": 19
+        },
+        {
+          "en": "at 2:30",
+          "fa": "ساعت ۲:۳۰",
+          "tile": 20
+        },
+        {
+          "en": "at four",
+          "fa": "ساعت چهار",
+          "tile": 21
+        },
+        {
+          "en": "be supposed to",
+          "fa": "قرار/وظیفه داشتن",
+          "tile": 22
+        },
+        {
+          "en": "be coming",
+          "fa": "در راه بودن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "برداشت و بررسی",
+      "subtitle": "عبارت‌های مکالمه برای حدس و توصیه.",
+      "cards": [
+        {
+          "en": "Somehow, I thought…",
+          "fa": "یه‌جوری فکر کردم…",
+          "tile": 0
+        },
+        {
+          "en": "had better check",
+          "fa": "بهتر است بررسی کنی",
+          "tile": 2
+        },
+        {
+          "en": "Are you sure?",
+          "fa": "مطمئنی؟",
+          "tile": 16
+        },
+        {
+          "en": "I am positive.",
+          "fa": "کاملاً مطمئنم.",
+          "tile": 14
+        },
+        {
+          "en": "check with the control tower",
+          "fa": "با برج مراقبت بررسی کردن",
+          "tile": 11
+        },
+        {
+          "en": "put off the flight",
+          "fa": "پرواز را عقب انداختن",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "زمان و برنامهٔ آینده",
+      "subtitle": "عبارت‌ها را با ساعت یا کار مناسب کامل کن.",
+      "cards": [
+        {
+          "en": "call you at ten",
+          "fa": "ساعت ده زنگ زدن",
+          "tile": 24
+        },
+        {
+          "en": "speak with you",
+          "fa": "با تو صحبت کردن",
+          "tile": 25
+        },
+        {
+          "en": "the bank closes at two",
+          "fa": "بانک ساعت دو می‌بندد",
+          "tile": 26
+        },
+        {
+          "en": "He arrives at 2:30.",
+          "fa": "او ۲:۳۰ می‌رسد.",
+          "tile": 20
+        },
+        {
+          "en": "fill the tank on the way",
+          "fa": "سر راه باک را پر کردن",
+          "tile": 9
+        },
+        {
+          "en": "not all there",
+          "fa": "کمی گیج یا نامتعارف",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "قصد یا وظیفه؟",
+      "subtitle": "going to و supposed to کاربرد یکسانی ندارند.",
+      "comparisons": [
+        {
+          "title": "قصد شخصی",
+          "left": {
+            "en": "I’m going to call you at ten.",
+            "fa": "می‌خواهم ساعت ده زنگ بزنم.",
+            "tile": 24
+          },
+          "right": {
+            "en": "We’re going to put off the flight.",
+            "fa": "می‌خواهیم پرواز را عقب بیندازیم.",
+            "tile": 6
+          },
+          "rule": "going to = قصد یا برنامهٔ خود گوینده."
+        },
+        {
+          "title": "قرار یا انتظار",
+          "left": {
+            "en": "I’m supposed to fill the tank.",
+            "fa": "قرار است باک را پر کنم.",
+            "tile": 9
+          },
+          "right": {
+            "en": "I’m supposed to speak at ten.",
+            "fa": "قرار است ساعت ده صحبت کنم.",
+            "tile": 25
+          },
+          "rule": "supposed to = برنامه یا وظیفهٔ مورد انتظار."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "قرار شخصی یا جدول رسمی؟",
+      "subtitle": "حال استمراری برای قرار هماهنگ‌شده، حال ساده برای برنامهٔ ثابت.",
+      "comparisons": [
+        {
+          "title": "قرار شخصی",
+          "left": {
+            "en": "I’m calling you at ten.",
+            "fa": "ساعت ده بهت زنگ می‌زنم.",
+            "tile": 24
+          },
+          "right": {
+            "en": "He is coming at four.",
+            "fa": "او ساعت چهار می‌آید.",
+            "tile": 23
+          },
+          "rule": "حال استمراری + زمان آینده = قرار هماهنگ‌شده."
+        },
+        {
+          "title": "زمان‌بندی ثابت",
+          "left": {
+            "en": "The bank closes at two.",
+            "fa": "بانک ساعت دو می‌بندد.",
+            "tile": 26
+          },
+          "right": {
+            "en": "The flight arrives at 2:30.",
+            "fa": "پرواز ساعت ۲:۳۰ می‌رسد.",
+            "tile": 20
+          },
+          "rule": "حال ساده = ساعت رسمی یا جدول زمان‌بندی."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرواز شاید عقب بیفتد",
+      "subtitle": "دو نفر برداشت متفاوتی دارند و برای اطمینان با برج مراقبت تماس می‌گیرند.",
+      "cards": [
+        {
+          "en": "Somehow, I thought you were going to put off the flight.",
+          "fa": "یه‌جوری فکر کردم می‌خواهی پرواز را عقب بیندازی.",
+          "tile": 6
+        },
+        {
+          "en": "I don’t think so. You had better check with the control tower.",
+          "fa": "فکر نمی‌کنم؛ بهتر است با برج مراقبت بررسی کنی.",
+          "tile": 11
+        },
+        {
+          "en": "Are you sure?",
+          "fa": "مطمئنی؟",
+          "tile": 16
+        },
+        {
+          "en": "I’m positive. It is arriving at 2:30.",
+          "fa": "کاملاً مطمئنم؛ ساعت ۲:۳۰ می‌رسد.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "کارهای قبل از سفر",
+      "subtitle": "برای دندان‌پزشک وقت بگیر و سر راه باک را پر کن.",
+      "cards": [
+        {
+          "en": "Somehow, I thought you had set a dentist appointment.",
+          "fa": "فکر کردم برای دندان‌پزشکی وقت گرفته‌ای.",
+          "tile": 7
+        },
+        {
+          "en": "I’m supposed to call them today.",
+          "fa": "قرار است امروز به آن‌ها زنگ بزنم.",
+          "tile": 24
+        },
+        {
+          "en": "Did you remember to fill up the tank on the way?",
+          "fa": "یادت بود سر راه باک را پر کنی؟",
+          "tile": 9
+        },
+        {
+          "en": "Yes. I know for sure it is full.",
+          "fa": "بله، قطعاً می‌دانم پر است.",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · برداشت و اطمینان",
+      "formulas": [
+        [
+          {
+            "text": "Somehow, I thought ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[you had eaten]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You had better ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[check]",
+            "tone": "variable"
+          },
+          {
+            "text": " the time.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am positive]",
+            "tone": "variable"
+          },
+          {
+            "text": " he is coming.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "somehow",
+        "had better",
+        "be positive",
+        "know for sure",
+        "control tower",
+        "put off"
+      ],
+      "exercises": [
+        {
+          "prompt": "You had better ___ the flight time.",
+          "answer": "check",
+          "fa": "بهتر است ساعت پرواز را بررسی کنی."
+        },
+        {
+          "prompt": "I am ___ he is coming.",
+          "answer": "positive",
+          "fa": "مطمئنم او می‌آید."
+        },
+        {
+          "prompt": "Somehow, I thought you ___ eaten.",
+          "answer": "had",
+          "fa": "یه‌جوری فکر کردم غذا خورده بودی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "یه‌جوری فکر کردم شام خورده بودی.",
+          "answer": "Somehow, I thought you had eaten dinner."
+        },
+        {
+          "fa": "بهتر است با برج مراقبت بررسی کنی.",
+          "answer": "You had better check with the control tower."
+        },
+        {
+          "fa": "صددرصد مطمئنم او می‌آید.",
+          "answer": "I am positive he is coming."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌خواهم ساعت ده بهت زنگ بزنم.",
+          "answer": "I am going to call you at ten."
+        },
+        {
+          "fa": "پرواز ساعت ۲:۳۰ می‌رسد.",
+          "answer": "The flight arrives at 2:30."
+        },
+        {
+          "fa": "قرار است سر راه باک را پر کنم.",
+          "answer": "I am supposed to fill up the tank on the way."
+        }
+      ]
+    }
+  ]
+}
