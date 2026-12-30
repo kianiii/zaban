@@ -1,0 +1,1024 @@
+{
+  "lessonId": 4,
+  "title": "Are you on holiday? · در تعطیلات هستی؟",
+  "atlas": {
+    "path": "/infographics/4-atlas.webp",
+    "columns": 5,
+    "rows": 7
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "ملیت و کشور کسی را بپرس",
+      "tile": 26,
+      "formula": [
+        {
+          "text": "Are you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nationality / from place]?",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "آیا ... هستی؟ / اهل ... هستی؟",
+      "use": "برای nationality از صفت ملیت استفاده کن؛ برای مکان از from استفاده کن. جواب مثبت کوتاه Yes, I am است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "English?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "انگلیسی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you from ",
+              "tone": "fixed"
+            },
+            {
+              "text": "England?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اهل انگلستان هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Dutch?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "هلندی هستی؟"
+        }
+      ],
+      "swap": "English = ملیت؛ from England = اهل انگلستان. جای کشور یا ملیت را عوض کن.",
+      "mistake": {
+        "wrong": "Are you from English?",
+        "right": "Are you English?",
+        "note": "English ملیت است؛ برای محل باید نام کشور پس از from بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای پرسیدن دربارهٔ تعطیلات",
+      "tile": "holiday",
+      "formula": [
+        {
+          "text": "Is [one person] on holiday?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... در تعطیلات است؟",
+      "use": "holiday یعنی تعطیلات؛ معمولاً با on می‌آید. برای you و جمع از are و برای یک نفر از is استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is your father on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "holiday?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "پدرت تعطیلات است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your friend on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "holiday?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دوستت تعطیلات است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are your friends on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "holiday?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "دوستانت تعطیلات هستند؟"
+        }
+      ],
+      "swap": "فاعل را عوض کن؛ holiday را با on نگه دار. پاسخ: Yes, I am. / No, I’m not.",
+      "mistake": {
+        "wrong": "Is your friends on holiday?",
+        "right": "Are your friends on holiday?",
+        "note": "friends جمع است، پس فعل are می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مرخصی بودن",
+      "tile": "leave",
+      "formula": [
+        {
+          "text": "Is [person] on leave?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... مرخصی است؟",
+      "use": "on leave یعنی در مرخصی؛ برای leave در این ترکیب حرف تعریف نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "leave?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مرخصی هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your mother on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "leave?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مادرت مرخصی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your colleague on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "leave?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "همکارت مرخصی است؟"
+        }
+      ],
+      "swap": "فاعل را عوض کن؛ برای یک نفر is و برای you are به کار ببر.",
+      "mistake": {
+        "wrong": "Is your colleague on a leave?",
+        "right": "Is your colleague on leave?",
+        "note": "در معنی مرخصی، leave در این عبارت بدون a می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مأموریت داشتن",
+      "tile": "mission",
+      "formula": [
+        {
+          "text": "Is [person] on a mission?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... در مأموریت است؟",
+      "use": "در انگلیسی طبیعی می‌گوییم on a mission؛ a را فراموش نکن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a mission?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "مأموریتی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your fiancée on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a mission?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نامزدت مأموریت است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Are your children on ",
+              "tone": "fixed"
+            },
+            {
+              "text": "a mission?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "بچه‌هایت مأموریت هستند؟"
+        }
+      ],
+      "swap": "شخص یا تعداد را جابه‌جا کن؛ عبارت کامل on a mission بماند.",
+      "mistake": {
+        "wrong": "Is your son on mission?",
+        "right": "Is your son on a mission?",
+        "note": "mission مفرد شمارش‌پذیر است و به a نیاز دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "در سفر کاری بودن",
+      "tile": "business",
+      "formula": [
+        {
+          "text": "Is [person] on business [place]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... برای کار اینجاست / در ... مأموریت کاری است؟",
+      "use": "on business یعنی برای انجام کار؛ برای مکان از in یا here استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Are you on business ",
+              "tone": "fixed"
+            },
+            {
+              "text": "here?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "اینجا برای کار هستی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your fiancée on business ",
+              "tone": "fixed"
+            },
+            {
+              "text": "in Shiraz?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "نامزدت برای کار در شیراز است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your husband on business ",
+              "tone": "fixed"
+            },
+            {
+              "text": "in Tehran?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "شوهرت برای کار در تهران است؟"
+        }
+      ],
+      "swap": "مکان را پس از on business اضافه کن: here یا in + شهر.",
+      "mistake": {
+        "wrong": "Are you on a business here?",
+        "right": "Are you on business here?",
+        "note": "برای این معنی business بدون a می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از ملاقات خوشحال شدن",
+      "tile": "greeting",
+      "formula": [
+        {
+          "text": "[Pleased / Nice / Glad / Delighted] to meet ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person].",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "از ملاقات ... خوشوقتم.",
+      "use": "این عبارت برای آشنایی به کار می‌رود. در پاسخ، too اضافه کن تا معنی «من هم» بدهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Pleased to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از آشنایی با تو خوشوقتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Nice to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از آشنایی با تو خوشحالم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Glad to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "از آشنایی با تو خوشحالم."
+        }
+      ],
+      "swap": "یکی از چهار صفت را انتخاب کن؛ بعد از meet نام یا ضمیر شخص را بیاور.",
+      "mistake": {
+        "wrong": "Pleased meet you.",
+        "right": "Pleased to meet you.",
+        "note": "بعد از pleased در این عبارت to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "به آشنایی پاسخ بده",
+      "tile": 25,
+      "formula": [
+        {
+          "text": "[Pleased / Nice / Glad / Delighted] to meet ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[person] too.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من هم از آشنایی با ... خوشحالم.",
+      "use": "در پاسخ متقابل، too معمولاً در پایان جمله می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Pleased to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم از آشنایی با تو خوشوقتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Nice to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "your family too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم از آشنایی با خانواده‌ات خوشحالم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Delighted to meet ",
+              "tone": "fixed"
+            },
+            {
+              "text": "you too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم از آشنایی با تو خوشوقتم."
+        }
+      ],
+      "swap": "too را در پایان نگه دار؛ صفت آغازین را با pleased, nice, glad یا delighted عوض کن.",
+      "mistake": {
+        "wrong": "Nice to meet too you.",
+        "right": "Nice to meet you too.",
+        "note": "too در پایان عبارت می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ملیت خود را هم بیان کن",
+      "tile": 30,
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[nationality] too.",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "من هم ... هستم.",
+      "use": "بعد از I’m صفت ملیت می‌آید؛ too در پایان جمله جای می‌گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m ",
+              "tone": "fixed"
+            },
+            {
+              "text": "English too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم انگلیسی هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Iranian too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم ایرانی هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m ",
+              "tone": "fixed"
+            },
+            {
+              "text": "Dutch too.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "من هم هلندی هستم."
+        }
+      ],
+      "swap": "صفت ملیت را جایگزین کن و too را در پایان نگه دار.",
+      "mistake": {
+        "wrong": "I too am English.",
+        "right": "I’m English too.",
+        "note": "ساختار طبیعی مکالمه در این درس، too را در پایان می‌آورد."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کشور و ملیت در مکالمه",
+      "subtitle": "پرچم، نام کشور و صفت ملیت را به هم وصل کن.",
+      "cards": [
+        {
+          "en": "England / English",
+          "fa": "انگلستان / انگلیسی",
+          "tile": 30
+        },
+        {
+          "en": "Iran / Iranian",
+          "fa": "ایران / ایرانی",
+          "tile": 31
+        },
+        {
+          "en": "Netherlands / Dutch",
+          "fa": "هلند / هلندی",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "pattern",
+      "title": "مودبانه توجه بخواه",
+      "tile": "speech",
+      "formula": [
+        {
+          "text": "Excuse me. / Pardon, [sir].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ببخشید. / ببخشید آقا.",
+      "use": "Excuse me برای جلب توجه یا عذرخواهی کوتاه است؛ Pardon? برای درخواست تکرار هم کاربرد دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Excuse ",
+              "tone": "fixed"
+            },
+            {
+              "text": "me.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "ببخشید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Pardon, ",
+              "tone": "fixed"
+            },
+            {
+              "text": "sir.",
+              "tone": "variable"
+            }
+          ],
+          "fa": "ببخشید آقا."
+        },
+        {
+          "parts": [
+            {
+              "text": "Pardon ",
+              "tone": "fixed"
+            },
+            {
+              "text": "me?",
+              "tone": "variable"
+            }
+          ],
+          "fa": "ببخشید، ممکن است تکرار کنید؟"
+        }
+      ],
+      "swap": "برای خطاب مودبانه sir را اضافه کن؛ برای جلب توجه از Excuse me استفاده کن."
+    },
+    {
+      "kind": "vocabulary",
+      "title": "آشنایی و عبارت‌های مودبانه",
+      "subtitle": "عبارت‌های کوتاه را در آغاز دیدار یا هنگام جلب توجه به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "Excuse me",
+          "fa": "ببخشید؛ توجه لطفاً",
+          "tile": 29
+        },
+        {
+          "en": "Pardon",
+          "fa": "ببخشید؛ لطفاً تکرار کنید",
+          "tile": 29
+        },
+        {
+          "en": "sir",
+          "fa": "آقا؛ خطاب مودبانه",
+          "tile": 28
+        },
+        {
+          "en": "please",
+          "fa": "لطفاً",
+          "tile": 29
+        },
+        {
+          "en": "pleased",
+          "fa": "خشنود؛ خوشحال",
+          "tile": 25
+        },
+        {
+          "en": "How do you do?",
+          "fa": "از آشنایی با شما خوشوقتم (رسمی)",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "وضعیت سفر و وسایل",
+      "subtitle": "ترکیب‌ها را در موقعیت سفر به خاطر بسپار.",
+      "cards": [
+        {
+          "en": "holiday",
+          "fa": "تعطیلات",
+          "tile": 10
+        },
+        {
+          "en": "leave",
+          "fa": "مرخصی",
+          "tile": 11
+        },
+        {
+          "en": "mission",
+          "fa": "مأموریت",
+          "tile": 12
+        },
+        {
+          "en": "business",
+          "fa": "کار؛ تجارت",
+          "tile": 13
+        },
+        {
+          "en": "diet",
+          "fa": "رژیم غذایی",
+          "tile": 14
+        },
+        {
+          "en": "suitcase",
+          "fa": "چمدان",
+          "tile": 15
+        },
+        {
+          "en": "passport",
+          "fa": "گذرنامه",
+          "tile": 16
+        },
+        {
+          "en": "airplane",
+          "fa": "هواپیما",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان‌ها و رفت‌وآمد",
+      "subtitle": "چند واژهٔ سفر و مکان‌های مثال را مرور کن.",
+      "cards": [
+        {
+          "en": "train",
+          "fa": "قطار",
+          "tile": 18
+        },
+        {
+          "en": "hotel",
+          "fa": "هتل",
+          "tile": 19
+        },
+        {
+          "en": "Shiraz",
+          "fa": "شیراز",
+          "tile": 20
+        },
+        {
+          "en": "Tehran",
+          "fa": "تهران",
+          "tile": 21
+        },
+        {
+          "en": "business district",
+          "fa": "منطقهٔ تجاری",
+          "tile": 22
+        },
+        {
+          "en": "here",
+          "fa": "اینجا",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشخاص و مکان کار · ۱",
+      "subtitle": "شخص و وضعیت او را در جمله جایگزین کن.",
+      "cards": [
+        {
+          "en": "friend",
+          "fa": "دوست",
+          "tile": 1
+        },
+        {
+          "en": "brother",
+          "fa": "برادر",
+          "tile": 2
+        },
+        {
+          "en": "mother",
+          "fa": "مادر",
+          "tile": 3
+        },
+        {
+          "en": "wife",
+          "fa": "همسر زن؛ زن",
+          "tile": 4
+        },
+        {
+          "en": "fiancée",
+          "fa": "نامزد زن",
+          "tile": 5
+        },
+        {
+          "en": "son",
+          "fa": "پسر؛ فرزند",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اشخاص و مکان کار · ۲",
+      "subtitle": "دوستان، اعضای خانواده و شهرهای ذکرشده را مرور کن.",
+      "cards": [
+        {
+          "en": "children",
+          "fa": "فرزندان",
+          "tile": 7,
+          "note": "جمع child"
+        },
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 8
+        },
+        {
+          "en": "businessperson",
+          "fa": "فرد شاغل در کسب‌وکار",
+          "tile": 9
+        },
+        {
+          "en": "Shiraz",
+          "fa": "شیراز",
+          "tile": 20
+        },
+        {
+          "en": "Tehran",
+          "fa": "تهران",
+          "tile": 21
+        },
+        {
+          "en": "here",
+          "fa": "اینجا",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترکیب‌های سفر و کار",
+      "subtitle": "حرف اضافه یا حرف تعریف را همراه عبارت حفظ کن.",
+      "cards": [
+        {
+          "en": "on holiday",
+          "fa": "در تعطیلات",
+          "tile": 10
+        },
+        {
+          "en": "on leave",
+          "fa": "در مرخصی",
+          "tile": 11
+        },
+        {
+          "en": "on a mission",
+          "fa": "در مأموریت",
+          "tile": 12
+        },
+        {
+          "en": "on business here",
+          "fa": "اینجا برای کار",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های ملاقات · ۱",
+      "subtitle": "حرف اضافه یا حرف تعریف را همراه عبارت حفظ کن.",
+      "cards": [
+        {
+          "en": "Pleased to meet you",
+          "fa": "از آشنایی با تو خوشوقتم",
+          "tile": 25
+        },
+        {
+          "en": "Nice to meet you",
+          "fa": "من هم از آشنایی خوشحالم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های ملاقات · ۲",
+      "subtitle": "حرف اضافه یا حرف تعریف را همراه عبارت حفظ کن.",
+      "cards": [
+        {
+          "en": "Glad to meet you",
+          "fa": "از آشنایی خوشحالم",
+          "tile": 25
+        },
+        {
+          "en": "Delighted to meet you",
+          "fa": "از آشنایی بسیار خوشوقتم",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Holiday و leave را مقایسه کن",
+      "subtitle": "هر دو با on می‌آیند؛ معنی و کاربردشان فرق دارد.",
+      "comparisons": [
+        {
+          "title": "تعطیلات و مرخصی",
+          "left": {
+            "en": "on holiday",
+            "fa": "در تعطیلات",
+            "tile": 10
+          },
+          "right": {
+            "en": "on leave",
+            "fa": "در مرخصی",
+            "tile": 11
+          },
+          "rule": "Holiday معمولاً وقت فراغت یا سفر است؛ leave مرخصی از کار یا تحصیل است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Mission و business را مقایسه کن",
+      "subtitle": "حرف تعریف در عبارت مأموریت و کار یکسان نیست.",
+      "comparisons": [
+        {
+          "title": "a mission در برابر business",
+          "left": {
+            "en": "on a mission",
+            "fa": "در مأموریت",
+            "tile": 12
+          },
+          "right": {
+            "en": "on business",
+            "fa": "برای کار",
+            "tile": 13
+          },
+          "rule": "می‌گوییم on a mission ولی on business؛ برای business اینجا: on business here."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "داستان تصویری · آشنایی در سفر",
+      "subtitle": "نقش‌ها را بخوان و با شهر و اشخاص دیگر جایگزین کن.",
+      "cards": [
+        {
+          "en": "A: Excuse me, sir.",
+          "fa": "ببخشید آقا.",
+          "tile": 29
+        },
+        {
+          "en": "B: Yes, I am. I’m English too.",
+          "fa": "بله، هستم. من هم انگلیسی هستم.",
+          "tile": 27
+        },
+        {
+          "en": "A: Are you on holiday?",
+          "fa": "در تعطیلات هستی؟",
+          "tile": 10
+        },
+        {
+          "en": "B: No, I’m here on business.",
+          "fa": "نه، اینجا برای کارم.",
+          "tile": 13
+        },
+        {
+          "en": "A: Pleased to meet you.",
+          "fa": "از آشنایی با شما خوشوقتم.",
+          "tile": 25
+        },
+        {
+          "en": "B: Nice to meet you too.",
+          "fa": "من هم از آشنایی با شما خوشحالم.",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · ترکیب‌های کلیدی",
+      "formulas": [
+        [
+          {
+            "text": "Are you [nationality]? / Are you from [place]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is [person] on holiday?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is [person] on leave?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "holiday",
+        "leave",
+        "mission",
+        "business",
+        "Excuse me",
+        "Pardon",
+        "sir",
+        "pleased"
+      ],
+      "exercises": [
+        {
+          "prompt": "Is your friend on ___?",
+          "answer": "holiday",
+          "fa": "دوستت تعطیلات است؟"
+        },
+        {
+          "prompt": "Is your mother on ___?",
+          "answer": "leave",
+          "fa": "مادرت مرخصی است؟"
+        },
+        {
+          "prompt": "Is your son on a ___?",
+          "answer": "mission",
+          "fa": "پسرت مأموریت است؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · الگوهای آشنایی",
+      "formulas": [
+        [
+          {
+            "text": "Is [person] on a mission?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Is [person] on business [place]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Pleased / Nice to meet [person].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [],
+      "exercises": [],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · از فارسی انگلیسی بساز",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اینجا برای کار هستی؟",
+          "answer": "Are you on business here?"
+        },
+        {
+          "fa": "نامزدت برای کار در شیراز است؟",
+          "answer": "Is your fiancée on business in Shiraz?"
+        },
+        {
+          "fa": "از آشنایی با شما خوشوقتم.",
+          "answer": "Pleased to meet you."
+        },
+        {
+          "fa": "ببخشید آقا.",
+          "answer": "Excuse me, sir."
+        }
+      ]
+    }
+  ]
+}

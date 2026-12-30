@@ -1,3 +1,16 @@
+Twemoji artwork attribution
+
+Graphics: Twemoji by Twitter, Inc. and other contributors.
+Source: https://github.com/jdecked/twemoji (SVG assets distributed by @twemoji/svg).
+Artwork license: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/.
+Changes: selected SVG graphics were resized, composited into lesson-specific
+illustration atlases, and exported as WebP. No Twemoji artwork is embedded in
+lesson 3's flag tiles; lesson 3 uses the flag-icons project, covered separately.
+
+The @twemoji/svg npm wrapper is MIT licensed; its copyright and license text
+are included below.
+
 MIT License
 
 Copyright (c) 2023 Samuel Kopp
