@@ -1,0 +1,773 @@
+{
+  "lessonId": 101,
+  "title": "whether و انتخاب · فرقی نمی‌کند",
+  "atlas": {
+    "path": "/infographics/101-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "در جملهٔ درونی از whether استفاده کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I don’t know ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[whether he likes me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌دانم آیا دوستم دارد یا نه.",
+      "use": "whether بندِ سؤال بله/خیر را وارد جمله می‌کند؛ ترتیب داخل بند خبری است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t know whether he likes me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانم آیا دوستم دارد یا نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m not sure whether he has eaten.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مطمئن نیستم شام خورده باشد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you know whether he came back?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌دانی برگشت؟"
+        }
+      ],
+      "swap": "whether + subject + verb.",
+      "mistake": {
+        "wrong": "I don’t know whether does he like me.",
+        "right": "I don’t know whether he likes me.",
+        "note": "داخل سؤال درونی وارونگی انجام نده."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دو گزینه را با whether…or… مقایسه کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I don’t know whether he came home ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[or went to work]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌دانم خانه برگشت یا سر کار رفت.",
+      "use": "whether A or B دو احتمال را در یک جمله می‌آورد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t know whether he came home or went to work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانم خانه آمد یا سر کار رفت."
+        },
+        {
+          "parts": [
+            {
+              "text": "Tell me whether you explained it yesterday or last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بگو دیروز توضیح دادی یا هفتهٔ پیش."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s up to you whether to stay or leave.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ماندن یا رفتن دست خودت است."
+        }
+      ],
+      "swap": "whether + option A + or + option B.",
+      "mistake": {
+        "wrong": "whether he came home and went to work",
+        "right": "whether he came home or went to work",
+        "note": "برای دو انتخاب جایگزین از or استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "whether or not را برای هر دو حالت بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "It doesn’t matter ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[whether you go early or not]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فرقی نمی‌کند زود بروی یا نه.",
+      "use": "whether or not می‌تواند در انتهای گزینهٔ دوم بیاید یا کنار whether قرار گیرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It doesn’t matter whether you go early or not.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فرقی نمی‌کند زود بروی یا نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t remember whether I bought it or not.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم نیست خریدمش یا نه."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’ll go whether or not it rains.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه باران ببارد چه نه می‌رویم."
+        }
+      ],
+      "swap": "whether X or not / whether or not X.",
+      "mistake": {
+        "wrong": "whether you go early or no",
+        "right": "whether you go early or not",
+        "note": "در این عبارت، not را به کار ببر."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو انتخاب دست چه کسی است",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[up to you]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دست خودت است.",
+      "use": "It’s up to + person یعنی تصمیم‌گیری به عهدهٔ آن شخص است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s up to you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دست خودت است."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s up to your father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به پدرت بستگی دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s entirely up to the manager.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاملاً به مدیر بستگی دارد."
+        }
+      ],
+      "swap": "It’s up to + person.",
+      "mistake": {
+        "wrong": "It depends up to you.",
+        "right": "It’s up to you.",
+        "note": "عبارت ثابت up to است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو فرقی نمی‌کند",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It doesn’t matter ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[whether]",
+          "tone": "variable"
+        },
+        {
+          "text": " you pay cash or in installments.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نقدی بدهی یا قسطی، برایم فرقی نمی‌کند.",
+      "use": "It doesn’t matter + whether + گزینه‌ها.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It doesn’t matter to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برایم فرقی نمی‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "It doesn’t matter if you take two days off.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دو روز مرخصی بگیری فرقی ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It doesn’t matter whether you pay cash or in installments.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نقدی یا قسطی بدهی فرقی نمی‌کند."
+        }
+      ],
+      "swap": "It doesn’t matter whether A or B.",
+      "mistake": {
+        "wrong": "It don’t matter.",
+        "right": "It doesn’t matter.",
+        "note": "با it از doesn’t استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواستِ تحویل اتاق یا پرداخت را مطرح کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[check out two hours later]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد دو ساعت دیرتر اتاق را تحویل بدهم؟",
+      "use": "check out برای تحویل اتاق؛ pay in installments برای قسطی پرداخت‌کردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I check out later?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد دیرتر اتاق را تحویل بدهم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I pay by check?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد با چک پرداخت کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I pay in installments?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد قسطی پرداخت کنم؟"
+        }
+      ],
+      "swap": "check out + place; pay by check / in installments.",
+      "mistake": {
+        "wrong": "pay my tuition by installment (one)",
+        "right": "pay my tuition in installments",
+        "note": "برای قسط‌ها معمولاً جمع و حرف اضافهٔ in می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "احتمال و انتخاب",
+      "subtitle": "دو گزینه یا نتیجهٔ نامعلوم را بیان کن.",
+      "cards": [
+        {
+          "en": "whether",
+          "fa": "آیا / اینکه آیا",
+          "tile": 0
+        },
+        {
+          "en": "or not",
+          "fa": "یا نه",
+          "tile": 1
+        },
+        {
+          "en": "whether A or B",
+          "fa": "آیا A یا B",
+          "tile": 2
+        },
+        {
+          "en": "whether you like it",
+          "fa": "آیا خوشت می‌آید",
+          "tile": 0
+        },
+        {
+          "en": "It’s up to you.",
+          "fa": "دست خودت است.",
+          "tile": 3
+        },
+        {
+          "en": "It doesn’t matter.",
+          "fa": "فرقی نمی‌کند.",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "هتل و اقامت",
+      "subtitle": "زمان تحویل اتاق و وضعیت اتاق‌ها.",
+      "cards": [
+        {
+          "en": "check out",
+          "fa": "اتاق را تحویل‌دادن",
+          "tile": 19
+        },
+        {
+          "en": "two hours later",
+          "fa": "دو ساعت بعد",
+          "tile": 25
+        },
+        {
+          "en": "vacant rooms",
+          "fa": "اتاق‌های خالی",
+          "tile": 3
+        },
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 7
+        },
+        {
+          "en": "go back home",
+          "fa": "به خانه برگشتن",
+          "tile": 23
+        },
+        {
+          "en": "the front desk",
+          "fa": "پذیرش هتل",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پرداخت و مرخصی",
+      "subtitle": "روش پرداخت یا زمان استراحت را مشخص کن.",
+      "cards": [
+        {
+          "en": "pay by check",
+          "fa": "با چک پرداخت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "pay in installments",
+          "fa": "قسطی پرداخت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "pay in cash",
+          "fa": "نقدی پرداخت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "tuition",
+          "fa": "شهریه",
+          "tile": 26
+        },
+        {
+          "en": "two days off",
+          "fa": "دو روز مرخصی",
+          "tile": 24
+        },
+        {
+          "en": "a sick day",
+          "fa": "مرخصی استعلاجی",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "whether با گزینه‌ها",
+      "subtitle": "بعد از whether ترتیب خبری حفظ می‌شود.",
+      "cards": [
+        {
+          "en": "whether he likes me",
+          "fa": "آیا دوستم دارد",
+          "tile": 0
+        },
+        {
+          "en": "whether he has eaten",
+          "fa": "آیا غذا خورده",
+          "tile": 1
+        },
+        {
+          "en": "whether he came home",
+          "fa": "آیا به خانه آمد",
+          "tile": 23
+        },
+        {
+          "en": "whether you explained it",
+          "fa": "آیا توضیحش دادی",
+          "tile": 13
+        },
+        {
+          "en": "whether to stay or leave",
+          "fa": "ماندن یا رفتن",
+          "tile": 7
+        },
+        {
+          "en": "whether cash or installments",
+          "fa": "نقدی یا قسطی",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "هر دو حالت مهم نیست",
+      "subtitle": "whether…or not را به جمله وصل کن.",
+      "cards": [
+        {
+          "en": "whether you go early or not",
+          "fa": "زود بروی یا نه",
+          "tile": 28
+        },
+        {
+          "en": "whether he came back or not",
+          "fa": "برگشته یا نه",
+          "tile": 32
+        },
+        {
+          "en": "whether I bought it or not",
+          "fa": "خریدمش یا نه",
+          "tile": 10
+        },
+        {
+          "en": "whether now or later",
+          "fa": "الان یا بعداً",
+          "tile": 25
+        },
+        {
+          "en": "It doesn’t matter to me.",
+          "fa": "برایم فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "It’s entirely up to you.",
+          "fa": "کاملاً دست خودت است.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پذیرش و پرداخت",
+      "subtitle": "زمان تحویل اتاق و روش پرداخت را بپرس.",
+      "cards": [
+        {
+          "en": "check out later",
+          "fa": "دو ساعت دیرتر تحویل‌دادن",
+          "tile": 19
+        },
+        {
+          "en": "check out right now",
+          "fa": "همین حالا تحویل‌دادن",
+          "tile": 19
+        },
+        {
+          "en": "pay by check",
+          "fa": "با چک پرداخت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "pay in installments",
+          "fa": "قسطی پرداخت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "pay in cash",
+          "fa": "نقدی پرداخت‌کردن",
+          "tile": 26
+        },
+        {
+          "en": "two days off sick",
+          "fa": "دو روز مرخصی استعلاجی",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "سؤال مستقیم یا سؤال درونی؟",
+      "subtitle": "whether پس از فعل، ترتیب خبری می‌گیرد.",
+      "comparisons": [
+        {
+          "title": "سؤال مستقیم",
+          "left": {
+            "en": "Did he come home?",
+            "fa": "به خانه آمد؟",
+            "tile": 23
+          },
+          "right": {
+            "en": "Has he eaten dinner?",
+            "fa": "شام خورده؟",
+            "tile": 1
+          },
+          "rule": "فعل کمکی پیش از فاعل می‌آید."
+        },
+        {
+          "title": "درون جمله",
+          "left": {
+            "en": "I wonder whether he came home.",
+            "fa": "نمی‌دانم خانه آمد یا نه.",
+            "tile": 23
+          },
+          "right": {
+            "en": "I’m not sure whether he has eaten.",
+            "fa": "مطمئن نیستم غذا خورده باشد.",
+            "tile": 1
+          },
+          "rule": "whether + فاعل + فعل"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تحویل اتاق",
+      "subtitle": "به پذیرش می‌گویی چه زمانی اتاق را تحویل می‌دهی.",
+      "cards": [
+        {
+          "en": "Do you mind if I check out two hours later?",
+          "fa": "اشکالی دارد دو ساعت دیرتر تحویل بدهم؟",
+          "tile": 19
+        },
+        {
+          "en": "It doesn’t matter to us.",
+          "fa": "برای ما فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "All the rooms are vacant.",
+          "fa": "همهٔ اتاق‌ها خالی‌اند.",
+          "tile": 3
+        },
+        {
+          "en": "It’s entirely up to you.",
+          "fa": "کاملاً دست خودت است.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرداخت شهریه",
+      "subtitle": "دربارهٔ پرداخت نقدی یا قسطی تصمیم می‌گیری.",
+      "cards": [
+        {
+          "en": "It doesn’t matter to me whether you pay by check or in cash.",
+          "fa": "چک بدهی یا نقدی برایم فرقی ندارد.",
+          "tile": 26
+        },
+        {
+          "en": "Would you like to pay in installments?",
+          "fa": "دوست داری قسطی پرداخت کنی؟",
+          "tile": 26
+        },
+        {
+          "en": "I’m not sure whether I can pay today.",
+          "fa": "مطمئن نیستم امروز بتوانم پرداخت کنم.",
+          "tile": 0
+        },
+        {
+          "en": "It’s up to you.",
+          "fa": "دست خودت است.",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · whether و تصمیم",
+      "formulas": [
+        [
+          {
+            "text": "I don’t know ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[whether he came home]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It doesn’t matter ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[whether you go or not]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It’s ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[up to you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "whether",
+        "or not",
+        "check out",
+        "installments",
+        "vacant"
+      ],
+      "exercises": [
+        {
+          "prompt": "I don’t know ___ he came home.",
+          "answer": "whether",
+          "fa": "نمی‌دانم به خانه آمد یا نه."
+        },
+        {
+          "prompt": "It doesn’t matter whether you go ___ not.",
+          "answer": "or",
+          "fa": "فرقی نمی‌کند بروی یا نه."
+        },
+        {
+          "prompt": "It’s ___ to you.",
+          "answer": "up",
+          "fa": "دست خودت است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نمی‌دانم آیا او شام خورده یا نه.",
+          "answer": "I don’t know whether he has eaten dinner or not."
+        },
+        {
+          "fa": "دست خودت است.",
+          "answer": "It’s up to you."
+        },
+        {
+          "fa": "برای من فرقی نمی‌کند نقدی بدهی یا قسطی.",
+          "answer": "It doesn’t matter to me whether you pay cash or in installments."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌شود بگویی دیروز توضیح دادی یا هفتهٔ پیش؟",
+          "answer": "Could you tell me whether you explained it yesterday or last week?"
+        },
+        {
+          "fa": "اشکالی دارد دو ساعت دیرتر اتاق را تحویل بدهم؟",
+          "answer": "Do you mind if I check out two hours later?"
+        },
+        {
+          "fa": "همهٔ اتاق‌ها خالی‌اند.",
+          "answer": "All the rooms are vacant."
+        }
+      ]
+    }
+  ]
+}
