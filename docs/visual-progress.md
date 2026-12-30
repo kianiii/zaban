@@ -116,3 +116,4 @@
 | ۱۱۰ | توضیح و دلگرمی · The truth is و bygones | [پیش‌نمایش](previews/overview-110.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-110.png) |
 | ۱۱۱ | یادآوری و اعتماد · remember to do / doing | [پیش‌نمایش](previews/overview-111.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-111.png) |
 | ۱۱۲ | یادآوری و فکر · remember to do و supposed to | [پیش‌نمایش](previews/overview-112.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-112.png) |
+| ۱۱۳ | دلیل و یادآوری · since و remember | [پیش‌نمایش](previews/overview-113.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-113.png) |
