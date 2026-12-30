@@ -1,0 +1,772 @@
+{
+  "lessonId": 127,
+  "title": "قدردانی، حمایت و ارزش · appreciation",
+  "atlas": {
+    "path": "/infographics/127-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "ساختار قدردانی",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I’d like to express my appreciation ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to my colleague]",
+          "tone": "variable"
+        },
+        {
+          "text": " for her support.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم بابت حمایت همکارم از او قدردانی کنم.",
+      "use": "برای شخص از to؛ برای دلیل از for استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I appreciate my colleague’s support.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از حمایت همکارم قدردانی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thanks for being there.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون که کنارم بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "Thank you for your support.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون از حمایتت."
+        }
+      ],
+      "swap": "appreciation to + person + for + noun.",
+      "mistake": {
+        "wrong": "appreciation my colleague",
+        "right": "appreciation to my colleague",
+        "note": "to را پیش از شخص بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "support را معمولاً جمع نبند",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Thank you for all your ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[support]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ممنون برای همهٔ حمایتت.",
+      "use": "support در معنی حمایت، اسم غیرقابل‌شمارش است؛ پس‌اش s نمی‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Thanks for your support.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ممنون از حمایتت."
+        },
+        {
+          "parts": [
+            {
+              "text": "I appreciate all your help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از همهٔ کمک‌هایت قدردانی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She gave me a lot of support.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او خیلی از من حمایت کرد."
+        }
+      ],
+      "swap": "support (uncountable) / supports (physical structures).",
+      "mistake": {
+        "wrong": "Thank you for your supports.",
+        "right": "Thank you for your support.",
+        "note": "در این معنی support بدون s می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ارزش زیاد را با mean a great deal بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "This award ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[means a great deal to me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این جایزه برایم ارزش زیادی دارد.",
+      "use": "mean a great deal to someone یعنی برای کسی بسیار ارزشمندبودن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "This award means a great deal to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این جایزه برایم بسیار ارزشمند است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your success means a great deal to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "موفقیتت برایم خیلی ارزش دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "A flower means a great deal to her.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک گل برای او ارزش زیادی دارد."
+        }
+      ],
+      "swap": "something means a great deal to someone.",
+      "mistake": {
+        "wrong": "This award mean a lot me.",
+        "right": "This award means a lot to me.",
+        "note": "فعل با فاعل مفرد s می‌گیرد؛ to را نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با words can’t express شدت را بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Words can’t express ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[how honored I am]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "واژه‌ها نمی‌توانند بگویند چقدر مفتخرم.",
+      "use": "برای احساسی بسیار قوی از words can’t express how… استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Words can’t express how honored I am.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واژه‌ها نمی‌توانند بگویند چقدر مفتخرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Words can’t express how lucky I feel.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واژه‌ها نمی‌توانند بگویند چقدر خوشبختم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Words can’t express my gratitude.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "واژه‌ها نمی‌توانند سپاسم را بیان کنند."
+        }
+      ],
+      "swap": "Words can’t express + how + adjective + subject + verb.",
+      "mistake": {
+        "wrong": "Words can’t express how am I honored.",
+        "right": "Words can’t express how honored I am.",
+        "note": "در بند how ترتیب خبری را نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تشکر: thank یا gratitude",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’d like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[express my gratitude]",
+          "tone": "variable"
+        },
+        {
+          "text": " to my teacher.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم از معلمم قدردانی کنم.",
+      "use": "thank + شخص؛ express gratitude to + شخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like to thank my colleague.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم از همکارم تشکر کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like to express my gratitude to my teacher.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از معلمم قدردانی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I want to thank my friends for their support.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم برای حمایتشان از دوستانم تشکر کنم."
+        }
+      ],
+      "swap": "thank someone / express gratitude to someone.",
+      "mistake": {
+        "wrong": "I want thank my colleague.",
+        "right": "I want to thank my colleague.",
+        "note": "پس از want از to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ضرب‌المثل کفاش را به‌خاطر بسپار",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "The shoemaker’s children ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[go barefoot]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "فرزندان کفاش پابرهنه‌اند.",
+      "use": "این ضرب‌المثل می‌گوید متخصص گاهی به خانوادهٔ خودش همان خدمت را نمی‌رساند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The shoemaker’s children go barefoot.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فرزندان کفاش پابرهنه‌اند."
+        },
+        {
+          "parts": [
+            {
+              "text": "She helps everyone but forgets herself.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به همه کمک می‌کند اما خودش را فراموش می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is a great cook, but his family eats takeout.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او آشپز خوبی است، اما خانواده‌اش غذای بیرون می‌خورند."
+        }
+      ],
+      "swap": "the shoemaker’s children go barefoot.",
+      "mistake": {
+        "wrong": "A shoe maker’s wife wears the worst shod.",
+        "right": "The shoemaker’s children go barefoot.",
+        "note": "این صورت رایج ضرب‌المثل است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قدردانی و همراهی",
+      "subtitle": "چه کسی حمایت کرده و بابت چه چیزی تشکر می‌کنیم.",
+      "cards": [
+        {
+          "en": "appreciation",
+          "fa": "قدردانی",
+          "tile": 6
+        },
+        {
+          "en": "gratitude",
+          "fa": "سپاسگزاری",
+          "tile": 7
+        },
+        {
+          "en": "support",
+          "fa": "حمایت",
+          "tile": 8
+        },
+        {
+          "en": "being there",
+          "fa": "کنار کسی بودن",
+          "tile": 9
+        },
+        {
+          "en": "patience",
+          "fa": "صبوری",
+          "tile": 10
+        },
+        {
+          "en": "encouragement",
+          "fa": "تشویق",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "ارزش و احساس",
+      "subtitle": "جایزه، موفقیت و چیزهای ارزشمند.",
+      "cards": [
+        {
+          "en": "award",
+          "fa": "جایزه",
+          "tile": 12
+        },
+        {
+          "en": "success",
+          "fa": "موفقیت",
+          "tile": 13
+        },
+        {
+          "en": "happiness",
+          "fa": "خوشحالی",
+          "tile": 14
+        },
+        {
+          "en": "mean a great deal",
+          "fa": "ارزش زیادی داشتن",
+          "tile": 2
+        },
+        {
+          "en": "a branch of flowers",
+          "fa": "یک شاخه گل",
+          "tile": 15
+        },
+        {
+          "en": "honored",
+          "fa": "مفتخر",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "افراد و کار",
+      "subtitle": "افرادی که در سخنرانی از آن‌ها تشکر می‌شود.",
+      "cards": [
+        {
+          "en": "colleague",
+          "fa": "همکار",
+          "tile": 17
+        },
+        {
+          "en": "director",
+          "fa": "کارگردان",
+          "tile": 18
+        },
+        {
+          "en": "secretary",
+          "fa": "منشی",
+          "tile": 19
+        },
+        {
+          "en": "acting teacher",
+          "fa": "معلم بازیگری",
+          "tile": 20
+        },
+        {
+          "en": "partner",
+          "fa": "شریک زندگی / کاری",
+          "tile": 21
+        },
+        {
+          "en": "friends",
+          "fa": "دوستان",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ساختارهای تشکر",
+      "subtitle": "با نام شخص و دلیل تشکر جمله بساز.",
+      "cards": [
+        {
+          "en": "I would like to thank…",
+          "fa": "می‌خواهم تشکر کنم از…",
+          "tile": 4
+        },
+        {
+          "en": "express my gratitude to…",
+          "fa": "از… قدردانی کنم",
+          "tile": 7
+        },
+        {
+          "en": "express my appreciation to…",
+          "fa": "از… قدردانی کنم",
+          "tile": 6
+        },
+        {
+          "en": "for your support",
+          "fa": "برای حمایتت",
+          "tile": 8
+        },
+        {
+          "en": "for being there",
+          "fa": "برای اینکه کنارم بودی",
+          "tile": 9
+        },
+        {
+          "en": "for your patience",
+          "fa": "برای صبوری‌ات",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "جملات سخنرانی",
+      "subtitle": "از آغاز سخنرانی تا پایان آن.",
+      "cards": [
+        {
+          "en": "First of all…",
+          "fa": "اول از همه…",
+          "tile": 23
+        },
+        {
+          "en": "grateful to receive award",
+          "fa": "سپاسگزار دریافت جایزه",
+          "tile": 12
+        },
+        {
+          "en": "means a lot to me",
+          "fa": "برایم بسیار ارزش دارد.",
+          "tile": 2
+        },
+        {
+          "en": "express my gratitude",
+          "fa": "ابراز قدردانی",
+          "tile": 3
+        },
+        {
+          "en": "appreciate your support",
+          "fa": "قدردان حمایتت",
+          "tile": 8
+        },
+        {
+          "en": "Thank you very much.",
+          "fa": "خیلی متشکرم.",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "thank یا appreciate؟",
+      "subtitle": "فعل‌های مشابه، ساختار متمم متفاوت دارند.",
+      "comparisons": [
+        {
+          "title": "thank someone",
+          "left": {
+            "en": "I’d like to thank my colleague.",
+            "fa": "می‌خواهم از همکارم تشکر کنم.",
+            "tile": 17
+          },
+          "right": {
+            "en": "Thank you for your support.",
+            "fa": "ممنون از حمایتت.",
+            "tile": 8
+          },
+          "rule": "thank + person + for + thing."
+        },
+        {
+          "title": "appreciate something",
+          "left": {
+            "en": "I appreciate your support.",
+            "fa": "از حمایتت قدردانی می‌کنم.",
+            "tile": 8
+          },
+          "right": {
+            "en": "I appreciate your patience.",
+            "fa": "از صبوری‌ات قدردانی می‌کنم.",
+            "tile": 10
+          },
+          "rule": "appreciate + thing؛ برای شخص express appreciation to someone."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ارزش زیاد یا شدت احساس؟",
+      "subtitle": "معنی جمله را با موضوع آن مشخص کن.",
+      "comparisons": [
+        {
+          "title": "ارزشمندبودن",
+          "left": {
+            "en": "This award means a great deal to me.",
+            "fa": "این جایزه برایم ارزش زیادی دارد.",
+            "tile": 12
+          },
+          "right": {
+            "en": "Your success means a lot to us.",
+            "fa": "موفقیتت برای ما ارزش دارد.",
+            "tile": 13
+          },
+          "rule": "mean a great deal to someone."
+        },
+        {
+          "title": "شدت احساس",
+          "left": {
+            "en": "Words can’t express how honored I am.",
+            "fa": "واژه‌ها نمی‌توانند بگویند چقدر مفتخرم.",
+            "tile": 3
+          },
+          "right": {
+            "en": "Words can’t express how lucky I feel.",
+            "fa": "واژه‌ها نمی‌توانند بگویند چقدر خوشبختم.",
+            "tile": 16
+          },
+          "rule": "words can’t express how + adjective…"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سپاسگزاری از همکار",
+      "subtitle": "یک نفر از همکارش برای حمایت و حضور در زمان نیاز تشکر می‌کند.",
+      "cards": [
+        {
+          "en": "Finally, I’d like to express my appreciation to my colleague.",
+          "fa": "در پایان می‌خواهم از همکارم قدردانی کنم.",
+          "tile": 17
+        },
+        {
+          "en": "Thank you for your support, especially for being there when I needed you.",
+          "fa": "برای حمایتت ممنون، مخصوصاً اینکه وقتی نیاز داشتم کنارم بودی.",
+          "tile": 9
+        },
+        {
+          "en": "Words can’t express how grateful I am.",
+          "fa": "واژه‌ها نمی‌توانند بگویند چقدر سپاسگزارم.",
+          "tile": 3
+        },
+        {
+          "en": "Your help means a great deal to me.",
+          "fa": "کمکت برایم بسیار ارزشمند است.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پایان سخنرانی جایزه",
+      "subtitle": "برنده از کسانی که پشت موفقیتش بوده‌اند یاد می‌کند.",
+      "cards": [
+        {
+          "en": "I’d like to thank my director for his patience and encouragement.",
+          "fa": "از کارگردانم برای صبوری و تشویقش تشکر می‌کنم.",
+          "tile": 18
+        },
+        {
+          "en": "I also want to express my gratitude to my teacher.",
+          "fa": "همچنین می‌خواهم از معلمم قدردانی کنم.",
+          "tile": 20
+        },
+        {
+          "en": "Finally, I appreciate all my friends for their support.",
+          "fa": "در پایان از دوستانم برای حمایتشان قدردانی می‌کنم.",
+          "tile": 22
+        },
+        {
+          "en": "This award means a great deal to me. Thank you.",
+          "fa": "این جایزه برایم بسیار ارزشمند است. متشکرم.",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · تشکر و ارزش",
+      "formulas": [
+        [
+          {
+            "text": "I’d like to express my appreciation ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to my colleague]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "This award means a great deal ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Words can’t express ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[how honored I am]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "support",
+        "appreciation",
+        "gratitude",
+        "encouragement",
+        "means a great deal",
+        "go barefoot"
+      ],
+      "exercises": [
+        {
+          "prompt": "Thanks for your ___.",
+          "answer": "support",
+          "fa": "ممنون از حمایتت."
+        },
+        {
+          "prompt": "This award means a great deal ___ me.",
+          "answer": "to",
+          "fa": "این جایزه برایم ارزش زیادی دارد."
+        },
+        {
+          "prompt": "Words can’t express how ___ I am.",
+          "answer": "honored",
+          "fa": "واژه‌ها نمی‌توانند بگویند چقدر مفتخرم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "در پایان می‌خواهم از همکارم قدردانی کنم.",
+          "answer": "Finally, I’d like to express my appreciation to my colleague."
+        },
+        {
+          "fa": "موفقیتت برایم ارزش زیادی دارد.",
+          "answer": "Your success means a great deal to me."
+        },
+        {
+          "fa": "واژه‌ها نمی‌توانند بگویند چقدر خوشبختم.",
+          "answer": "Words can’t express how lucky I am."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "ممنون از اینکه وقتی نیاز داشتم کنارم بودی.",
+          "answer": "Thank you for being there when I needed you."
+        },
+        {
+          "fa": "فرزندان کفاش پابرهنه‌اند.",
+          "answer": "The shoemaker’s children go barefoot."
+        },
+        {
+          "fa": "این جایزه برایم بسیار ارزشمند است.",
+          "answer": "This award means a great deal to me."
+        }
+      ]
+    }
+  ]
+}
