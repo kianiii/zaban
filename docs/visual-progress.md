@@ -98,3 +98,4 @@
 | ۹۲ | کمک و برداشت · so that، look و sound | [پیش‌نمایش](previews/overview-92.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-92.png) |
 | ۹۳ | خبر و سؤال · had better و سؤال درونی | [پیش‌نمایش](previews/overview-93.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-93.png) |
 | ۹۴ | سلیقه و اندازه · suit، too و enough | [پیش‌نمایش](previews/overview-94.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-94.png) |
+| ۹۵ | گذشته و خواسته · زمان و عبارت‌های روزمره | [پیش‌نمایش](previews/overview-95.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-95.png) |
