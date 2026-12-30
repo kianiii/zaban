@@ -142,3 +142,4 @@
 | ۱۳۶ | قانون و آگاهی · I don’t think / notice | [پیش‌نمایش](previews/overview-136.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-136.png) |
 | ۱۳۷ | اجازه، هماهنگی و علت · check with / What made you? | [پیش‌نمایش](previews/overview-137.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-137.png) |
 | ۱۳۸ | قرارداد و ممنوعیت · sleep on it / under no circumstances | [پیش‌نمایش](previews/overview-138.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-138.png) |
+| ۱۳۹ | اجازه، پیشنهاد و باقی‌مانده · allow / How about | [پیش‌نمایش](previews/overview-139.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-139.png) |

@@ -1,0 +1,786 @@
+{
+  "lessonId": 139,
+  "title": "اجازه، پیشنهاد و باقی‌مانده · allow / How about",
+  "atlas": {
+    "path": "/infographics/139-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "allow + شخص + to do",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Do you allow your students to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[take breaks]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به دانشجویانت اجازه می‌دهی استراحت کنند؟",
+      "use": "allow + مفعول شخص + to + فعل پایه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you allow your students to take breaks?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به دانشجویانت اجازه می‌دهی استراحت کنند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "We don’t allow anyone to park here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به کسی اجازهٔ پارک اینجا نمی‌دهیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "They allow customers to try things on.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به مشتری‌ها اجازه می‌دهند لباس‌ها را پرو کنند."
+        }
+      ],
+      "swap": "allow + someone + to + verb.",
+      "mistake": {
+        "wrong": "Do you allow students take breaks?",
+        "right": "Do you allow students to take breaks?",
+        "note": "بعد از شخص، to + فعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "allow + فعالیت -ing",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you allow ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[parking]",
+          "tone": "variable"
+        },
+        {
+          "text": " here?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اینجا اجازهٔ پارک می‌دهید؟",
+      "use": "allow + gerund برای نام فعالیت؛ وقتی شخص را نمی‌آوری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you allow parking here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا اجازهٔ پارک می‌دهید؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "We don’t allow smoking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازهٔ سیگارکشیدن نمی‌دهیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do they allow having pets?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اجازهٔ نگهداری حیوان خانگی می‌دهند؟"
+        }
+      ],
+      "swap": "allow + activity-ing.",
+      "mistake": {
+        "wrong": "We allow to park here.",
+        "right": "We allow parking here.",
+        "note": "برای فعالیت به‌تنهایی فعل -ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد: How about…?",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "How about ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[going on a trip]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نظرت دربارهٔ سفر رفتن چیست؟",
+      "use": "How about + اسم یا فعل ing برای پیشنهادکردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How about going on a trip?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نظرت دربارهٔ سفر رفتن چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How about a piece of cake?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک تکه کیک چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How about eating dinner out?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بیرون شام‌خوردن چطور است؟"
+        }
+      ],
+      "swap": "How about + noun / verb-ing?",
+      "mistake": {
+        "wrong": "How about to go on a trip?",
+        "right": "How about going on a trip?",
+        "note": "بعد از How about از اسم یا فعل -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قرار نیست: be not supposed to",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You’re not supposed to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[park in front of the building]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قرار نیست جلوی ساختمان پارک کنی.",
+      "use": "be not supposed to + فعل پایه برای قانون یا انتظار.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You’re not supposed to park here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار نیست اینجا پارک کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "We aren’t supposed to alter the lease.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار نیست اجاره‌نامه را تغییر دهیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’re not supposed to bring a guest.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قرار نیست همراه بیاوری."
+        }
+      ],
+      "swap": "subject + be not supposed to + verb.",
+      "mistake": {
+        "wrong": "You are not supposed park here.",
+        "right": "You are not supposed to park here.",
+        "note": "بعد از supposed to فعل پایه می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیش از فراموش‌کردن، یادآوری کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Before I forget, I should ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[mention one thing]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قبل از اینکه یادم برود، باید یک نکته را بگویم.",
+      "use": "Before I forget برای آوردن یادآوری؛ should mention برای تذکردادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Before I forget, I should mention one thing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبل از اینکه یادم برود، باید یک نکته را بگویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Before you sign, read the terms.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبل از امضا، شرایط را بخوان."
+        },
+        {
+          "parts": [
+            {
+              "text": "I should mention the rules.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باید قوانین را یادآوری کنم."
+        }
+      ],
+      "swap": "Before I forget, I should mention…",
+      "mistake": {
+        "wrong": "Before I forget, I should to mention…",
+        "right": "Before I forget, I should mention…",
+        "note": "پس از should فعل پایه بدون to می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فقط یک مورد مانده: there is one left",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "We’ve answered them all; ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[only one question is left]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "همه را جواب داده‌ایم؛ فقط یک سؤال مانده است.",
+      "use": "one / a few + left یعنی یک/چند مورد باقی‌مانده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Only one question is left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فقط یک سؤال باقی مانده."
+        },
+        {
+          "parts": [
+            {
+              "text": "Ten minutes are left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ده دقیقه مانده."
+        },
+        {
+          "parts": [
+            {
+              "text": "All the games are done; one is left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همهٔ بازی‌ها تمام شده؛ یکی مانده."
+        }
+      ],
+      "swap": "number + noun + be left.",
+      "mistake": {
+        "wrong": "One question has left.",
+        "right": "One question is left.",
+        "note": "left اینجا صفت است؛ فعل را با فاعل هماهنگ کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "اجازه و پیشنهاد",
+      "subtitle": "عبارت‌های روزمره برای مقررات و گزینه‌ها.",
+      "cards": [
+        {
+          "en": "allow someone to",
+          "fa": "به کسی اجازه دادن",
+          "tile": 0
+        },
+        {
+          "en": "allow doing",
+          "fa": "اجازهٔ انجام فعالیت دادن",
+          "tile": 1
+        },
+        {
+          "en": "How about…?",
+          "fa": "… چطور است؟",
+          "tile": 2
+        },
+        {
+          "en": "not supposed to",
+          "fa": "قرار نیست / نباید",
+          "tile": 3
+        },
+        {
+          "en": "pet",
+          "fa": "حیوان خانگی",
+          "tile": 6
+        },
+        {
+          "en": "take a break",
+          "fa": "استراحت گرفتن",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قانون و قرارداد",
+      "subtitle": "واژگان مربوط به ساختمان و توافق.",
+      "cards": [
+        {
+          "en": "premises",
+          "fa": "ملک / محل",
+          "tile": 8
+        },
+        {
+          "en": "alter the terms",
+          "fa": "مفاد را تغییر دادن",
+          "tile": 9
+        },
+        {
+          "en": "correspond with",
+          "fa": "مکاتبه کردن با",
+          "tile": 10
+        },
+        {
+          "en": "firm terms",
+          "fa": "شرایط ثابت",
+          "tile": 11
+        },
+        {
+          "en": "landlord",
+          "fa": "صاحب‌خانه",
+          "tile": 12
+        },
+        {
+          "en": "parking space",
+          "fa": "جای پارک",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "باقی‌مانده‌ها",
+      "subtitle": "برای چیزی که تمام نشده از left استفاده کن.",
+      "cards": [
+        {
+          "en": "one question left",
+          "fa": "یک سؤال مانده",
+          "tile": 14
+        },
+        {
+          "en": "ten minutes left",
+          "fa": "ده دقیقه مانده",
+          "tile": 15
+        },
+        {
+          "en": "one person left",
+          "fa": "یک نفر مانده",
+          "tile": 16
+        },
+        {
+          "en": "all answered",
+          "fa": "همه پاسخ داده شدند",
+          "tile": 17
+        },
+        {
+          "en": "only one game left",
+          "fa": "فقط یک بازی مانده",
+          "tile": 18
+        },
+        {
+          "en": "any questions left?",
+          "fa": "سؤالی مانده؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیشنهادهای ساده",
+      "subtitle": "با اسم یا فعل ing پیشنهاد بده.",
+      "cards": [
+        {
+          "en": "How about a trip?",
+          "fa": "سفر چطور است؟",
+          "tile": 2
+        },
+        {
+          "en": "How about going out?",
+          "fa": "بیرون‌رفتن چطور است؟",
+          "tile": 20
+        },
+        {
+          "en": "How about a piece of cake?",
+          "fa": "یک تکه کیک چطور است؟",
+          "tile": 21
+        },
+        {
+          "en": "How about dinner out?",
+          "fa": "شام بیرون چطور است؟",
+          "tile": 22
+        },
+        {
+          "en": "How about parking here?",
+          "fa": "پارک اینجا چطور است؟",
+          "tile": 13
+        },
+        {
+          "en": "What about you?",
+          "fa": "تو چطور؟",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "یادآوری قانون",
+      "subtitle": "یک نکته را پیش از پایان مکالمه اضافه کن.",
+      "cards": [
+        {
+          "en": "Before I forget…",
+          "fa": "قبل از اینکه یادم برود…",
+          "tile": 4
+        },
+        {
+          "en": "I should mention…",
+          "fa": "باید یادآوری کنم…",
+          "tile": 4
+        },
+        {
+          "en": "You’re not supposed to park here.",
+          "fa": "قرار نیست اینجا پارک کنی.",
+          "tile": 3
+        },
+        {
+          "en": "The terms are firm.",
+          "fa": "شرایط ثابت‌اند.",
+          "tile": 11
+        },
+        {
+          "en": "don’t alter it",
+          "fa": "تغییرش نده",
+          "tile": 8
+        },
+        {
+          "en": "Any questions left?",
+          "fa": "سؤالی مانده؟",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "allow doing یا allow someone to do؟",
+      "subtitle": "وجود مفعول شخص ساختار را تغییر می‌دهد.",
+      "comparisons": [
+        {
+          "title": "بدون شخص",
+          "left": {
+            "en": "We allow parking.",
+            "fa": "اجازهٔ پارک می‌دهیم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "They allow smoking.",
+            "fa": "اجازهٔ سیگار می‌دهند.",
+            "tile": 1
+          },
+          "rule": "allow + فعالیت -ing."
+        },
+        {
+          "title": "با شخص",
+          "left": {
+            "en": "We allow guests to park.",
+            "fa": "به مهمان‌ها اجازهٔ پارک می‌دهیم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "They allow students to take breaks.",
+            "fa": "به دانشجوها اجازهٔ استراحت می‌دهند.",
+            "tile": 0
+          },
+          "rule": "allow + person + to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "How about + اسم یا -ing؟",
+      "subtitle": "هر دو برای پیشنهاد خوب‌اند؛ فعل را به شکل پایه نیاور.",
+      "comparisons": [
+        {
+          "title": "اسم",
+          "left": {
+            "en": "How about a trip?",
+            "fa": "سفر چطور است؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "How about some cake?",
+            "fa": "کمی کیک چطور است؟",
+            "tile": 21
+          },
+          "rule": "How about + noun?"
+        },
+        {
+          "title": "فعالیت",
+          "left": {
+            "en": "How about going out?",
+            "fa": "بیرون‌رفتن چطور است؟",
+            "tile": 20
+          },
+          "right": {
+            "en": "How about eating out?",
+            "fa": "بیرون غذاخوردن چطور است؟",
+            "tile": 22
+          },
+          "rule": "How about + verb-ing?"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قانون ساختمان",
+      "subtitle": "مدیر خانه قوانین پارک و مهمان را یادآوری می‌کند.",
+      "cards": [
+        {
+          "en": "How about parking in front of the building?",
+          "fa": "پارک جلوی ساختمان چطور است؟",
+          "tile": 13
+        },
+        {
+          "en": "You’re not supposed to park there.",
+          "fa": "قرار نیست آنجا پارک کنی.",
+          "tile": 3
+        },
+        {
+          "en": "How about having a guest?",
+          "fa": "همراه داشتن چطور است؟",
+          "tile": 2
+        },
+        {
+          "en": "Before I forget, I should mention guests need approval.",
+          "fa": "قبل از فراموشی، باید بگویم مهمان نیاز به تأیید دارد.",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیشنهاد دیگری",
+      "subtitle": "دوستان یک برنامه را پیشنهاد می‌کنند و می‌شمارند موارد باقی‌مانده را.",
+      "cards": [
+        {
+          "en": "How about eating dinner out?",
+          "fa": "بیرون شام خوردن چطور است؟",
+          "tile": 22
+        },
+        {
+          "en": "Sounds good. What about you?",
+          "fa": "خوب است. تو چطور؟",
+          "tile": 23
+        },
+        {
+          "en": "I’m in. Any questions left?",
+          "fa": "من هستم. سؤالی مانده؟",
+          "tile": 19
+        },
+        {
+          "en": "No, only one thing: let’s meet at seven.",
+          "fa": "نه، فقط یک چیز: ساعت هفت ببینیمت.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · پیشنهاد و قانون",
+      "formulas": [
+        [
+          {
+            "text": "Do you allow your students to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[take breaks]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How about ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[going on a trip]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "You’re not supposed to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[park here]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Before I forget, I should ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[mention one thing]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "allow someone to",
+        "allow doing",
+        "How about",
+        "supposed to",
+        "premises",
+        "one question left"
+      ],
+      "exercises": [
+        {
+          "prompt": "How about ___ out?",
+          "answer": "eating",
+          "fa": "بیرون غذاخوردن چطور است؟"
+        },
+        {
+          "prompt": "You are not supposed ___ park here.",
+          "answer": "to",
+          "fa": "قرار نیست اینجا پارک کنی."
+        },
+        {
+          "prompt": "Only one question is ___.",
+          "answer": "left",
+          "fa": "فقط یک سؤال باقی مانده."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اجازه می‌دهید مردم حیوان خانگی داشته باشند؟",
+          "answer": "Do you allow people to have pets?"
+        },
+        {
+          "fa": "سفر رفتن چطور است؟",
+          "answer": "How about going on a trip?"
+        },
+        {
+          "fa": "قرار نیست جلوی ساختمان پارک کنی.",
+          "answer": "You are not supposed to park in front of the building."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قبل از اینکه یادم برود، باید یادآوری کنم.",
+          "answer": "Before I forget, I should mention it."
+        },
+        {
+          "fa": "فقط یک سؤال باقی مانده.",
+          "answer": "Only one question is left."
+        },
+        {
+          "fa": "به دانشجوها اجازه می‌دهید یادداشت بردارند؟",
+          "answer": "Do you allow your students to take notes?"
+        }
+      ]
+    }
+  ]
+}
