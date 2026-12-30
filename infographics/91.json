@@ -1,0 +1,840 @@
+{
+  "lessonId": 91,
+  "title": "اتفاق ناگهانی · گذشتهٔ استمراری و فعل حسی",
+  "atlas": {
+    "path": "/infographics/91-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بپرس چه اتفاقی افتاده",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[happened]",
+          "tone": "variable"
+        },
+        {
+          "text": "? / What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has happened]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه اتفاقی افتاد؟ / چه اتفاقی افتاده؟",
+      "use": "سؤال گذشتهٔ ساده برای رخداد تمام‌شده؛ حال کامل برای اتفاقی که نتیجه‌اش اکنون مهم است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What happened to you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه اتفاقی برات افتاد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What has happened to your mother?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه اتفاقی برای مادرت افتاده؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What happened to your friend?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه اتفاقی برای دوستت افتاد؟"
+        }
+      ],
+      "swap": "happened = گذشته؛ has happened = حال کامل.",
+      "mistake": {
+        "wrong": "What did happened?",
+        "right": "What happened?",
+        "note": "در سؤال گذشته، did و شکل گذشته را با هم نیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پس‌زمینه را با اتفاق ناگهانی پیوند بده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[walking]",
+          "tone": "variable"
+        },
+        {
+          "text": " when suddenly ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[he called]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "داشتم راه می‌رفتم که ناگهان زنگ زد.",
+      "use": "گذشتهٔ استمراری برای صحنهٔ در حال جریان؛ گذشتهٔ ساده برای اتفاقی که وسطش افتاد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was walking when my brother called.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "داشتم راه می‌رفتم که برادرم زنگ زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was sitting at the party when someone asked me to dance.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمانی نشسته بودم که کسی ازم درخواست رقص کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was watching TV when I heard someone walk.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تلویزیون می‌دیدم که صدای راه‌رفتن کسی را شنیدم."
+        }
+      ],
+      "swap": "was/were + ing + when + past simple.",
+      "mistake": {
+        "wrong": "I walked when he was calling suddenly.",
+        "right": "I was walking when he suddenly called.",
+        "note": "پس‌زمینه را با was/were + ing بساز."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کارهای هم‌زمان در گذشته",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[walking]",
+          "tone": "variable"
+        },
+        {
+          "text": ", ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[looking]",
+          "tone": "variable"
+        },
+        {
+          "text": " at the windows, and ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[thinking]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چند کاری که هم‌زمان در گذشته در جریان بودند.",
+      "use": "برای هر کارِ در جریان، was/were + ing بیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was walking and smoking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "راه می‌رفتم و سیگار می‌کشیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was looking and thinking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگاه می‌کردم و فکر می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was sitting and clapping.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نشسته بودم و دست می‌زدم."
+        }
+      ],
+      "swap": "was/were + parallel -ing actions.",
+      "mistake": {
+        "wrong": "I was walk and look at the shops.",
+        "right": "I was walking and looking at the shops.",
+        "note": "برای کارهای در جریان، شکل ing را هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وقتی مچ کسی را می‌گیری",
+      "tile": "16",
+      "formula": [
+        {
+          "text": "I caught you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[red-handed]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مچت را گرفتم.",
+      "use": "catch someone red-handed یعنی هنگام انجام کار نادرست گیر انداختن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I caught you red-handed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مچت را گرفتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "How did you catch me red-handed?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چطور مچم را گرفتی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "The teacher caught him cheating.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "معلم مچش را هنگام تقلب گرفت."
+        }
+      ],
+      "swap": "catch someone red-handed = گیر انداختن در لحظه.",
+      "mistake": {
+        "wrong": "I caught you in red hand.",
+        "right": "I caught you red-handed.",
+        "note": "عبارت ثابت red-handed است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فعل ساده را با فعل ing مقایسه کن",
+      "tile": "15",
+      "formula": [
+        {
+          "text": "I saw ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my brother cry]",
+          "tone": "variable"
+        },
+        {
+          "text": ". / I saw ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my brother crying]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دیدم برادرم گریه کرد / داشت گریه می‌کرد.",
+      "use": "بعد از see یا hear، فعل ساده رخداد کامل و ing بخشی از عمل در جریان را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I heard someone knock.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنیدم کسی در زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I heard someone knocking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنیدم کسی داشت در می‌زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I saw your mother go / going.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم مادرت رفت / داشت می‌رفت."
+        }
+      ],
+      "swap": "saw/heard + object + base verb or verb-ing.",
+      "mistake": {
+        "wrong": "I saw him to wave.",
+        "right": "I saw him wave.",
+        "note": "بعد از see/hear مفعول می‌آید و فعل بدون to است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وقتی کسی را در حال انجام کاری می‌بینی",
+      "tile": "25",
+      "formula": [
+        {
+          "text": "I saw a little boy ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[waving his arms]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "پسر کوچکی را دیدم که دست‌هایش را تکان می‌داد.",
+      "use": "برای توصیف عملی که هنگام دیدن در جریان است از object + verb-ing استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I saw my brother crying.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم برادرم داشت گریه می‌کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I saw a little boy swimming.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیدم پسر کوچکی داشت شنا می‌کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "I saw a beautiful girl winking at me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دختر زیبایی را دیدم که به من چشمک می‌زد."
+        }
+      ],
+      "swap": "see + person + verb-ing.",
+      "mistake": {
+        "wrong": "I saw a little boy to swim.",
+        "right": "I saw a little boy swimming.",
+        "note": "بعد از مفعول، شکل ing برای عمل در جریان می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از someone و no one برای فرد نامشخص استفاده کن",
+      "tile": "22",
+      "formula": [
+        {
+          "text": "I heard ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[someone]",
+          "tone": "variable"
+        },
+        {
+          "text": " shouting for help.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "صدای کسی را شنیدم که کمک می‌خواست.",
+      "use": "someone برای شخص نامعلوم؛ no doubt برای تأکید بر یقین.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I heard someone shout for help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شنیدم کسی برای کمک فریاد زد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Someone has jumped into the water.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کسی توی آب پریده است."
+        },
+        {
+          "parts": [
+            {
+              "text": "There is no doubt about it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "شکی در آن نیست."
+        }
+      ],
+      "swap": "someone + فعل مفرد؛ no doubt about it.",
+      "mistake": {
+        "wrong": "Someone are in the water.",
+        "right": "Someone is in the water.",
+        "note": "someone از نظر دستور مفرد است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "رخداد و واکنش",
+      "subtitle": "از پرسیدن خبر تا دیدن چیزی ناگهانی.",
+      "cards": [
+        {
+          "en": "What happened?",
+          "fa": "چه اتفاقی افتاد؟",
+          "tile": 0
+        },
+        {
+          "en": "suddenly",
+          "fa": "ناگهان",
+          "tile": 1
+        },
+        {
+          "en": "call someone",
+          "fa": "به کسی زنگ‌زدن",
+          "tile": 8
+        },
+        {
+          "en": "ask someone to dance",
+          "fa": "درخواست رقص‌کردن",
+          "tile": 9
+        },
+        {
+          "en": "clap",
+          "fa": "دست‌زدن",
+          "tile": 10
+        },
+        {
+          "en": "catch someone red-handed",
+          "fa": "مچ کسی را گرفتن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "صحنهٔ ساحل",
+      "subtitle": "چیزهایی که در ماجرای نجات دیده یا شنیده می‌شوند.",
+      "cards": [
+        {
+          "en": "lie on the beach",
+          "fa": "کنار ساحل درازکشیدن",
+          "tile": 20
+        },
+        {
+          "en": "listen to the radio",
+          "fa": "به رادیو گوش‌دادن",
+          "tile": 21
+        },
+        {
+          "en": "shout for help",
+          "fa": "برای کمک فریادزدن",
+          "tile": 22
+        },
+        {
+          "en": "jump up",
+          "fa": "از جا پریدن",
+          "tile": 23
+        },
+        {
+          "en": "look out to sea",
+          "fa": "به دریا نگاه‌کردن",
+          "tile": 24
+        },
+        {
+          "en": "wave your arms",
+          "fa": "دست‌ها را تکان‌دادن",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عبارت‌های دیدن و شنیدن",
+      "subtitle": "فعل حسی را با مفعول و عمل همراه کن.",
+      "cards": [
+        {
+          "en": "saw him go",
+          "fa": "دیدم رفت",
+          "tile": 5
+        },
+        {
+          "en": "saw him going",
+          "fa": "دیدم داشت می‌رفت",
+          "tile": 5
+        },
+        {
+          "en": "heard someone knock",
+          "fa": "شنیدم کسی در زد",
+          "tile": 17
+        },
+        {
+          "en": "someone knocking",
+          "fa": "صدای در زدن",
+          "tile": 17
+        },
+        {
+          "en": "saw someone shoot",
+          "fa": "دیدم شلیک کرد",
+          "tile": 19
+        },
+        {
+          "en": "saw someone shooting",
+          "fa": "دیدم در حال شلیک بود",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "کارهای در حال انجام",
+      "subtitle": "گذشتهٔ استمراری، فضای اتفاق را می‌سازد.",
+      "cards": [
+        {
+          "en": "was walking along the street",
+          "fa": "در خیابان راه می‌رفتم",
+          "tile": 5
+        },
+        {
+          "en": "looking at windows",
+          "fa": "نگاه‌کردن به ویترین‌ها",
+          "tile": 7
+        },
+        {
+          "en": "thinking to myself",
+          "fa": "با خودم فکر می‌کردم",
+          "tile": 33
+        },
+        {
+          "en": "sitting at the party",
+          "fa": "مهمانی نشسته بودم",
+          "tile": 9
+        },
+        {
+          "en": "speaking to my father",
+          "fa": "با پدرم صحبت می‌کردم",
+          "tile": 3
+        },
+        {
+          "en": "cheating in class",
+          "fa": "در کلاس تقلب می‌کردم",
+          "tile": 12
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "حرکت و کمک",
+      "subtitle": "برای شرح نجات، کارها را به ترتیب بگو.",
+      "cards": [
+        {
+          "en": "jumped up",
+          "fa": "از جا پریدم",
+          "tile": 23
+        },
+        {
+          "en": "looked out to sea",
+          "fa": "به دریا نگاه کردم",
+          "tile": 24
+        },
+        {
+          "en": "ran out",
+          "fa": "بیرون دویدم",
+          "tile": 23
+        },
+        {
+          "en": "took off my shirt",
+          "fa": "پیراهنم را درآوردم",
+          "tile": 29
+        },
+        {
+          "en": "jumped into the water",
+          "fa": "توی آب پریدم",
+          "tile": 31
+        },
+        {
+          "en": "held him above water",
+          "fa": "بالای آب نگهش داشتم",
+          "tile": 32
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "کل رخداد یا بخشِ در جریان؟",
+      "subtitle": "با فعل ساده یا ing، زاویهٔ دید را مشخص کن.",
+      "comparisons": [
+        {
+          "title": "رخداد کامل",
+          "left": {
+            "en": "I heard someone knock.",
+            "fa": "شنیدم کسی در زد.",
+            "tile": 17
+          },
+          "right": {
+            "en": "I saw my mother go.",
+            "fa": "دیدم مادرم رفت.",
+            "tile": 2
+          },
+          "rule": "bare verb = رخداد کامل"
+        },
+        {
+          "title": "عملِ جاری",
+          "left": {
+            "en": "I heard someone knocking.",
+            "fa": "شنیدم کسی داشت در می‌زد.",
+            "tile": 17
+          },
+          "right": {
+            "en": "I saw my mother going.",
+            "fa": "دیدم مادرم داشت می‌رفت.",
+            "tile": 2
+          },
+          "rule": "verb-ing = عمل در جریان"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ماجرای ساحل",
+      "subtitle": "صدای کمک را می‌شنوی و برای نجات می‌پری توی آب.",
+      "cards": [
+        {
+          "en": "I was lying on the beach.",
+          "fa": "کنار ساحل دراز کشیده بودم.",
+          "tile": 20
+        },
+        {
+          "en": "I heard someone shouting for help.",
+          "fa": "صدای کمک‌خواستن کسی را شنیدم.",
+          "tile": 22
+        },
+        {
+          "en": "I saw a little boy waving.",
+          "fa": "پسری را دیدم که دست تکان می‌داد.",
+          "tile": 25
+        },
+        {
+          "en": "I jumped into the water and helped him.",
+          "fa": "توی آب پریدم و کمکش کردم.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سر کلاس",
+      "subtitle": "پس‌زمینهٔ کلاس با رخداد ناگهانی قطع می‌شود.",
+      "cards": [
+        {
+          "en": "I was sitting in class and cheating.",
+          "fa": "در کلاس نشسته بودم و تقلب می‌کردم.",
+          "tile": 12
+        },
+        {
+          "en": "I was talking to my friend.",
+          "fa": "با دوستم حرف می‌زدم.",
+          "tile": 3
+        },
+        {
+          "en": "Suddenly, my teacher tapped me on the shoulder.",
+          "fa": "ناگهان معلمم به شانه‌ام زد.",
+          "tile": 14
+        },
+        {
+          "en": "The teacher caught me red-handed.",
+          "fa": "معلم مچم را گرفت.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشته و فعل حسی",
+      "formulas": [
+        [
+          {
+            "text": "I was ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[walking]",
+            "tone": "variable"
+          },
+          {
+            "text": " when ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[he called]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I saw ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[him go]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I heard ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[him going]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "suddenly",
+        "red-handed",
+        "wave",
+        "shout for help",
+        "take off"
+      ],
+      "exercises": [
+        {
+          "prompt": "I ___ walking when he called.",
+          "answer": "was",
+          "fa": "وقتی زنگ زد داشتم راه می‌رفتم."
+        },
+        {
+          "prompt": "I heard someone ___. (کل رخداد)",
+          "answer": "knock",
+          "fa": "شنیدم کسی در زد."
+        },
+        {
+          "prompt": "I saw a boy ___. (در جریان)",
+          "answer": "swimming",
+          "fa": "پسری را دیدم که داشت شنا می‌کرد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه اتفاقی برای برادرت افتاد؟",
+          "answer": "What happened to your brother?"
+        },
+        {
+          "fa": "داشتم راه می‌رفتم که برادرم زنگ زد.",
+          "answer": "I was walking when my brother called."
+        },
+        {
+          "fa": "مچت را گرفتم.",
+          "answer": "I caught you red-handed."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "شنیدم کسی برای کمک فریاد می‌زد.",
+          "answer": "I heard someone shouting for help."
+        },
+        {
+          "fa": "دیدم پسر کوچکی داشت شنا می‌کرد.",
+          "answer": "I saw a little boy swimming."
+        },
+        {
+          "fa": "پیراهنم را درآوردم و توی آب پریدم.",
+          "answer": "I took off my shirt and jumped into the water."
+        }
+      ]
+    }
+  ]
+}
