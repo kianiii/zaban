@@ -1,0 +1,786 @@
+{
+  "lessonId": 144,
+  "title": "درخواست و راهکار · ask someone to / the best thing to do",
+  "atlas": {
+    "path": "/infographics/144-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست مودبانه: Could I ask you to…?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Could I ask you to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[change the lock]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم از تو بخواهم قفل را عوض کنی؟",
+      "use": "Could I ask you to + فعل پایه برای درخواست مؤدبانه.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could I ask you to change the lock?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم از تو بخواهم قفل را عوض کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I ask you to entertain the guests?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم از تو بخواهم مهمان‌ها را سرگرم کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Could I ask you not to add pickles?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم بخواهم خیارشور اضافه نکنی؟"
+        }
+      ],
+      "swap": "ask + person + (not) to + verb.",
+      "mistake": {
+        "wrong": "Could I ask you change the lock?",
+        "right": "Could I ask you to change the lock?",
+        "note": "پس از ask + شخص، to + فعل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بهترین کار: The best thing to do is…",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "The best thing to do is to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[write a note]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بهترین کار این است که یادداشتی بنویسی.",
+      "use": "the best thing to do + is to + فعل برای پیشنهاد راه‌حل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The best thing to do is to write a note.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین کار نوشتن یادداشت است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The best way to get permission is to ask.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین راه اجازه‌گرفتن، پرسیدن است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The only thing to do is wait.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنها کاری که می‌شود کرد صبرکردن است."
+        }
+      ],
+      "swap": "The best / only thing to do is (to) + verb.",
+      "mistake": {
+        "wrong": "The best thing do is write a note.",
+        "right": "The best thing to do is write a note.",
+        "note": "to do وصف thing است؛ فعل پس از is می‌تواند با to بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "هدف را با to بیان کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I made an appointment to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[speak with the boss]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "برای صحبت با رئیس وقت گرفتم.",
+      "use": "to + فعل پایه هدفِ انجام کار را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I made an appointment to speak with the boss.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای صحبت با رئیس وقت گرفتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I need an access card to enter.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برای ورود به کارت دسترسی نیاز دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "This class is to improve conversation.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این کلاس برای تقویت مکالمه است."
+        }
+      ],
+      "swap": "action + to + base verb (purpose).",
+      "mistake": {
+        "wrong": "I went there for speak to him.",
+        "right": "I went there to speak to him.",
+        "note": "برای بیان هدف از to + فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تنها کاری که می‌شود…",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "The only thing to do is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[call the landlord]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تنها کاری که می‌شود کرد تماس با صاحب‌خانه است.",
+      "use": "the only thing to do برای محدودکردن گزینه‌ها؛ می‌توانی بعد از is فعل پایه بیاوری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The only thing to do is call the landlord.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنها کاری که می‌شود کرد تماس با صاحب‌خانه است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The only person to ask is the manager.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تنها کسی که باید پرسید مدیر است."
+        },
+        {
+          "parts": [
+            {
+              "text": "The best way to fix it is to get permission.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بهترین راه درست‌کردنش اجازه‌گرفتن است."
+        }
+      ],
+      "swap": "the only / best + noun + to + verb.",
+      "mistake": {
+        "wrong": "The only thing do is call.",
+        "right": "The only thing to do is call.",
+        "note": "عبارت to do پس از thing می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فایده ندارد: gerund + no use",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "Waiting here ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[is no use]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اینجا منتظرماندن فایده‌ای ندارد.",
+      "use": "فعل -ing می‌تواند فاعل باشد؛ is no use یعنی فایده ندارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Waiting here is no use.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا منتظرماندن فایده‌ای ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Going on a trip is no use now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "الان سفرکردن فایده‌ای ندارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s no use arguing.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بحث‌کردن فایده‌ای ندارد."
+        }
+      ],
+      "swap": "verb-ing + is no use; it’s no use + verb-ing.",
+      "mistake": {
+        "wrong": "It’s no use to wait.",
+        "right": "It’s no use waiting.",
+        "note": "پس از no use از فعل -ing استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای معنی قصد از mean to استفاده کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I don’t mean to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[make things difficult]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصدم این نیست که کارها را سخت کنم.",
+      "use": "mean to + فعل پایه یعنی قصد انجام کاری را داشتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I don’t mean to make things difficult.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصدم سخت‌کردن کارها نیست."
+        },
+        {
+          "parts": [
+            {
+              "text": "I mean to make things clear.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصدم روشن‌کردن موضوع است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Try to make it understandable.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سعی کن آن را قابل فهم کنی."
+        }
+      ],
+      "swap": "mean to + verb = intend to do.",
+      "mistake": {
+        "wrong": "I don’t mean making things hard.",
+        "right": "I don’t mean to make things hard.",
+        "note": "برای قصد، mean to + فعل پایه به‌کار ببر."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تعمیر و اجازه",
+      "subtitle": "واژگان مربوط به درخواست‌های خانه.",
+      "cards": [
+        {
+          "en": "change the lock",
+          "fa": "قفل را عوض کردن",
+          "tile": 6
+        },
+        {
+          "en": "ceiling is leaking",
+          "fa": "سقف چکه می‌کند",
+          "tile": 7
+        },
+        {
+          "en": "landlord’s permission",
+          "fa": "اجازهٔ صاحب‌خانه",
+          "tile": 8
+        },
+        {
+          "en": "repair the ceiling",
+          "fa": "سقف را تعمیر کردن",
+          "tile": 9
+        },
+        {
+          "en": "stuck in the lock",
+          "fa": "در قفل گیرکرده",
+          "tile": 10
+        },
+        {
+          "en": "authorize",
+          "fa": "اختیار / اجازه دادن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "درخواست و خدمت",
+      "subtitle": "عبارت‌های مکالمه با مهمان یا همکار.",
+      "cards": [
+        {
+          "en": "do me a favor",
+          "fa": "لطفی در حقم کردن",
+          "tile": 12
+        },
+        {
+          "en": "at your service",
+          "fa": "در خدمتم",
+          "tile": 13
+        },
+        {
+          "en": "by all means",
+          "fa": "حتماً / با کمال میل",
+          "tile": 14
+        },
+        {
+          "en": "entertain the guests",
+          "fa": "مهمان‌ها را سرگرم کردن",
+          "tile": 15
+        },
+        {
+          "en": "carry the boxes",
+          "fa": "جعبه‌ها را بردن",
+          "tile": 16
+        },
+        {
+          "en": "keep an eye on",
+          "fa": "مراقب بودن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و برنامه",
+      "subtitle": "چند ترکیب دربارهٔ رشته و موقعیت.",
+      "cards": [
+        {
+          "en": "switch my major",
+          "fa": "رشته‌ام را عوض کردن",
+          "tile": 18
+        },
+        {
+          "en": "get stuck in traffic",
+          "fa": "در ترافیک گیرکردن",
+          "tile": 19
+        },
+        {
+          "en": "jump-start the car",
+          "fa": "باتری‌به‌باتری کردن",
+          "tile": 20
+        },
+        {
+          "en": "flat tire",
+          "fa": "لاستیک پنچر",
+          "tile": 21
+        },
+        {
+          "en": "make a mistake",
+          "fa": "اشتباه‌کردن",
+          "tile": 22
+        },
+        {
+          "en": "get around to",
+          "fa": "بالاخره وقت‌کردن",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از درخواست تا راه‌حل",
+      "subtitle": "از اجازه‌خواهی تا بیان بهترین گزینه.",
+      "cards": [
+        {
+          "en": "change the lock?",
+          "fa": "قفل را عوض کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "get permission",
+          "fa": "اجازه بگیر",
+          "tile": 8
+        },
+        {
+          "en": "How can I get permission?",
+          "fa": "چطور اجازه بگیرم؟",
+          "tile": 24
+        },
+        {
+          "en": "Write a note.",
+          "fa": "یادداشتی بنویس.",
+          "tile": 25
+        },
+        {
+          "en": "The best thing to do is ask.",
+          "fa": "بهترین کار پرسیدن است.",
+          "tile": 1
+        },
+        {
+          "en": "I’m doing that now.",
+          "fa": "الان انجامش می‌دهم.",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "هدف و نتیجه",
+      "subtitle": "فعل را با to به هدف یا راهکار وصل کن.",
+      "cards": [
+        {
+          "en": "to enter the building",
+          "fa": "برای ورود به ساختمان",
+          "tile": 27
+        },
+        {
+          "en": "to speak with the boss",
+          "fa": "برای صحبت با رئیس",
+          "tile": 28
+        },
+        {
+          "en": "to improve conversation",
+          "fa": "برای تقویت مکالمه",
+          "tile": 29
+        },
+        {
+          "en": "the only thing to do",
+          "fa": "تنها کار ممکن",
+          "tile": 3
+        },
+        {
+          "en": "the best way to drive",
+          "fa": "بهترین راه رانندگی",
+          "tile": 30
+        },
+        {
+          "en": "nothing I can do",
+          "fa": "کاری از دستم برنمی‌آید",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "to + فعل یا فعل -ing؟",
+      "subtitle": "to معمولاً هدف را می‌گوید؛ -ing می‌تواند فاعل باشد یا پس از no use بیاید.",
+      "comparisons": [
+        {
+          "title": "هدف",
+          "left": {
+            "en": "I called to ask permission.",
+            "fa": "برای اجازه‌گرفتن زنگ زدم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I went to speak with him.",
+            "fa": "برای صحبت با او رفتم.",
+            "tile": 28
+          },
+          "rule": "to + verb = هدف."
+        },
+        {
+          "title": "فعالیت به‌عنوان فاعل",
+          "left": {
+            "en": "Waiting is no use.",
+            "fa": "منتظرماندن فایده ندارد.",
+            "tile": 4
+          },
+          "right": {
+            "en": "Traveling takes time.",
+            "fa": "سفرکردن وقت می‌گیرد.",
+            "tile": 32
+          },
+          "rule": "verb-ing می‌تواند فاعل جمله باشد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "ask someone to یا ask for؟",
+      "subtitle": "وقتی درخواست از شخص داری، شخص را پیش از to می‌آوری؛ ask for یعنی درخواست‌کردنِ یک چیز.",
+      "comparisons": [
+        {
+          "title": "درخواست انجام کار",
+          "left": {
+            "en": "Ask him to change the lock.",
+            "fa": "از او بخواه قفل را عوض کند.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I asked her to help.",
+            "fa": "از او خواستم کمک کند.",
+            "tile": 0
+          },
+          "rule": "ask + person + to + verb."
+        },
+        {
+          "title": "درخواست یک چیز",
+          "left": {
+            "en": "Ask for permission.",
+            "fa": "درخواست اجازه کن.",
+            "tile": 8
+          },
+          "right": {
+            "en": "Ask for a favor.",
+            "fa": "درخواست لطف کن.",
+            "tile": 12
+          },
+          "rule": "ask for + noun."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قفل خراب شده",
+      "subtitle": "مستأجر پیش از تعمیر، اجازهٔ صاحب‌خانه را می‌خواهد.",
+      "cards": [
+        {
+          "en": "Could I ask you to change the lock?",
+          "fa": "می‌توانم بخواهم قفل را عوض کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "I’m afraid I need the landlord’s permission.",
+          "fa": "متأسفانه اجازهٔ صاحب‌خانه را لازم دارم.",
+          "tile": 8
+        },
+        {
+          "en": "How can I get permission?",
+          "fa": "چطور اجازه بگیرم؟",
+          "tile": 24
+        },
+        {
+          "en": "The best thing to do is write a note.",
+          "fa": "بهترین کار نوشتن یادداشت است.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در ترافیک گیر کردم",
+      "subtitle": "دوستش برای سرگرم‌کردن مهمان‌ها کمک می‌خواهد.",
+      "cards": [
+        {
+          "en": "My guests are arriving bit by bit.",
+          "fa": "مهمان‌هایم کم‌کم می‌رسند.",
+          "tile": 33
+        },
+        {
+          "en": "Could I ask you to entertain them?",
+          "fa": "می‌توانم از تو بخواهم سرگرمشان کنی؟",
+          "tile": 0
+        },
+        {
+          "en": "By all means. What shall I do?",
+          "fa": "حتماً. چه‌کار کنم؟",
+          "tile": 14
+        },
+        {
+          "en": "The best thing to do is show them around.",
+          "fa": "بهترین کار نشان‌دادن اطراف است.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و راهکار",
+      "formulas": [
+        [
+          {
+            "text": "Could I ask you to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[change the lock]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "The best thing to do is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[write a note]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I made an appointment to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[speak with the boss]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Waiting here ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[is no use]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "favor",
+        "permission",
+        "authorize",
+        "to + verb",
+        "no use",
+        "mean to"
+      ],
+      "exercises": [
+        {
+          "prompt": "The best thing to do is ___ a note.",
+          "answer": "write",
+          "fa": "بهترین کار نوشتن یادداشت است."
+        },
+        {
+          "prompt": "I called ___ ask for permission.",
+          "answer": "to",
+          "fa": "برای درخواست اجازه زنگ زدم."
+        },
+        {
+          "prompt": "It’s no use ___.",
+          "answer": "waiting",
+          "fa": "منتظرماندن فایده ندارد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "می‌توانم بخواهم قفل را عوض کنی؟",
+          "answer": "Could I ask you to change the lock?"
+        },
+        {
+          "fa": "بهترین کار نوشتن یادداشت است.",
+          "answer": "The best thing to do is write a note."
+        },
+        {
+          "fa": "اینجا منتظرماندن فایده ندارد.",
+          "answer": "Waiting here is no use."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برای صحبت با رئیس وقت گرفتم.",
+          "answer": "I made an appointment to speak with the boss."
+        },
+        {
+          "fa": "چطور اجازه بگیرم؟",
+          "answer": "How can I get permission?"
+        },
+        {
+          "fa": "قصدم سخت‌کردن کارها نیست.",
+          "answer": "I don’t mean to make things difficult."
+        }
+      ]
+    }
+  ]
+}
