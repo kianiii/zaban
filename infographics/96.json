@@ -1,0 +1,777 @@
+{
+  "lessonId": 96,
+  "title": "فهمیدن و رضایت · گذشتهٔ کامل و اصطلاح‌ها",
+  "atlas": {
+    "path": "/infographics/96-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "درخواست نظر کن و دربارهٔ کیفیت بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "How do you like ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[my cooking]",
+          "tone": "variable"
+        },
+        {
+          "text": "? Is it ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[too salty]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آشپزی‌ام چطور است؟ خیلی شور نیست؟",
+      "use": "برای نظر از How do you like…? و برای بیش‌ازحد بودن too استفاده کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How do you like this recorder?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این ضبط‌صوت چطور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it too salty?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خیلی شور است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you like the air in the room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هوای اتاق چطور است؟"
+        }
+      ],
+      "swap": "How do you like…?; too + adjective.",
+      "mistake": {
+        "wrong": "How you like my cooking?",
+        "right": "How do you like my cooking?",
+        "note": "در سؤال حال ساده از do استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو چیزی همان چیزی است که لازم داشتی",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "It’s ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[just what I wanted]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دقیقاً همان چیزی است که می‌خواستم.",
+      "use": "just what I wanted برای چیزی که دقیقاً مطابق خواسته است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It’s just what the doctor ordered.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیقاً همان چیزی است که لازم داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s just what I saw in the window.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیقاً همان چیزی است که پشت ویترین دیدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wouldn’t want it any cooler.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خنک‌تر از این نمی‌خواستم."
+        }
+      ],
+      "swap": "just what + clause; idiom: what the doctor ordered.",
+      "mistake": {
+        "wrong": "It is just that what I wanted.",
+        "right": "It is just what I wanted.",
+        "note": "that را پس از just اضافه نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو متوجه چیزی نشده بودی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I didn’t realize ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[your brother had come back]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "متوجه نشده بودم برادرت برگشته است.",
+      "use": "گذشتهٔ کامل برای رخدادی که پیش از realize در گذشته اتفاق افتاده بود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I didn’t realize you had ordered the steak.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "متوجه نشدم استیک سفارش داده بودی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I didn’t know he had come back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌دانستم برگشته بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "She realized I had already left.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فهمید که قبلاً رفته بودم."
+        }
+      ],
+      "swap": "past realization + had + past participle.",
+      "mistake": {
+        "wrong": "I didn’t realize he came back already.",
+        "right": "I didn’t realize he had come back.",
+        "note": "رخداد زودتر از realize با had + شکل سوم می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت‌زمانی را با حال کامل استمراری بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "He ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has been living]",
+          "tone": "variable"
+        },
+        {
+          "text": " in London for ten years.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او ده سال است در لندن زندگی می‌کند.",
+      "use": "have/has been + ing برای کاری که مدتی ادامه داشته و هنوز ادامه دارد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He has been living in London for ten years.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ده سال است در لندن زندگی می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I have been waiting for an hour.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یک ساعت است منتظرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She has been working here since May.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از ماه مه اینجا کار می‌کند."
+        }
+      ],
+      "swap": "have/has been + verb-ing + for/since.",
+      "mistake": {
+        "wrong": "He have been living here.",
+        "right": "He has been living here.",
+        "note": "برای he/she/it از has استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "زمان بگذشته را با عبارت‌های طبیعی بیان کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[How time flies]",
+          "tone": "variable"
+        },
+        {
+          "text": "! ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[Those were the days]",
+          "tone": "variable"
+        },
+        {
+          "text": "!",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "زمان چه زود می‌گذرد! چه روزهایی بود!",
+      "use": "دو عبارت آماده برای شگفتی از گذر زمان و یادآوری گذشته.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How time flies!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "زمان چه زود می‌گذرد!"
+        },
+        {
+          "parts": [
+            {
+              "text": "Those were the days!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه روزهایی بود!"
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t believe how fast time flies.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باورم نمی‌شود زمان چقدر زود می‌گذرد."
+        }
+      ],
+      "swap": "How time flies!; Those were the days!",
+      "mistake": {
+        "wrong": "How time fly!",
+        "right": "How time flies!",
+        "note": "با زمان حال ساده، فاعل سوم‌شخص s می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با as far as I know، دانسته‌ات را محدود کن",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "[As far as I know]",
+          "tone": "variable"
+        },
+        {
+          "text": ", he lives in London.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "تا جایی که می‌دانم، او در لندن زندگی می‌کند.",
+      "use": "این عبارت نشان می‌دهد اطلاعاتت قطعی یا کامل نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "As far as I know, he lives in London.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا جایی که می‌دانم، او در لندن زندگی می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "As far as I know, she is satisfied.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا جایی که می‌دانم، او راضی است."
+        },
+        {
+          "parts": [
+            {
+              "text": "As far as I know, the meeting starts at six.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تا جایی که می‌دانم، جلسه ساعت شش شروع می‌شود."
+        }
+      ],
+      "swap": "As far as I know, + clause.",
+      "mistake": {
+        "wrong": "As far I know, he lives here.",
+        "right": "As far as I know, he lives here.",
+        "note": "as را حذف نکن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پخت‌وپز و اتاق",
+      "subtitle": "از کیفیت غذا تا هوای اتاق نظر بخواه.",
+      "cards": [
+        {
+          "en": "my cooking",
+          "fa": "آشپزی‌ام",
+          "tile": 6
+        },
+        {
+          "en": "too salty",
+          "fa": "خیلی شور",
+          "tile": 13
+        },
+        {
+          "en": "the recorder",
+          "fa": "ضبط‌صوت",
+          "tile": 10
+        },
+        {
+          "en": "the room air",
+          "fa": "هوای اتاق",
+          "tile": 4
+        },
+        {
+          "en": "turn on the AC",
+          "fa": "کولر را روشن‌کردن",
+          "tile": 4
+        },
+        {
+          "en": "cooler",
+          "fa": "خنک‌تر",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دانستن و فهمیدن",
+      "subtitle": "یک رخداد قبل از لحظهٔ فهمیدن روی داده است.",
+      "cards": [
+        {
+          "en": "realize",
+          "fa": "متوجه‌شدن",
+          "tile": 33
+        },
+        {
+          "en": "had come back",
+          "fa": "برگشته بود",
+          "tile": 32
+        },
+        {
+          "en": "had ordered steak",
+          "fa": "استیک سفارش داده بود",
+          "tile": 1
+        },
+        {
+          "en": "had already left",
+          "fa": "قبلاً رفته بود",
+          "tile": 23
+        },
+        {
+          "en": "as far as I know",
+          "fa": "تا جایی که می‌دانم",
+          "tile": 33
+        },
+        {
+          "en": "for ten years",
+          "fa": "به‌مدت ده سال",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "واکنش و اصطلاح",
+      "subtitle": "عبارت‌های مکالمه‌ای برای رضایت و یادآوری.",
+      "cards": [
+        {
+          "en": "doctor ordered",
+          "fa": "دقیقاً لازم بود",
+          "tile": 14
+        },
+        {
+          "en": "tip of my tongue",
+          "fa": "نوک زبانم",
+          "tile": 26
+        },
+        {
+          "en": "you can say that again",
+          "fa": "کاملاً موافقم",
+          "tile": 35
+        },
+        {
+          "en": "words out of my mouth",
+          "fa": "حرف دلم را زدی",
+          "tile": 33
+        },
+        {
+          "en": "How time flies!",
+          "fa": "زمان زود می‌گذرد!",
+          "tile": 25
+        },
+        {
+          "en": "Those were the days!",
+          "fa": "چه روزهایی بود!",
+          "tile": 34
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیش از فهمیدن چه شده بود؟",
+      "subtitle": "رخداد زودتر را با گذشتهٔ کامل بیاور.",
+      "cards": [
+        {
+          "en": "had come back",
+          "fa": "برگشته بود",
+          "tile": 32
+        },
+        {
+          "en": "had ordered the steak",
+          "fa": "استیک سفارش داده بود",
+          "tile": 1
+        },
+        {
+          "en": "had already left",
+          "fa": "قبلاً رفته بود",
+          "tile": 23
+        },
+        {
+          "en": "I didn’t realize…",
+          "fa": "متوجه نشدم…",
+          "tile": 33
+        },
+        {
+          "en": "I didn’t know…",
+          "fa": "نمی‌دانستم…",
+          "tile": 33
+        },
+        {
+          "en": "before I realized",
+          "fa": "پیش از آن‌که بفهمم",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست و رضایت",
+      "subtitle": "نظر را بپرس و پاسخ را کوتاه و روشن بده.",
+      "cards": [
+        {
+          "en": "How do you like my cooking?",
+          "fa": "آشپزی‌ام چطور است؟",
+          "tile": 6
+        },
+        {
+          "en": "Is it too salty?",
+          "fa": "خیلی شور است؟",
+          "tile": 13
+        },
+        {
+          "en": "I’m satisfied with it.",
+          "fa": "از آن راضی‌ام.",
+          "tile": 35
+        },
+        {
+          "en": "It’s just what I wanted.",
+          "fa": "دقیقاً همان را می‌خواستم.",
+          "tile": 1
+        },
+        {
+          "en": "want it cooler",
+          "fa": "خنک‌تر از این نمی‌خواستم.",
+          "tile": 19
+        },
+        {
+          "en": "Shall I turn on the AC?",
+          "fa": "کولر را روشن کنم؟",
+          "tile": 4
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مدت و گذر زمان",
+      "subtitle": "for برای مدت و since برای نقطهٔ شروع.",
+      "cards": [
+        {
+          "en": "living for ten years",
+          "fa": "ده سال است زندگی می‌کند",
+          "tile": 12
+        },
+        {
+          "en": "have been waiting for an hour",
+          "fa": "یک ساعت است منتظرم",
+          "tile": 1
+        },
+        {
+          "en": "has worked since May",
+          "fa": "از ماه مه کار می‌کند",
+          "tile": 12
+        },
+        {
+          "en": "How time flies!",
+          "fa": "زمان چه زود می‌گذرد!",
+          "tile": 25
+        },
+        {
+          "en": "Those were the days!",
+          "fa": "چه روزهایی بود!",
+          "tile": 34
+        },
+        {
+          "en": "as far as I know",
+          "fa": "تا جایی که می‌دانم",
+          "tile": 33
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "گذشتهٔ ساده یا گذشتهٔ کامل؟",
+      "subtitle": "رخداد زودتر از فعل گذشته با had + شکل سوم می‌آید.",
+      "comparisons": [
+        {
+          "title": "رخداد اصلی در گذشته",
+          "left": {
+            "en": "I didn’t realize.",
+            "fa": "متوجه نشدم.",
+            "tile": 33
+          },
+          "right": {
+            "en": "You ordered the steak.",
+            "fa": "استیک سفارش دادی.",
+            "tile": 1
+          },
+          "rule": "past simple = رخداد در گذشته"
+        },
+        {
+          "title": "رخداد زودتر",
+          "left": {
+            "en": "I didn’t realize you had ordered it.",
+            "fa": "نمی‌دانستم سفارش داده بودی.",
+            "tile": 1
+          },
+          "right": {
+            "en": "I didn’t know he had come back.",
+            "fa": "نمی‌دانستم برگشته بود.",
+            "tile": 32
+          },
+          "rule": "had + past participle = پیش از آن رخداد"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ضبط‌صوتی که دنبالش بودم",
+      "subtitle": "ضبط‌صوتی را می‌بینی که دقیقاً مطابق خواسته‌ات است.",
+      "cards": [
+        {
+          "en": "How do you like this recorder?",
+          "fa": "این ضبط‌صوت چطور است؟",
+          "tile": 10
+        },
+        {
+          "en": "It’s just what I wanted.",
+          "fa": "دقیقاً همان چیزی است که می‌خواستم.",
+          "tile": 1
+        },
+        {
+          "en": "It’s just what I saw in the window.",
+          "fa": "دقیقاً همان چیزی است که پشت ویترین دیدم.",
+          "tile": 11
+        },
+        {
+          "en": "I’m satisfied with it.",
+          "fa": "از آن راضی‌ام.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "خبرِ برگشتن",
+      "subtitle": "تازه متوجه می‌شوی برادرت برگشته است.",
+      "cards": [
+        {
+          "en": "I didn’t realize your brother had come back.",
+          "fa": "متوجه نشده بودم برادرت برگشته است.",
+          "tile": 32
+        },
+        {
+          "en": "As far as I know, he lives in London.",
+          "fa": "تا جایی که می‌دانم در لندن زندگی می‌کند.",
+          "tile": 12
+        },
+        {
+          "en": "He has been living there for ten years.",
+          "fa": "ده سال است آنجا زندگی می‌کند.",
+          "tile": 12
+        },
+        {
+          "en": "How time flies!",
+          "fa": "زمان چه زود می‌گذرد!",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشتهٔ کامل و مدت",
+      "formulas": [
+        [
+          {
+            "text": "I didn’t realize ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[he had come back]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "He ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[has been living]",
+            "tone": "variable"
+          },
+          {
+            "text": " there for ten years.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[As far as I know]",
+            "tone": "variable"
+          },
+          {
+            "text": ", he lives there.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "realize",
+        "had ordered",
+        "for ten years",
+        "tip of my tongue",
+        "How time flies"
+      ],
+      "exercises": [
+        {
+          "prompt": "I didn’t realize he ___ come back.",
+          "answer": "had",
+          "fa": "متوجه نشدم برگشته بود."
+        },
+        {
+          "prompt": "He has been ___ here for years.",
+          "answer": "living",
+          "fa": "سال‌هاست اینجا زندگی می‌کند."
+        },
+        {
+          "prompt": "As far ___ I know, he is fine.",
+          "answer": "as",
+          "fa": "تا جایی که می‌دانم، حالش خوب است."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "متوجه نشدم استیک سفارش داده بودی.",
+          "answer": "I didn’t realize you had ordered the steak."
+        },
+        {
+          "fa": "ده سال است در لندن زندگی می‌کند.",
+          "answer": "He has been living in London for ten years."
+        },
+        {
+          "fa": "زمان چه زود می‌گذرد!",
+          "answer": "How time flies!"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دقیقاً همان چیزی است که لازم داشتم.",
+          "answer": "It’s just what the doctor ordered."
+        },
+        {
+          "fa": "نوک زبانم است.",
+          "answer": "It’s on the tip of my tongue."
+        },
+        {
+          "fa": "تا جایی که می‌دانم، او راضی است.",
+          "answer": "As far as I know, he is satisfied."
+        }
+      ]
+    }
+  ]
+}
