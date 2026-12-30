@@ -76,3 +76,4 @@
 | ۷۰ | پیشنهاد و معرفی · Let me | [پیش‌نمایش](previews/overview-70.png) | [۱۴ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-70.png) |
 | ۷۱ | آشنایی و حدس · همان‌جا یا اشتباه؟ | [پیش‌نمایش](previews/overview-71.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-71.png) |
 | ۷۲ | تقریباً و در آستانه · انتظار و نگرانی | [پیش‌نمایش](previews/overview-72.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-72.png) |
+| ۷۳ | تقریباً و دیدار اتفاقی · حدس بزن کی؟ | [پیش‌نمایش](previews/overview-73.png) | [۱۶ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-73.png) |
