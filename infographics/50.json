@@ -1,0 +1,701 @@
+{
+  "lessonId": 50,
+  "title": "گذشته · کجا و با چه کسی؟",
+  "atlas": {
+    "path": "/infographics/50-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "مکان گذشته را با where بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Where was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [time]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... کجا بود؟",
+      "use": "Where + was/were + فاعل؛ بازه یا تاریخ را با ago یا on اضافه کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where were you yesterday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز کجا بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where was your mother last night?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت دیشب کجا بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where were you two years ago?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دو سال پیش کجا بودی؟"
+        }
+      ],
+      "swap": "ago پس از مدت؛ on پیش از تاریخ.",
+      "mistake": {
+        "wrong": "Where you were yesterday?",
+        "right": "Where were you yesterday?",
+        "note": "was/were پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "ساعت و منظور را روشن کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "What time do you mean? / What do you mean ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[by this]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "منظورت چه ساعتی است؟ / از ... چه منظوری داری؟",
+      "use": "What time دربارهٔ ساعت؛ what do you mean by دربارهٔ معنی یا منظور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What time do you mean?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منظورت چه ساعتی است؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What do you mean by this picture?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "منظورت از این تصویر چیست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What does your mother mean by these words?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت از این حرف‌ها چه منظوری دارد؟"
+        }
+      ],
+      "swap": "mean by + چیز.",
+      "mistake": {
+        "wrong": "What you mean by this?",
+        "right": "What do you mean by this?",
+        "note": "پرسش حال ساده با do/does است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو با چه کسی بودی",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Who was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " with?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... با چه کسی بود؟",
+      "use": "who دربارهٔ همراه؛ was/were با فاعل جمله هماهنگ شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who was with you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی با تو بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who was your mother with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مادرت با چه کسی بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who were your children with?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بچه‌هایت با چه کسی بودند؟"
+        }
+      ],
+      "swap": "Who was your mother with? یعنی همراه مادرت چه کسی بود؟",
+      "mistake": {
+        "wrong": "Who were your mother with?",
+        "right": "Who was your mother with?",
+        "note": "was با فاعل مفرد your mother هماهنگ است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مدت بستری بودن را بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "How long was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [in hospital]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه مدت ... در بیمارستان بود؟",
+      "use": "How long برای مدت؛ how long ago برای فاصله تا اکنون.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long were you in the hospital?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت در بیمارستان بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long ago were you in the hospital?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند وقت پیش در بیمارستان بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why were you bedridden?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا بستری بودی؟"
+        }
+      ],
+      "swap": "How long مدت؛ how long ago فاصلهٔ زمانی.",
+      "mistake": {
+        "wrong": "How long you were in hospital?",
+        "right": "How long were you in hospital?",
+        "note": "در سؤال، were پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تاریخ گذشته را با on بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[on January the twelfth]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [on August first].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دوازدهم ژانویه / اول آگوست.",
+      "use": "برای تاریخ مشخص از on استفاده کن؛ روزهای ماه ترتیبی‌اند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where were you on January the twelfth?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دوازدهم ژانویه کجا بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where were you on August first?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اول آگوست کجا بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It was a Wednesday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چهارشنبه بود."
+        }
+      ],
+      "swap": "on + تاریخ؛ last month بدون on.",
+      "mistake": {
+        "wrong": "in January the twelfth",
+        "right": "on January the twelfth",
+        "note": "تاریخ دقیق با on می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "یادآوری را بپرس",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Do / Does ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " remember [something]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... یادش هست؟",
+      "use": "حال سادهٔ remember؛ can’t remember یعنی به یاد نمی‌آورد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t remember.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "یادم نمی‌آید."
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you remember the date?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تاریخ را یادت هست؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t remember exactly.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیق یادم نیست."
+        }
+      ],
+      "swap": "remember + اسم/عبارت.",
+      "mistake": {
+        "wrong": "I don’t remembered.",
+        "right": "I don’t remember.",
+        "note": "پس از don’t شکل پایهٔ remember می‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان در گذشته",
+      "subtitle": "فاصله و تاریخ را دقیق‌تر مشخص کن.",
+      "cards": [
+        {
+          "en": "yesterday",
+          "fa": "دیروز",
+          "tile": 6
+        },
+        {
+          "en": "last month",
+          "fa": "ماه گذشته",
+          "tile": 7
+        },
+        {
+          "en": "two years ago",
+          "fa": "دو سال پیش",
+          "tile": 8
+        },
+        {
+          "en": "early last month",
+          "fa": "اوایل ماه گذشته",
+          "tile": 9
+        },
+        {
+          "en": "late last month",
+          "fa": "اواخر ماه گذشته",
+          "tile": 10
+        },
+        {
+          "en": "on January the twelfth",
+          "fa": "دوازدهم ژانویه",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان‌ها و وضعیت",
+      "subtitle": "عبارت‌های مکان در گذشته.",
+      "cards": [
+        {
+          "en": "at home",
+          "fa": "در خانه",
+          "tile": 12
+        },
+        {
+          "en": "in the middle of a meeting",
+          "fa": "وسط جلسه",
+          "tile": 13
+        },
+        {
+          "en": "on the road",
+          "fa": "در جاده",
+          "tile": 14
+        },
+        {
+          "en": "in the suburb",
+          "fa": "در حومه",
+          "tile": 15
+        },
+        {
+          "en": "in the hospital",
+          "fa": "در بیمارستان",
+          "tile": 16
+        },
+        {
+          "en": "behind bars",
+          "fa": "پشت میله‌ها",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "در چه موقعیتی بودی؟",
+      "subtitle": "مکان و وضعیت گذشته را با زمان همراه کن.",
+      "cards": [
+        {
+          "en": "at home yesterday",
+          "fa": "دیروز در خانه",
+          "tile": 12
+        },
+        {
+          "en": "on a trip last week",
+          "fa": "هفتهٔ پیش در سفر",
+          "tile": 18
+        },
+        {
+          "en": "on a mission in August",
+          "fa": "آگوست در مأموریت",
+          "tile": 19
+        },
+        {
+          "en": "in prison in January",
+          "fa": "ژانویه در زندان",
+          "tile": 20
+        },
+        {
+          "en": "with me last night",
+          "fa": "دیشب با من",
+          "tile": 21
+        },
+        {
+          "en": "at the meeting last night",
+          "fa": "دیشب در جلسه",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مکان",
+      "subtitle": "مکان را از همراه تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "مکان",
+          "left": {
+            "en": "Where were you?",
+            "fa": "کجا بودی؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Where was your mother last night?",
+            "fa": "مادرت دیشب کجا بود؟",
+            "tile": 0
+          },
+          "rule": "Where + was/were + فاعل."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · همراه",
+      "subtitle": "مکان را از همراه تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "همراه",
+          "left": {
+            "en": "Who was with you?",
+            "fa": "چه کسی با تو بود؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "Who were your children with?",
+            "fa": "بچه‌هایت با چه کسی بودند؟",
+            "tile": 2
+          },
+          "rule": "was/were را با فاعل هماهنگ کن."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · فاصلهٔ زمانی",
+      "subtitle": "مکان را از همراه تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "فاصلهٔ زمانی",
+          "left": {
+            "en": "on January the twelfth",
+            "fa": "دوازدهم ژانویه",
+            "tile": 11
+          },
+          "right": {
+            "en": "two years ago",
+            "fa": "دو سال پیش",
+            "tile": 8
+          },
+          "rule": "on برای تاریخ؛ ago پس از مدت."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بازجویی دربارهٔ دیروز",
+      "subtitle": "با سؤال‌های مکان، زمان و همراه موقعیت را روشن کن.",
+      "cards": [
+        {
+          "en": "Where were you yesterday?",
+          "fa": "دیروز کجا بودی؟",
+          "tile": 0
+        },
+        {
+          "en": "I was at home.",
+          "fa": "خانه بودم.",
+          "tile": 12
+        },
+        {
+          "en": "Who was with you?",
+          "fa": "چه کسی با تو بود؟",
+          "tile": 2
+        },
+        {
+          "en": "My girlfriend was with me.",
+          "fa": "دوست‌دخترم با من بود.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "یادآوری یک تاریخ",
+      "subtitle": "دربارهٔ روز و موقعیت گذشته پرس‌وجو کن.",
+      "cards": [
+        {
+          "en": "Where were you on January the twelfth?",
+          "fa": "دوازدهم ژانویه کجا بودی؟",
+          "tile": 11
+        },
+        {
+          "en": "It was a Wednesday.",
+          "fa": "چهارشنبه بود.",
+          "tile": 23
+        },
+        {
+          "en": "I can’t remember.",
+          "fa": "یادم نمی‌آید.",
+          "tile": 24
+        },
+        {
+          "en": "Do you remember the date?",
+          "fa": "تاریخ را یادت هست؟",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · مکان گذشته",
+      "formulas": [
+        [
+          {
+            "text": "Where was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [time]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Who was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " with?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How long was / were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [place]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do / Does ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " remember [something]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "yesterday",
+        "ago",
+        "on a date",
+        "with me",
+        "in hospital",
+        "remember"
+      ],
+      "exercises": [
+        {
+          "prompt": "Where ___ you yesterday?",
+          "answer": "were",
+          "fa": "دیروز کجا بودی؟"
+        },
+        {
+          "prompt": "Who ___ your mother with?",
+          "answer": "was",
+          "fa": "مادرت با چه کسی بود؟"
+        },
+        {
+          "prompt": "I can’t ___.",
+          "answer": "remember",
+          "fa": "یادم نمی‌آید."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دو سال پیش کجا بودی؟",
+          "answer": "Where were you two years ago?"
+        },
+        {
+          "fa": "مادرت با چه کسی بود؟",
+          "answer": "Who was your mother with?"
+        },
+        {
+          "fa": "چه مدت در بیمارستان بودی؟",
+          "answer": "How long were you in the hospital?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوازدهم ژانویه کجا بودی؟",
+          "answer": "Where were you on January the twelfth?"
+        },
+        {
+          "fa": "من دقیق یادم نیست.",
+          "answer": "I don’t remember exactly."
+        },
+        {
+          "fa": "چه کسی دیشب با تو بود؟",
+          "answer": "Who was with you last night?"
+        }
+      ]
+    }
+  ]
+}
