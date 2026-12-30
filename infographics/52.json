@@ -1,0 +1,624 @@
+{
+  "lessonId": 52,
+  "title": "مرور · گذشته و پیشنهاد",
+  "atlas": {
+    "path": "/infographics/52-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "وضعیت گذشته را با was/were مرور کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were [place / adjective].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... بود.",
+      "use": "was با فاعل مفرد؛ were با you و جمع.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Was your brother with you on the trip?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت در سفر با تو بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why were your children alone?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا بچه‌هایت تنها بودند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Everything was OK.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همه‌چیز خوب بود."
+        }
+      ],
+      "swap": "was مفرد؛ were جمع.",
+      "mistake": {
+        "wrong": "My children was alone.",
+        "right": "My children were alone.",
+        "note": "children جمع است؛ were لازم دارد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ مدت یا زمان گذشته بپرس",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "How long / How many ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[days]",
+          "tone": "variable"
+        },
+        {
+          "text": " was / were [subject]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه مدت / چند روز ... بود؟",
+      "use": "How long برای مدت؛ How many + اسم جمع برای تعداد؛ ago فاصله تا اکنون.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How long were you in the hospital?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه مدت در بیمارستان بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How many days were you in Iran?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند روز ایران بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How long ago were you in Iran?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چند وقت پیش ایران بودی؟"
+        }
+      ],
+      "swap": "How long مدت؛ How many تعداد.",
+      "mistake": {
+        "wrong": "How many day were you there?",
+        "right": "How many days were you there?",
+        "note": "پس از how many اسم جمع می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیشنهاد بده عادت را تغییر دهد",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Why don’t you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[give up smoking / go on a diet]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چرا ... را ترک نمی‌کنی / رژیم نمی‌گیری؟",
+      "use": "Why don’t you + فعل ساده برای پیشنهاد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Why don’t you give up smoking?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا سیگار را ترک نمی‌کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you go on a diet?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا رژیم نمی‌گیری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why don’t you ask my father?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا از پدرم نمی‌پرسی؟"
+        }
+      ],
+      "swap": "give up + فعالیت؛ go on a diet.",
+      "mistake": {
+        "wrong": "Why don’t you giving up?",
+        "right": "Why don’t you give up?",
+        "note": "پس از don’t شکل سادهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حضور، غیبت و سلامت را بگو",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " was present / absent / bedridden.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... حاضر / غایب / بستری بود.",
+      "use": "صفت‌ها با was/were می‌آیند؛ last week زمان گذشته را مشخص می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was present last session.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسهٔ قبل حاضر بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Why were you absent last week?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا هفتهٔ پیش غایب بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My father was bedridden last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم هفتهٔ پیش بستری بود."
+        }
+      ],
+      "swap": "present حاضر؛ absent غایب؛ bedridden بستری.",
+      "mistake": {
+        "wrong": "I did absent last session.",
+        "right": "I was absent last session.",
+        "note": "absent صفت است و با was/were می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "وضعیت امروز را از گذشته جدا کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[Past: was / were]",
+          "tone": "variable"
+        },
+        {
+          "text": " · [Now: am / is / are].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بود / هست.",
+      "use": "زمان جمله را با قید زمان تشخیص بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "The hotel was comfortable.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هتل راحت بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am worried about my father.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نگران پدرم هستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He is at the meeting now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او حالا در جلسه است."
+        }
+      ],
+      "swap": "last week/yesterday گذشته؛ now/at the meeting now حال.",
+      "mistake": {
+        "wrong": "The hotel is comfortable last week.",
+        "right": "The hotel was comfortable last week.",
+        "note": "برای زمان گذشته از was/were استفاده کن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سفر و سلامت",
+      "subtitle": "عبارت‌های اقامت، وضعیت و عادت.",
+      "cards": [
+        {
+          "en": "on a trip",
+          "fa": "در سفر",
+          "tile": 5
+        },
+        {
+          "en": "in the hospital",
+          "fa": "در بیمارستان",
+          "tile": 6
+        },
+        {
+          "en": "on a fast",
+          "fa": "روزه",
+          "tile": 7
+        },
+        {
+          "en": "on a diet",
+          "fa": "رژیم",
+          "tile": 8
+        },
+        {
+          "en": "bedridden",
+          "fa": "بستری",
+          "tile": 9
+        },
+        {
+          "en": "comfortable",
+          "fa": "راحت",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حاضر یا غایب",
+      "subtitle": "برای جلسه و مکان‌های عمومی.",
+      "cards": [
+        {
+          "en": "present",
+          "fa": "حاضر",
+          "tile": 11
+        },
+        {
+          "en": "absent",
+          "fa": "غایب",
+          "tile": 12
+        },
+        {
+          "en": "last session",
+          "fa": "جلسهٔ قبل",
+          "tile": 13
+        },
+        {
+          "en": "at the meeting",
+          "fa": "در جلسه",
+          "tile": 14
+        },
+        {
+          "en": "in the gym",
+          "fa": "در باشگاه",
+          "tile": 15
+        },
+        {
+          "en": "give up smoking",
+          "fa": "سیگار را ترک کردن",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "در سفر چه خبر بود؟",
+      "subtitle": "حضور و وضعیت را دربارهٔ گذشته بپرس.",
+      "cards": [
+        {
+          "en": "with you on the trip",
+          "fa": "در سفر با تو",
+          "tile": 5
+        },
+        {
+          "en": "in Iran last week",
+          "fa": "هفتهٔ پیش در ایران",
+          "tile": 17
+        },
+        {
+          "en": "in the gym",
+          "fa": "در باشگاه",
+          "tile": 15
+        },
+        {
+          "en": "at the hotel",
+          "fa": "در هتل",
+          "tile": 18
+        },
+        {
+          "en": "at the meeting",
+          "fa": "در جلسه",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · گذشته",
+      "subtitle": "was/were را با am/is/are مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "گذشته",
+          "left": {
+            "en": "Everything was OK.",
+            "fa": "همه‌چیز خوب بود.",
+            "tile": 10
+          },
+          "right": {
+            "en": "I was present last session.",
+            "fa": "جلسهٔ قبل حاضر بودم.",
+            "tile": 11
+          },
+          "rule": "was/were برای گذشته."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · اکنون",
+      "subtitle": "was/were را با am/is/are مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "اکنون",
+          "left": {
+            "en": "I am worried about my father.",
+            "fa": "نگران پدرم هستم.",
+            "tile": 19
+          },
+          "right": {
+            "en": "He is at the meeting.",
+            "fa": "او در جلسه است.",
+            "tile": 14
+          },
+          "rule": "am/is/are برای حال."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مدت",
+      "subtitle": "was/were را با am/is/are مقایسه کن.",
+      "comparisons": [
+        {
+          "title": "مدت",
+          "left": {
+            "en": "How long were you in Iran?",
+            "fa": "چه مدت ایران بودی؟",
+            "tile": 17
+          },
+          "right": {
+            "en": "How many days were you there?",
+            "fa": "چند روز آنجا بودی؟",
+            "tile": 20
+          },
+          "rule": "How long مدت؛ how many days تعداد روزها."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سفر و بازگشت",
+      "subtitle": "از سفر، هتل و پرواز حرف بزن.",
+      "cards": [
+        {
+          "en": "Was your hotel comfortable in Brazil?",
+          "fa": "هتلت در برزیل راحت بود؟",
+          "tile": 18
+        },
+        {
+          "en": "Everything was OK.",
+          "fa": "همه‌چیز خوب بود.",
+          "tile": 10
+        },
+        {
+          "en": "My flight was not comfortable.",
+          "fa": "پروازم راحت نبود.",
+          "tile": 21
+        },
+        {
+          "en": "How many days were you in Iran?",
+          "fa": "چند روز ایران بودی؟",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "جلسه و سلامت",
+      "subtitle": "غیبت گذشته را توضیح بده و پیشنهادی بشنو.",
+      "cards": [
+        {
+          "en": "Why were you absent last week?",
+          "fa": "چرا هفتهٔ پیش غایب بودی؟",
+          "tile": 12
+        },
+        {
+          "en": "I was bedridden in the hospital.",
+          "fa": "در بیمارستان بستری بودم.",
+          "tile": 9
+        },
+        {
+          "en": "Why don’t you ask my father?",
+          "fa": "چرا از پدرم نمی‌پرسی؟",
+          "tile": 22
+        },
+        {
+          "en": "I am asking him later.",
+          "fa": "بعداً از او می‌پرسم.",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · گذشته و پیشنهاد",
+      "formulas": [
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were [adjective].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How long / How many ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[noun]",
+            "tone": "variable"
+          },
+          {
+            "text": " was / were [subject]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Why don’t you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[verb]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " was present / absent / bedridden.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "was",
+        "were",
+        "absent",
+        "bedridden",
+        "on a diet",
+        "give up"
+      ],
+      "exercises": [
+        {
+          "prompt": "Why ___ you absent?",
+          "answer": "were",
+          "fa": "چرا غایب بودی؟"
+        },
+        {
+          "prompt": "How many days ___ you there?",
+          "answer": "were",
+          "fa": "چند روز آنجا بودی؟"
+        },
+        {
+          "prompt": "Why don’t you ___ up smoking?",
+          "answer": "give",
+          "fa": "چرا سیگار را ترک نمی‌کنی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "برادرت در سفر با تو بود؟",
+          "answer": "Was your brother with you on the trip?"
+        },
+        {
+          "fa": "چرا هفتهٔ پیش غایب بودی؟",
+          "answer": "Why were you absent last week?"
+        },
+        {
+          "fa": "چند روز ایران بودی؟",
+          "answer": "How many days were you in Iran?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چرا سیگار را ترک نمی‌کنی؟",
+          "answer": "Why don’t you give up smoking?"
+        },
+        {
+          "fa": "هتلت در برزیل راحت بود؟",
+          "answer": "Was your hotel comfortable in Brazil?"
+        },
+        {
+          "fa": "جلسهٔ قبل حاضر بودم.",
+          "answer": "I was present last session."
+        }
+      ]
+    }
+  ]
+}
