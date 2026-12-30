@@ -166,3 +166,4 @@
 | ۱۶۰ | درخواست و تضاد · was hoping / lend / despite | [پیش‌نمایش](previews/overview-160.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-160.png) |
 | ۱۶۱ | wish و درخواست مؤدبانه · remember doing / could I possibly | [پیش‌نمایش](previews/overview-161.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-161.png) |
 | ۱۶۲ | هوس و پشیمانی · fancy / rain check / wish + past perfect | [پیش‌نمایش](previews/overview-162.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-162.png) |
+| ۱۶۳ | wish و عادت‌ها · used to / mixed conditional | [پیش‌نمایش](previews/overview-163.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-163.png) |

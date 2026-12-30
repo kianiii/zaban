@@ -1,0 +1,708 @@
+{
+  "lessonId": 163,
+  "title": "wish، عادت‌ها و شرط مختلط · wish / used to / conditionals",
+  "atlas": {
+    "path": "/infographics/163-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "آرزوی رفتار: wish + would",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I wish he would agree with my loan.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاش با وامم موافقت می‌کرد.",
+      "use": "wish + would برای خواسته یا رفتار آینده؛ منفی: wouldn’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wish the flight wouldn’t be delayed.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش پرواز تأخیر نداشت."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish he would stay here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش اینجا می‌ماند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wish someone would help.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاش کسی کمک می‌کرد."
+        }
+      ],
+      "swap": "I wish + subject + would / wouldn’t + verb.",
+      "mistake": {
+        "wrong": "I wish he agree…",
+        "right": "I wish he would agree…",
+        "note": "پس از would از شکل سادهٔ فعل استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عادت گذشته: used to",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "I used to smoke.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قبلاً سیگار می‌کشیدم.",
+      "use": "used to + فعل ساده برای عادت یا وضعیت گذشته‌ای که دیگر برقرار نیست.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "My father used to be strict.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم قبلاً سخت‌گیر بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "He used to work here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او قبلاً اینجا کار می‌کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "Did you use to smoke?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قبلاً سیگار می‌کشیدی؟"
+        }
+      ],
+      "swap": "used to + base verb.",
+      "mistake": {
+        "wrong": "Did you used to work here?",
+        "right": "Did you use to work here?",
+        "note": "در پرسش با did، use شکل ساده است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عادت فعلی: be used to",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m used to smoking.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به سیگارکشیدن عادت دارم.",
+      "use": "be used to + اسم / فعل ing برای چیزی که اکنون عادی شده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "She is used to waking up early.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به زود بیدارشدن عادت دارد."
+        },
+        {
+          "parts": [
+            {
+              "text": "We’re used to the noise.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به سروصدا عادت داریم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He was used to driving fast.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به تند راندن عادت داشت."
+        }
+      ],
+      "swap": "be used to + noun / verb-ing.",
+      "mistake": {
+        "wrong": "I’m used to smoke.",
+        "right": "I’m used to smoking.",
+        "note": "بعد از used to در این ساختار ing بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "عادت‌کردن: get used to",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I’ve gotten used to driving fast.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "به تند رانندگی‌کردن عادت کرده‌ام.",
+      "use": "get used to نشان‌دهندهٔ روند عادت‌کردن است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m getting used to my new job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم به کار جدیدم عادت می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She got used to the schedule.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به برنامه عادت کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’ll get used to it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به آن عادت می‌کنی."
+        }
+      ],
+      "swap": "get used to + noun / verb-ing.",
+      "mistake": {
+        "wrong": "I got used to drive fast.",
+        "right": "I got used to driving fast.",
+        "note": "بعد از to در این عبارت اسم یا ing بیاید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "شرط مختلط: گذشته به حال",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "If we had bought a newer car, we wouldn’t spend so much on repairs.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اگر ماشین جدیدتری خریده بودیم، حالا این‌قدر خرج تعمیر نمی‌کردیم.",
+      "use": "شرط گذشته + پیامد حال: if + past perfect؛ would + فعل ساده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If I had saved, I would have money now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر پس‌انداز کرده بودم، حالا پول داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "If he had stayed, he would be here now.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر مانده بود، حالا اینجا بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "If you had left earlier, you wouldn’t be tired.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اگر زودتر رفته بودی، خسته نبودی."
+        }
+      ],
+      "swap": "If + had + pp; would + verb (now).",
+      "mistake": {
+        "wrong": "If we had bought it, we wouldn’t have spent now.",
+        "right": "If we had bought it, we wouldn’t spend so much now.",
+        "note": "زمان نتیجه را با now مشخص کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پیمان: You can say that again",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "You can say that again.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کاملاً درست می‌گویی.",
+      "use": "عبارت تأییدی: You can say that again؛ برای موافقت پرشور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "That’s just what I was thinking.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دقیقاً همین را فکر می‌کردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "You’ve taken the words out of my mouth.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حرف دلم را زدی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I agree completely.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کاملاً موافقم."
+        }
+      ],
+      "swap": "You can say that again!",
+      "mistake": {
+        "wrong": "You can say it again.",
+        "right": "You can say that again.",
+        "note": "این عبارت اصطلاحی و تأکیدی است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تغییر و آرزو",
+      "subtitle": "رفتار دلخواه و واکنش.",
+      "cards": [
+        {
+          "en": "agree with a loan",
+          "fa": "با وام موافقت کردن",
+          "tile": 6
+        },
+        {
+          "en": "make someone redundant",
+          "fa": "کسی را تعدیل کردن",
+          "tile": 7
+        },
+        {
+          "en": "complain about something",
+          "fa": "از چیزی شکایت کردن",
+          "tile": 8
+        },
+        {
+          "en": "be delayed",
+          "fa": "با تأخیر روبه‌رو شدن",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "عادت و گذشته",
+      "subtitle": "چیزهایی که قبلاً یا اکنون عادی‌اند.",
+      "cards": [
+        {
+          "en": "used to smoke",
+          "fa": "قبلاً سیگار می‌کشید",
+          "tile": 10
+        },
+        {
+          "en": "be used to waking up",
+          "fa": "به بیدارشدن عادت داشتن",
+          "tile": 11
+        },
+        {
+          "en": "get used to driving",
+          "fa": "به رانندگی عادت کردن",
+          "tile": 12
+        },
+        {
+          "en": "used to be strict",
+          "fa": "قبلاً سخت‌گیر بودن",
+          "tile": 13
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "پیامد و موافقت",
+      "subtitle": "شرط‌ها و عبارت‌های تأییدی.",
+      "cards": [
+        {
+          "en": "spend money on repairs",
+          "fa": "خرج تعمیرات کردن",
+          "tile": 14
+        },
+        {
+          "en": "end up in poverty",
+          "fa": "سر از فقر درآوردن",
+          "tile": 15
+        },
+        {
+          "en": "pick on someone",
+          "fa": "به کسی گیر دادن",
+          "tile": 16
+        },
+        {
+          "en": "you can say that again",
+          "fa": "کاملاً درست می‌گویی",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "عادت‌های گذشته و اکنون",
+      "subtitle": "سه ساختار شبیه را از هم جدا کن.",
+      "cards": [
+        {
+          "en": "I used to smoke.",
+          "fa": "قبلاً سیگار می‌کشیدم.",
+          "tile": 1
+        },
+        {
+          "en": "I’m used to it.",
+          "fa": "به سیگارکشیدن عادت دارم.",
+          "tile": 2
+        },
+        {
+          "en": "I’ve gotten used to driving.",
+          "fa": "به رانندگی عادت کرده‌ام.",
+          "tile": 3
+        },
+        {
+          "en": "Did you use to work here?",
+          "fa": "قبلاً اینجا کار می‌کردی؟",
+          "tile": 1
+        },
+        {
+          "en": "He used to be my neighbor.",
+          "fa": "او قبلاً همسایه‌ام بود.",
+          "tile": 1
+        },
+        {
+          "en": "I’m used to waking.",
+          "fa": "به زود بیدارشدن عادت دارم.",
+          "tile": 2
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "آرزو و پیامد",
+      "subtitle": "رفتار دلخواه را با نتیجهٔ شرطی پیوند بده.",
+      "cards": [
+        {
+          "en": "I wish he would agree.",
+          "fa": "کاش موافقت می‌کرد.",
+          "tile": 0
+        },
+        {
+          "en": "If we’d bought it…",
+          "fa": "اگر ماشین جدیدتری خریده بودیم…",
+          "tile": 4
+        },
+        {
+          "en": "…we’d spend less.",
+          "fa": "…حالا این‌قدر خرج نمی‌کردیم.",
+          "tile": 4
+        },
+        {
+          "en": "You can say that again.",
+          "fa": "کاملاً درست می‌گویی.",
+          "tile": 5
+        },
+        {
+          "en": "That’s just what I thought.",
+          "fa": "دقیقاً همین را فکر کردم.",
+          "tile": 5
+        },
+        {
+          "en": "I wish someone would help.",
+          "fa": "کاش کسی کمک می‌کرد.",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "used to / be used to / get used to",
+      "subtitle": "گذشته، عادت پایدار، و روند عادت‌کردن.",
+      "comparisons": [
+        {
+          "title": "عادت گذشته",
+          "left": {
+            "en": "I used to smoke.",
+            "fa": "قبلاً سیگار می‌کشیدم.",
+            "tile": 1
+          },
+          "right": {
+            "en": "Did you use to work here?",
+            "fa": "قبلاً اینجا کار می‌کردی؟",
+            "tile": 1
+          },
+          "rule": "used to + base verb."
+        },
+        {
+          "title": "عادت فعلی / روند",
+          "left": {
+            "en": "I’m used to waking up early.",
+            "fa": "به زود بیدارشدن عادت دارم.",
+            "tile": 2
+          },
+          "right": {
+            "en": "I’m getting used to my job.",
+            "fa": "دارم به کارم عادت می‌کنم.",
+            "tile": 3
+          },
+          "rule": "be / get used to + noun or -ing."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "شرط سوم یا مختلط؟",
+      "subtitle": "آیا نتیجه مربوط به گذشته است یا اکنون؟",
+      "comparisons": [
+        {
+          "title": "گذشته + گذشته",
+          "left": {
+            "en": "If we had bought it, we wouldn’t have spent so much.",
+            "fa": "اگر خریده بودیم، این‌قدر خرج نکرده بودیم.",
+            "tile": 18
+          },
+          "right": {
+            "en": "If I had called, you would have answered.",
+            "fa": "اگر زنگ زده بودم، جواب داده بودی.",
+            "tile": 18
+          },
+          "rule": "if + had + pp; would have + pp."
+        },
+        {
+          "title": "گذشته + حال",
+          "left": {
+            "en": "If we had bought it, we wouldn’t spend so much now.",
+            "fa": "اگر خریده بودیم، حالا این‌قدر خرج نمی‌کردیم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "If he had stayed, he would be here now.",
+            "fa": "اگر مانده بود، حالا اینجا بود.",
+            "tile": 4
+          },
+          "rule": "if + had + pp; would + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "ماشین قدیمی",
+      "subtitle": "هزینه‌های حال از انتخاب گذشته می‌آید.",
+      "cards": [
+        {
+          "en": "We spend a lot on repairs.",
+          "fa": "برای تعمیرات زیاد خرج می‌کنیم.",
+          "tile": 14
+        },
+        {
+          "en": "I wish we had a newer car.",
+          "fa": "کاش ماشین جدیدتری داشتیم.",
+          "tile": 18
+        },
+        {
+          "en": "If we had bought one, we wouldn’t spend so much now.",
+          "fa": "اگر خریده بودیم، حالا این‌قدر خرج نمی‌کردیم.",
+          "tile": 4
+        },
+        {
+          "en": "You can say that again.",
+          "fa": "کاملاً درست می‌گویی.",
+          "tile": 5
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "عادت‌های تازه",
+      "subtitle": "از گذشته تا عادت امروز.",
+      "cards": [
+        {
+          "en": "I used to wake up late.",
+          "fa": "قبلاً دیر بیدار می‌شدم.",
+          "tile": 1
+        },
+        {
+          "en": "Now I’m used to getting up early.",
+          "fa": "حالا به زود بیدارشدن عادت دارم.",
+          "tile": 2
+        },
+        {
+          "en": "It took a while to get used to it.",
+          "fa": "مدتی طول کشید تا عادت کنم.",
+          "tile": 3
+        },
+        {
+          "en": "I wish I had started sooner.",
+          "fa": "کاش زودتر شروع کرده بودم.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · عادت و شرط",
+      "formulas": [
+        [
+          {
+            "text": "I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[used to smoke]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’m used to ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[waking up]",
+            "tone": "variable"
+          },
+          {
+            "text": " early.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I wish he ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[would agree]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "If we had bought it, we ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[wouldn’t spend]",
+            "tone": "variable"
+          },
+          {
+            "text": " so much now.",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "used to",
+        "be used to",
+        "get used to",
+        "wish + would",
+        "mixed conditional",
+        "pick on"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’m used to ___ early.",
+          "answer": "waking",
+          "fa": "به زود بیدارشدن عادت دارم."
+        },
+        {
+          "prompt": "If we had bought a newer car, we ___ spend so much now.",
+          "answer": "wouldn’t",
+          "fa": "اگر ماشین جدیدتر خریده بودیم، حالا این‌قدر خرج نمی‌کردیم."
+        },
+        {
+          "prompt": "Did you ___ to smoke?",
+          "answer": "use",
+          "fa": "قبلاً سیگار می‌کشیدی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "قبلاً سیگار می‌کشیدم.",
+          "answer": "I used to smoke."
+        },
+        {
+          "fa": "به تند رانندگی‌کردن عادت کرده‌ام.",
+          "answer": "I’ve gotten used to driving fast."
+        },
+        {
+          "fa": "کاش با وامم موافقت می‌کرد.",
+          "answer": "I wish he would agree with my loan."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اگر ماشین جدیدتری خریده بودیم، حالا این‌قدر خرج نمی‌کردیم.",
+          "answer": "If we had bought a newer car, we wouldn’t spend so much now."
+        },
+        {
+          "fa": "کاملاً درست می‌گویی.",
+          "answer": "You can say that again."
+        },
+        {
+          "fa": "قبلاً پدرم سخت‌گیر بود.",
+          "answer": "My father used to be strict."
+        }
+      ]
+    }
+  ]
+}
