@@ -1,0 +1,704 @@
+{
+  "lessonId": 38,
+  "title": "آینده · قصدها و برنامه‌ها",
+  "atlas": {
+    "path": "/infographics/38-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با gonna دربارهٔ آینده بپرس",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "What ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[am / is / are]",
+          "tone": "variable"
+        },
+        {
+          "text": " [subject] gonna [do]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... قصد دارد چه کار کند؟",
+      "use": "gonna شکل محاوره‌ای going to است؛ پس از آن فعل ساده می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What are you gonna do?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی چه کار کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What is your father gonna do after retirement?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرت بعد از بازنشستگی چه کار می‌خواهد بکند؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Where are you gonna work?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا می‌خواهی کار کنی؟"
+        }
+      ],
+      "swap": "در نوشتار رسمی going to بنویس.",
+      "mistake": {
+        "wrong": "What you gonna do?",
+        "right": "What are you gonna do?",
+        "note": "در سؤال، be پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برنامه را منفی کن یا درباره‌اش سؤال کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am not / isn’t / aren’t gonna [verb].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد ندارد ...",
+      "use": "be + not + gonna + فعل؛ پاسخ کوتاه با be.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m not gonna work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد ندارم کار کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you gonna hire a lawyer?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد داری وکیل بگیری؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is your brother gonna work after university?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت قصد دارد بعد از دانشگاه کار کند؟"
+        }
+      ],
+      "swap": "gonna + فعل ساده.",
+      "mistake": {
+        "wrong": "I am not gonna working.",
+        "right": "I am not gonna work.",
+        "note": "پس از gonna شکل سادهٔ فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای جابه‌جایی و رفتن برنامه بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " am / is / are gonna [leave / rent / take].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد دارد برود / اجاره کند / ببرد.",
+      "use": "gonna + فعل ساده؛ مقصد را با leave, rent, take همراه کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "We are gonna leave here tomorrow.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "فردا از اینجا می‌رویم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My father is gonna rent a flat.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم قصد دارد آپارتمانی اجاره کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am gonna take her to a restaurant.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم او را به رستوران ببرم."
+        }
+      ],
+      "swap": "leave a place؛ rent a flat؛ take someone to a place.",
+      "mistake": {
+        "wrong": "We gonna leave tomorrow.",
+        "right": "We are gonna leave tomorrow.",
+        "note": "be را پیش از gonna حذف نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای کسی می‌روی یا دنبالش می‌آیی",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "[pick someone up]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [take someone to] [a place].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "دنبال کسی رفتن / کسی را به جایی بردن.",
+      "use": "pick up با ضمیر جدا می‌شود: pick him up؛ take + شخص + to + مقصد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "When are you gonna pick him up?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کی می‌خواهی بروی دنبالش؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "My father is picking me up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پدرم دارد می‌آید دنبالم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Are you gonna take your mother to a doctor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهی مادرت را پیش دکتر ببری؟"
+        }
+      ],
+      "swap": "pick up شخص؛ take شخص to مقصد.",
+      "mistake": {
+        "wrong": "pick up him",
+        "right": "pick him up",
+        "note": "با ضمیر، آن را میان pick و up بگذار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فرق قصد و کار در حال انجام را بفهم",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[I’m gonna work]",
+          "tone": "variable"
+        },
+        {
+          "text": " / [I’m working].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم کار کنم / دارم کار می‌کنم.",
+      "use": "gonna دربارهٔ قصد؛ حال استمراری دربارهٔ کاری که اکنون یا طبق برنامه در جریان است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m gonna work for an insurance company.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم برای شرکت بیمه کار کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am not working.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کار نمی‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am gonna wash up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم ظرف‌ها را بشویم."
+        }
+      ],
+      "swap": "gonna + فعل ساده؛ am/is/are + فعل ing.",
+      "mistake": {
+        "wrong": "I’m gonna working.",
+        "right": "I’m gonna work.",
+        "note": "پس از gonna فعل ing نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "کاری را به‌زودی انجام بده",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’d like to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[do it]",
+          "tone": "variable"
+        },
+        {
+          "text": " / I’m gonna [do it].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم انجامش بدهم.",
+      "use": "would like to معمولاً خواستهٔ مؤدبانه یا نزدیک؛ gonna قصد آینده را می‌گوید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I would like to do it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم انجامش بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m gonna do it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد دارم انجامش بدهم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I am doing it.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دارم انجامش می‌دهم."
+        }
+      ],
+      "swap": "would like to + فعل؛ gonna + فعل.",
+      "mistake": {
+        "wrong": "I would like do it.",
+        "right": "I would like to do it.",
+        "note": "پس از would like، to لازم است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حرکت و سفر",
+      "subtitle": "فعل‌های جابه‌جایی و هماهنگی را مرور کن.",
+      "cards": [
+        {
+          "en": "leave",
+          "fa": "ترک کردن / رفتن",
+          "tile": 6
+        },
+        {
+          "en": "rent a flat",
+          "fa": "آپارتمان اجاره کردن",
+          "tile": 7
+        },
+        {
+          "en": "take someone to",
+          "fa": "کسی را به جایی بردن",
+          "tile": 8
+        },
+        {
+          "en": "pick someone up",
+          "fa": "رفتن دنبال کسی",
+          "tile": 9
+        },
+        {
+          "en": "meet someone",
+          "fa": "کسی را دیدن",
+          "tile": 10
+        },
+        {
+          "en": "come back",
+          "fa": "برگشتن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "کار و برنامهٔ شخصی",
+      "subtitle": "چند فعل برنامه‌ریزی و کارهای روزمره.",
+      "cards": [
+        {
+          "en": "hire a lawyer",
+          "fa": "وکیل گرفتن",
+          "tile": 12
+        },
+        {
+          "en": "work for a company",
+          "fa": "برای شرکت کار کردن",
+          "tile": 13
+        },
+        {
+          "en": "open a café",
+          "fa": "کافه باز کردن",
+          "tile": 14
+        },
+        {
+          "en": "wash up",
+          "fa": "ظرف شستن",
+          "tile": 15
+        },
+        {
+          "en": "have a good time",
+          "fa": "خوش گذراندن",
+          "tile": 16
+        },
+        {
+          "en": "cancel a class",
+          "fa": "کلاس را لغو کردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "برنامهٔ رفت‌وآمد",
+      "subtitle": "زمان آینده را با برنامه‌های واقعی همراه کن.",
+      "cards": [
+        {
+          "en": "leave Iran next week",
+          "fa": "هفتهٔ آینده ایران را ترک کردن",
+          "tile": 18
+        },
+        {
+          "en": "rent a big car",
+          "fa": "ماشین بزرگ اجاره کردن",
+          "tile": 7
+        },
+        {
+          "en": "take her to a restaurant",
+          "fa": "او را به رستوران بردن",
+          "tile": 8
+        },
+        {
+          "en": "pick my mother up at the airport",
+          "fa": "رفتن دنبال مادرم فرودگاه",
+          "tile": 9
+        },
+        {
+          "en": "come back to prison",
+          "fa": "به زندان برگشتن",
+          "tile": 11
+        },
+        {
+          "en": "stay here tonight",
+          "fa": "امشب اینجا ماندن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · قصد",
+      "subtitle": "قصد آینده را از کاری که در جریان است جدا کن.",
+      "comparisons": [
+        {
+          "title": "قصد",
+          "left": {
+            "en": "I’m gonna work.",
+            "fa": "قصد دارم کار کنم.",
+            "tile": 13
+          },
+          "right": {
+            "en": "I’m gonna rent a flat.",
+            "fa": "قصد دارم آپارتمانی اجاره کنم.",
+            "tile": 7
+          },
+          "rule": "gonna + فعل ساده برای قصد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · کار در جریان",
+      "subtitle": "قصد آینده را از کاری که در جریان است جدا کن.",
+      "comparisons": [
+        {
+          "title": "کار در جریان",
+          "left": {
+            "en": "I’m working.",
+            "fa": "دارم کار می‌کنم.",
+            "tile": 13
+          },
+          "right": {
+            "en": "I’m washing up.",
+            "fa": "دارم ظرف می‌شویم.",
+            "tile": 15
+          },
+          "rule": "be + فعل ing برای کار جاری یا برنامهٔ قطعی."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · رفتن دنبال کسی",
+      "subtitle": "قصد آینده را از کاری که در جریان است جدا کن.",
+      "comparisons": [
+        {
+          "title": "دنبال کسی رفتن",
+          "left": {
+            "en": "I’m gonna pick him up.",
+            "fa": "قصد دارم بروم دنبالش.",
+            "tile": 9
+          },
+          "right": {
+            "en": "My father is picking me up.",
+            "fa": "پدرم دارد می‌آید دنبالم.",
+            "tile": 9
+          },
+          "rule": "pick someone up؛ ضمیر میان pick و up."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "بعد از دانشگاه",
+      "subtitle": "از برنامهٔ رفتن، کار و کارهای بعدی حرف بزن.",
+      "cards": [
+        {
+          "en": "What are you gonna do after university?",
+          "fa": "بعد از دانشگاه چه کار می‌خواهی بکنی؟",
+          "tile": 0
+        },
+        {
+          "en": "I’m gonna rent a big car.",
+          "fa": "قصد دارم ماشین بزرگی اجاره کنم.",
+          "tile": 7
+        },
+        {
+          "en": "I’m gonna work for an insurance company.",
+          "fa": "قصد دارم برای شرکت بیمه کار کنم.",
+          "tile": 13
+        },
+        {
+          "en": "What are you gonna do there?",
+          "fa": "آنجا چه کار می‌خواهی بکنی؟",
+          "tile": 0
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قرار و رفت‌وآمد",
+      "subtitle": "زمان بردن یا دنبال کسی رفتن را بپرس.",
+      "cards": [
+        {
+          "en": "Are you gonna take me to the park tonight?",
+          "fa": "قصد داری امشب مرا به پارک ببری؟",
+          "tile": 8
+        },
+        {
+          "en": "When are you gonna pick him up?",
+          "fa": "کی می‌خواهی بروی دنبالش؟",
+          "tile": 9
+        },
+        {
+          "en": "My father is picking me up.",
+          "fa": "پدرم دارد می‌آید دنبالم.",
+          "tile": 9
+        },
+        {
+          "en": "Then we are gonna have tea with her mother.",
+          "fa": "بعد با مادرش چای می‌خوریم.",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "قصد و شوخی",
+      "subtitle": "قصد واقعی را از عبارت‌های شوخی و واکنش جدا کن.",
+      "cards": [
+        {
+          "en": "You are joking!",
+          "fa": "داری شوخی می‌کنی!",
+          "tile": 21
+        },
+        {
+          "en": "You are pulling my leg.",
+          "fa": "داری سر به سرم می‌گذاری.",
+          "tile": 22
+        },
+        {
+          "en": "Don’t pull my leg.",
+          "fa": "سر به سرم نگذار.",
+          "tile": 22
+        },
+        {
+          "en": "I’m gonna have a good time.",
+          "fa": "قصد دارم خوش بگذرانم.",
+          "tile": 16
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · آیندهٔ محاوره‌ای",
+      "formulas": [
+        [
+          {
+            "text": "What ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[am / is / are]",
+            "tone": "variable"
+          },
+          {
+            "text": " [subject] gonna [do]?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are gonna [verb].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " am / is / are [verb-ing].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[pick someone up]",
+            "tone": "variable"
+          },
+          {
+            "text": " / [take someone to].",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "gonna",
+        "leave",
+        "rent",
+        "hire",
+        "pick up",
+        "take to"
+      ],
+      "exercises": [
+        {
+          "prompt": "What are you gonna ___?",
+          "answer": "do",
+          "fa": "می‌خواهی چه کار کنی؟"
+        },
+        {
+          "prompt": "I am gonna ___ him up.",
+          "answer": "pick",
+          "fa": "قصد دارم بروم دنبالش."
+        },
+        {
+          "prompt": "My father is ___ me up.",
+          "answer": "picking",
+          "fa": "پدرم دارد می‌آید دنبالم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "فردا از اینجا می‌رویم.",
+          "answer": "We are gonna leave here tomorrow."
+        },
+        {
+          "fa": "بعد از دانشگاه چه کار می‌خواهی بکنی؟",
+          "answer": "What are you gonna do after university?"
+        },
+        {
+          "fa": "قصد دارم او را به رستوران ببرم.",
+          "answer": "I am gonna take her to a restaurant."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کی می‌خواهی بروی دنبالش؟",
+          "answer": "When are you gonna pick him up?"
+        },
+        {
+          "fa": "قصد دارم برای شرکت بیمه کار کنم.",
+          "answer": "I am gonna work for an insurance company."
+        },
+        {
+          "fa": "قصد دارم ظرف‌ها را بشویم.",
+          "answer": "I am gonna wash up."
+        }
+      ]
+    }
+  ]
+}
