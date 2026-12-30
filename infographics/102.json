@@ -1,0 +1,777 @@
+{
+  "lessonId": 102,
+  "title": "تکرار و برنامه · be always doing",
+  "atlas": {
+    "path": "/infographics/102-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "از be always doing برای عادت تکراری استفاده کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "He is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[always losing]",
+          "tone": "variable"
+        },
+        {
+          "text": " his keys.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "او همیشه کلیدهایش را گم می‌کند.",
+      "use": "be always + verb-ing اغلب تکرار آزاردهنده یا چشمگیر را نشان می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "He is always losing his keys.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه کلیدهایش را گم می‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "You are always leaving the door open.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تو همیشه در را باز می‌گذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "She is always calling me late.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او همیشه دیر وقت به من زنگ می‌زند."
+        }
+      ],
+      "swap": "am/is/are + always + verb-ing.",
+      "mistake": {
+        "wrong": "He always is lose his keys.",
+        "right": "He is always losing his keys.",
+        "note": "فعل be پیش از always می‌آید و فعل اصلی ing می‌گیرد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای خبر تازه بگو چیزی پیش آمده",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Something important ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[has come up]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اتفاق مهمی پیش آمده است.",
+      "use": "something has come up برای اتفاق تازه‌ای که برنامه را تغییر می‌دهد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Something important has come up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اتفاق مهمی پیش آمده."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t come; something came up.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم بیایم؛ کاری پیش آمد."
+        },
+        {
+          "parts": [
+            {
+              "text": "A problem has come up at work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "در محل کار مشکلی پیش آمده."
+        }
+      ],
+      "swap": "has come up = اتفاق تازه؛ came up = رخداد گذشته.",
+      "mistake": {
+        "wrong": "Something has come up to me.",
+        "right": "Something has come up.",
+        "note": "برای این معنی to me نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بگو خسته‌ای یا بدهکاری",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[worn out]",
+          "tone": "variable"
+        },
+        {
+          "text": " and ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in the red]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از پا افتاده‌ام و بدهکارم.",
+      "use": "worn out = بسیار خسته؛ in the red = بدهکار یا در وضعیت مالی منفی.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m worn out after work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بعد از کار از پا افتاده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m in the red this month.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این ماه بدهکارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m not that hungry.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌قدرها گرسنه نیستم."
+        }
+      ],
+      "swap": "worn out = خسته؛ in the red = بدهکار.",
+      "mistake": {
+        "wrong": "I am in red awfully.",
+        "right": "I’m really in the red.",
+        "note": "in the red یک اصطلاح ثابت است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ غذای مانده یا بیرون‌بر حرف بزن",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Would you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[served the leftovers]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد غذای مانده را بکشم؟",
+      "use": "leftovers اسم جمع برای غذای باقی‌مانده؛ order out یعنی از بیرون غذا سفارش‌دادن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ll serve the leftovers.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "غذای مانده را می‌کشم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Should we order out tonight?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "امشب از بیرون سفارش بدهیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "It makes no difference whether we eat here or order out.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا بخوریم یا بیرون سفارش بدهیم فرقی ندارد."
+        }
+      ],
+      "swap": "leftovers = غذای باقی‌مانده؛ order out = غذای بیرون سفارش‌دادن.",
+      "mistake": {
+        "wrong": "serve the left over",
+        "right": "serve the leftovers",
+        "note": "leftovers را معمولاً یک کلمه و جمع می‌نویسند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "انتخاب را به طرف مقابل واگذار کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It makes no difference ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[whether you stay or go]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "بمانی یا بروی فرقی نمی‌کند.",
+      "use": "whether A or B دو انتخاب را می‌آورد؛ It’s up to you اختیار را واگذار می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "It makes no difference whether you stay or go.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "بمانی یا بروی فرقی نمی‌کند."
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s up to you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دست خودت است."
+        },
+        {
+          "parts": [
+            {
+              "text": "As you wish.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر طور میلته."
+        }
+      ],
+      "swap": "whether A or B; It’s up to you.",
+      "mistake": {
+        "wrong": "It makes no difference you stay or go.",
+        "right": "It makes no difference whether you stay or go.",
+        "note": "دو گزینه را با whether وصل کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست کن کسی تو را پیاده کند",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Do you mind if I ask you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to drop me off here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد ازت بخواهم اینجا پیاده‌ام کنی؟",
+      "use": "ask + person + to + verb برای درخواست انجام کاری.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask you to drop me off here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد ازت بخواهم اینجا پیاده‌ام کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Wherever you drop me off is fine.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هر جا پیاده‌ام کنی خوب است."
+        },
+        {
+          "parts": [
+            {
+              "text": "Could you drop me off after the crossing?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی بعد از چهارراه پیاده‌ام کنی؟"
+        }
+      ],
+      "swap": "ask + person + to + verb.",
+      "mistake": {
+        "wrong": "ask you drop me off here",
+        "right": "ask you to drop me off here",
+        "note": "پس از ask you، to لازم است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و اتفاق",
+      "subtitle": "یک اتفاق ناگهانی ممکن است برنامه را تغییر دهد.",
+      "cards": [
+        {
+          "en": "something came up",
+          "fa": "کاری پیش آمد",
+          "tile": 1
+        },
+        {
+          "en": "an important problem",
+          "fa": "مشکلی مهم",
+          "tile": 26
+        },
+        {
+          "en": "stay here",
+          "fa": "اینجا ماندن",
+          "tile": 7
+        },
+        {
+          "en": "come back home",
+          "fa": "به خانه برگشتن",
+          "tile": 23
+        },
+        {
+          "en": "It’s up to you.",
+          "fa": "دست خودت است.",
+          "tile": 35
+        },
+        {
+          "en": "as you wish",
+          "fa": "هر طور میلته",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "خوراک و گرسنگی",
+      "subtitle": "غذای مانده را گرم کن یا از بیرون سفارش بده.",
+      "cards": [
+        {
+          "en": "leftovers",
+          "fa": "غذای مانده",
+          "tile": 19
+        },
+        {
+          "en": "serve dinner",
+          "fa": "شام کشیدن",
+          "tile": 6
+        },
+        {
+          "en": "order out",
+          "fa": "از بیرون سفارش‌دادن",
+          "tile": 1
+        },
+        {
+          "en": "not that hungry",
+          "fa": "آن‌قدر گرسنه نیست",
+          "tile": 18
+        },
+        {
+          "en": "eat dinner",
+          "fa": "شام خوردن",
+          "tile": 19
+        },
+        {
+          "en": "a glass of water",
+          "fa": "یک لیوان آب",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مالی و خستگی",
+      "subtitle": "عبارت‌های روزمره برای خستگی و بدهی.",
+      "cards": [
+        {
+          "en": "worn out",
+          "fa": "از پا افتاده",
+          "tile": 18
+        },
+        {
+          "en": "in the red",
+          "fa": "بدهکار",
+          "tile": 25
+        },
+        {
+          "en": "an advance",
+          "fa": "مساعده",
+          "tile": 25
+        },
+        {
+          "en": "two days off",
+          "fa": "دو روز مرخصی",
+          "tile": 24
+        },
+        {
+          "en": "put my homework away",
+          "fa": "تکلیفم را کنارگذاشتن",
+          "tile": 13
+        },
+        {
+          "en": "get off here",
+          "fa": "اینجا پیاده‌شدن",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "be always doing",
+      "subtitle": "برای عادت تکراری، جای فعل be و always را حفظ کن.",
+      "cards": [
+        {
+          "en": "is always losing keys",
+          "fa": "همیشه کلید گم می‌کند",
+          "tile": 0
+        },
+        {
+          "en": "are always leaving it open",
+          "fa": "همیشه باز می‌گذارند",
+          "tile": 17
+        },
+        {
+          "en": "is always calling late",
+          "fa": "همیشه دیر زنگ می‌زند",
+          "tile": 8
+        },
+        {
+          "en": "am always forgetting",
+          "fa": "همیشه یادم می‌رود",
+          "tile": 33
+        },
+        {
+          "en": "changes plans",
+          "fa": "همیشه برنامه را عوض می‌کنند",
+          "tile": 25
+        },
+        {
+          "en": "is always running late",
+          "fa": "همیشه دیر می‌رسد",
+          "tile": 25
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "غذای مانده یا بیرون‌بر",
+      "subtitle": "دو انتخاب شام را بی‌طرفانه مقایسه کن.",
+      "cards": [
+        {
+          "en": "serve the leftovers",
+          "fa": "غذای مانده را کشیدن",
+          "tile": 19
+        },
+        {
+          "en": "order out tonight",
+          "fa": "امشب بیرون سفارش‌دادن",
+          "tile": 1
+        },
+        {
+          "en": "I’m not that hungry.",
+          "fa": "آن‌قدر گرسنه نیستم.",
+          "tile": 18
+        },
+        {
+          "en": "It makes no difference.",
+          "fa": "فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "eat at home",
+          "fa": "خانه غذاخوردن",
+          "tile": 6
+        },
+        {
+          "en": "go ahead",
+          "fa": "بفرما / انجام بده",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "پیاده‌کردن و مرخصی",
+      "subtitle": "مقصد یا زمان را روشن بگو.",
+      "cards": [
+        {
+          "en": "drop me off here",
+          "fa": "اینجا پیاده‌ام کن",
+          "tile": 23
+        },
+        {
+          "en": "drop me off",
+          "fa": "بعد از چهارراه پیاده‌ات کنم",
+          "tile": 23
+        },
+        {
+          "en": "get two days off",
+          "fa": "دو روز مرخصی گرفتن",
+          "tile": 24
+        },
+        {
+          "en": "get a day off sick",
+          "fa": "مرخصی استعلاجی گرفتن",
+          "tile": 18
+        },
+        {
+          "en": "put it away",
+          "fa": "کنارش گذاشتن",
+          "tile": 13
+        },
+        {
+          "en": "stay or go",
+          "fa": "بمان یا برو",
+          "tile": 7
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "همیشه: عادت یا کار در جریان؟",
+      "subtitle": "always میان be و فعل ing می‌آید برای تکرار چشمگیر.",
+      "comparisons": [
+        {
+          "title": "عادت ساده",
+          "left": {
+            "en": "He always loses his keys.",
+            "fa": "همیشه کلیدهایش را گم می‌کند.",
+            "tile": 0
+          },
+          "right": {
+            "en": "She often calls late.",
+            "fa": "اغلب دیر زنگ می‌زند.",
+            "tile": 8
+          },
+          "rule": "حال ساده = عادت کلی"
+        },
+        {
+          "title": "تکرار چشمگیر",
+          "left": {
+            "en": "He is always losing keys.",
+            "fa": "مدام کلید گم می‌کند.",
+            "tile": 0
+          },
+          "right": {
+            "en": "She is always calling late.",
+            "fa": "همیشه دیر زنگ می‌زند.",
+            "tile": 8
+          },
+          "rule": "be + always + verb-ing"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام امشب",
+      "subtitle": "غذا نپخته‌ای و دربارهٔ غذای مانده یا بیرون‌بر نظر می‌پرسی.",
+      "cards": [
+        {
+          "en": "I haven’t cooked anything for dinner.",
+          "fa": "برای شام چیزی نپخته‌ام.",
+          "tile": 6
+        },
+        {
+          "en": "Would you mind if I served the leftovers?",
+          "fa": "اشکالی دارد غذای مانده را بکشم؟",
+          "tile": 19
+        },
+        {
+          "en": "I’m not that hungry.",
+          "fa": "آن‌قدر گرسنه نیستم.",
+          "tile": 18
+        },
+        {
+          "en": "It makes no difference whether we eat here or order out.",
+          "fa": "اینجا بخوریم یا بیرون سفارش دهیم فرقی ندارد.",
+          "tile": 1
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "در چهارراه",
+      "subtitle": "می‌خواهی بعد از چهارراه پیاده شوی و اجازه می‌گیری.",
+      "cards": [
+        {
+          "en": "Do you mind if I ask you to drop me off here?",
+          "fa": "اشکالی دارد اینجا پیاده‌ام کنی؟",
+          "tile": 23
+        },
+        {
+          "en": "Why do you want to get off here?",
+          "fa": "چرا می‌خواهی اینجا پیاده شوی؟",
+          "tile": 19
+        },
+        {
+          "en": "It makes no difference to me.",
+          "fa": "برای من فرقی نمی‌کند.",
+          "tile": 33
+        },
+        {
+          "en": "Wherever you like is fine.",
+          "fa": "هر جا بخواهی خوب است.",
+          "tile": 35
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · تکرار و انتخاب",
+      "formulas": [
+        [
+          {
+            "text": "He is ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[always losing]",
+            "tone": "variable"
+          },
+          {
+            "text": " his keys.",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "It makes no difference ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[whether you stay or go]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "ask you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to drop me off]",
+            "tone": "variable"
+          }
+        ]
+      ],
+      "words": [
+        "leftovers",
+        "worn out",
+        "in the red",
+        "order out",
+        "up to you"
+      ],
+      "exercises": [
+        {
+          "prompt": "He is always ___ his keys. (lose)",
+          "answer": "losing",
+          "fa": "او همیشه کلیدهایش را گم می‌کند."
+        },
+        {
+          "prompt": "It makes no difference ___ you stay or go.",
+          "answer": "whether",
+          "fa": "بمانی یا بروی فرقی نمی‌کند."
+        },
+        {
+          "prompt": "ask you ___ drop me off",
+          "answer": "to",
+          "fa": "از تو بخواهم پیاده‌ام کنی."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از پا افتاده‌ام.",
+          "answer": "I’m worn out."
+        },
+        {
+          "fa": "غذای مانده را می‌کشم.",
+          "answer": "I’ll serve the leftovers."
+        },
+        {
+          "fa": "دست خودت است.",
+          "answer": "It’s up to you."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "هر جا پیاده‌ام کنی خوب است.",
+          "answer": "Wherever you drop me off is fine."
+        },
+        {
+          "fa": "مدام دیر می‌رسد.",
+          "answer": "He is always running late."
+        },
+        {
+          "fa": "فرقی نمی‌کند بمانی یا برگردی خانه.",
+          "answer": "It makes no difference whether you stay or come back home."
+        }
+      ]
+    }
+  ]
+}
