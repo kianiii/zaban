@@ -1,0 +1,786 @@
+{
+  "lessonId": 142,
+  "title": "اجازه‌خواهی و ترجیح · Is it alright if / would rather",
+  "atlas": {
+    "path": "/infographics/142-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "اجازه بگیر: Is it alright if…?",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "Is it alright if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[order steak]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد استیک سفارش بدهم؟",
+      "use": "Is it alright if + جملهٔ حال ساده برای اجازه‌خواستن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Is it alright if I order steak?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد استیک سفارش بدهم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it alright if I park here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا پارک کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Is it alright if we wake up at seven?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد ساعت هفت بیدار شویم؟"
+        }
+      ],
+      "swap": "Is it alright if + subject + present verb?",
+      "mistake": {
+        "wrong": "Is it alright if I will order?",
+        "right": "Is it alright if I order?",
+        "note": "پس از if از حال ساده استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسش مؤدبانه: Do you mind if…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[smoke here]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد اینجا سیگار بکشم؟",
+      "use": "Do you mind if + جملهٔ حال ساده برای اجازه‌خواستن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I smoke here?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد اینجا سیگار بکشم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I pay in cash?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد نقدی پرداخت کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask a question?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد سؤالی بپرسم؟"
+        }
+      ],
+      "swap": "Do you mind if + subject + present verb?",
+      "mistake": {
+        "wrong": "Do you mind if I to smoke?",
+        "right": "Do you mind if I smoke?",
+        "note": "بعد از if جملهٔ کامل و فعل صرف‌شده می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "بیان ترجیح: I’d rather you didn’t",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’d rather you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[didn’t order steak]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "ترجیح می‌دهم استیک سفارش ندهی.",
+      "use": "would rather + فاعل دیگر + گذشتهٔ ساده برای ترجیح دربارهٔ کار او.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d rather you didn’t order steak.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ترجیح می‌دهم استیک سفارش ندهی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d rather you paid in cash.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ترجیح می‌دهم نقدی پرداخت کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d rather we left earlier.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ترجیح می‌دهم زودتر برویم."
+        }
+      ],
+      "swap": "I’d rather + subject + past simple.",
+      "mistake": {
+        "wrong": "I’d rather you don’t order steak.",
+        "right": "I’d rather you didn’t order steak.",
+        "note": "بعد از فاعل دیگر، گذشتهٔ ساده می‌آید؛ معنی حال/آینده می‌دهد."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تغییر تاریخ: postpone یا bring forward",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Could we ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[postpone the party to Friday]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانیم مهمانی را به جمعه عقب بیندازیم؟",
+      "use": "postpone = عقب‌انداختن؛ bring forward = جلو انداختن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Could we postpone the party to Friday?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانیم مهمانی را به جمعه عقب بیندازیم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Let’s bring the meeting forward to Monday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جلسه را به دوشنبه جلو بیندازیم."
+        },
+        {
+          "parts": [
+            {
+              "text": "We moved the party to Saturday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهمانی را به شنبه منتقل کردیم."
+        }
+      ],
+      "swap": "postpone to a later date; bring forward to an earlier date.",
+      "mistake": {
+        "wrong": "Postpone the party on Friday.",
+        "right": "Postpone the party to Friday.",
+        "note": "برای تاریخ جدید، to بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "درخواست مثبت و منفی: I’d like you to…",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I’d like you not to ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[leave me alone]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌خواهم تنهایم نگذاری.",
+      "use": "would like + شخص + to + فعل؛ منفی: شخص + not to + فعل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’d like you not to leave me alone.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم تنهایم نگذاری."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like you to wait here.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم اینجا منتظر بمانی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like you to bring the guests in.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم مهمان‌ها را بیاوری."
+        }
+      ],
+      "swap": "I’d like + person + (not) to + verb.",
+      "mistake": {
+        "wrong": "I’d like you don’t leave.",
+        "right": "I’d like you not to leave.",
+        "note": "منفی را با not پیش از to بساز."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "پرسیدن نظر: What makes you say that?",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "What makes you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[say that]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی باعث می‌شود این را بگویی؟",
+      "use": "What makes you…? برای پرسیدن علت نظر؛ پس از makes، فعل پایه می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What makes you say that?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث می‌شود این را بگویی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What makes you think it will hurt?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث می‌شود فکر کنی درد دارد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What made you change the date?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد تاریخ را عوض کنی؟"
+        }
+      ],
+      "swap": "What makes/made + object + base verb?",
+      "mistake": {
+        "wrong": "What makes you to say that?",
+        "right": "What makes you say that?",
+        "note": "پس از makes + مفعول، to نمی‌آید."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قرار و برنامه",
+      "subtitle": "عبارت‌های تغییر زمان و برنامه.",
+      "cards": [
+        {
+          "en": "postpone the party",
+          "fa": "مهمانی را عقب انداختن",
+          "tile": 6
+        },
+        {
+          "en": "bring the party forward",
+          "fa": "مهمانی را جلو انداختن",
+          "tile": 7
+        },
+        {
+          "en": "set an alarm",
+          "fa": "زنگ تنظیم کردن",
+          "tile": 8
+        },
+        {
+          "en": "wake up",
+          "fa": "بیدار شدن",
+          "tile": 9
+        },
+        {
+          "en": "entertain the guests",
+          "fa": "مهمان‌ها را سرگرم کردن",
+          "tile": 10
+        },
+        {
+          "en": "take a U-turn",
+          "fa": "دور زدن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سواری و حرکت",
+      "subtitle": "عبارت‌های سفر و سوار/پیاده‌شدن.",
+      "cards": [
+        {
+          "en": "pick someone up",
+          "fa": "کسی را سوار کردن",
+          "tile": 12
+        },
+        {
+          "en": "drop someone off",
+          "fa": "کسی را پیاده کردن",
+          "tile": 13
+        },
+        {
+          "en": "get on",
+          "fa": "سوار شدن",
+          "tile": 14
+        },
+        {
+          "en": "get off",
+          "fa": "پیاده شدن",
+          "tile": 15
+        },
+        {
+          "en": "big wheel",
+          "fa": "چرخ‌وفلک بزرگ",
+          "tile": 16
+        },
+        {
+          "en": "carousel",
+          "fa": "چرخ‌وفلک / گردونه",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سلیقه و احساس",
+      "subtitle": "چند واژه برای غذا و واکنش.",
+      "cards": [
+        {
+          "en": "vegetarian",
+          "fa": "گیاه‌خوار",
+          "tile": 18
+        },
+        {
+          "en": "carnivore",
+          "fa": "گوشت‌خوار",
+          "tile": 19
+        },
+        {
+          "en": "vampire",
+          "fa": "خون‌آشام",
+          "tile": 20
+        },
+        {
+          "en": "shudder",
+          "fa": "از چندش لرزیدن",
+          "tile": 21
+        },
+        {
+          "en": "afraid of heights",
+          "fa": "ترس از ارتفاع",
+          "tile": 22
+        },
+        {
+          "en": "injection",
+          "fa": "آمپول",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اجازه‌خواهی در رستوران",
+      "subtitle": "از غذا تا پرداخت و ترجیح.",
+      "cards": [
+        {
+          "en": "order okay?",
+          "fa": "سفارش بدهم؟",
+          "tile": 0
+        },
+        {
+          "en": "Would you like steak?",
+          "fa": "استیک می‌خواهی؟",
+          "tile": 24
+        },
+        {
+          "en": "I’d rather you didn’t.",
+          "fa": "ترجیح می‌دهم نکنی.",
+          "tile": 2
+        },
+        {
+          "en": "I’m a vegetarian.",
+          "fa": "من گیاه‌خوارم.",
+          "tile": 18
+        },
+        {
+          "en": "Can I pay in cash?",
+          "fa": "نقدی بدهم؟",
+          "tile": 25
+        },
+        {
+          "en": "Could I have the check?",
+          "fa": "صورت‌حساب را می‌آوری؟",
+          "tile": 26
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "درخواست‌های روزمره",
+      "subtitle": "اجازه یا پیشنهاد را با موقعیت جور کن.",
+      "cards": [
+        {
+          "en": "park okay?",
+          "fa": "پارک کنم؟",
+          "tile": 0
+        },
+        {
+          "en": "Could you drop me off here?",
+          "fa": "اینجا پیاده‌ام می‌کنی؟",
+          "tile": 13
+        },
+        {
+          "en": "entertain guests?",
+          "fa": "مهمان‌ها را سرگرم کنی؟",
+          "tile": 10
+        },
+        {
+          "en": "Is it alright if I set an alarm?",
+          "fa": "اشکالی دارد زنگ بگذارم؟",
+          "tile": 8
+        },
+        {
+          "en": "leave me alone?",
+          "fa": "تنهایم بگذاری؟",
+          "tile": 27
+        },
+        {
+          "en": "What would you like me to do?",
+          "fa": "دوست داری چه‌کار کنم؟",
+          "tile": 28
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "Is it alright if یا Do you mind if؟",
+      "subtitle": "هر دو برای اجازه‌خواستن‌اند؛ پاسخ به Do you mind را با دقت تعبیر کن.",
+      "comparisons": [
+        {
+          "title": "پرسش دربارهٔ قابل‌قبول‌بودن",
+          "left": {
+            "en": "Is it alright if I smoke?",
+            "fa": "اشکالی دارد سیگار بکشم؟",
+            "tile": 0
+          },
+          "right": {
+            "en": "Is it okay if we leave?",
+            "fa": "اشکالی دارد برویم؟",
+            "tile": 0
+          },
+          "rule": "Is it alright/okay if + جملهٔ حال ساده?"
+        },
+        {
+          "title": "پرسش دربارهٔ مزاحمت",
+          "left": {
+            "en": "Do you mind if I sit here?",
+            "fa": "اشکالی دارد اینجا بنشینم؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Do you mind if I ask?",
+            "fa": "اشکالی دارد بپرسم؟",
+            "tile": 1
+          },
+          "rule": "No, not at all یعنی اشکالی ندارد؛ Yes یعنی بله، اشکال دارد."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "postpone یا bring forward؟",
+      "subtitle": "یکی رویداد را دیرتر می‌کند؛ دیگری زودتر.",
+      "comparisons": [
+        {
+          "title": "به زمان دیرتر",
+          "left": {
+            "en": "Postpone the party to Friday.",
+            "fa": "مهمانی را به جمعه عقب بینداز.",
+            "tile": 6
+          },
+          "right": {
+            "en": "Put it off until next week.",
+            "fa": "تا هفتهٔ بعد عقبش بینداز.",
+            "tile": 29
+          },
+          "rule": "postpone / put off = عقب‌انداختن."
+        },
+        {
+          "title": "به زمان زودتر",
+          "left": {
+            "en": "Bring the meeting forward.",
+            "fa": "جلسه را جلو بینداز.",
+            "tile": 7
+          },
+          "right": {
+            "en": "Move it to Monday.",
+            "fa": "به دوشنبه منتقلش کن.",
+            "tile": 30
+          },
+          "rule": "bring forward = جلو انداختن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "شام برای دو نفر",
+      "subtitle": "دو نفر غذا سفارش می‌دهند و ترجیح غذایی را روشن می‌کنند.",
+      "cards": [
+        {
+          "en": "Is it alright if I order steak for two?",
+          "fa": "اشکالی دارد برای دو نفر استیک سفارش بدهم؟",
+          "tile": 0
+        },
+        {
+          "en": "Actually, I’d rather you didn’t.",
+          "fa": "راستش ترجیح می‌دهم سفارش ندهی.",
+          "tile": 2
+        },
+        {
+          "en": "What makes you say that?",
+          "fa": "چه چیزی باعث می‌شود این را بگویی؟",
+          "tile": 5
+        },
+        {
+          "en": "You see, I’m a vegetarian.",
+          "fa": "می‌دانی، من گیاه‌خوارم.",
+          "tile": 18
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "مهمانی را جابه‌جا کنیم؟",
+      "subtitle": "دوستان زمان مهمانی را با هم هماهنگ می‌کنند.",
+      "cards": [
+        {
+          "en": "Is it alright if I postpone the party?",
+          "fa": "اشکالی دارد مهمانی را عقب بیندازم؟",
+          "tile": 3
+        },
+        {
+          "en": "Could we bring it forward to Saturday instead?",
+          "fa": "می‌توانیم به‌جایش شنبه جلو بیندازیم؟",
+          "tile": 7
+        },
+        {
+          "en": "That works. Could you entertain the guests?",
+          "fa": "خوب است. مهمان‌ها را سرگرم می‌کنی؟",
+          "tile": 10
+        },
+        {
+          "en": "Sure. What time shall we wake up?",
+          "fa": "حتماً. چه ساعتی بیدار شویم؟",
+          "tile": 9
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · اجازه و ترجیح",
+      "formulas": [
+        [
+          {
+            "text": "Is it alright if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[order steak]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Do you mind if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[smoke here]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I’d rather you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[didn’t leave]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "What makes you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[say that]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "alright if",
+        "do you mind if",
+        "would rather",
+        "postpone",
+        "bring forward",
+        "drop off"
+      ],
+      "exercises": [
+        {
+          "prompt": "Is it alright if I ___ here?",
+          "answer": "park",
+          "fa": "اشکالی دارد اینجا پارک کنم؟"
+        },
+        {
+          "prompt": "I’d rather you ___ order steak.",
+          "answer": "didn’t",
+          "fa": "ترجیح می‌دهم استیک سفارش ندهی."
+        },
+        {
+          "prompt": "Let’s bring the meeting ___.",
+          "answer": "forward",
+          "fa": "جلسه را جلو بیندازیم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اشکالی دارد همین‌جا پارک کنم؟",
+          "answer": "Is it alright if I park here?"
+        },
+        {
+          "fa": "ترجیح می‌دهم استیک سفارش ندهی.",
+          "answer": "I’d rather you didn’t order steak."
+        },
+        {
+          "fa": "ممکن است مهمان‌ها را سرگرم کنی؟",
+          "answer": "Could you possibly entertain the guests?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دوست داری چه‌کار کنم؟",
+          "answer": "What would you like me to do?"
+        },
+        {
+          "fa": "مهمانی را به جمعه عقب بیندازیم؟",
+          "answer": "Could we postpone the party to Friday?"
+        },
+        {
+          "fa": "چه چیزی باعث می‌شود این را بگویی؟",
+          "answer": "What makes you say that?"
+        }
+      ]
+    }
+  ]
+}

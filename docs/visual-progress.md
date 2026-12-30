@@ -145,3 +145,4 @@
 | ۱۳۹ | اجازه، پیشنهاد و باقی‌مانده · allow / How about | [پیش‌نمایش](previews/overview-139.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-139.png) |
 | ۱۴۰ | محرمانگی و قرارداد · should mention / if I remember correctly | [پیش‌نمایش](previews/overview-140.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-140.png) |
 | ۱۴۱ | درخواست مؤدبانه · Could you possibly / object to | [پیش‌نمایش](previews/overview-141.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-141.png) |
+| ۱۴۲ | اجازه‌خواهی و ترجیح · Is it alright if / would rather | [پیش‌نمایش](previews/overview-142.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-142.png) |
