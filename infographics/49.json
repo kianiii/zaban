@@ -1,0 +1,630 @@
+{
+  "lessonId": 49,
+  "title": "گذشتهٔ be · was و were",
+  "atlas": {
+    "path": "/infographics/49-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "بودن در گذشته را با was/ were بگو",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "[I / he / she / it]",
+          "tone": "variable"
+        },
+        {
+          "text": " was [place / adjective]. [you / we / they] were […].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... بودم / بود.",
+      "use": "was برای I و مفرد؛ were برای you و جمع.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was at home yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز خانه بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "She was sick last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او هفتهٔ پیش بیمار بود."
+        },
+        {
+          "parts": [
+            {
+              "text": "They were at home yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها دیروز خانه بودند."
+        }
+      ],
+      "swap": "was مفرد؛ were جمع و you.",
+      "mistake": {
+        "wrong": "They was at home.",
+        "right": "They were at home.",
+        "note": "فاعل جمع با were می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "مکان و وضعیت گذشته را منفی کن",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[Subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " wasn’t / weren’t [place / adjective].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "... نبود.",
+      "use": "wasn’t = was not؛ weren’t = were not؛ در past simple با did ترکیب نمی‌شوند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I wasn’t at work.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سر کار نبودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "He wasn’t sick.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او بیمار نبود."
+        },
+        {
+          "parts": [
+            {
+              "text": "We weren’t in the office.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "ما اداره نبودیم."
+        }
+      ],
+      "swap": "wasn’t با مفرد؛ weren’t با جمع.",
+      "mistake": {
+        "wrong": "I didn’t was at home.",
+        "right": "I wasn’t at home.",
+        "note": "was/were خودشان فعل کمکی‌اند."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "دربارهٔ مکان یا وضعیت سؤال کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Was / Were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": " [place / adjective]?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "آیا ... بود؟",
+      "use": "was/were را پیش از فاعل بیاور؛ پاسخ کوتاه: Yes, I was. / No, they weren’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Were you at home?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خانه بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Was your brother on leave?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت مرخصی بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Were they in the class?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "آن‌ها در کلاس بودند؟"
+        }
+      ],
+      "swap": "Was مفرد؛ Were جمع و you.",
+      "mistake": {
+        "wrong": "Did you were at home?",
+        "right": "Were you at home?",
+        "note": "برای was/were از did استفاده نمی‌شود."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با واژهٔ پرسشی زمان یا مکان را بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "Where / When / Why was / were ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[subject]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "کجا / کی / چرا ... بود؟",
+      "use": "واژهٔ پرسشی اول؛ سپس was/were و فاعل.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Where were you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "کجا بودی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "When was your brother in Iran?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "برادرت کی ایران بود؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Why were you alone?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چرا تنها بودی؟"
+        }
+      ],
+      "swap": "Where مکان؛ When زمان؛ Why دلیل.",
+      "mistake": {
+        "wrong": "Where you were?",
+        "right": "Where were you?",
+        "note": "was/were پیش از فاعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "حرف اضافهٔ مکان را درست انتخاب کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "[at home / at work]",
+          "tone": "variable"
+        },
+        {
+          "text": " · [in class / in the office] · [on leave].",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خانه / محل کار / کلاس / مرخصی بودم.",
+      "use": "at برای home/work/meeting؛ in برای class/office/room; on для leave/trip/mission.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I was at work last night.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیشب سر کار بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was in the office yesterday.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دیروز در اداره بودم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I was on leave last week.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "هفتهٔ پیش مرخصی بودم."
+        }
+      ],
+      "swap": "at home؛ in class؛ on leave.",
+      "mistake": {
+        "wrong": "I was in home.",
+        "right": "I was at home.",
+        "note": "عبارت رایج at home است."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "زمان گذشته",
+      "subtitle": "عبارت‌های زمانی رایج با گذشتهٔ ساده.",
+      "cards": [
+        {
+          "en": "yesterday",
+          "fa": "دیروز",
+          "tile": 5
+        },
+        {
+          "en": "last night",
+          "fa": "دیشب",
+          "tile": 6
+        },
+        {
+          "en": "last week",
+          "fa": "هفتهٔ پیش",
+          "tile": 7
+        },
+        {
+          "en": "last session",
+          "fa": "جلسهٔ قبل",
+          "tile": 8
+        },
+        {
+          "en": "on the way",
+          "fa": "در راه",
+          "tile": 9
+        },
+        {
+          "en": "on a trip",
+          "fa": "در سفر",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "مکان و وضعیت",
+      "subtitle": "با was/were جایگاه و وضعیت را بگو.",
+      "cards": [
+        {
+          "en": "at home",
+          "fa": "در خانه",
+          "tile": 11
+        },
+        {
+          "en": "at work",
+          "fa": "سر کار",
+          "tile": 12
+        },
+        {
+          "en": "in the office",
+          "fa": "در اداره",
+          "tile": 13
+        },
+        {
+          "en": "in class",
+          "fa": "در کلاس",
+          "tile": 14
+        },
+        {
+          "en": "on leave",
+          "fa": "در مرخصی",
+          "tile": 15
+        },
+        {
+          "en": "on a mission",
+          "fa": "در مأموریت",
+          "tile": 16
+        },
+        {
+          "en": "present",
+          "fa": "حاضر",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "مکان‌های دیروز",
+      "subtitle": "شخص و زمان را در جمله جابه‌جا کن.",
+      "cards": [
+        {
+          "en": "was at home yesterday",
+          "fa": "دیروز خانه بود",
+          "tile": 11
+        },
+        {
+          "en": "were at the meeting",
+          "fa": "در جلسه بودید",
+          "tile": 18
+        },
+        {
+          "en": "was in the operation room",
+          "fa": "در اتاق عمل بود",
+          "tile": 19
+        },
+        {
+          "en": "were on the road",
+          "fa": "در جاده بودید",
+          "tile": 20
+        },
+        {
+          "en": "was in the north",
+          "fa": "در شمال بود",
+          "tile": 21
+        },
+        {
+          "en": "were at the stadium",
+          "fa": "در استادیوم بودید",
+          "tile": 22
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · مفرد",
+      "subtitle": "فاعل، شکل گذشتهٔ be را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "مفرد",
+          "left": {
+            "en": "My mother was here.",
+            "fa": "مادرم اینجا بود.",
+            "tile": 23
+          },
+          "right": {
+            "en": "Peter was at home.",
+            "fa": "پیتر خانه بود.",
+            "tile": 11
+          },
+          "rule": "I/he/she/it و اسم مفرد: was."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · جمع",
+      "subtitle": "فاعل، شکل گذشتهٔ be را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "جمع",
+          "left": {
+            "en": "My children were in the north.",
+            "fa": "بچه‌هایم شمال بودند.",
+            "tile": 21
+          },
+          "right": {
+            "en": "Peter and Janet were at home.",
+            "fa": "پیتر و جانت خانه بودند.",
+            "tile": 11
+          },
+          "rule": "you/we/they و اسم جمع: were."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "مقایسه · سؤال",
+      "subtitle": "فاعل، شکل گذشتهٔ be را تعیین می‌کند.",
+      "comparisons": [
+        {
+          "title": "سؤال",
+          "left": {
+            "en": "Was your daughter in Iran?",
+            "fa": "دخترت ایران بود؟",
+            "tile": 24
+          },
+          "right": {
+            "en": "Were you on a trip?",
+            "fa": "در سفر بودی؟",
+            "tile": 10
+          },
+          "rule": "Was/Were ابتدای سؤال می‌آید."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دیروز و هفتهٔ پیش",
+      "subtitle": "مکان و وضعیت افراد را در گذشته بپرس.",
+      "cards": [
+        {
+          "en": "I was at home yesterday.",
+          "fa": "دیروز خانه بودم.",
+          "tile": 11
+        },
+        {
+          "en": "My brother was in the class.",
+          "fa": "برادرم در کلاس بود.",
+          "tile": 14
+        },
+        {
+          "en": "My sister was in the north.",
+          "fa": "خواهرم شمال بود.",
+          "tile": 21
+        },
+        {
+          "en": "Peter and Janet were at home yesterday.",
+          "fa": "پیتر و جانت دیروز خانه بودند.",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پرس‌وجو دربارهٔ غیبت",
+      "subtitle": "با was/were دلیل و مکان را پیدا کن.",
+      "cards": [
+        {
+          "en": "Were you absent last session?",
+          "fa": "جلسهٔ قبل غایب بودی؟",
+          "tile": 8
+        },
+        {
+          "en": "Why were you alone?",
+          "fa": "چرا تنها بودی؟",
+          "tile": 25
+        },
+        {
+          "en": "Was your brother on leave?",
+          "fa": "برادرت مرخصی بود؟",
+          "tile": 15
+        },
+        {
+          "en": "Where was your mother last night?",
+          "fa": "مادرت دیشب کجا بود؟",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · was و were",
+      "formulas": [
+        [
+          {
+            "text": "[I / he / she]",
+            "tone": "variable"
+          },
+          {
+            "text": " was [place].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[you / we / they]",
+            "tone": "variable"
+          },
+          {
+            "text": " were [place].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "[Subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " wasn’t / weren’t [place].",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Was / Were ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[subject]",
+            "tone": "variable"
+          },
+          {
+            "text": " [place]?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "yesterday",
+        "last night",
+        "at home",
+        "in class",
+        "on leave",
+        "present"
+      ],
+      "exercises": [
+        {
+          "prompt": "They ___ at home yesterday.",
+          "answer": "were",
+          "fa": "آن‌ها دیروز خانه بودند."
+        },
+        {
+          "prompt": "___ your mother at work?",
+          "answer": "Was",
+          "fa": "مادرت سر کار بود؟"
+        },
+        {
+          "prompt": "I ___ sick last week.",
+          "answer": "was",
+          "fa": "هفتهٔ پیش بیمار بودم."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "دیروز خانه بودم.",
+          "answer": "I was at home yesterday."
+        },
+        {
+          "fa": "آن‌ها در کلاس بودند.",
+          "answer": "They were in class."
+        },
+        {
+          "fa": "برادرت مرخصی بود؟",
+          "answer": "Was your brother on leave?"
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "کجا بودی؟",
+          "answer": "Where were you?"
+        },
+        {
+          "fa": "هفتهٔ پیش مرخصی بودم.",
+          "answer": "I was on leave last week."
+        },
+        {
+          "fa": "چرا تنها بودی؟",
+          "answer": "Why were you alone?"
+        }
+      ]
+    }
+  ]
+}
