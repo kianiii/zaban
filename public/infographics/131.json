@@ -1,0 +1,768 @@
+{
+  "lessonId": 131,
+  "title": "دیدار، برنامه و تصمیم · have been meaning to",
+  "atlas": {
+    "path": "/infographics/131-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "قصدی که مدتی مانده",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I’ve been meaning ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to invite you]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "مدت‌هاست قصد دعوتت را دارم.",
+      "use": "have been meaning to + فعل؛ haven’t found time = وقت نکرده‌ام.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to invite you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست قصد دعوتت را دارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I haven’t found time.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "وقت پیدا نکرده‌ام."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ve been meaning to call.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مدت‌هاست قصد زنگ‌زدن دارم."
+        }
+      ],
+      "swap": "have been meaning to + verb.",
+      "mistake": {
+        "wrong": "I have meaning to invite you.",
+        "right": "I have been meaning to invite you.",
+        "note": "been را پس از have بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با If it isn’t… از دیدار ناگهانی بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "[If it isn’t Peter]",
+          "tone": "fixed"
+        },
+        {
+          "text": "! As I live and breathe!",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "خودِ پیتره! عجب دیداری!",
+      "use": "If it isn’t… برای شناختن ناگهانی؛ as I live and breathe تعجب از دیدن شخص.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "If it isn’t David!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خودِ دیویده!"
+        },
+        {
+          "parts": [
+            {
+              "text": "As I live and breathe, it’s you!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "باورم نمی‌شود، خودتی!"
+        },
+        {
+          "parts": [
+            {
+              "text": "It’s nice to see you again.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خوشحالم دوباره می‌بینمت."
+        }
+      ],
+      "swap": "If it isn’t + name! / As I live and breathe!",
+      "mistake": {
+        "wrong": "If it is not you, Peter.",
+        "right": "If it isn’t Peter!",
+        "note": "این عبارت یک تعجب دوستانه است."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "bored و boring را جدا کن",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "I’m ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[bored]",
+          "tone": "variable"
+        },
+        {
+          "text": "; I don’t want to bore you.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "حوصله‌ام سر رفته؛ نمی‌خواهم حوصله‌ات را سر ببرم.",
+      "use": "bored حالِ شخص؛ boring ویژگیِ چیزی؛ bore someone = حوصلهٔ کسی را سر بردن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m bored.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "حوصله‌ام سر رفته."
+        },
+        {
+          "parts": [
+            {
+              "text": "I don’t want to bore you with details.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌خواهم با جزئیات خسته‌ات کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "This story is boring.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این داستان کسل‌کننده است."
+        }
+      ],
+      "swap": "person is bored; thing is boring; bore someone.",
+      "mistake": {
+        "wrong": "I’m boring, so I feel bored.",
+        "right": "I’m bored by this boring film.",
+        "note": "برای احساس خودت از bored استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "تأیید برنامهٔ گذشته با tag question",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "You were planning to expand the company, ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[weren’t you]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قصد داشتی شرکت را گسترش بدهی، مگر نه؟",
+      "use": "جملهٔ مثبت در گذشته + tag منفیِ were/weren’t.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "You were planning to expand, weren’t you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد توسعه داشتی، مگر نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You were going to lose weight, weren’t you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قصد کاهش وزن داشتی، مگر نه؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You didn’t resign, did you?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "استعفا ندادی، مگر نه؟"
+        }
+      ],
+      "swap": "positive statement + negative tag.",
+      "mistake": {
+        "wrong": "You were planning it, didn’t you?",
+        "right": "You were planning it, weren’t you?",
+        "note": "فعل کمکی tag را با جمله هماهنگ کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "اصل ماجرا را با boil down to بگو",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "What it boils down to is ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[it wasn’t for me]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "خلاصه اینکه این کار مناسب من نبود.",
+      "use": "boil down to یعنی در اصل به چیزی رسیدن؛ تصمیم را با decide بیان کن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "What it boils down to is that it wasn’t for me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خلاصه اینکه مناسبم نبود."
+        },
+        {
+          "parts": [
+            {
+              "text": "I decided to change my job.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "تصمیم گرفتم شغلم را عوض کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "As it turned out, I changed my mind.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "دست بر قضا، نظرم عوض شد."
+        }
+      ],
+      "swap": "What it boils down to is (that) + conclusion.",
+      "mistake": {
+        "wrong": "What boils down to is…",
+        "right": "What it boils down to is…",
+        "note": "to را در عبارت نگه دار."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای علت تغییر از Whatever made… بگو",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "Whatever made you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[resign]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چه چیزی باعث شد استعفا بدهی؟",
+      "use": "Whatever made you…? پرسش تعجبی دربارهٔ علت تصمیم یا تغییر.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Whatever made you resign?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد استعفا بدهی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Whatever made you gain weight?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد وزن اضافه کنی؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "What made you change your mind?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه چیزی باعث شد نظرت عوض شود؟"
+        }
+      ],
+      "swap": "Whatever made + person + base verb?",
+      "mistake": {
+        "wrong": "Whatever made you to resign?",
+        "right": "Whatever made you resign?",
+        "note": "پس از made فعل ساده بیاور."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "دیدار و برنامه",
+      "subtitle": "دلتنگی و برنامه‌هایی که هنوز انجام نشده‌اند.",
+      "cards": [
+        {
+          "en": "bump into someone",
+          "fa": "اتفاقی کسی را دیدن",
+          "tile": 6
+        },
+        {
+          "en": "invite round",
+          "fa": "به خانه دعوت کردن",
+          "tile": 7
+        },
+        {
+          "en": "haven’t found time",
+          "fa": "وقت پیدا نکرده‌ام",
+          "tile": 8
+        },
+        {
+          "en": "go on a diet",
+          "fa": "رژیم گرفتن",
+          "tile": 9
+        },
+        {
+          "en": "lose weight",
+          "fa": "وزن کم کردن",
+          "tile": 10
+        },
+        {
+          "en": "resign",
+          "fa": "استعفا دادن",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "قصه و گفت‌وگو",
+      "subtitle": "خلاصه‌کردن، کنارگذاشتن بحث و درد دل.",
+      "cards": [
+        {
+          "en": "a long story",
+          "fa": "داستان طولانی",
+          "tile": 12
+        },
+        {
+          "en": "bore with details",
+          "fa": "با جزئیات خسته کردن",
+          "tile": 13
+        },
+        {
+          "en": "drop the subject",
+          "fa": "موضوع را رها کردن",
+          "tile": 14
+        },
+        {
+          "en": "relive the past",
+          "fa": "گذشته را دوباره مرور کردن",
+          "tile": 15
+        },
+        {
+          "en": "shoulder to cry on",
+          "fa": "محرم درد دل",
+          "tile": 16
+        },
+        {
+          "en": "not for me",
+          "fa": "مناسب من نیست",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "عبارت‌های دیدار",
+      "subtitle": "تعجب از دیدن دوست و احوال‌پرسی.",
+      "cards": [
+        {
+          "en": "If it isn’t Peter!",
+          "fa": "خودِ پیتره!",
+          "tile": 1
+        },
+        {
+          "en": "as I live and breathe",
+          "fa": "باورم نمی‌شود، خودتی",
+          "tile": 18
+        },
+        {
+          "en": "I’m bored.",
+          "fa": "حوصله‌ام سر رفته.",
+          "tile": 2
+        },
+        {
+          "en": "last time I saw you",
+          "fa": "دفعهٔ قبل که دیدمت",
+          "tile": 3
+        },
+        {
+          "en": "change my mind",
+          "fa": "نظرم را عوض کردن",
+          "tile": 19
+        },
+        {
+          "en": "on the same wavelength",
+          "fa": "هم‌فکر بودن",
+          "tile": 20
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "دیدار دوباره",
+      "subtitle": "از خوشحالی دیدار تا پرسیدن از برنامهٔ گذشته.",
+      "cards": [
+        {
+          "en": "If it isn’t David!",
+          "fa": "خودِ دیویده!",
+          "tile": 1
+        },
+        {
+          "en": "As I live and breathe!",
+          "fa": "عجب دیداری!",
+          "tile": 18
+        },
+        {
+          "en": "meaning to call",
+          "fa": "قصد زنگ‌زدن",
+          "tile": 0
+        },
+        {
+          "en": "How have you been?",
+          "fa": "چطوری؟",
+          "tile": 21
+        },
+        {
+          "en": "Last time I saw you…",
+          "fa": "دفعهٔ قبل که دیدمت…",
+          "tile": 3
+        },
+        {
+          "en": "weren’t you?",
+          "fa": "مگر نه؟",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "اصل داستان",
+      "subtitle": "اصل مطلب را بگو و گفتگو را کوتاه نگه دار.",
+      "cards": [
+        {
+          "en": "What it boils down to is…",
+          "fa": "خلاصه اینکه…",
+          "tile": 4
+        },
+        {
+          "en": "It’s a long story.",
+          "fa": "داستانش طولانی است.",
+          "tile": 12
+        },
+        {
+          "en": "I don’t want to bore you.",
+          "fa": "نمی‌خواهم خسته‌ات کنم.",
+          "tile": 13
+        },
+        {
+          "en": "Let’s drop the subject.",
+          "fa": "بگذریم.",
+          "tile": 14
+        },
+        {
+          "en": "It wasn’t for me.",
+          "fa": "مناسب من نبود.",
+          "tile": 17
+        },
+        {
+          "en": "I changed my mind.",
+          "fa": "نظرم را عوض کردم.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "bored یا boring؟",
+      "subtitle": "یک واژه احساس را می‌گوید؛ دیگری چیزی را توصیف می‌کند.",
+      "comparisons": [
+        {
+          "title": "احساس فرد",
+          "left": {
+            "en": "I’m bored.",
+            "fa": "حوصله‌ام سر رفته.",
+            "tile": 2
+          },
+          "right": {
+            "en": "He was bored with the story.",
+            "fa": "از داستان خسته شده بود.",
+            "tile": 2
+          },
+          "rule": "شخص معمولاً bored است."
+        },
+        {
+          "title": "ویژگی چیز",
+          "left": {
+            "en": "The story is boring.",
+            "fa": "داستان کسل‌کننده است.",
+            "tile": 12
+          },
+          "right": {
+            "en": "The meeting was boring.",
+            "fa": "جلسه کسل‌کننده بود.",
+            "tile": 22
+          },
+          "rule": "چیز یا رویداد boring است."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "قصد داشتم یا برنامه داشتم؟",
+      "subtitle": "قصدی که مدت‌ها مانده را از برنامهٔ زمان مشخص گذشته جدا کن.",
+      "comparisons": [
+        {
+          "title": "قصد ادامه‌دار تا حال",
+          "left": {
+            "en": "I’ve been meaning to invite you.",
+            "fa": "مدت‌هاست قصد دعوتت را دارم.",
+            "tile": 0
+          },
+          "right": {
+            "en": "I haven’t found the time.",
+            "fa": "وقت پیدا نکرده‌ام.",
+            "tile": 8
+          },
+          "rule": "have been meaning to = قصدی که هنوز انجام نشده."
+        },
+        {
+          "title": "برنامه در آخرین دیدار",
+          "left": {
+            "en": "Last time, you were planning to expand.",
+            "fa": "دفعهٔ قبل قصد توسعه داشتی.",
+            "tile": 3
+          },
+          "right": {
+            "en": "You were planning to lose weight.",
+            "fa": "قصد کاهش وزن داشتی.",
+            "tile": 9
+          },
+          "rule": "was/were planning to + verb."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "دوست قدیمی را اتفاقی دید",
+      "subtitle": "دو نفر از دیدار و برنامه‌ای که عوض شده حرف می‌زنند.",
+      "cards": [
+        {
+          "en": "If it isn’t Peter! As I live and breathe!",
+          "fa": "خودِ پیتره! عجب دیداری!",
+          "tile": 1
+        },
+        {
+          "en": "I’ve been meaning to invite you round for dinner.",
+          "fa": "مدت‌هاست می‌خواهم برای شام دعوتت کنم.",
+          "tile": 7
+        },
+        {
+          "en": "Last time I saw you, you were planning to expand your company.",
+          "fa": "دفعهٔ قبل قصد داشتی شرکتت را گسترش بدهی.",
+          "tile": 3
+        },
+        {
+          "en": "As it turned out, I changed my mind.",
+          "fa": "دست بر قضا، نظرم عوض شد.",
+          "tile": 19
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "چرا استعفا دادی؟",
+      "subtitle": "دوستش دربارهٔ تصمیم کاری و نتیجهٔ آن می‌پرسد.",
+      "cards": [
+        {
+          "en": "You were planning to put your back into the job.",
+          "fa": "قصد داشتی برای کارت سخت تلاش کنی.",
+          "tile": 23
+        },
+        {
+          "en": "Whatever made you resign?",
+          "fa": "چه چیزی باعث شد استعفا بدهی؟",
+          "tile": 5
+        },
+        {
+          "en": "What it boils down to is it wasn’t for me.",
+          "fa": "خلاصه اینکه مناسب من نبود.",
+          "tile": 4
+        },
+        {
+          "en": "Let’s drop the subject. I don’t want to relive it.",
+          "fa": "بگذریم. نمی‌خواهم دوباره مرورش کنم.",
+          "tile": 14
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · برنامه و نتیجه",
+      "formulas": [
+        [
+          {
+            "text": "I’ve been meaning ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to invite you]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Last time I saw you, you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[were planning]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Whatever made you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[resign]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "bump into",
+        "shoulder to cry on",
+        "drop the subject",
+        "boil down to",
+        "as it turned out",
+        "bored"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’ve been meaning ___ call you.",
+          "answer": "to",
+          "fa": "مدت‌هاست می‌خواهم زنگ بزنم."
+        },
+        {
+          "prompt": "You were planning to expand, ___ you?",
+          "answer": "weren’t",
+          "fa": "قصد توسعه داشتی، مگر نه؟"
+        },
+        {
+          "prompt": "Whatever made you ___?",
+          "answer": "resign",
+          "fa": "چه چیزی باعث شد استعفا بدهی؟"
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "خودِ پیتره! عجب دیداری!",
+          "answer": "If it isn’t Peter! As I live and breathe!"
+        },
+        {
+          "fa": "مدت‌هاست می‌خواهم برای شام دعوتت کنم.",
+          "answer": "I’ve been meaning to invite you round for dinner."
+        },
+        {
+          "fa": "دفعهٔ قبل داشتی برای توسعه برنامه‌ریزی می‌کردی.",
+          "answer": "Last time I saw you, you were planning to expand."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چه چیزی باعث شد استعفا بدهی؟",
+          "answer": "Whatever made you resign?"
+        },
+        {
+          "fa": "خلاصه اینکه، این کار مناسبم نبود.",
+          "answer": "What it boils down to is that it wasn’t for me."
+        },
+        {
+          "fa": "بگذریم؛ نمی‌خواهم دوباره مرورش کنم.",
+          "answer": "Let’s drop the subject; I don’t want to relive it."
+        }
+      ]
+    }
+  ]
+}
