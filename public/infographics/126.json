@@ -1,0 +1,768 @@
+{
+  "lessonId": 126,
+  "title": "قدردانی، جایزه و تأکید · grateful / how",
+  "atlas": {
+    "path": "/infographics/126-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "برای دریافت جایزه: grateful to receive",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I am grateful ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to receive this award]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "سپاسگزارم که این جایزه را دریافت می‌کنم.",
+      "use": "grateful to + فعل؛ برای جایزه می‌توان از receive یا be awarded استفاده کرد.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I’m grateful to receive this award.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سپاسگزارم که این جایزه را دریافت می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "My son was awarded the Nobel Prize in Physics.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "پسرم جایزهٔ نوبل فیزیک را دریافت کرد."
+        },
+        {
+          "parts": [
+            {
+              "text": "She was chosen as best actress.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او به‌عنوان بهترین بازیگر زن انتخاب شد."
+        }
+      ],
+      "swap": "be grateful to + verb / be awarded + award.",
+      "mistake": {
+        "wrong": "He was award the prize.",
+        "right": "He was awarded the prize.",
+        "note": "در مجهول از شکل سوم awarded استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "فاعلِ اهداکننده یا برنده را درست بگو",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Who was ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[awarded this prize]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این جایزه به چه کسی اهدا شد؟",
+      "use": "award someone something؛ در مجهول: someone was awarded something.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Who awarded you this prize?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چه کسی این جایزه را به تو داد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Who was awarded the prize?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "جایزه به چه کسی اهدا شد؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "She received an award for her role.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "او برای نقشش جایزه گرفت."
+        }
+      ],
+      "swap": "award + person + award / person + be awarded + award.",
+      "mistake": {
+        "wrong": "Who was awarded to the prize?",
+        "right": "Who was awarded the prize?",
+        "note": "پس از مجهول to نمی‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از how + صفت برای شگفتی بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "[How honored]",
+          "tone": "fixed"
+        },
+        {
+          "text": " I am!",
+          "tone": "variable"
+        }
+      ],
+      "meaning": "چقدر مفتخرم!",
+      "use": "How + صفت + فاعل + فعل برای تعجب یا تأکید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How lovely your husband is!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "همسرت چقدر دوست‌داشتنی است!"
+        },
+        {
+          "parts": [
+            {
+              "text": "How sleepy you are!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر خوابت می‌آید!"
+        },
+        {
+          "parts": [
+            {
+              "text": "How dark it is here!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اینجا چقدر تاریک است!"
+        }
+      ],
+      "swap": "How + adjective + subject + verb!",
+      "mistake": {
+        "wrong": "How your sister is talkative!",
+        "right": "How talkative your sister is!",
+        "note": "صفت بلافاصله بعد از how می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با how much مقدار یا شدت را بپرس",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "How much money ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[have you taken]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "چقدر پول برداشته‌ای؟",
+      "use": "how much با اسم غیرقابل‌شمارش یا برای مقدار؛ در پرسش فعل کمکی جلو می‌آید.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "How much money have you taken?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر پول برداشته‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How much have you eaten?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "چقدر خورده‌ای؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "How much your sister talks!",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "خواهرت چقدر حرف می‌زند!"
+        }
+      ],
+      "swap": "How much + noun + auxiliary + subject + verb?",
+      "mistake": {
+        "wrong": "How much you have taken money?",
+        "right": "How much money have you taken?",
+        "note": "در پرسش مستقیم جای فعل کمکی را رعایت کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "با I can’t begin تأکید کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "I can’t begin to tell you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[how happy I am]",
+          "tone": "variable"
+        },
+        {
+          "text": "!",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌توانم بگویم چقدر خوشحالم!",
+      "use": "برای تأکید احساسی استفاده می‌شود.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t begin to tell you how honored I am.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم بگویم چقدر مفتخرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t begin to tell you how grateful I am.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم بگویم چقدر سپاسگزارم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I can’t tell you how happy I am.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم بگویم چقدر خوشحالم."
+        }
+      ],
+      "swap": "I can’t begin to tell you how + adjective…",
+      "mistake": {
+        "wrong": "I can’t begin tell you.",
+        "right": "I can’t begin to tell you.",
+        "note": "پس از begin از to استفاده کن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "people (who) را درست به کار ببر",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "There are many people ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[I would like to thank]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "افراد زیادی هستند که می‌خواهم از آن‌ها تشکر کنم.",
+      "use": "who می‌تواند مفعول باشد؛ them را دوباره نیاور.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "There are many people I would like to thank.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "افراد زیادی را می‌خواهم تشکر کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’d like to thank my teacher, who taught me so much.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌خواهم از معلمم که خیلی چیزها آموخت تشکر کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Many people deserve this award.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "افراد زیادی سزاوار این جایزه‌اند."
+        }
+      ],
+      "swap": "people (who) + clause; omit duplicate object.",
+      "mistake": {
+        "wrong": "People who I want to thank them.",
+        "right": "People I want to thank.",
+        "note": "ضمیر مفعولی تکراری حذف شود."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "جایزه و احساس",
+      "subtitle": "نامزد، برنده و احساس لحظهٔ دریافت جایزه.",
+      "cards": [
+        {
+          "en": "award",
+          "fa": "جایزه / اهدا کردن",
+          "tile": 6
+        },
+        {
+          "en": "Nobel Prize in Physics",
+          "fa": "جایزهٔ نوبل فیزیک",
+          "tile": 7
+        },
+        {
+          "en": "best actress award",
+          "fa": "جایزهٔ بهترین بازیگر زن",
+          "tile": 8
+        },
+        {
+          "en": "best singer",
+          "fa": "بهترین خواننده",
+          "tile": 9
+        },
+        {
+          "en": "honored",
+          "fa": "مفتخر",
+          "tile": 10
+        },
+        {
+          "en": "my tongue is tied",
+          "fa": "زبانم بند آمده",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "تشکر و سخنرانی",
+      "subtitle": "از چه کسی و بابت چه چیزی تشکر کنیم.",
+      "cards": [
+        {
+          "en": "grateful",
+          "fa": "سپاسگزار",
+          "tile": 12
+        },
+        {
+          "en": "appreciation",
+          "fa": "قدردانی",
+          "tile": 13
+        },
+        {
+          "en": "express gratitude",
+          "fa": "قدردانی را ابراز کردن",
+          "tile": 14
+        },
+        {
+          "en": "patience",
+          "fa": "صبوری",
+          "tile": 15
+        },
+        {
+          "en": "encouragement",
+          "fa": "تشویق",
+          "tile": 16
+        },
+        {
+          "en": "support",
+          "fa": "حمایت",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "واژه‌های تأکید",
+      "subtitle": "صفت و مقدار را با how درست بیان کن.",
+      "cards": [
+        {
+          "en": "talkative",
+          "fa": "پرحرف",
+          "tile": 18
+        },
+        {
+          "en": "greedy",
+          "fa": "حریص / شکمو",
+          "tile": 19
+        },
+        {
+          "en": "successful",
+          "fa": "موفق",
+          "tile": 20
+        },
+        {
+          "en": "deserve",
+          "fa": "سزاوار بودن",
+          "tile": 21
+        },
+        {
+          "en": "a tear / tears",
+          "fa": "اشک",
+          "tile": 22
+        },
+        {
+          "en": "how much",
+          "fa": "چقدر / چه مقدار",
+          "tile": 23
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "از سؤال تا پاسخ",
+      "subtitle": "درخواست مؤدبانه و پرسش غیرمستقیم.",
+      "cards": [
+        {
+          "en": "Could you do me a favor?",
+          "fa": "ممکن است لطفی بکنی؟",
+          "tile": 24
+        },
+        {
+          "en": "Can I ask you a favor?",
+          "fa": "می‌توانم خواهشی بکنم؟",
+          "tile": 25
+        },
+        {
+          "en": "how to get to the airport",
+          "fa": "چطور به فرودگاه بروم",
+          "tile": 26
+        },
+        {
+          "en": "where to put it",
+          "fa": "کجا بگذارمش",
+          "tile": 27
+        },
+        {
+          "en": "how to start",
+          "fa": "چطور شروع کنم",
+          "tile": 28
+        },
+        {
+          "en": "what to say",
+          "fa": "چه بگویم",
+          "tile": 29
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "ترتیب سخنرانی تشکر",
+      "subtitle": "یک سخنرانی را با نظم و قدردانی پیش ببر.",
+      "cards": [
+        {
+          "en": "First of all…",
+          "fa": "اول از همه…",
+          "tile": 30
+        },
+        {
+          "en": "grateful to receive award",
+          "fa": "سپاسگزار دریافت جایزه",
+          "tile": 0
+        },
+        {
+          "en": "express gratitude to…",
+          "fa": "قدردانی از…",
+          "tile": 14
+        },
+        {
+          "en": "patience and encouragement",
+          "fa": "صبوری و تشویق",
+          "tile": 15
+        },
+        {
+          "en": "appreciate your support",
+          "fa": "قدردان حمایتت",
+          "tile": 17
+        },
+        {
+          "en": "This award means a lot.",
+          "fa": "این جایزه برایم ارزش دارد.",
+          "tile": 31
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "How honored یا how much? ",
+      "subtitle": "صفت با how؛ مقدار با how much.",
+      "comparisons": [
+        {
+          "title": "صفت",
+          "left": {
+            "en": "How honored I am!",
+            "fa": "چقدر مفتخرم!",
+            "tile": 10
+          },
+          "right": {
+            "en": "How talkative she is!",
+            "fa": "او چقدر پرحرف است!",
+            "tile": 18
+          },
+          "rule": "How + adjective + subject + verb."
+        },
+        {
+          "title": "مقدار یا شدت",
+          "left": {
+            "en": "How much money have you taken?",
+            "fa": "چقدر پول برداشته‌ای؟",
+            "tile": 32
+          },
+          "right": {
+            "en": "How much your sister talks!",
+            "fa": "خواهرت چقدر حرف می‌زند!",
+            "tile": 18
+          },
+          "rule": "How much + noun / subject + verb."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "اهداکردن یا دریافت‌کردن؟",
+      "subtitle": "جملهٔ فعال و مجهول را از جای فاعل تشخیص بده.",
+      "comparisons": [
+        {
+          "title": "فعال",
+          "left": {
+            "en": "Who awarded you this prize?",
+            "fa": "چه کسی این جایزه را به تو داد؟",
+            "tile": 33
+          },
+          "right": {
+            "en": "The company awarded her a prize.",
+            "fa": "شرکت به او جایزه داد.",
+            "tile": 6
+          },
+          "rule": "فاعلِ اهداکننده + award + recipient + prize."
+        },
+        {
+          "title": "مجهول",
+          "left": {
+            "en": "She was awarded a prize.",
+            "fa": "جایزه‌ای به او اهدا شد.",
+            "tile": 8
+          },
+          "right": {
+            "en": "Who was awarded the prize?",
+            "fa": "جایزه به چه کسی اهدا شد؟",
+            "tile": 1
+          },
+          "rule": "recipient + be awarded + prize."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "سخنرانی دریافت جایزه",
+      "subtitle": "برنده از همهٔ کسانی که به موفقیتش کمک کرده‌اند تشکر می‌کند.",
+      "cards": [
+        {
+          "en": "I’m very grateful to receive this award.",
+          "fa": "برای دریافت این جایزه بسیار سپاسگزارم.",
+          "tile": 0
+        },
+        {
+          "en": "I can’t begin to tell you how honored I am.",
+          "fa": "نمی‌توانم بگویم چقدر مفتخرم.",
+          "tile": 4
+        },
+        {
+          "en": "First of all, I’d like to thank my director for his patience and encouragement.",
+          "fa": "اول از همه از کارگردانم برای صبوری و تشویقش تشکر می‌کنم.",
+          "tile": 30
+        },
+        {
+          "en": "Finally, I appreciate all my friends for their support.",
+          "fa": "در پایان از دوستانم برای حمایتشان قدردانی می‌کنم.",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "زبانم بند آمده",
+      "subtitle": "از خبر موفقیت یکی از نزدیکان شگفت‌زده و خوشحال شده‌اند.",
+      "cards": [
+        {
+          "en": "My son has been awarded the Nobel Prize in Physics.",
+          "fa": "پسرم جایزهٔ نوبل فیزیک را گرفته است.",
+          "tile": 7
+        },
+        {
+          "en": "I can’t begin to tell you how happy I am.",
+          "fa": "نمی‌توانم بگویم چقدر خوشحالم.",
+          "tile": 4
+        },
+        {
+          "en": "My tongue is tied. There are tears in my eyes.",
+          "fa": "زبانم بند آمده؛ اشک در چشمانم جمع شده.",
+          "tile": 11
+        },
+        {
+          "en": "Many people deserve this award.",
+          "fa": "افراد زیادی سزاوار این جایزه‌اند.",
+          "tile": 21
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · قدردانی و تأکید",
+      "formulas": [
+        [
+          {
+            "text": "I am grateful ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to receive the award]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "How ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[honored]",
+            "tone": "variable"
+          },
+          {
+            "text": " I am!",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "I can’t begin to tell you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[how happy I am]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "award",
+        "grateful",
+        "appreciation",
+        "my tongue is tied",
+        "deserve",
+        "encouragement"
+      ],
+      "exercises": [
+        {
+          "prompt": "I’m grateful ___ receive this award.",
+          "answer": "to",
+          "fa": "برای دریافت این جایزه سپاسگزارم."
+        },
+        {
+          "prompt": "How ___ your sister is!",
+          "answer": "talkative",
+          "fa": "خواهرت چقدر پرحرف است!"
+        },
+        {
+          "prompt": "Many people ___ this award.",
+          "answer": "deserve",
+          "fa": "افراد زیادی سزاوار این جایزه‌اند."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "نمی‌توانم بگویم چقدر مفتخرم.",
+          "answer": "I can’t begin to tell you how honored I am."
+        },
+        {
+          "fa": "افراد زیادی هستند که می‌خواهم از آن‌ها تشکر کنم.",
+          "answer": "There are many people I would like to thank."
+        },
+        {
+          "fa": "پسرم جایزهٔ نوبل فیزیک را گرفت.",
+          "answer": "My son was awarded the Nobel Prize in Physics."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "چقدر پول برداشته‌ای؟",
+          "answer": "How much money have you taken?"
+        },
+        {
+          "fa": "اول از همه از کارگردانم تشکر می‌کنم.",
+          "answer": "First of all, I’d like to thank my director."
+        },
+        {
+          "fa": "زبانم بند آمده؛ اشک در چشمانم جمع شده.",
+          "answer": "My tongue is tied; there are tears in my eyes."
+        }
+      ]
+    }
+  ]
+}

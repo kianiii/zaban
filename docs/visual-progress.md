@@ -129,3 +129,4 @@
 | ۱۲۳ | نیاز، جست‌وجو و موجودی · need / needn’t | [پیش‌نمایش](previews/overview-123.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-123.png) |
 | ۱۲۴ | موجودی، انتظار و اعتماد · out of / expect | [پیش‌نمایش](previews/overview-124.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-124.png) |
 | ۱۲۵ | قول، خواهش و پیگیری · count on | [پیش‌نمایش](previews/overview-125.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-125.png) |
+| ۱۲۶ | قدردانی، جایزه و تأکید · grateful / how | [پیش‌نمایش](previews/overview-126.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-126.png) |
