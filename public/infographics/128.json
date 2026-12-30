@@ -1,0 +1,772 @@
+{
+  "lessonId": 128,
+  "title": "قدردانی، درخواست و زمان · grateful / count on",
+  "atlas": {
+    "path": "/infographics/128-atlas.webp",
+    "columns": 6,
+    "rows": 6
+  },
+  "slides": [
+    {
+      "kind": "pattern",
+      "title": "با how + صفت قدردانی را بیان کن",
+      "tile": "0",
+      "formula": [
+        {
+          "text": "I can’t tell you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[how grateful I am]",
+          "tone": "variable"
+        },
+        {
+          "text": " to receive this award.",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "نمی‌توانم بگویم چقدر سپاسگزارم که این جایزه را می‌گیرم.",
+      "use": "how + adjective + subject + verb؛ در جملهٔ وابسته ترتیب خبری است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I can’t tell you how honored I am.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "نمی‌توانم بگویم چقدر مفتخرم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m grateful to be chosen as actor of the year.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "سپاسگزارم که بازیگر سال انتخاب شدم."
+        },
+        {
+          "parts": [
+            {
+              "text": "Your kindness means a great deal to me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "مهربانی‌ات برایم ارزش زیادی دارد."
+        }
+      ],
+      "swap": "how + adjective + subject + verb.",
+      "mistake": {
+        "wrong": "how honored am I",
+        "right": "how honored I am",
+        "note": "در بند وابسته، فاعل پیش از فعل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "برای اجازه پرسیدن Do you mind if…?",
+      "tile": "1",
+      "formula": [
+        {
+          "text": "Do you mind if I ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[switch my major]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "اشکالی دارد رشته‌ام را عوض کنم؟",
+      "use": "Do you mind if + فاعل + فعل ساده برای اجازه‌گرفتن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I switch my major?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد رشته‌ام را عوض کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I ask a favor?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد خواهشی کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "Do you mind if I reserve this room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "اشکالی دارد این اتاق را رزرو کنم؟"
+        }
+      ],
+      "swap": "Do you mind if + subject + base verb?",
+      "mistake": {
+        "wrong": "Do you mind if I to switch?",
+        "right": "Do you mind if I switch?",
+        "note": "بعد از if جملهٔ کامل می‌آید."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از count on برای کمک‌گرفتن بگو",
+      "tile": "2",
+      "formula": [
+        {
+          "text": "Can I count on you ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[to help me move the desk]",
+          "tone": "variable"
+        },
+        {
+          "text": "?",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "می‌توانم روی کمکت برای جابه‌جایی میز حساب کنم؟",
+      "use": "count on + شخص + to + فعل برای اتکای مطمئن.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "Can I count on you to help me?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانم روی کمکت حساب کنم؟"
+        },
+        {
+          "parts": [
+            {
+              "text": "You can count on me to come back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "می‌توانی روی برگشتنم حساب کنی."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’m counting on you.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "روی تو حساب می‌کنم."
+        }
+      ],
+      "swap": "count on + person + to + verb.",
+      "mistake": {
+        "wrong": "Can I count you to help?",
+        "right": "Can I count on you to help?",
+        "note": "on را فراموش نکن."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "قول برگشت سریع بده",
+      "tile": "3",
+      "formula": [
+        {
+          "text": "I promise I’ll come back ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[in a jiffy]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "قول می‌دهم یک چشم‌به‌هم‌زدن برگردم.",
+      "use": "in a jiffy یعنی خیلی زود؛ قول را با promise بده.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I promise I’ll be back in a jiffy.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم زود برگردم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I’ll let you know soon.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "به‌زودی خبرت می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I promise I’ll come back.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "قول می‌دهم برگردم."
+        }
+      ],
+      "swap": "promise + subject + will + verb.",
+      "mistake": {
+        "wrong": "I promise come back soon.",
+        "right": "I promise I’ll come back soon.",
+        "note": "پس از promise جملهٔ کامل بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "از دو اصطلاح رضایت استفاده کن",
+      "tile": "4",
+      "formula": [
+        {
+          "text": "It is just what the doctor ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[ordered]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "این دقیقاً همان چیزی است که لازم داشتم.",
+      "use": "just what the doctor ordered = دقیقاً همان چیزی که لازم است.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "This quiet room is just what the doctor ordered.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این اتاق آرام دقیقاً همان چیزی است که لازم داشتم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I wouldn’t want it any better.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از این بهتر نمی‌خواستم."
+        },
+        {
+          "parts": [
+            {
+              "text": "How do you like this room?",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "این اتاق را چطور می‌پسندی؟"
+        }
+      ],
+      "swap": "just what the doctor ordered = exactly right.",
+      "mistake": {
+        "wrong": "That’s what the doctor order.",
+        "right": "That’s just what the doctor ordered.",
+        "note": "ordered را به شکل گذشته بیاور."
+      }
+    },
+    {
+      "kind": "pattern",
+      "title": "who + توضیح دربارهٔ شخص",
+      "tile": "5",
+      "formula": [
+        {
+          "text": "I’m grateful to my friend ",
+          "tone": "fixed"
+        },
+        {
+          "text": "[who lent me the money]",
+          "tone": "variable"
+        },
+        {
+          "text": ".",
+          "tone": "fixed"
+        }
+      ],
+      "meaning": "از دوستم که پول را قرض داد سپاسگزارم.",
+      "use": "who شخص را به ادامهٔ جمله وصل می‌کند.",
+      "examples": [
+        {
+          "parts": [
+            {
+              "text": "I thank my father, who was my friend.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از پدرم که دوستم بود تشکر می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I appreciate my mother-in-law, who stood by me.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از مادرزنم که پشتم بود قدردانی می‌کنم."
+        },
+        {
+          "parts": [
+            {
+              "text": "I thank the friend who lent me money.",
+              "tone": "fixed"
+            }
+          ],
+          "fa": "از دوستی که پول داد تشکر می‌کنم."
+        }
+      ],
+      "swap": "person + who + verb.",
+      "mistake": {
+        "wrong": "my friend who lent me money to me",
+        "right": "my friend who lent me money",
+        "note": "ضمیر مفعولی را تکرار نکن."
+      }
+    },
+    {
+      "kind": "vocabulary",
+      "title": "سپاس و موفقیت",
+      "subtitle": "جایزه و افرادی که در روزهای سخت کمک کردند.",
+      "cards": [
+        {
+          "en": "award",
+          "fa": "جایزه",
+          "tile": 6
+        },
+        {
+          "en": "grateful",
+          "fa": "سپاسگزار",
+          "tile": 7
+        },
+        {
+          "en": "honored",
+          "fa": "مفتخر",
+          "tile": 8
+        },
+        {
+          "en": "support",
+          "fa": "حمایت",
+          "tile": 9
+        },
+        {
+          "en": "kindness",
+          "fa": "مهربانی",
+          "tile": 10
+        },
+        {
+          "en": "success",
+          "fa": "موفقیت",
+          "tile": 11
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "برنامه و کمک",
+      "subtitle": "زمان‌بندی، قرض‌دادن و کارهای روزمره.",
+      "cards": [
+        {
+          "en": "switch my major",
+          "fa": "رشته‌ام را عوض کردن",
+          "tile": 12
+        },
+        {
+          "en": "reserve a room",
+          "fa": "اتاق رزرو کردن",
+          "tile": 13
+        },
+        {
+          "en": "lend money",
+          "fa": "پول قرض دادن",
+          "tile": 14
+        },
+        {
+          "en": "move the desk",
+          "fa": "میز را جابه‌جا کردن",
+          "tile": 15
+        },
+        {
+          "en": "come back",
+          "fa": "برگشتن",
+          "tile": 16
+        },
+        {
+          "en": "recall",
+          "fa": "به یاد آوردن",
+          "tile": 17
+        }
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "title": "حال و عبارت‌ها",
+      "subtitle": "واژه‌های احساسی و چند اصطلاح.",
+      "cards": [
+        {
+          "en": "rusty",
+          "fa": "زنگ‌زده / از تمرین دور",
+          "tile": 18
+        },
+        {
+          "en": "talk rot",
+          "fa": "چرت‌وپرت گفتن",
+          "tile": 19
+        },
+        {
+          "en": "annoyed",
+          "fa": "دلخور",
+          "tile": 20
+        },
+        {
+          "en": "satisfied",
+          "fa": "راضی",
+          "tile": 21
+        },
+        {
+          "en": "in a bind",
+          "fa": "در فشار و گرفتاری",
+          "tile": 22
+        },
+        {
+          "en": "in a jiffy",
+          "fa": "خیلی زود",
+          "tile": 3
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قول و درخواست",
+      "subtitle": "درخواست مؤدبانه و قول روشن.",
+      "cards": [
+        {
+          "en": "Do you mind if I…?",
+          "fa": "اشکالی دارد اگر…؟",
+          "tile": 1
+        },
+        {
+          "en": "Can I count on you?",
+          "fa": "روی تو حساب کنم؟",
+          "tile": 2
+        },
+        {
+          "en": "I promise I’ll be back.",
+          "fa": "قول می‌دهم برگردم.",
+          "tile": 3
+        },
+        {
+          "en": "in a jiffy",
+          "fa": "خیلی زود",
+          "tile": 3
+        },
+        {
+          "en": "Can I ask you a favor?",
+          "fa": "می‌توانم خواهشی کنم؟",
+          "tile": 23
+        },
+        {
+          "en": "help me move the desk",
+          "fa": "کمکم کن میز را ببرم",
+          "tile": 15
+        }
+      ]
+    },
+    {
+      "kind": "chunks",
+      "title": "قدردانی شخصی",
+      "subtitle": "از فرد و حمایتی که کرده تشکر کن.",
+      "cards": [
+        {
+          "en": "express my gratitude",
+          "fa": "ابراز سپاسگزاری",
+          "tile": 7
+        },
+        {
+          "en": "for being there",
+          "fa": "برای اینکه کنارم بودی",
+          "tile": 9
+        },
+        {
+          "en": "means a great deal",
+          "fa": "ارزش زیادی دارد",
+          "tile": 10
+        },
+        {
+          "en": "my colleague’s support",
+          "fa": "حمایت همکارم",
+          "tile": 9
+        },
+        {
+          "en": "grateful to be chosen",
+          "fa": "سپاسگزار انتخابم",
+          "tile": 8
+        },
+        {
+          "en": "thank you for the help",
+          "fa": "ممنون از کمک",
+          "tile": 24
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "درخواست اجازه یا کمک؟",
+      "subtitle": "mind if… برای اجازه؛ count on برای اتکای مطمئن.",
+      "comparisons": [
+        {
+          "title": "اجازه",
+          "left": {
+            "en": "Do you mind if I switch majors?",
+            "fa": "اشکالی دارد رشته‌ام را عوض کنم؟",
+            "tile": 1
+          },
+          "right": {
+            "en": "Do you mind if I ask?",
+            "fa": "اشکالی دارد بپرسم؟",
+            "tile": 23
+          },
+          "rule": "Do you mind if + جملهٔ کامل."
+        },
+        {
+          "title": "اعتماد",
+          "left": {
+            "en": "Can I count on you to help?",
+            "fa": "روی کمکت حساب کنم؟",
+            "tile": 2
+          },
+          "right": {
+            "en": "I’m counting on you.",
+            "fa": "روی تو حساب می‌کنم.",
+            "tile": 2
+          },
+          "rule": "count on + person (+ to + action)."
+        }
+      ]
+    },
+    {
+      "kind": "memory",
+      "title": "رضایت یا وفاداری؟",
+      "subtitle": "اصطلاح را با مقصود گوینده هماهنگ کن.",
+      "comparisons": [
+        {
+          "title": "دقیقاً مناسب",
+          "left": {
+            "en": "It’s just what the doctor ordered.",
+            "fa": "دقیقاً همان چیزی است که لازم داشتم.",
+            "tile": 4
+          },
+          "right": {
+            "en": "I wouldn’t want it any better.",
+            "fa": "از این بهتر نمی‌خواستم.",
+            "tile": 21
+          },
+          "rule": "هر دو رضایت شدید را بیان می‌کنند."
+        },
+        {
+          "title": "پشتیبانی",
+          "left": {
+            "en": "She stood by me.",
+            "fa": "او پشتم بود.",
+            "tile": 9
+          },
+          "right": {
+            "en": "I’m grateful to my friend.",
+            "fa": "از دوستم سپاسگزارم.",
+            "tile": 7
+          },
+          "rule": "stand by someone = در سختی همراهی‌کردن."
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "پیشنهاد کمک در خانه",
+      "subtitle": "دوستت روی کمکت حساب می‌کند و تو قول می‌دهی برگردی.",
+      "cards": [
+        {
+          "en": "Can I count on you to help me move this desk?",
+          "fa": "می‌توانم روی کمکت برای جابه‌جایی میز حساب کنم؟",
+          "tile": 2
+        },
+        {
+          "en": "I promise I’ll be back in a jiffy.",
+          "fa": "قول می‌دهم خیلی زود برگردم.",
+          "tile": 3
+        },
+        {
+          "en": "Do you mind if I reserve this room first?",
+          "fa": "اشکالی دارد اول این اتاق را رزرو کنم؟",
+          "tile": 13
+        },
+        {
+          "en": "No problem. Your kindness means a great deal to me.",
+          "fa": "مشکلی نیست. مهربانی‌ات برایم ارزش زیادی دارد.",
+          "tile": 10
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "title": "تشکر از حمایت در سختی",
+      "subtitle": "دریافت‌کننده از نزدیکان و دوستانش یاد می‌کند.",
+      "cards": [
+        {
+          "en": "First of all, I’d like to thank my colleague for her support.",
+          "fa": "اول از همه از همکارم برای حمایتش تشکر می‌کنم.",
+          "tile": 24
+        },
+        {
+          "en": "I’m grateful to my mother-in-law for standing by me.",
+          "fa": "از مادرزنم که پشتم بود سپاسگزارم.",
+          "tile": 9
+        },
+        {
+          "en": "Words can’t express how lucky I am.",
+          "fa": "واژه‌ها نمی‌توانند بگویند چقدر خوشبختم.",
+          "tile": 8
+        },
+        {
+          "en": "This award is just what the doctor ordered.",
+          "fa": "این جایزه دقیقاً همان چیزی است که لازم داشتم.",
+          "tile": 6
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "مرور سریع · درخواست و قدردانی",
+      "formulas": [
+        [
+          {
+            "text": "Do you mind if I ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[switch my major]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "Can I count on you ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to help me]",
+            "tone": "variable"
+          },
+          {
+            "text": "?",
+            "tone": "fixed"
+          }
+        ],
+        [
+          {
+            "text": "This means a great deal ",
+            "tone": "fixed"
+          },
+          {
+            "text": "[to me]",
+            "tone": "variable"
+          },
+          {
+            "text": ".",
+            "tone": "fixed"
+          }
+        ]
+      ],
+      "words": [
+        "count on",
+        "in a jiffy",
+        "rusty",
+        "stand by",
+        "just what the doctor ordered",
+        "grateful"
+      ],
+      "exercises": [
+        {
+          "prompt": "Can I count ___ you?",
+          "answer": "on",
+          "fa": "می‌توانم روی تو حساب کنم؟"
+        },
+        {
+          "prompt": "I promise I’ll be back ___ a jiffy.",
+          "answer": "in",
+          "fa": "قول می‌دهم خیلی زود برگردم."
+        },
+        {
+          "prompt": "Your kindness means a great deal ___ me.",
+          "answer": "to",
+          "fa": "مهربانی‌ات برایم ارزش دارد."
+        }
+      ],
+      "prompts": []
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۱",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "اشکالی دارد رشته‌ام را عوض کنم؟",
+          "answer": "Do you mind if I switch my major?"
+        },
+        {
+          "fa": "قول می‌دهم خیلی زود برگردم.",
+          "answer": "I promise I’ll come back in a jiffy."
+        },
+        {
+          "fa": "مهربانی‌ات برایم ارزش زیادی دارد.",
+          "answer": "Your kindness means a great deal to me."
+        }
+      ]
+    },
+    {
+      "kind": "review",
+      "title": "تمرین · فارسی را انگلیسی کن ۲",
+      "formulas": [],
+      "words": [],
+      "exercises": [],
+      "prompts": [
+        {
+          "fa": "از دوستم که پول را قرض داد سپاسگزارم.",
+          "answer": "I’m grateful to my friend who lent me the money."
+        },
+        {
+          "fa": "این دقیقاً همان چیزی است که لازم داشتم.",
+          "answer": "It is just what the doctor ordered."
+        },
+        {
+          "fa": "نمی‌توانم بگویم چقدر سپاسگزارم.",
+          "answer": "I can’t begin to tell you how grateful I am."
+        }
+      ]
+    }
+  ]
+}

@@ -131,3 +131,4 @@
 | ۱۲۵ | قول، خواهش و پیگیری · count on | [پیش‌نمایش](previews/overview-125.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-125.png) |
 | ۱۲۶ | قدردانی، جایزه و تأکید · grateful / how | [پیش‌نمایش](previews/overview-126.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-126.png) |
 | ۱۲۷ | قدردانی، حمایت و ارزش · appreciation | [پیش‌نمایش](previews/overview-127.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-127.png) |
+| ۱۲۸ | قدردانی، درخواست و زمان · grateful / count on | [پیش‌نمایش](previews/overview-128.png) | [۱۸ صفحه، نمونهٔ صفحهٔ اول](previews/lesson-128.png) |
